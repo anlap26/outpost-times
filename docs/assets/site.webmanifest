@@ -1,7 +1,7 @@
 {
   "name": "Outpost Times",
   "short_name": "Outpost Times",
-  "description": "News and guides for people living abroad",
+  "description": "World news",
   "start_url": "/",
   "display": "browser",
   "background_color": "#FFF9ED",

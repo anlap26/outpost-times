@@ -123,7 +123,8 @@ def org_ld(l):
             "logo": {"@type": "ImageObject", "url": url("/assets/logo.png"), "width": 512, "height": 512},
             "publishingPrinciples": url(f"/{l}/about/"), "ethicsPolicy": url(f"/{l}/about/"),
             "actionableFeedbackPolicy": url(f"/{l}/contacts/"), "inLanguage": l,
-            "sameAs": ["https://t.me/outposttimes_africa"]}
+            "sameAs": ["https://t.me/outposttimes_africa"],
+            "description": CFG["tagline"][l]}
     email = (CFG.get("contact_email") or "").strip()
     if email:
         org["email"] = email
@@ -348,11 +349,15 @@ def special_cover(l, title):
 def special_block(l):
     sp = [a for a in ARTS if a.get("special")]
     if not sp: return ""
-    a = sp[0]; d = a[l]
-    tag = "Спецвыпуск" if l == "ru" else "Special issue"
-    cta = "Читать выпуск" if l == "ru" else "Read the issue"
-    return (f'<section class="special"><a href="{href(art_path(a, l))}"><img src="{href("/assets/img/world-2027-600.webp")}" width="600" height="800" alt="{E(d["title"])}" loading="eager"></a>'
-            f'<div class="st"><p class="tag">{tag}</p><h2><a href="{href(art_path(a, l))}" style="color:inherit">{E(d["title"])}</a></h2><p>{E(d["desc"])}</p>'
+    a = sp[0]
+    if l == "ru":
+        tag, title, cta = "Спецвыпуск: Мир в 2027", "Мир в 2027", "Читать выпуск"
+        desc = "Визы и границы (EES, ETIAS), налоги, Африка, главные события года и календарь 2027. Только проверяемые факты и ссылки на источники."
+    else:
+        tag, title, cta = "Special issue: The World in 2027", "The World in 2027", "Read the issue"
+        desc = "Visas and borders (EES, ETIAS), taxes, Africa, the year's big events and a 2027 calendar. Verifiable facts only, with sources."
+    return (f'<section class="special"><a href="{href(art_path(a, l))}"><img src="{href("/assets/img/world-2027-600.webp")}" width="600" height="800" alt="{E(title)}" loading="eager"></a>'
+            f'<div class="st"><p class="tag">{tag}</p><h2><a href="{href(art_path(a, l))}" style="color:inherit">{E(title)}</a></h2><p>{E(desc)}</p>'
             f'<p><a class="cta" href="{href(art_path(a, l))}">{cta} →</a></p></div></section>')
 
 def build_article(a, l):
@@ -395,31 +400,34 @@ def build_home(l):
     arts = [a for a in ARTS]
     ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
-    intro = ("Главные мировые новости и практические гайды для тех, кто живёт и путешествует за границей. Коротко, по делу и всегда с источниками. Отдельный раздел — ЮАР и Африка с фокусом на Кейптауне: справочник, визы, цены, безопасность."
-             if l == "ru" else "Top world news and practical guides for people living and travelling abroad. Short, factual, and always sourced. A dedicated section covers South Africa & Africa with a Cape Town focus: directory, visas, prices, safety.")
+    intro = ("Главные мировые новости: коротко, по делу и всегда с источниками. Отдельные разделы — ЮАР и Африка с фокусом на Кейптауне, а также Бразилия, Сальвадор и Сербия."
+             if l == "ru" else "Top world news: short, factual, and always sourced. Dedicated sections cover South Africa & Africa with a Cape Town focus, as well as Brazil, El Salvador and Serbia.")
     sa_news = [a for a in news if a["country"]=="south-africa"][:3]
     sa_c = COUNTRIES.get("south-africa")
+    sa_lead = ("Новости ЮАР и Африки, с фокусом на Кейптауне: безопасность, цены, визы, жильё."
+               if l == "ru" else "South Africa and Africa news, with a Cape Town focus: safety, prices, visas, housing.")
     if sa_c and sa_news:
         feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><div class="ft-photo"><img src="{theme.img_url("hero-capetown",1200,sys.modules[__name__])}" srcset="{theme.img_url("hero-capetown",600,sys.modules[__name__])} 600w, {theme.img_url("hero-capetown",1200,sys.modules[__name__])} 1200w" sizes="(max-width:960px) 100vw, 920px" width="1600" height="900" alt="{E(theme.ALT["hero-capetown"][0 if l=="ru" else 1])}" fetchpriority="high"><p class="cap">{theme.credit_text("hero-capetown", l)}</p></div><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
-                f'<p class="lead">{E(sa_c["intro_"+l])}</p>'
+                f'<p class="lead">{E(sa_lead)}</p>'
                 f'<p><a class="cta" href="{href(f"/{l}/south-africa/")}">{t["more"]} →</a> · <a href="{href(directory.cat_path(l, None))}">📖 {directory.L[l]["hub"]}</a></p>'
                 f'<div class="grid">{"".join(card(a,l) for a in sa_news)}</div></section>')
     else:
         feat = ""
     qas = [a for a in arts if a["type"]=="qa"]
     qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
-    wnews = [a for a in news if a["country"] == "world"]
+    wnews = [a for a in news if a["country"] == "world" and not a.get("special")]
     world_html = (f'<h2>{"Главное в мире" if l=="ru" else "World news"}</h2><div class="grid">{"".join(card(a,l) for a in wnews)}</div><p><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></p>') if wnews else ""
     news = [a for a in news if a["country"] != "world"]
-    body = f"""<h1>{E(CFG['tagline'][l])}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
+    home_title = CFG["tagline"][l]
+    body = f"""<h1>{E(home_title)}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
 {special_block(l)}{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
 <h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
-          "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
+          "publisher": {"@id": url("/#org")}, "description": intro},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(wnews + news)]}]
-    kw = ("мировые новости на русском, новости мира, новости для экспатов, ЮАР и Африка, Кейптаун, Outpost Times"
-          if l == "ru" else "world news, expat news, South Africa news, Cape Town, news for people living abroad, Outpost Times")
-    write(path, page(l, path, brand(l), intro[:158], kw, body, ld))
+    kw = ("мировые новости на русском, новости мира, международные новости, ЮАР и Африка, Кейптаун, Outpost Times"
+          if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
+    write(path, page(l, path, home_title, intro[:158], kw, body, ld))
 
 def build_country(slug, l):
     c, t = COUNTRIES[slug], T[l]; path = f"/{l}/{slug}/"
@@ -623,17 +631,19 @@ def root_pages():
     b = brand("en")
     desc = f"{CFG['tagline']['ru']}. {CFG['tagline']['en']}."
     keywords = (
-        "Outpost Times, world news, expats, Africa, South Africa, Cape Town, "
-        "новости, экспаты, Африка, ЮАР, Кейптаун, мировые новости"
+        "Outpost Times, world news, international news, Africa, South Africa, Cape Town, "
+        "новости, международные новости, Африка, ЮАР, Кейптаун, мировые новости"
     )
     world_news = [a for a in ARTS if a.get("country") == "world" and a.get("type") == "news"]
     headlines = []
     for a in world_news:
+        ru_t = "Мир в 2027" if a.get("special") else a["ru"]["title"]
+        en_t = "The World in 2027" if a.get("special") else a["en"]["title"]
         headlines.append(
             "<li>"
-            f'<a href="{href(art_path(a, "ru"))}" lang="ru">{E(a["ru"]["title"])}</a>'
+            f'<a href="{href(art_path(a, "ru"))}" lang="ru">{E(ru_t)}</a>'
             '<span class="sep"> · </span>'
-            f'<a href="{href(art_path(a, "en"))}" lang="en">{E(a["en"]["title"])}</a>'
+            f'<a href="{href(art_path(a, "en"))}" lang="en">{E(en_t)}</a>'
             f'<small>{E(a["date"])}</small>'
             "</li>"
         )
