@@ -861,7 +861,7 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 <h2>Разделы / Sections</h2>
 <div class="ctry">{countries}</div>
 </div></body></html>""")
-    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title></head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
+    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title>{ga_snippet()}</head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
     gf = CFG.get("google_verification_file")
     if gf: open(os.path.join(OUT, gf), "w").write(f"google-site-verification: {gf}\n")
     ik = CFG.get("indexnow_key")
