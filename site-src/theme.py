@@ -2,6 +2,7 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "world-2027": ("Обложка спецвыпуска «Мир в 2027»", "Cover of the special issue The World in 2027"),
  "hero-capetown": ("Кейптаун и Столовая гора", "Cape Town and Table Mountain"), "bokaap": ("Цветные дома Бо-Каап в Кейптауне", "Colourful houses of Bo-Kaap, Cape Town"),
  "penguins": ("Пингвины на пляже Боулдерс", "Penguins at Boulders Beach"), "airport": ("Зона вылета международного аэропорта Кейптауна", "International departures at Cape Town Airport"),
  "waterfront": ("Набережная Waterfront в Кейптауне", "V&A Waterfront, Cape Town"), "seapoint": ("Набережная Си-Пойнт в Кейптауне", "Sea Point Promenade, Cape Town"),
@@ -11,6 +12,7 @@ ALT = {
  "canalwalk": ("Интерьер торгового центра Canal Walk", "Canal Walk shopping centre interior"), "lionshead": ("Лайонс-Хед на закате", "Lion's Head at dusk"),
 }
 ART_IMG = {
+ "world-in-2027-expat-forecast": "world-2027",
  "south-africa-russian-tourist-arrivals-october-2026": "airport", "south-africa-one-million-tourists-october-2026": "camps-bay",
  "cape-town-property-prices-up-12-percent-2026": "seapoint", "bo-kaap-halts-external-tours-december-2026": "bokaap",
  "cape-town-credit-card-scam-festive-season-warning": "rand", "cape-town-level-1-water-restrictions-1-december-2026": "dam",

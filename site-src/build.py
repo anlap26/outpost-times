@@ -4,7 +4,7 @@ import json, html, os, shutil, datetime, re
 from urllib.parse import urlparse
 import sys
 from content import serbia, brazil, el_salvador, south_africa
-from content import world
+from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 import directory, theme
 
@@ -16,7 +16,7 @@ BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + world.ARTICLES
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + world.ARTICLES + world_2027.ARTICLES
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -138,7 +138,7 @@ def faq_ld(faq):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,
             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
-CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}"""
+CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}.tbl{overflow-x:auto;margin:12px 0}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border:1px solid var(--b);padding:6px 10px;text-align:left;vertical-align:top}.tbl th{background:#f3f7fc}.special{background:#0a1628;color:#f5e8c8;border-radius:12px;padding:16px;margin:8px 0 26px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.special img{width:190px;height:auto;border-radius:8px;display:block}.special h2{margin:4px 0 8px;color:#f5e8c8}.special p{margin:0 0 10px;color:#d8dde6}.special .tag{color:#d6a03c}.special a.cta{background:#d6a03c;color:#0a1628!important}.special .st{flex:1;min-width:230px}.cover{margin:0 0 18px;text-align:center}.cover img{max-width:min(520px,100%);height:auto;border-radius:12px}"""
 
 CSS += directory.DIRCSS + theme.CSS
 CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
@@ -217,16 +217,36 @@ def card(a, l):
     th_html = theme.thumb(ik, l, sys.modules[__name__], href(art_path(a, l))) if ik else ""
     return f'<div class="card">{th_html}{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
 
+_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+def inline(text):
+    """Escape text; turn [label](https://url) into an external link."""
+    t = E(text)
+    return _LINK_RE.sub(lambda m: f'<a href="{m.group(2)}" rel="nofollow noopener" target="_blank">{m.group(1)}</a>', t)
+
 def render_body(paras):
-    out, inlist = [], False
+    out, inlist, intable = [], False, False
     for p in paras:
+        if p.startswith("|"):
+            cells = [c.strip() for c in p.strip().strip("|").split("|")]
+            if set("".join(cells)) <= set("-: "):
+                continue
+            if inlist: out.append("</ul>"); inlist = False
+            if not intable:
+                out.append('<div class="tbl"><table><thead><tr>' + "".join(f"<th>{inline(c)}</th>" for c in cells) + "</tr></thead><tbody>")
+                intable = True
+            else:
+                out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in cells) + "</tr>")
+            continue
+        if intable: out.append("</tbody></table></div>"); intable = False
         if p.startswith("- "):
             if not inlist: out.append("<ul>"); inlist = True
-            out.append(f"<li>{E(p[2:])}</li>"); continue
+            out.append(f"<li>{inline(p[2:])}</li>"); continue
         if inlist: out.append("</ul>"); inlist = False
         if p.startswith("## "): out.append(f"<h2>{E(p[3:])}</h2>")
-        else: out.append(f"<p>{E(p)}</p>")
+        else: out.append(f"<p>{inline(p)}</p>")
     if inlist: out.append("</ul>")
+    if intable: out.append("</tbody></table></div>")
     return "\n".join(out)
 
 def wordcount(a, l): return len(re.findall(r"\w+", " ".join(a[l]["body"])))
@@ -261,6 +281,9 @@ def related_score(cur, other, l):
 
 def pick_related(a, l, n=6):
     cands = [x for x in ARTS if x is not a]
+    if a.get('related'):
+        by = {x['slug']: x for x in ARTS}
+        return [by[s] for s in a['related'] if s in by][:n]
     scored = sorted(cands, key=lambda x: (related_score(a, x, l), x["date"]), reverse=True)
     picked = []
     if a["type"] in ("guide", "qa"):
@@ -306,6 +329,21 @@ def related_html(a, l):
                                "url": url(art_path(x, l))} for i, x in enumerate(items, 1)]}
     return html, ld
 
+def special_cover(l, title):
+    alt = ("Обложка спецвыпуска Outpost Times «Мир в 2027»" if l == "ru" else "Cover of the Outpost Times special issue The World in 2027")
+    return (f'<figure class="cover"><img src="{href("/assets/img/world-2027-900.webp")}" srcset="{href("/assets/img/world-2027-600.webp")} 600w, {href("/assets/img/world-2027-900.webp")} 900w, {href("/assets/img/world-2027-1200.webp")} 1200w" '
+            f'sizes="(max-width:600px) 100vw, 520px" width="900" height="1200" alt="{E(alt)}" fetchpriority="high" decoding="async"></figure>')
+
+def special_block(l):
+    sp = [a for a in ARTS if a.get("special")]
+    if not sp: return ""
+    a = sp[0]; d = a[l]
+    tag = "Спецвыпуск" if l == "ru" else "Special issue"
+    cta = "Читать выпуск" if l == "ru" else "Read the issue"
+    return (f'<section class="special"><a href="{href(art_path(a, l))}"><img src="{href("/assets/img/world-2027-600.webp")}" width="600" height="800" alt="{E(d["title"])}" loading="eager"></a>'
+            f'<div class="st"><p class="tag">{tag}</p><h2><a href="{href(art_path(a, l))}" style="color:inherit">{E(d["title"])}</a></h2><p>{E(d["desc"])}</p>'
+            f'<p><a class="cta" href="{href(art_path(a, l))}">{cta} →</a></p></div></section>')
+
 def build_article(a, l):
     d, t, c = a[l], T[l], COUNTRIES[a["country"]]
     path = art_path(a, l)
@@ -329,6 +367,8 @@ def build_article(a, l):
     if rel_ld:
         ld.append(rel_ld)
     ik = theme.ART_IMG.get(a['slug']); art_fig = theme.fig(ik, l, sys.modules[__name__]) if ik else ''
+    if a.get('special'):
+        art_fig = special_cover(l, d['title'])
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
 <article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
 <p class="lead">{E(d['desc'])}</p>{art_fig}{render_body(d['body'])}{faq_html}
@@ -361,7 +401,7 @@ def build_home(l):
     world_html = (f'<h2>{"Главное в мире" if l=="ru" else "World news"}</h2><div class="grid">{"".join(card(a,l) for a in wnews)}</div><p><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></p>') if wnews else ""
     news = [a for a in news if a["country"] != "world"]
     body = f"""<h1>{E(CFG['tagline'][l])}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
-{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
+{special_block(l)}{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
 <h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
