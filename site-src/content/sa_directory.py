@@ -201,3 +201,8 @@ HUB = dict(
  en=dict(title="Cape Town directory: pharmacies, hospitals, banks, shops, renting, schools", desc="A directory for people living in or moving to Cape Town: pharmacies, hospitals, banks, shops, renting, schools and public services with addresses, phone numbers and websites. Checked: December 2026.",
    keywords="Cape Town directory, Cape Town for expats, living in Cape Town, Cape Town pharmacies, Cape Town schools, banks South Africa foreigners, rent Cape Town",
    intro="A practical Cape Town directory: addresses, phone numbers and websites. Data comes only from official pages and directories; details we could not verify are not published."))
+
+SV += [
+ E("Генеральное консульство России в Кейптауне", "citybowl", "12th Floor, Norton Rose House, 8 Riebeek Street, Cape Town, 8001", "021 418 36 56", "https://capetown.mid.ru/ru/contacts/", "Приём только по предварительной онлайн-записи, пн–пт 8:45–11:30. Консульский округ: Западный, Восточный и Северный Кейп. Экстренный номер для граждан РФ: +27 82 374 05 18.", "Reception by prior online appointment only, Mon–Fri 8:45–11:30. Consular district: Western, Eastern and Northern Cape. Emergency line for Russian citizens: +27 82 374 05 18.", ("Консульство России в Кейптауне", "https://capetown.mid.ru/ru/contacts/")),
+ E("Посольство России в Претории", "city", "316 Brooks Street, Menlo Park, 0081 Pretoria", "012 362 1337", "https://russianembassyza.mid.ru/en/embassy/kontaktnaya_informatsiya/", "Консульский отдел: приём пн–пт 8:30–11:30, тел. 012 362 71 16.", "Consular office: reception Mon–Fri 8:30–11:30, tel. 012 362 71 16.", ("Embassy of Russia in South Africa", "https://russianembassyza.mid.ru/en/embassy/kontaktnaya_informatsiya/")),
+]

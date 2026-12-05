@@ -4,6 +4,7 @@ import json, html, os, shutil, datetime, re
 from urllib.parse import urlparse
 import sys
 from content import serbia, brazil, el_salvador, south_africa
+from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 import directory
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +14,8 @@ BASE = CFG["base_url"].rstrip("/")
 BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES
+SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
