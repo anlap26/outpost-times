@@ -1,0 +1,144 @@
+# -*- coding: utf-8 -*-
+import datetime
+import unittest
+
+import telegram_post as tg
+
+
+def item(**kwargs):
+    defaults = dict(
+        key="/ru/south-africa/example/",
+        date=datetime.date(2026, 12, 5),
+        title="Пример",
+        lede="Короткий лид.",
+        image_key=None,
+        kind="news",
+        country="south-africa",
+        slug="example",
+        topic_text="/ru/south-africa/example/ Пример Короткий лид.",
+    )
+    defaults.update(kwargs)
+    if "topic_text" not in kwargs:
+        defaults["topic_text"] = " ".join(
+            [defaults["key"], defaults["title"], defaults["lede"], defaults["slug"]]
+        )
+    return tg.Item(**defaults)
+
+
+class CollectTests(unittest.TestCase):
+    def setUp(self):
+        self.items = tg.collect_items()
+        self.keys = [i.key for i in self.items]
+
+    def test_posts_only_russian_africa_paths(self):
+        self.assertTrue(self.items)
+        for it in self.items:
+            self.assertTrue(it.key.startswith("/ru/"), it.key)
+            self.assertNotIn("/en/", it.key)
+
+    def test_skips_hubs_and_includes_directory_categories(self):
+        self.assertNotIn("/ru/south-africa/", self.keys)
+        self.assertNotIn("/ru/south-africa/spravochnik/", self.keys)
+        self.assertNotIn("/ru/", self.keys)
+        self.assertIn("/ru/south-africa/spravochnik/apteki/", self.keys)
+        self.assertIn("/ru/south-africa/spravochnik/banki/", self.keys)
+        self.assertIn("/ru/south-africa/cape-town-property-prices-up-12-percent-2026/", self.keys)
+        self.assertIn("/ru/south-africa/south-africa-visa-entry-rules-for-russians-2026/", self.keys)
+        # Current world items are not Africa-related.
+        self.assertFalse(any(k.startswith("/ru/world/") for k in self.keys))
+        # Other countries stay off the Africa channel.
+        self.assertFalse(any("/serbia/" in k or "/brazil/" in k for k in self.keys))
+
+    def test_oldest_to_newest(self):
+        dates = [i.date for i in self.items]
+        self.assertEqual(dates, sorted(dates))
+        self.assertEqual(self.items[0].slug, "cape-town-property-prices-up-12-percent-2026")
+
+    def test_expected_count(self):
+        # 8 news + 8 guides + 5 Q&A + 7 directory categories
+        self.assertEqual(len(self.items), 28)
+
+
+class CaptionAndTopicsTests(unittest.TestCase):
+    def test_caption_and_buttons(self):
+        it = item(
+            title="Цены на жильё в Кейптауне выросли на 12% за год",
+            lede="По данным агентства, рост в Кейптауне вдвое быстрее, чем в Йоханнесбурге.",
+            key="/ru/south-africa/cape-town-property-prices-up-12-percent-2026/",
+        )
+        base = "https://anlap26.github.io/outpost-times"
+        post = tg.build_post(it, base, "https://t.me/+MFThVBZKJWNlY2Fk")
+        self.assertIn("<b>Цены на жильё в Кейптауне выросли на 12% за год</b>", post["text"])
+        self.assertIn("вдвое быстрее", post["text"])
+        self.assertIn(base + it.key, post["text"])
+        row = post["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(row[0]["text"], "Читать на сайте")
+        self.assertEqual(row[0]["url"], base + it.key)
+        self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
+        self.assertTrue(row[1]["url"].startswith("https://t.me/+"))
+
+    def test_caption_fits_limit(self):
+        it = item(title="Т" * 200, lede="Л" * 2000)
+        caption = tg.render_caption(it.title, it.lede, "https://example.com/x/")
+        visible = tg.visible_text(
+            "Т" * 200 if "Т" * 200 in caption else it.title,
+            "",
+            "https://example.com/x/",
+        )
+        # Use the renderer contract: visible length after tags ≤ 1024
+        plain = caption.replace("<b>", "").replace("</b>", "")
+        self.assertLessEqual(len(plain), 1024)
+
+    def test_topic_mapping(self):
+        self.assertEqual(tg.topic_for(item(topic_text="виза ETA в ЮАР /south-africa-eta-evisa/")), 10)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/spravochnik/arenda/", topic_text="arenda аренда жилья")), 11)
+        self.assertEqual(tg.topic_for(item(topic_text="виза цифрового кочевника remote-work")), 10)
+        self.assertEqual(tg.topic_for(item(topic_text="south-africa-remote-work-visa-digital-nomad работа кочевника")), 10)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/spravochnik/apteki/", topic_text="аптеки")), 13)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/spravochnik/shkoly-detsady/", topic_text="школы")), 14)
+        self.assertEqual(tg.topic_for(item(topic_text="водительские права и аренда авто driving-licence")), 15)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/spravochnik/banki/", topic_text="банки")), 16)
+        self.assertEqual(tg.topic_for(item(topic_text="жители Бо-Капа кейптаун")), 4)
+        self.assertEqual(tg.topic_for(item(topic_text="жизнь в Найроби, Кения")), 6)
+        self.assertIsNone(tg.topic_for(item(topic_text="Eskom 567 дней без load shedding ЮАР")))
+
+    def test_plan_backfill_posts_old(self):
+        old = item(date=datetime.date(2026, 11, 8), key="/ru/south-africa/old/")
+        today = datetime.date(2026, 12, 5)
+        empty = tg.empty_state()
+        normal = tg.plan([old], empty, today, backfill=False)
+        self.assertEqual(normal[0].kind, "stale")
+        fill = tg.plan([old], empty, today, backfill=True)
+        self.assertEqual(fill[0].kind, "send")
+        marked = tg.empty_state()
+        tg.mark(marked, old.key, "sent", datetime.datetime(2026, 12, 5, tzinfo=datetime.timezone.utc))
+        self.assertEqual(tg.plan([old], marked, today, backfill=True), [])
+
+    def test_africa_related_world(self):
+        self.assertTrue(tg.is_africa_related_text("Засуха в Кении усиливается"))
+        self.assertFalse(tg.is_africa_related_text("Непал объявил погибшими 3915 человек"))
+
+    def test_page_mismatch_accepts_base_path(self):
+        title = "Пример"
+        html = (
+            "<html><head><title>Пример | Outpost Times</title>"
+            '<link rel="canonical" href="https://anlap26.github.io/outpost-times/ru/south-africa/example/">'
+            '</head><body><h1>Пример</h1></body></html>'
+        )
+        self.assertEqual(tg.page_mismatch(html.encode(), "/ru/south-africa/example/", title), "")
+
+    def test_page_mismatch_allows_emoji_h1_prefix(self):
+        title = "Аптеки Кейптауна: Clicks, Dis-Chem, круглосуточные"
+        html = (
+            f"<html><head><title>{title} | Outpost Times</title>"
+            '<link rel="canonical" href="https://anlap26.github.io/outpost-times/ru/south-africa/spravochnik/apteki/">'
+            f"</head><body><h1>💊 {title}</h1></body></html>"
+        )
+        self.assertEqual(
+            tg.page_mismatch(html.encode(), "/ru/south-africa/spravochnik/apteki/", title),
+            "",
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

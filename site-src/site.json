@@ -13,9 +13,12 @@
   "contact_email": "",
   "telegram_chats": {
     "south-africa": {
-      "url": "",
-      "name_ru": "Русские в Кейптауне | Outpost Times",
-      "name_en": "Cape Town community | Outpost Times"
+      "url": "https://t.me/+MFThVBZKJWNlY2Fk",
+      "name_ru": "Чат Outpost Times Africa",
+      "name_en": "Outpost Times Africa chat",
+      "channel_url": "https://t.me/outposttimes_africa",
+      "channel_name_ru": "Outpost Times Africa",
+      "channel_name_en": "Outpost Times Africa"
     },
     "serbia": {
       "url": "",
@@ -36,6 +39,14 @@
       "url": "",
       "name_ru": "Мир | Outpost Times",
       "name_en": "World | Outpost Times"
+    },
+    "africa": {
+      "url": "https://t.me/+MFThVBZKJWNlY2Fk",
+      "name_ru": "Чат Outpost Times Africa",
+      "name_en": "Outpost Times Africa chat",
+      "channel_url": "https://t.me/outposttimes_africa",
+      "channel_name_ru": "Outpost Times Africa",
+      "channel_name_en": "Outpost Times Africa"
     }
   },
   "countries": [

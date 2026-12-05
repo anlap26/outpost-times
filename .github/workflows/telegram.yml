@@ -1,0 +1,74 @@
+# Posts each new Africa / South Africa article once to @outposttimes_africa
+# after the pages in docs/ have been pushed to main (GitHub Pages).
+#
+# Eligible Russian pages: /ru/south-africa/..., future /ru/<african-country>/...,
+# and Africa-related items under /ru/world/. Directory category pages are
+# posted as guides. Country hubs, the directory hub and other index pages
+# are skipped.
+#
+# Dedup state lives in site-src/content/telegram-posted.json. This workflow
+# commits that file with GITHUB_TOKEN, which does not start other workflows.
+# The state path is also ignored below, so a state commit cannot post again.
+#
+# Repository secret: TELEGRAM_BOT_TOKEN (bot @Cynews24_poster_bot). If it is
+# unset the job logs a notice, does not change the state file and exits green.
+# The dry_run dispatch input prints the messages and does not call Telegram.
+# A commit message containing [skip-social] skips this workflow.
+name: Post to Telegram
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "site-src/content/telegram-posted.json"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print the Telegram messages and do not send them"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      !contains(github.event.head_commit.message, '[skip-social]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Update main
+        run: git pull --ff-only origin main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Post new articles
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
+          PUSH_STATE: "1"
+          BASE: https://anlap26.github.io/outpost-times
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            echo "TELEGRAM_BOT_TOKEN is configured (value not printed)."
+          else
+            echo "TELEGRAM_BOT_TOKEN is not set (value not printed)."
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: messages are printed below and nothing is sent."
+          fi
+          python site-src/telegram_post.py

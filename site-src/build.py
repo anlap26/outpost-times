@@ -27,12 +27,12 @@ T = {
         "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
         "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
         "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
-        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "featured": "Главная тема", "related": "Читайте также"},
+        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "tg_box": "Telegram: новости и чат", "tg_channel": "Канал", "tg_chat": "Чат", "featured": "Главная тема", "related": "Читайте также"},
  "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
         "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
         "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
         "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
-        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "featured": "Featured", "related": "Related guides"},
+        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "tg_box": "Telegram: news and chat", "tg_channel": "Channel", "tg_chat": "Chat", "featured": "Featured", "related": "Related guides"},
 }
 
 def url(path):  # absolute
@@ -41,14 +41,73 @@ def href(path):  # site-relative incl. base path
     return BPATH + path
 def brand(l): return CFG["brand"][l]
 
-def chat_block(slug, l):
-    t = T[l]
+# Current and future African country slugs (the Africa Telegram is shared).
+AFRICAN_SLUGS = {
+    "south-africa", "africa", "kenya", "egypt", "morocco", "tanzania", "nigeria",
+    "ghana", "ethiopia", "uganda", "rwanda", "namibia", "botswana", "zimbabwe",
+    "mozambique", "mauritius", "seychelles", "tunisia", "algeria", "senegal",
+    "ivory-coast", "cote-divoire", "cote-d-ivoire", "zambia", "angola", "cameroon",
+    "madagascar", "malawi", "sudan", "south-sudan", "zanzibar", "tanzania-zanzibar",
+    "cape-verde", "cabo-verde", "drc", "congo", "democratic-republic-of-the-congo",
+    "libya", "liberia", "sierra-leone", "benin", "togo", "mali", "niger",
+    "burkina-faso", "guinea", "gabon", "chad", "somalia", "eritrea", "djibouti",
+    "gambia", "mauritania", "eswatini", "swaziland", "lesotho", "burundi",
+    "central-african-republic", "equatorial-guinea", "guinea-bissau", "sao-tome",
+    "comoros",
+}
+
+def is_african(slug):
+    if not slug:
+        return False
+    if slug in AFRICAN_SLUGS:
+        return True
+    c = COUNTRIES.get(slug) or {}
+    return c.get("theme") == "warm-africa" or c.get("region") == "africa"
+
+def chat_cfg(slug):
     chats = CFG.get("telegram_chats") or {}
     chat = chats.get(slug) or {}
+    if (chat.get("url") or chat.get("channel_url")):
+        return chat
+    if is_african(slug):
+        return chats.get("south-africa") or chats.get("africa") or {}
+    return chat
+
+def chat_block(slug, l):
+    t = T[l]
+    chat = chat_cfg(slug)
     name = chat.get("name_"+l) or chat.get("name_ru") or ""
+    ch_name = chat.get("channel_name_"+l) or chat.get("channel_name_ru") or ""
     url_tg = (chat.get("url") or "").strip()
-    inner = f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{t["chat_go"]}' + (f' — {E(name)}' if name else "") + "</a>" if url_tg else f'<p>{t["chat_soon"]}</p>'
-    return f'<aside class="chatbox"><h2>{t["chat_title"]}</h2>{inner}</aside>'
+    channel = (chat.get("channel_url") or "").strip()
+    buttons = []
+    if channel:
+        label = t["tg_channel"] + (f' — {E(ch_name)}' if ch_name else "")
+        buttons.append(f'<a class="btn" href="{E(channel)}" rel="noopener" target="_blank">{label}</a>')
+    if url_tg:
+        label = t["chat_go"] + (f' — {E(name)}' if name else "")
+        buttons.append(f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{label}</a>')
+    inner = ("<div class=\"btns\">" + "".join(buttons) + "</div>") if buttons else f'<p>{t["chat_soon"]}</p>'
+    title = t.get("tg_box") or t["chat_title"]
+    return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
+
+def tg_nav(l, path):
+    """Compact channel + chat links for the Africa section header and footer."""
+    m = re.match(r"/(?:ru|en)/([a-z-]+)/", path or "")
+    if not (m and is_african(m.group(1))):
+        return ""
+    t = T[l]
+    chat = chat_cfg(m.group(1))
+    channel = (chat.get("channel_url") or "").strip()
+    url_tg = (chat.get("url") or "").strip()
+    if not channel and not url_tg:
+        return ""
+    links = []
+    if channel:
+        links.append(f'<a href="{E(channel)}" rel="noopener" target="_blank">{t["tg_channel"]}</a>')
+    if url_tg:
+        links.append(f'<a href="{E(url_tg)}" rel="noopener" target="_blank">{t["tg_chat"]}</a>')
+    return '<span class="tg-links">' + "".join(links) + "</span>"
 
 
 def art_path(a, l): return f"/{l}/{a['country']}/{a['slug']}/"
@@ -76,6 +135,7 @@ def faq_ld(faq):
 CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}"""
 
 CSS += directory.DIRCSS + theme.CSS
+CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
 
 def ga_snippet():
     g = CFG.get("ga4_id")
@@ -110,9 +170,9 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml"><style>{CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
-<body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav><a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
+<body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
-<footer><div class="w"><a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
+<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
 
 def fmt_date(d, l):
     dt = datetime.date.fromisoformat(d)
@@ -406,6 +466,12 @@ def rss(l):
 
 def sitemaps(paths):
     def alt(p):
+        if p == "/":
+            return (
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("/")}"/>'
+                f'<xhtml:link rel="alternate" hreflang="ru" href="{url("/ru/")}"/>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{url("/en/")}"/>'
+            )
         for l in LANGS:
             if p.startswith(f"/{l}/"):
                 o = "en" if l == "ru" else "ru"
@@ -419,10 +485,73 @@ def sitemaps(paths):
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {url('/sitemap.xml')}\nSitemap: {url('/news-sitemap.xml')}\n")
 
 def root_pages():
-    write("/index.html", f"""<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(brand('ru'))} · {E(brand('en'))}</title>
-<meta name="description" content="{E(CFG['tagline']['ru'])}. {E(CFG['tagline']['en'])}."><link rel="canonical" href="{url('/ru/')}"><link rel="alternate" hreflang="ru" href="{url('/ru/')}"><link rel="alternate" hreflang="en" href="{url('/en/')}"><link rel="alternate" hreflang="x-default" href="{url('/en/')}">
-<meta name="robots" content="noindex,follow"><script>var l=(navigator.language||'').toLowerCase();location.replace('{href('/')}'+(/^(ru|uk|be|kk)/.test(l)?'ru/':'en/'));</script><style>body{{font:18px Arial,sans-serif;text-align:center;padding:60px}}a{{margin:0 12px}}</style></head>
-<body><h1>{E(brand('ru'))}</h1><p><a href="{href('/ru/')}">Русский</a><a href="{href('/en/')}">English</a></p></body></html>""")
+    """Language-neutral, indexable site root. No auto-redirect (Google rejected the old chooser)."""
+    b = brand("en")
+    desc = f"{CFG['tagline']['ru']}. {CFG['tagline']['en']}."
+    keywords = (
+        "Outpost Times, world news, expats, Africa, South Africa, Cape Town, "
+        "новости, экспаты, Африка, ЮАР, Кейптаун, мировые новости"
+    )
+    world_news = [a for a in ARTS if a.get("country") == "world" and a.get("type") == "news"]
+    headlines = []
+    for a in world_news:
+        headlines.append(
+            "<li>"
+            f'<a href="{href(art_path(a, "ru"))}" lang="ru">{E(a["ru"]["title"])}</a>'
+            '<span class="sep"> · </span>'
+            f'<a href="{href(art_path(a, "en"))}" lang="en">{E(a["en"]["title"])}</a>'
+            f'<small>{E(a["date"])}</small>'
+            "</li>"
+        )
+    news_html = "<ul class=\"headlines\">" + "".join(headlines) + "</ul>" if headlines else ""
+    langs = (
+        f'<p class="langs"><a href="{href("/ru/")}">Русский</a>'
+        f'<a href="{href("/en/")}">English</a></p>'
+    )
+    countries = "".join(
+        f'<span><a href="{href(f"/ru/{s}/")}">{c["flag"]} {E(c["ru"])}</a>'
+        f'<span class="sep"> / </span>'
+        f'<a href="{href(f"/en/{s}/")}">{E(c["en"])}</a></span>'
+        for s, c in COUNTRIES.items()
+    )
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": b,
+        "url": url("/"),
+        "inLanguage": ["ru", "en"],
+        "description": desc,
+        "isPartOf": {"@type": "WebSite", "name": b, "url": url("/"), "inLanguage": ["ru", "en"]},
+        "publisher": {"@id": url("/#org")},
+    }
+    ogimg = url("/assets/og.png")
+    write("/index.html", f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(b)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{url("/")}">
+<link rel="alternate" hreflang="ru" href="{url("/ru/")}">
+<link rel="alternate" hreflang="en" href="{url("/en/")}">
+<link rel="alternate" hreflang="x-default" href="{url("/")}">
+<meta property="og:type" content="website"><meta property="og:title" content="{E(b)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url("/")}"><meta property="og:site_name" content="{E(b)}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{ogimg}">
+<link rel="icon" href="{href("/assets/favicon.svg")}" type="image/svg+xml">
+<style>body{{margin:0;font:18px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b1f24;background:#fff}}
+.w{{max-width:800px;margin:0 auto;padding:36px 16px 48px}}h1{{font-size:32px;margin:0 0 8px}}
+.tag{{color:#5b6470;margin:0 0 18px}}a{{color:#0b5cad;text-decoration:none}}a:hover{{text-decoration:underline}}
+.langs a{{display:inline-block;margin:0 10px 0 0;border:1px solid #e6e8eb;border-radius:20px;padding:6px 16px;font-weight:700}}
+h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;margin:0}}
+.headlines li{{border-top:1px solid #e6e8eb;padding:10px 0}}.headlines small{{display:block;color:#5b6470;font-size:13px;margin-top:2px}}
+.sep{{color:#9aa3ad}}.ctry{{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0;font-size:15px}}
+</style>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{ga_snippet()}</head>
+<body><div class="w">
+<h1>{E(b)}</h1>
+<p class="tag">{E(CFG["tagline"]["ru"])}<br>{E(CFG["tagline"]["en"])}</p>
+{langs}
+<h2>Мировые новости / World news</h2>
+{news_html}
+<h2>Разделы / Sections</h2>
+<div class="ctry">{countries}</div>
+</div></body></html>""")
     write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title></head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
     gf = CFG.get("google_verification_file")
     if gf: open(os.path.join(OUT, gf), "w").write(f"google-site-verification: {gf}\n")
@@ -452,6 +581,7 @@ def main():
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
     paths += directory.build_all(sys.modules[__name__])
+    paths.insert(0, ("/", NOW))
     sitemaps(paths); root_pages()
     sa = [(p, lm) for p, lm in paths if '/south-africa/' in p]
     write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
