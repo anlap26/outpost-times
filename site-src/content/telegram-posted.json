@@ -1,6 +1,59 @@
 {
   "note": "Paths already handled for the Africa Telegram channel @outposttimes_africa (Russian pages only). An entry means do not post again.",
   "posted": {
+    "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-healthcare-hurghada-sharm-cairo-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-money-cards-russians-mir-unionpay-vtb-qr-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-safety-best-places-hurghada-sharm-cairo-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-visa-russians-2026-sinai-stamp-residence-by-property/": {
+      "at": "2026-12-05T16:17:30Z",
+      "message_id": "40",
+      "status": "sent"
+    },
+    "/ru/kenya/kenya-healthcare-insurance-nairobi-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/kenya-money-cards-transfers-russians-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/kenya-safety-best-areas-nairobi-mombasa-diani-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/nairobi-cost-of-living-rent-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-cost-of-living-rent-casablanca-marrakech-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-healthcare-insurance-clinics-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-money-cards-dirham-transfers-russians-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-safety-best-cities-to-live-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
     "/ru/south-africa/bezopasen-li-keptaun-v-kakikh-rajonakh-zhit/": {
       "at": "2026-12-05T12:28:59Z",
       "message_id": "12",
@@ -21,10 +74,18 @@
       "message_id": "5",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-healthcare-medical-aid-private-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
     "/ru/south-africa/cape-town-level-1-water-restrictions-1-december-2026/": {
       "at": "2026-12-05T12:28:59Z",
       "message_id": "8",
       "status": "sent"
+    },
+    "/ru/south-africa/cape-town-load-shedding-water-electricity-guide-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
     },
     "/ru/south-africa/cape-town-property-prices-up-12-percent-2026/": {
       "at": "2026-12-05T12:28:59Z",
@@ -35,6 +96,10 @@
       "at": "2026-12-05T12:28:59Z",
       "message_id": "14",
       "status": "sent"
+    },
+    "/ru/south-africa/cape-town-schools-admissions-international-school-fees-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
     },
     "/ru/south-africa/cape-town-weather-by-month-2026/": {
       "at": "2026-12-05T12:28:59Z",
@@ -141,71 +206,6 @@
       "message_id": "31",
       "status": "sent"
     },
-    "/ru/world/world-in-2027-expat-forecast/": {
-      "at": "2026-12-05T15:58:00Z",
-      "message_id": "32",
-      "status": "sent"
-    },
-    "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/egypt/egypt-healthcare-hurghada-sharm-cairo-hospitals-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/egypt/egypt-money-cards-russians-mir-unionpay-vtb-qr-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/egypt/egypt-safety-best-places-hurghada-sharm-cairo-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/kenya/kenya-healthcare-insurance-nairobi-hospitals-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/kenya/kenya-money-cards-transfers-russians-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/kenya/kenya-safety-best-areas-nairobi-mombasa-diani-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/kenya/nairobi-cost-of-living-rent-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/morocco/morocco-cost-of-living-rent-casablanca-marrakech-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/morocco/morocco-healthcare-insurance-clinics-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/morocco/morocco-money-cards-dirham-transfers-russians-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/morocco/morocco-safety-best-cities-to-live-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/south-africa/cape-town-healthcare-medical-aid-private-hospitals-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/south-africa/cape-town-load-shedding-water-electricity-guide-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
-    "/ru/south-africa/cape-town-schools-admissions-international-school-fees-2026/": {
-      "at": "2026-12-05T17:00:00Z",
-      "status": "deferred"
-    },
     "/ru/tanzania/zanzibar-cost-of-living-rent-paje-nungwi-stone-town-2026/": {
       "at": "2026-12-05T17:00:00Z",
       "status": "deferred"
@@ -221,6 +221,11 @@
     "/ru/tanzania/zanzibar-tanzania-safety-best-places-to-live-2026/": {
       "at": "2026-12-05T17:00:00Z",
       "status": "deferred"
+    },
+    "/ru/world/world-in-2027-expat-forecast/": {
+      "at": "2026-12-05T15:58:00Z",
+      "message_id": "32",
+      "status": "sent"
     }
   }
 }
