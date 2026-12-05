@@ -171,7 +171,7 @@ def load_site() -> dict:
 
 def site_base(cfg: dict | None = None) -> str:
     data = cfg if cfg is not None else load_site()
-    return str(data.get("base_url") or "https://anlap26.github.io/outpost-times").rstrip("/")
+    return str(data.get("base_url") or "https://outposttimes.com").rstrip("/")
 
 
 def chat_invite(cfg: dict | None = None) -> str:

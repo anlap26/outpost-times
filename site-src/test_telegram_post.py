@@ -66,7 +66,7 @@ class CaptionAndTopicsTests(unittest.TestCase):
             lede="По данным агентства, рост в Кейптауне вдвое быстрее, чем в Йоханнесбурге.",
             key="/ru/south-africa/cape-town-property-prices-up-12-percent-2026/",
         )
-        base = "https://anlap26.github.io/outpost-times"
+        base = "https://outposttimes.com"
         post = tg.build_post(it, base, "https://t.me/+MFThVBZKJWNlY2Fk")
         self.assertIn("<b>Цены на жильё в Кейптауне выросли на 12% за год</b>", post["text"])
         self.assertIn("вдвое быстрее", post["text"])
@@ -122,7 +122,7 @@ class CaptionAndTopicsTests(unittest.TestCase):
         title = "Пример"
         html = (
             "<html><head><title>Пример | Outpost Times</title>"
-            '<link rel="canonical" href="https://anlap26.github.io/outpost-times/ru/south-africa/example/">'
+            '<link rel="canonical" href="https://outposttimes.com/ru/south-africa/example/">'
             '</head><body><h1>Пример</h1></body></html>'
         )
         self.assertEqual(tg.page_mismatch(html.encode(), "/ru/south-africa/example/", title), "")
@@ -131,7 +131,7 @@ class CaptionAndTopicsTests(unittest.TestCase):
         title = "Аптеки Кейптауна: Clicks, Dis-Chem, круглосуточные"
         html = (
             f"<html><head><title>{title} | Outpost Times</title>"
-            '<link rel="canonical" href="https://anlap26.github.io/outpost-times/ru/south-africa/spravochnik/apteki/">'
+            '<link rel="canonical" href="https://outposttimes.com/ru/south-africa/spravochnik/apteki/">'
             f"</head><body><h1>💊 {title}</h1></body></html>"
         )
         self.assertEqual(

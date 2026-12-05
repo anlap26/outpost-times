@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anlap26.github.io/outpost-times/sitemap.xml
-Sitemap: https://anlap26.github.io/outpost-times/news-sitemap.xml
-Sitemap: https://anlap26.github.io/outpost-times/sitemap-south-africa.xml
+Sitemap: https://outposttimes.com/sitemap.xml
+Sitemap: https://outposttimes.com/news-sitemap.xml
+Sitemap: https://outposttimes.com/sitemap-south-africa.xml

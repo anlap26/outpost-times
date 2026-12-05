@@ -61,7 +61,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run == 'true' }}
           PUSH_STATE: "1"
-          BASE: https://anlap26.github.io/outpost-times
+          BASE: https://outposttimes.com
         run: |
           if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
             echo "TELEGRAM_BOT_TOKEN is configured (value not printed)."
