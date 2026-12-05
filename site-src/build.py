@@ -75,6 +75,10 @@ def ga_snippet():
     if not g: return "<!-- GA4: set ga4_id in site.json -->"
     return f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
 
+def verif_meta():
+    v = CFG.get("google_site_verification")
+    return f'<meta name="google-site-verification" content="{v}">' if v else ""
+
 def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head=""):
     alt_l = "en" if l == "ru" else "ru"
     alt_path = alt_path or path.replace(f"/{l}/", f"/{alt_l}/", 1)
@@ -84,7 +88,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
     graph = {"@context": "https://schema.org", "@graph": ld}
     full_title = title if title == brand(l) else f"{title} | {brand(l)}"
     return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">
+<title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
 {'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'}
 <link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
@@ -321,6 +325,10 @@ def root_pages():
 <meta name="robots" content="noindex,follow"><script>var l=(navigator.language||'').toLowerCase();location.replace('{href('/')}'+(/^(ru|uk|be|kk)/.test(l)?'ru/':'en/'));</script><style>body{{font:18px Arial,sans-serif;text-align:center;padding:60px}}a{{margin:0 12px}}</style></head>
 <body><h1>{E(brand('ru'))}</h1><p><a href="{href('/ru/')}">Русский</a><a href="{href('/en/')}">English</a></p></body></html>""")
     write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title></head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
+    gf = CFG.get("google_verification_file")
+    if gf: open(os.path.join(OUT, gf), "w").write(f"google-site-verification: {gf}\n")
+    ik = CFG.get("indexnow_key")
+    if ik: open(os.path.join(OUT, ik + ".txt"), "w").write(ik)
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b5cad"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">R</text></svg>')
     open(os.path.join(OUT, ".nojekyll"), "w").write("")

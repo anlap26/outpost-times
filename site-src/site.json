@@ -1,31 +1,73 @@
 {
-  "brand": {"ru": "Релокант24", "en": "Relocant24"},
+  "brand": {
+    "ru": "Релокант24",
+    "en": "Relocant24"
+  },
   "tagline": {
     "ru": "ЮАР и Африка: новости и гайды для русскоязычных. Кейптаун, визы, цены, безопасность",
     "en": "South Africa & Africa: news and guides for Russian- and English-speaking travellers. Cape Town, visas, prices, safety"
   },
   "base_url": "https://anlap26.github.io/expat-news",
-  "ga4_id": "",
+  "ga4_id": "G-NN4EQ28ZHL",
   "adsense_client": "",
   "contact_email": "",
   "telegram_chats": {
-    "south-africa": {"url": "", "name_ru": "Релоканты Кейптаун | Relocant24", "name_en": "Cape Town relocants | Relocant24"},
-    "serbia": {"url": "", "name_ru": "Релоканты Сербия | Relocant24", "name_en": "Relocants Serbia | Relocant24"},
-    "brazil": {"url": "", "name_ru": "Релоканты Бразилия | Relocant24", "name_en": "Relocants Brazil | Relocant24"},
-    "el-salvador": {"url": "", "name_ru": "Релоканты Сальвадор | Relocant24", "name_en": "Relocants El Salvador | Relocant24"}
+    "south-africa": {
+      "url": "",
+      "name_ru": "Релоканты Кейптаун | Relocant24",
+      "name_en": "Cape Town relocants | Relocant24"
+    },
+    "serbia": {
+      "url": "",
+      "name_ru": "Релоканты Сербия | Relocant24",
+      "name_en": "Relocants Serbia | Relocant24"
+    },
+    "brazil": {
+      "url": "",
+      "name_ru": "Релоканты Бразилия | Relocant24",
+      "name_en": "Relocants Brazil | Relocant24"
+    },
+    "el-salvador": {
+      "url": "",
+      "name_ru": "Релоканты Сальвадор | Relocant24",
+      "name_en": "Relocants El Salvador | Relocant24"
+    }
   },
   "countries": [
-    {"slug": "south-africa", "ru": "ЮАР и Африка", "en": "South Africa & Africa", "flag": "🇿🇦",
-     "intro_ru": "Новости ЮАР и Африки на русском, с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
-     "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move."},
-    {"slug": "serbia", "ru": "Сербия", "en": "Serbia", "flag": "🇷🇸",
-     "intro_ru": "Новости Сербии для русскоязычных: ВНЖ, визараны, банки, политика и жизнь в Белграде и Нови-Саде.",
-     "intro_en": "Serbia news for expats: residence permits, visa runs, banking, politics and life in Belgrade and Novi Sad."},
-    {"slug": "brazil", "ru": "Бразилия", "en": "Brazil", "flag": "🇧🇷",
-     "intro_ru": "Новости Бразилии на русском: визы и резиденции, курс реала, жизнь в Рио, Сан-Паулу и Флорианополисе.",
-     "intro_en": "Brazil news for expats: visas and residency, the real exchange rate, life in Rio, São Paulo and Florianópolis."},
-    {"slug": "el-salvador", "ru": "Сальвадор", "en": "El Salvador", "flag": "🇸🇻",
-     "intro_ru": "Новости Сальвадора на русском: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
-     "intro_en": "El Salvador news for expats: rentista residency, safety, the economy and the 2027 elections."}
-  ]
+    {
+      "slug": "south-africa",
+      "ru": "ЮАР и Африка",
+      "en": "South Africa & Africa",
+      "flag": "🇿🇦",
+      "intro_ru": "Новости ЮАР и Африки на русском, с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
+      "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move."
+    },
+    {
+      "slug": "serbia",
+      "ru": "Сербия",
+      "en": "Serbia",
+      "flag": "🇷🇸",
+      "intro_ru": "Новости Сербии для русскоязычных: ВНЖ, визараны, банки, политика и жизнь в Белграде и Нови-Саде.",
+      "intro_en": "Serbia news for expats: residence permits, visa runs, banking, politics and life in Belgrade and Novi Sad."
+    },
+    {
+      "slug": "brazil",
+      "ru": "Бразилия",
+      "en": "Brazil",
+      "flag": "🇧🇷",
+      "intro_ru": "Новости Бразилии на русском: визы и резиденции, курс реала, жизнь в Рио, Сан-Паулу и Флорианополисе.",
+      "intro_en": "Brazil news for expats: visas and residency, the real exchange rate, life in Rio, São Paulo and Florianópolis."
+    },
+    {
+      "slug": "el-salvador",
+      "ru": "Сальвадор",
+      "en": "El Salvador",
+      "flag": "🇸🇻",
+      "intro_ru": "Новости Сальвадора на русском: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
+      "intro_en": "El Salvador news for expats: rentista residency, safety, the economy and the 2027 elections."
+    }
+  ],
+  "google_site_verification": "s-0iJOldUS8OhEjahKd_140IjmUAu3QdenCVsJIx-KI",
+  "google_verification_file": "google62249645dc64d12b.html",
+  "indexnow_key": "8fcf8466ac1a2427ce45bf6b6d64fe85"
 }
