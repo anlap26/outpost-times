@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Bishops - Diocesan College Website" />
+    <meta name="author" content="Bishops" />
+    <title>Bishops Diocesan College - Contact Bishops</title>
+
+    <!-- Google Analytics 4 (GA4) Integration -->
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/js/bishops-analytics.js?v=Ky4C-ymZ5_sDOusupCNCpAvg5GZH3vgFi68CkxMYfNg"></script>
+    <script src="/js/marketing-analytics.js?v=VQ_3SBsKsCRlTnghlt5ZFaV0B8nLyHrT-_HgBhfQF_4"></script>
+
+    <script></script>
+
+    <link rel="stylesheet" href="/css/style.css?v=_HUlxc4QGHwbbW040NMCUhpLY0GpkVeYFMS1qBo097I" />
+    <link rel="stylesheet" href="/css/cookies.css?v=CNoE1erOrRCF5StJh7X8WEoJb6Ty0cLfTuyb8lryI-M" />
+    <link rel="stylesheet" href="/css/fontawesomeicons/css/all.css?v=kXUkQ3Ua7cloNyel3M-yDt9LmzOoNkle6111Yqlt9XA" />
+    <link rel="shortcut-icon" href="/favicon.ico" />
+    <script type="text/javascript" src="/js/script.js?v=DDi7CCrK0rLibTZiMzgE_QnEf8KOqVoe-v_akITErcU"></script>
+    <script type="text/javascript" src="/js/jquery.ihavecookies.js?v=cQo8x6BiuExia4L_L0e0gxzphSTZo1oSYRGg1qjSVtg"></script>
+    <script type="text/javascript">
+        var options = {
+            title: "Cookies & Privacy Policy?",
+            message:
+                "We use cookies to analyse our website traffic and to manage user interactions in a secure manner. Please refer to our",
+            delay: 600,
+            expires: 1,
+            prefsCookieName: "bishopsCookieControlPrefs",
+            link: "https://www.bishops.org.za/info/PopiPrivacyNotice",
+            onAccept: function () {
+                var myPreferences = $.fn.ihavecookies.cookie();
+                console.log("Yay! The following preferences were saved...");
+                console.log(myPreferences);
+            },
+            uncheckBoxes: false,
+            acceptBtnLabel: "Accept Cookies",
+            moreInfoLabel: "privacy document for more information",
+            cookieTypesTitle: "<h4>Select which cookies you want to accept</h4>",
+            fixedCookieTypeLabel: "Essential",
+            fixedCookieTypeDesc:
+                "These are essential for the website to work correctly.",
+        };
+
+        $(document).ready(function () {
+            $("body").ihavecookies(options);
+
+            if ($.fn.ihavecookies.preference("analytics") === true) {
+                console.log("Analytics cookies accepted - initializing Google Analytics 4");
+                
+                // Initialize Google Analytics 4 with configuration from server
+                const gaConfig = {"measurementId":"G-GFYJGFKB94","isEnabled":true};
+                window.bishopsAnalytics = new BishopsAnalytics(gaConfig.measurementId, gaConfig.isEnabled);
+                window.bishopsAnalytics.initialize();
+            } else {
+                console.log("Analytics cookies not accepted - Google Analytics disabled");
+            }
+
+            $("#ihavecookiesBtn").on("click", function () {
+                $("body").ihavecookies(options, "reinit");
+                
+                // Reinitialize analytics if cookies are accepted after reinit
+                setTimeout(function() {
+                    if ($.fn.ihavecookies.preference("analytics") === true && !window.bishopsAnalytics) {
+                        console.log("Analytics cookies accepted after reinit - initializing Google Analytics 4");
+                        const gaConfig = {"measurementId":"G-GFYJGFKB94","isEnabled":true};
+                        window.bishopsAnalytics = new BishopsAnalytics(gaConfig.measurementId, gaConfig.isEnabled);
+                        window.bishopsAnalytics.initialize();
+                    }
+                }, 500);
+            });
+        });
+    </script>
+</head>
+
+<body>
+    <header b-z9bh5s3b50>
+        <nav b-z9bh5s3b50>
+            <div b-z9bh5s3b50 class="container-fluid">
+                <div b-z9bh5s3b50 class="row top-bar">
+                    <div b-z9bh5s3b50 class="col-md-4 col-xs-12 left-nav">
+                        <ul b-z9bh5s3b50>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://www.facebook.com/diocesancollege" target="_blank"><i b-z9bh5s3b50
+                                        class="fa-brands fa-facebook-f"></i></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://www.instagram.com/bishopscollegeza/" target="_blank"><i b-z9bh5s3b50
+                                        class="fa-brands fa-instagram"></i></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://twitter.com/diocesancollege" target="_blank"><i b-z9bh5s3b50
+                                        class="fa-brands fa-x-twitter"></i></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://www.youtube.com/user/diocesancollege/videos" target="_blank"><i b-z9bh5s3b50
+                                        class="fa-brands fa-youtube"></i></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="/Contact"><i b-z9bh5s3b50 class="fa-solid fa-envelope"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div b-z9bh5s3b50 class="col-md-4 logo">
+                        <a b-z9bh5s3b50 href="/">
+                            <img b-z9bh5s3b50 src="/img/bishopsLogo.png" alt="My Bishops Life Logo" />
+                        </a>
+                    </div>
+                    <div b-z9bh5s3b50 class="col-md-4 right-nav">
+                        <ul b-z9bh5s3b50>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://college.bishops.org.za/"><strong b-z9bh5s3b50>COLLEGE</strong></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="https://prep.bishops.org.za/"><strong b-z9bh5s3b50>PREP</strong></a>
+                            </li>
+                            <li b-z9bh5s3b50>
+                                <a b-z9bh5s3b50 href="/odu/"><strong b-z9bh5s3b50>ODU</strong></a>
+                            </li>
+                        </ul>
+                        <!--<a href="#"><i class="fa fa-search toggle"></i></a>
+                        <div class="input inputbox">
+                            <input type="text" id="search" />
+                        </div> b-z9bh5s3b50-->
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Menu Start -->
+    <div b-z9bh5s3b50 class="row mega-menu main-nav">
+        <div b-z9bh5s3b50 class="navbar navbar-default">
+            <div b-z9bh5s3b50 class="container">
+                <div b-z9bh5s3b50 class="navbar-header">
+                    <button b-z9bh5s3b50 type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        MENU
+                    </button>
+                </div>
+                <div b-z9bh5s3b50 class="navbar-collapse collapse">
+                    <ul b-z9bh5s3b50 class="nav navbar-nav">
+                        <li b-z9bh5s3b50 class="center homeIco" style="border-left: 1px solid #4b769c">
+                            <a b-z9bh5s3b50 href="/">
+                                <img b-z9bh5s3b50 src="/img/home.png" height="30" alt=""
+                                    style="float: left; padding-right: 5px; margin-top: -4px" />Home
+                            </a>
+                        </li>
+                        <li b-z9bh5s3b50 class="center dropdown menu-large">
+                            <a b-z9bh5s3b50 href="#" class="dropdown-toggle" data-toggle="dropdown"
+                                style="border-left: 1px solid #4b769c">About</a>
+                            <ul b-z9bh5s3b50 class="dropdown-menu megamenu row">
+                                <li b-z9bh5s3b50 class="col-sm-3 col-sm-offset-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/AboutUs/PrincipalMsg">From the Principal</a>
+                                        </li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/VisionStatement">Vision Statement</a></li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/ValuesStatement">Values Statement</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/AboutUs/Charter">The Bishops Partnership</a>
+                                        </li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/AboutUs/History">History of Bishops</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50
+                                                href="https://college.bishops.org.za/pastoral/SpiritualityStatement">Statement
+                                                on Spirituality</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-3">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/AboutUs/WhyBishops">Why Bishops</a></li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/AboutUs/Structure">School Structure</a></li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/AboutUs/Council">Bishops Council</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://college.bishops.org.za/FutureFitting/">Bishops
+                                                Sustainability</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-4">
+                                    <img b-z9bh5s3b50 src="https://bishopsdev.blob.core.windows.net/public-static-files/BishopsTrust/img/aboutCollege.jpg"
+                                        class="img-responsive" alt="" />
+                                </li>
+                            </ul>
+                        </li>
+                        <li b-z9bh5s3b50 class="center dropdown menu-large">
+                            <a b-z9bh5s3b50 href="#" class="dropdown-toggle" data-toggle="dropdown">Admissions</a>
+                            <ul b-z9bh5s3b50 class="dropdown-menu megamenu row">
+                                <li b-z9bh5s3b50 class="col-sm-3 col-sm-offset-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/Admissions/College/">College (Grade 8 - 12)</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/Admissions/Prep/ ">Prep (Grade 3 -
+                                                7)</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/Admissions/Preprep/">Pre-Prep (Grade N - 2)</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-3">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/BuildingRelationships/Tours">Tours of the Schools</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/BuildingRelationships/Experience">Experience Bishops</a>
+                                        </li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Admissions/Fees">Fee Structures</a></li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-4">
+                                    <img b-z9bh5s3b50 src="https://bishopsdev.blob.core.windows.net/public-static-files/BishopsTrust/img/chapelWelcome.jpg"
+                                        class="img-responsive" alt="" />
+                                </li>
+                            </ul>
+                        </li>
+                        <li b-z9bh5s3b50 class="center dropdown menu-large">
+                            <a b-z9bh5s3b50 href="#" class="dropdown-toggle" data-toggle="dropdown">News</a>
+                            <ul b-z9bh5s3b50 class="dropdown-menu megamenu row">
+                                <li b-z9bh5s3b50 class="col-sm-2 col-sm-offset-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Info/Announcements">Announcements</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://college.bishops.org.za/News/" target="_blank">College
+                                                News</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://prep.bishops.org.za/news/LatestNews" target="_blank">Prep
+                                                News</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Platinumblue">Platinum Blue</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://www.flickr.com/photos/bishopsza/collections/72157723679044918/" target="_blank">Photo
+                                                Gallery
+                                            </a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://www.youtube.com/user/diocesancollege"
+                                                target="_blank">Youtube Channel</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-4">
+                                    <img b-z9bh5s3b50 src="https://bishopsdev.blob.core.windows.net/public-static-files/BishopsTrust/img/boys01.jpg"
+                                        class="img-responsive" alt="" />
+                                </li>
+                            </ul>
+                        </li>
+                       <!-- <li class="center">
+                            <a href="/magazine/" style="border-left: 1px solid #4b769c">Magazine</a>
+                        </li>-->
+                        <li b-z9bh5s3b50 class="center dropdown menu-large">
+                            <a b-z9bh5s3b50 href="#" class="dropdown-toggle" data-toggle="dropdown">Info</a>
+                            <ul b-z9bh5s3b50 class="dropdown-menu megamenu row">
+                                <li b-z9bh5s3b50 class="col-sm-3 col-sm-offset-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://history.bishops.org.za" target="_blank">175 ONLINE HISTORY:
+                                                1999-2024</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://college.bishops.org.za/info/maps/college/collegeMap"
+                                                target="_blank">Campus Map and Directions</a>
+                                        </li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Info/IqaaReports">OISESA Report</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="https://college.bishops.org.za/info/schoolshop"
+                                                target="_blank">School Shop</a>
+                                        </li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/Info/SureTravel">Sure Bishops Travel</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-3">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/BuildingRelationships/Tours">Tours of the Schools</a>
+                                        </li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Admissions/EFT">Electronic Payments</a></li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Info/Vacancies">Vacancies</a></li>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/Info/Policies">Policies</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50
+                                                href="https://college.bishops.org.za/pastoral/SpiritualityStatement">Statement
+                                                on Spirituality</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-4">
+                                    <img b-z9bh5s3b50 src="https://bishopsdev.blob.core.windows.net/public-static-files/BishopsTrust/img/bishopsInfo.jpg"
+                                        class="img-responsive" alt="" />
+                                </li>
+                            </ul>
+                        </li>
+                        <li b-z9bh5s3b50 class="center dropdown menu-large">
+                            <a b-z9bh5s3b50 href="#" class="dropdown-toggle" data-toggle="dropdown">Building Relationships</a>
+                            <ul b-z9bh5s3b50 class="dropdown-menu megamenu row">
+                                <li b-z9bh5s3b50 class="col-sm-2 col-sm-offset-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50><a b-z9bh5s3b50 href="/BuildingRelationships">Overview</a></li>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/BuildingRelationships/Experience">Experience Bishops</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-2">
+                                    <ul b-z9bh5s3b50>
+                                        <li b-z9bh5s3b50>
+                                            <a b-z9bh5s3b50 href="/BuildingRelationships/Tours">Tours of the Schools</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li b-z9bh5s3b50 class="col-sm-4">
+                                    <img b-z9bh5s3b50 src="https://bishopsdev.blob.core.windows.net/public-static-files/BishopsTrust/img/buildingRe.jpg"
+                                        class="img-responsive" alt="" />
+                                </li>
+                            </ul>
+                        </li>
+                        <li b-z9bh5s3b50 class="center">
+                            <a b-z9bh5s3b50 href="https://sites.bishops.org.za/bishopstrust/" style="border-left: 1px solid #4b769c"
+                                target="_blank">The Bishops Trust</a>
+                        </li>
+                        <li b-z9bh5s3b50 class="center" style="
+                  border-left: 1px solid #4b769c;
+                  border-right: 1px solid #4b769c;
+                ">
+                            <a href="/Home/Contact">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Main Menu End -->
+
+    <main b-z9bh5s3b50 class="content" id="content">
+        <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+<div class="student-container container bishops-life">
+  <section class="row">
+    <div class="row-fluid row-height">
+      <div class="col-md-6 col-md-height">
+        <h3>Contact Bishops</h3>
+        <hr class="tophr" />
+        <h4>Reception: <a href="tel:+27216591000">+27 (0)21 659 1000</a></h4>
+        <h4>
+          General Enquiries:
+          <a href="mailto:marketing@bishops.org.za">marketing@bishops.org.za</a>
+        </h4>
+        <h4>
+          Admissions:
+          <a href="mailto:admissions@bishops.org.za"
+            >admissions@bishops.org.za</a
+          >
+        </h4>
+        <hr />
+        <h4>Physical Address</h4>
+        <p>
+          65 Campground Road<br />
+          Rondebosch<br />
+          Cape Town<br />
+          7700
+        </p>
+
+        <h4>
+          <a href="https://college.bishops.org.za/Info/MaptoBishops"
+            >Directions to Bishops</a
+          >
+        </h4>
+        <hr />
+
+        <h4>College Contacts</h4>
+        <p>
+          Principal:
+          <a href="mailto:principal@bishops.org.za">principal@bishops.org.za</a
+          ><br />
+          Academics:
+          <a href="mailto:academics@bishops.org.za">academics@bishops.org.za</a
+          ><br />
+          Chaplain:
+          <a href="mailto:chaplain@bishops.org.za">chaplain@bishops.org.za</a
+          ><br />
+          Culture:
+          <a href="mailto:culture@bishops.org.za">culture@bishops.org.za</a
+          ><br />
+          Finance:
+          <a href="mailto:finance@bishops.org.za">finance@bishops.org.za</a
+          ><br />
+          Human Resources:
+          <a href="mailto:hr@bishops.org.za">hr@bishops.org.za</a><br />
+          IT:
+          <a href="mailto:itdirector@bishops.org.za"
+            >itdirector@bishops.org.za</a
+          ><br />
+          Laptop queries:
+          <a href="mailto:laptops@bishops.org.za">laptops@bishops.org.za</a
+          ><br />
+          Operations:
+          <a href="mailto:operations@bishops.org.za"
+            >operations@bishops.org.za</a
+          ><br />
+          Security:
+          <a href="mailto:security@bishops.org.za">security@bishops.org.za</a
+          ><br />
+          Sport: <a href="mailto:sport@bishops.org.za">sport@bishops.org.za</a
+          ><br />
+          Staff Listing:
+          <a href="http://college.bishops.org.za/Staff"
+            >College Staff Listing</a
+          >
+        </p>
+      </div>
+
+      <div class="col-md-6 col-md-height img">
+        <h3>Send Us A Message</h3>
+        <hr class="tophr" />
+
+
+         <form method="post" class="form-horizontal" id="contactForm" action="/Home/Contact">
+           
+
+           <div class="form-group">
+            <label class="col-sm-3 control-label">Query Type:</label>
+            <div class="col-sm-9">
+              <select class="form-control" data-val="true" data-val-required="The QueryType field is required." id="QueryType" name="QueryType">
+                <option value="0">General</option>
+                <option value="4">Academic</option>
+                <option value="8">Admissions</option>
+                <option value="2">Cultural</option>
+                <option value="7">Marketing</option>
+                <option value="10">MyBishopsLife</option>
+                <option value="3">Pastoral</option>
+                <option value="1">Sport</option>
+                <option value="5">Vacancies</option>
+                <option value="9">Venue Hire</option>
+                <option value="6">Website</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="col-sm-3 control-label">Name:</label>
+            <div class="col-sm-9">
+                <input class="form-control" type="text" data-val="true" data-val-required="The Name field is required." id="Name" name="Name" value="" />
+                <span class="text-danger field-validation-valid" data-valmsg-for="Name" data-valmsg-replace="true"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="col-sm-3 control-label">Email:</label>
+            <div class="col-sm-9">
+                <input class="form-control" type="email" data-val="true" data-val-email="The Email field is not a valid e-mail address." data-val-required="The Email field is required." id="Email" name="Email" value="" />
+                <span class="text-danger field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="col-sm-3 control-label">Message:</label>
+            <div class="col-sm-9">
+                <textarea class="form-control" rows="5" id="Message" data-val="true" data-val-required="The Message field is required." name="Message">
+</textarea>
+                <span class="text-danger field-validation-valid" data-valmsg-for="Message" data-valmsg-replace="true"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="col-sm-offset-3 col-sm-9">
+              <div
+                class="g-recaptcha"
+                data-sitekey="6LcdKwwrAAAAAF_d_Sht_eCH7jGFboI48-HmfXHO"
+				data-action="contact_us_submit"
+                data-callback="onRecaptchaSuccess"
+              ></div>
+              <input type="hidden" name="RecaptchaToken" id="RecaptchaToken" />
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </div>
+          </div>
+        <input name="__RequestVerificationToken" type="hidden" value="CfDJ8MLaYagauQVGnYl8_cUE4fXRnzuQgGWdtAEoLVnpPdb6vuFlhzicOxR_u-ccJYQy-GCqfFuDUClwjdejP06nvJxLO37vdPEYuMWf4Ps8MITKyfia9gnFf4m6Ujj6l_jf-gnag8S-HGBhJcM5_K0_X1o" /></form>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+        <div b-z9bh5s3b50 id="mapContainer" class="map">
+            <br b-z9bh5s3b50 />
+            <span b-z9bh5s3b50 class="mapBtn"><a b-z9bh5s3b50 href="https://goo.gl/maps/s1EjuYZHPty" target="_blank">View Full Map</a></span>
+        </div>
+    </main>
+
+    <footer b-z9bh5s3b50 class="" id="footer">
+        <div b-z9bh5s3b50 class="container-fluid">
+            <div b-z9bh5s3b50 class="row bottom-bar">
+                Campground Road, Rondebosch, Cape Town 7700 | Phone: +27 21 659 1000 |
+                Email: <a b-z9bh5s3b50 href="mailto:info@bishops.org.za">info@bishops.org.za</a><br b-z9bh5s3b50 />
+                Copyright © 2026 Bishops Diocesan College |
+                <a href="/Home/Contact">Contact Us</a> |
+                <a b-z9bh5s3b50 href="/Disclaimer">Disclaimer</a><br b-z9bh5s3b50 />
+                <img b-z9bh5s3b50 src="/img/isasafooter.png" />
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript">
+        var currentHostname = window.location.hostname;
+
+        if (
+            window.location.href == "https://www.bishops.org.za/" ||
+            currentHostname === "http://localhost:5026/"
+        ) {
+            document.getElementById("mapContainer").style.display = "none";
+        } else {
+            document.getElementById("mapContainer").style.display = "block";
+        }
+    </script>
+
+    <script type="text/javascript">
+        $(".block").hover(
+            function () {
+                $(this).find(".image").addClass("hovered");
+            },
+            function () {
+                $(this).find(".image").removeClass("hovered");
+            },
+        );
+    </script>
+
+    <script type="text/javascript">
+        // Set slide height dynamically on load and resize
+        var $iW = $(window).innerWidth();
+
+        if ($iW > 991) {
+            var theHeight = $(window).height() - 217;
+            jQuery(document).ready(function () {
+                $(".feeder-hero").height(theHeight);
+            });
+            $(window).resize(function () {
+                $(".feeder-hero").height(theHeight);
+            });
+        }
+    </script>
+    <script type="text/javascript">
+        $("#scroller").click(function () {
+            var offset = 20; //Offset of 20px
+
+            $("html, body").animate(
+                {
+                    scrollTop: $("#first").offset().top + offset,
+                },
+                1000,
+            );
+        });
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $(".toggle").click(function () {
+                if ($(".input").is(":visible")) {
+                    $(".input").animate({ width: "hide" });
+                } else {
+                    $(".input").animate({ width: "show" });
+                    $("input").focus();
+                }
+            });
+        });
+    </script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js?v=y_Ngd8W21UpuCUhEqGbUKDEqFnNfTjAfb24GhJJGUyM"></script>
+    
+    <script src="/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+
+  <script>
+    function onRecaptchaSuccess(token) {
+      document.getElementById('RecaptchaToken').value = token;
+    }
+
+    // Enhanced Analytics Tracking for Contact Form
+    $(document).ready(function() {
+      // Client-side validation to block URLs in the message
+      $('#contactForm').on('submit', function(e) {
+        var message = $('#Message').val();
+    var urlPattern = /(https?:\/\/[^\s]+)|(www\.[^\s]+)|([a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}(\/\S*)?)/gi;
+        if (urlPattern.test(message)) {
+          e.preventDefault();
+          var errorSpan = $("#Message").siblings(".text-danger");
+          errorSpan.text("Messages cannot contain URLs or links.");
+          return false;
+        }
+        if (window.bishopsAnalytics) {
+          const queryType = $('#QueryType option:selected').text();
+          window.bishopsAnalytics.trackEvent('contact_form_submit', {
+            category: 'Marketing',
+            label: 'Contact Form Submission',
+            query_type: queryType,
+            page_path: window.location.pathname
+          });
+        }
+      });
+
+      // Track query type changes
+      $('#QueryType').on('change', function() {
+        if (window.bishopsAnalytics) {
+          const selectedType = $(this).find('option:selected').text();
+          window.bishopsAnalytics.trackEvent('contact_query_type_select', {
+            category: 'Form Interaction',
+            label: 'Query Type Selection',
+            query_type: selectedType,
+            page_path: window.location.pathname
+          });
+        }
+      });
+
+      // Track focus on form fields for engagement metrics
+      $('#contactForm input, #contactForm textarea, #contactForm select').on('focus', function() {
+        if (window.bishopsAnalytics) {
+          const fieldName = $(this).attr('name') || $(this).attr('id') || 'unknown_field';
+          window.bishopsAnalytics.trackEvent('contact_form_field_focus', {
+            category: 'Form Interaction',
+            label: 'Form Field Focus',
+            field_name: fieldName,
+            page_path: window.location.pathname
+          });
+        }
+      });
+    });
+  </script>
+
+</body>
+
+</html>

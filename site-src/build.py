@@ -2,7 +2,9 @@
 """Static site generator. Brand/domain/GA4 live in site.json; run: python3 build.py"""
 import json, html, os, shutil, datetime, re
 from urllib.parse import urlparse
+import sys
 from content import serbia, brazil, el_salvador, south_africa
+import directory
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "docs")
@@ -69,6 +71,8 @@ def faq_ld(faq):
             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
 CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
+
+CSS += directory.DIRCSS
 
 def ga_snippet():
     g = CFG.get("ga4_id")
@@ -168,7 +172,7 @@ def build_home(l):
     if sa_c and sa_news:
         feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
                 f'<p class="lead">{E(sa_c["intro_"+l])}</p>'
-                f'<p><a href="{href(f"/{l}/south-africa/")}">{t["more"]}</a></p>'
+                f'<p><a href="{href(f"/{l}/south-africa/")}">{t["more"]}</a> · <a href="{href(directory.cat_path(l, None))}">📖 {directory.L[l]["hub"]}</a></p>'
                 f'<div class="grid">{"".join(card(a,l) for a in sa_news)}</div></section>')
     else:
         feat = ""
@@ -197,8 +201,9 @@ def build_country(slug, l):
     qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
     guides_html = f"<h2>{t['guides']}</h2><div class=\"grid\">{''.join(card(a,l) for a in guides)}</div>" if guides else ""
     news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
+    dir_html = directory.dir_block(l) if slug == "south-africa" else ""
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>
-{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
+{dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
           "hasPart": [{"@type": "NewsArticle" if a["type"]=="news" else "Article", "headline": a[l]["title"], "url": url(art_path(a, l))} for a in arts]}]
@@ -338,6 +343,7 @@ def root_pages():
     elif os.path.exists(cname): os.remove(cname)
 
 def main():
+    directory.B = sys.modules[__name__]
     if os.path.exists(OUT):
         for f in os.listdir(OUT):
             if f == "assets": continue
@@ -351,6 +357,7 @@ def main():
             build_article(a, l); paths.append((art_path(a, l), a["date"]))
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
+    paths += directory.build_all(sys.modules[__name__])
     sitemaps(paths); root_pages()
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))
