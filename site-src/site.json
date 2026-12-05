@@ -90,6 +90,42 @@
       "flag": "🇸🇻",
       "intro_ru": "Новости Сальвадора на русском: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
       "intro_en": "El Salvador news for expats: rentista residency, safety, the economy and the 2027 elections."
+    },
+    {
+      "slug": "kenya",
+      "ru": "Кения",
+      "en": "Kenya",
+      "flag": "🇰🇪",
+      "intro_ru": "Кения для русскоговорящих: ETA и разрешение для цифровых кочевников, жизнь в Найроби, деньги, медицина и безопасность.",
+      "intro_en": "Kenya for expats: ETA and the digital nomad permit, living in Nairobi, money, healthcare and safety.",
+      "theme": "warm-africa"
+    },
+    {
+      "slug": "egypt",
+      "ru": "Египет",
+      "en": "Egypt",
+      "flag": "🇪🇬",
+      "intro_ru": "Египет для русскоговорящих: визы и печать Синая, жизнь в Хургаде, Шарме и Каире, карты Мир и UnionPay, медицина и безопасность.",
+      "intro_en": "Egypt for expats: visas and the Sinai stamp, living in Hurghada, Sharm and Cairo, cards, healthcare and safety.",
+      "theme": "warm-africa"
+    },
+    {
+      "slug": "morocco",
+      "ru": "Марокко",
+      "en": "Morocco",
+      "flag": "🇲🇦",
+      "intro_ru": "Марокко для русскоговорящих: безвиз на 90 дней и карта резидента, жизнь в Касабланке и Марракеше, деньги, медицина и безопасность.",
+      "intro_en": "Morocco for expats: 90-day visa-free entry and the residence card, living in Casablanca and Marrakech, money, healthcare and safety.",
+      "theme": "warm-africa"
+    },
+    {
+      "slug": "tanzania",
+      "ru": "Танзания и Занзибар",
+      "en": "Tanzania & Zanzibar",
+      "flag": "🇹🇿",
+      "intro_ru": "Танзания и Занзибар для русскоговорящих: визы и страховка, жизнь в Паже, Нунгви и Стоун-Тауне, деньги, медицина и безопасность.",
+      "intro_en": "Tanzania and Zanzibar for expats: visas and insurance, living in Paje, Nungwi and Stone Town, money, healthcare and safety.",
+      "theme": "warm-africa"
     }
   ],
   "google_site_verification": "s-0iJOldUS8OhEjahKd_140IjmUAu3QdenCVsJIx-KI",

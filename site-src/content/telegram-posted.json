@@ -145,6 +145,82 @@
       "at": "2026-12-05T15:58:00Z",
       "message_id": "32",
       "status": "sent"
+    },
+    "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-healthcare-hurghada-sharm-cairo-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-money-cards-russians-mir-unionpay-vtb-qr-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/egypt/egypt-safety-best-places-hurghada-sharm-cairo-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/kenya-healthcare-insurance-nairobi-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/kenya-money-cards-transfers-russians-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/kenya-safety-best-areas-nairobi-mombasa-diani-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/kenya/nairobi-cost-of-living-rent-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-cost-of-living-rent-casablanca-marrakech-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-healthcare-insurance-clinics-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-money-cards-dirham-transfers-russians-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/morocco/morocco-safety-best-cities-to-live-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/south-africa/cape-town-healthcare-medical-aid-private-hospitals-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/south-africa/cape-town-load-shedding-water-electricity-guide-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/south-africa/cape-town-schools-admissions-international-school-fees-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/tanzania/zanzibar-cost-of-living-rent-paje-nungwi-stone-town-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/tanzania/zanzibar-money-cards-shillings-dollars-russians-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/tanzania/zanzibar-tanzania-healthcare-hospitals-evacuation-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
+    },
+    "/ru/tanzania/zanzibar-tanzania-safety-best-places-to-live-2026/": {
+      "at": "2026-12-05T17:00:00Z",
+      "status": "deferred"
     }
   }
 }

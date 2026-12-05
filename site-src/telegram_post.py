@@ -226,6 +226,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     import theme
     from content import brazil, el_salvador, sa_directory, sa_guides_a, sa_guides_b
     from content import sa_guides_c, sa_guides_d, serbia, south_africa, world
+    from content import cape_town, egypt, kenya, morocco, tanzania
 
     cfg = cfg if cfg is not None else load_site()
     extras = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
@@ -235,6 +236,11 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + el_salvador.ARTICLES
         + south_africa.ARTICLES
         + extras
+        + cape_town.ARTICLES
+        + kenya.ARTICLES
+        + egypt.ARTICLES
+        + morocco.ARTICLES
+        + tanzania.ARTICLES
         + world.ARTICLES
     )
     items: list[Item] = []
@@ -311,8 +317,29 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     return items
 
 
+COUNTRY_TOPICS = {"kenya": 6, "egypt": 7, "morocco": 8, "tanzania": 9}
+_CT_HEAD_RE = re.compile(r"кейптаун|cape[\s-]?town|keptaun", re.I)
+_JNB_HEAD_RE = re.compile(r"йоханнесбург|претори|johannesburg|pretoria", re.I)
+
+
 def topic_for(item: Item) -> int | None:
-    """Forum topic id for a short cross-post, or None when no rule fits."""
+    """Forum topic id for a short cross-post, or None when no rule fits.
+
+    New country sections go to their own topic (Kenya 6, Egypt 7, Morocco 8,
+    Tanzania and Zanzibar 9) whatever the theme. Inside South Africa a page whose
+    path, title or lede is about Cape Town goes to topic 4, and one about
+    Johannesburg or Pretoria (and not Cape Town) to topic 5, ahead of the
+    thematic topics. Body text is not used for these two checks.
+    """
+    if item.country in COUNTRY_TOPICS:
+        return COUNTRY_TOPICS[item.country]
+    if item.country == "south-africa":
+        head = " ".join([item.key, item.title, item.lede])
+        has_ct, has_jnb = _CT_HEAD_RE.search(head), _JNB_HEAD_RE.search(head)
+        if has_jnb and not has_ct:
+            return 5
+        if has_ct:
+            return 4
     blob = item.topic_text
     for pattern, topic_id in TOPIC_RULES:
         if pattern.search(blob):

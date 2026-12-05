@@ -6,6 +6,7 @@ import sys
 from content import serbia, brazil, el_salvador, south_africa
 from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
+from content import kenya, egypt, morocco, tanzania, cape_town
 import directory, theme
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -16,7 +17,7 @@ BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + world.ARTICLES + world_2027.ARTICLES
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + world.ARTICLES + world_2027.ARTICLES
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -429,13 +430,90 @@ def build_home(l):
           if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
     write(path, page(l, path, home_title, intro[:158], kw, body, ld))
 
+AFRICA_NEW = ["kenya", "egypt", "morocco", "tanzania"]
+CT_EXISTING = ["cape-town-cost-of-living-and-rent-2026", "cape-town-safety-districts-and-places-2026", "cape-town-weather-by-month-2026",
+               "russian-consulate-cape-town-embassy-pretoria-contacts", "south-africa-visa-entry-rules-for-russians-2026",
+               "south-africa-remote-work-visa-digital-nomad-2026", "dengi-karty-i-banki-v-yuar", "sim-internet-transport-i-load-shedding-v-keptaune",
+               "skolko-stoit-zhizn-v-keptaune-v-randakh", "bezopasen-li-keptaun-v-kakikh-rajonakh-zhit"]
+CT_NEWS = ["cape-town-level-1-water-restrictions-1-december-2026", "eskom-567-days-without-load-shedding-december-2026",
+           "cape-town-property-prices-up-12-percent-2026", "bo-kaap-halts-external-tours-december-2026", "cape-town-credit-card-scam-festive-season-warning"]
+CT_PATH = lambda l: f"/{l}/south-africa/cape-town/"
+CT_TXT = {
+ "ru": {"title": "Кейптаун для переезда и жизни: районы, аренда, школы, медицина, свет и вода",
+        "desc": "Всё о Кейптауне на русском в одном месте: где жить, сколько стоит аренда, школы, медицина, load shedding и вода, безопасность, виза и справочник адресов.",
+        "kw": "Кейптаун, переезд в Кейптаун, жизнь в Кейптауне, где жить в Кейптауне, аренда в Кейптауне, школы Кейптаун, медицина Кейптаун, load shedding Кейптаун, вода Кейптаун, Кейптаун для русских, справочник Кейптаун",
+        "intro": "Кейптаун — главный город нашего раздела об Африке. Здесь собраны гайды для переезда и жизни, свежие новости и справочник с адресами. Все материалы со ссылками на источники; цены в рандах даны как ориентиры.",
+        "h_guides": "Практические гайды", "h_news": "Новости Кейптауна", "h_more": "Ещё о ЮАР и Кейптауне", "h_dir": "Справочник Кейптауна", "h_faq": "Коротко о Кейптауне",
+        "johannesburg": "Йоханнесбург и Претория: отдельные материалы пока не опубликованы; они готовятся.",
+        "faq": [("С чего начать переезд в Кейптаун?", "С визы и въезда (см. гайд по визе в ЮАР), затем с выбора района и аренды: ориентиры по ценам собраны в гайде «Где жить в Кейптауне»."),
+                ("Есть ли в Кейптауне load shedding?", "По Eskom, на 4 декабря 2026 года ЮАР живёт 567 дней без load shedding; Западный Кейп выведен из load reduction. Водные ограничения первого уровня действуют с 1 декабря 2026 года."),
+                ("Где найти врача, школу или обмен валюты в Кейптауне?", "В нашем справочнике Кейптауна: больницы, банки, магазины, жильё, школы и транспорт, с адресами по районам.")]},
+ "en": {"title": "Cape Town for moving and living: districts, rents, schools, healthcare, power and water",
+        "desc": "Everything about Cape Town in one place: where to live, rents, schools, healthcare, load shedding and water, safety, visas and a directory of addresses.",
+        "kw": "Cape Town, moving to Cape Town, living in Cape Town, where to live in Cape Town, rent in Cape Town, schools Cape Town, healthcare Cape Town, load shedding Cape Town, water Cape Town, Cape Town for expats, Cape Town directory",
+        "intro": "Cape Town is the lead city of our Africa section. This page gathers guides for moving and living, the latest news and an address directory. All materials link to their sources; rand prices are given as guides.",
+        "h_guides": "Practical guides", "h_news": "Cape Town news", "h_more": "More on South Africa and Cape Town", "h_dir": "Cape Town directory", "h_faq": "Cape Town in brief",
+        "johannesburg": "Johannesburg and Pretoria: dedicated materials are not published yet; they are in preparation.",
+        "faq": [("Where do I start a move to Cape Town?", "With the visa and entry rules (see the South Africa visa guide), then choosing a district and a rental: price guides are in the guide “Where to live in Cape Town”."),
+                ("Is there load shedding in Cape Town?", "According to Eskom, as of 4 December 2026 South Africa has gone 567 days without load shedding; the Western Cape is out of load reduction. Level 1 water restrictions apply from 1 December 2026."),
+                ("Where do I find a doctor, a school or currency exchange in Cape Town?", "In our Cape Town directory: hospitals, banks, shops, housing, schools and transport, with addresses by area.")]},
+}
+def _by(slugs): 
+    d = {x["slug"]: x for x in ARTS}
+    return [d[s] for s in slugs if s in d]
+
+def ct_feature(l):
+    x = CT_TXT[l]
+    return (f'<section class="feature"><p class="tag">🏙 Cape Town</p><h2><a href="{href(CT_PATH(l))}">{E(x["title"])}</a></h2>'
+            f'<p>{E(x["desc"])}</p></section>')
+
+def africa_block(l):
+    h = "Африка: страны" if l == "ru" else "Africa: countries"
+    cs = "".join(f'<li><a href="{href(f"/{l}/{s}/")}">{COUNTRIES[s]["flag"]} {E(COUNTRIES[s][l])}</a> — {E(COUNTRIES[s]["intro_"+l])}</li>' for s in AFRICA_NEW)
+    return f"<h2>{h}</h2><ul>{cs}</ul>"
+
+def africa_related_html(l, cur):
+    """Related block on a country hub: visa guides of the other African sections."""
+    items = []
+    for s in ["south-africa"] + AFRICA_NEW:
+        if s == cur: continue
+        g = [a for a in ARTS if a["country"] == s and a["type"] == "guide" and ("visa" in a["slug"] or "eta" in a["slug"])]
+        if g: items.append(g[0])
+    cards = "".join(card(x, l) for x in items)
+    return (f'<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">{T[l]["related"]}</h2>'
+            f'<div class="grid">{cards}</div></section><!-- related:end -->')
+
+def build_ct_hub(l):
+    t, x = T[l], CT_TXT[l]; path = CT_PATH(l); sa = COUNTRIES["south-africa"]
+    crumbs = [(brand(l), f"/{l}/"), (sa[l], f"/{l}/south-africa/"), ("Кейптаун" if l == "ru" else "Cape Town", path)]
+    new = _by([a["slug"] for a in cape_town.ARTICLES]); old = _by(CT_EXISTING); news = _by(CT_NEWS)
+    grid = lambda arts: f'<div class="grid">{"".join(card(a, l) for a in arts)}</div>'
+    dcards = "".join(f'<div class="card"><span class="pill dir">{"Справочник" if l=="ru" else "Directory"}</span> <span class="tag">{c["ico"]} {len(c["entries"])}</span><h3><a href="{href(directory.cat_path(l, c))}">{E(c[l]["name"])}</a></h3><p>{E(c[l]["desc"])}</p></div>' for c in directory.D.CATS)
+    faq = x["faq"]
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/south-africa/')}">{E(sa[l])}</a> › Cape Town</div>
+<h1>🏙 {E(x['title'])}</h1><p class="lead">{E(x['intro'])}</p>{theme.fig(theme.CAPE_TOWN_IMG, l, sys.modules[__name__])}
+<h2>{x['h_guides']}</h2>{grid(new)}<h2>{x['h_news']}</h2>{grid(news)}<h2>{x['h_more']}</h2>{grid(old)}
+<h2>{x['h_dir']}</h2><div class="grid">{dcards}</div><p><a href="{href(directory.cat_path(l, None))}">{E(directory.D.HUB[l]['title'])} →</a></p>
+<h2>{x['h_faq']}</h2>{''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq)}<p>{E(x['johannesburg'])}</p>{chat_block('south-africa', l)}"""
+    rel = africa_related_html(l, "south-africa")
+    body += rel
+    items = new + news + old
+    ld = [org_ld(l), crumbs_ld(crumbs),
+          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": NOW,
+           "about": {"@type": "City", "name": "Cape Town", "containedInPlace": {"@type": "Country", "name": "South Africa"}},
+           "isPartOf": {"@id": url(f"/{l}/#website")}},
+          {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items),
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a[l]["title"], "url": url(art_path(a, l))} for i, a in enumerate(items)]},
+          faq_ld(faq)]
+    write(path, page(l, path, x["title"], x["desc"], x["kw"], body, ld, img=theme.CAPE_TOWN_IMG))
+
 def build_country(slug, l):
     c, t = COUNTRIES[slug], T[l]; path = f"/{l}/{slug}/"
     arts = [a for a in ARTS if a["country"] == slug]
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
-    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
-              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus"}}
+    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне", "kenya": "Кения для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "egypt": "Египет для русскоязычных: гайды по визе, жизни в Хургаде и Шарме, деньгам", "morocco": "Марокко для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "tanzania": "Танзания и Занзибар для русскоязычных: визы, жизнь, деньги, безопасность"},
+              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]
@@ -443,6 +521,10 @@ def build_country(slug, l):
     guides_html = f"<h2>{t['guides']}</h2><div class=\"grid\">{''.join(card(a,l) for a in guides)}</div>" if guides else ""
     news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
     dir_html = directory.dir_block(l) if slug == "south-africa" else ""
+    if slug == "south-africa":
+        dir_html = ct_feature(l) + africa_block(l) + dir_html
+    elif slug in AFRICA_NEW:
+        guides_html += africa_related_html(l, slug)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{hub_fig}
 {dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
@@ -758,18 +840,25 @@ def main():
     for l in LANGS:
         build_home(l); paths.append((f"/{l}/", NOW))
         for s in COUNTRIES: build_country(s, l); paths.append((f"/{l}/{s}/", NOW))
+        build_ct_hub(l); paths.append((CT_PATH(l), NOW))
         for a in ARTS:
             assert wordcount(a, l) >= (200 if a["country"] == "world" else 300), (a["slug"], l, wordcount(a, l))
             build_article(a, l); paths.append((art_path(a, l), a["date"]))
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
     rss_root()
+    for s_ in AFRICA_NEW + ["south-africa"]:
+        for l in LANGS:
+            cas = [a for a in ARTS if a["country"] == s_]
+            write_rss(f"/{l}/{s_}/rss.xml", f"{brand(l)}: {COUNTRIES[s_][l]}", url(f"/{l}/{s_}/"), url(f"/{l}/{s_}/rss.xml"), COUNTRIES[s_]["intro_" + l], l, rss_items(cas, l))
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
     sitemaps(paths); root_pages()
     sa = [(p, lm) for p, lm in paths if '/south-africa/' in p]
     write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
-    rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\n"
+    af = [(p, lm) for p, lm in paths if any(f'/{x}/' in p for x in AFRICA_NEW)]
+    write('/sitemap-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in af) + '</urlset>')
+    rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\n"
     open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))

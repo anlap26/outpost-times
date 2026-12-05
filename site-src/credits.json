@@ -134,5 +134,37 @@
   "artist": "Marcelo Novais marnovais",
   "page": "https://commons.wikimedia.org/wiki/File:Lion%27s_Head_at_Dusk_(Unsplash).jpg",
   "query": "Lion's Head Cape Town sunset"
+ },
+ "kenya": {
+  "file": "Skyline of Nairobi 05.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Cynthia Omondi",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nairobi_05.jpg",
+  "query": "Nairobi skyline"
+ },
+ "egypt": {
+  "file": "Hurghada Marina 001.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Amr F.Nagy",
+  "page": "https://commons.wikimedia.org/wiki/File:Hurghada_Marina_001.jpg",
+  "query": "egypt"
+ },
+ "morocco": {
+  "file": "Jamaa El Fna, Marrakesh, Morocco, 20250124 1804 7017.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jakub Hałun",
+  "page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg",
+  "query": "morocco"
+ },
+ "zanzibar": {
+  "file": "Bathers on Nungwi Beach, Zanzibar, Tanzania.jpg",
+  "lic": "CC0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0",
+  "artist": "Paul W",
+  "page": "https://commons.wikimedia.org/wiki/File:Bathers_on_Nungwi_Beach,_Zanzibar,_Tanzania.jpg",
+  "query": "zanzibar"
  }
 }

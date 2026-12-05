@@ -10,8 +10,15 @@ ALT = {
  "savanna": ("Носорог в национальном парке Крюгер", "Rhino in Kruger National Park"), "rand": ("Банкнота в два южноафриканских ранда", "Two South African rand banknote"),
  "hospital": ("Больница Groote Schuur в Кейптауне", "Groote Schuur Hospital, Cape Town"), "bus": ("Автобус и станция MyCiTi в Кейптауне", "MyCiTi bus and station, Cape Town"),
  "canalwalk": ("Интерьер торгового центра Canal Walk", "Canal Walk shopping centre interior"), "lionshead": ("Лайонс-Хед на закате", "Lion's Head at dusk"),
+ "kenya": ("Панорама Найроби", "Nairobi skyline"), "egypt": ("Марина в Хургаде", "Hurghada Marina"),
+ "morocco": ("Площадь Джема-эль-Фна в Марракеше", "Jemaa el-Fnaa square, Marrakech"), "zanzibar": ("Пляж Нунгви на Занзибаре", "Nungwi Beach, Zanzibar"),
 }
 ART_IMG = {
+ "kenya-eta-class-n-digital-nomad-permit-russians-2026": "kenya", "nairobi-cost-of-living-rent-2026": "kenya", "kenya-money-cards-transfers-russians-2026": "kenya", "kenya-healthcare-insurance-nairobi-hospitals-2026": "kenya", "kenya-safety-best-areas-nairobi-mombasa-diani-2026": "kenya",
+ "egypt-visa-russians-2026-sinai-stamp-residence-by-property": "egypt", "egypt-cost-of-living-hurghada-cairo-rent-2026": "egypt", "egypt-money-cards-russians-mir-unionpay-vtb-qr-2026": "egypt", "egypt-healthcare-hurghada-sharm-cairo-hospitals-2026": "egypt", "egypt-safety-best-places-hurghada-sharm-cairo-2026": "egypt",
+ "morocco-visa-free-90-days-residence-card-russians-2026": "morocco", "morocco-cost-of-living-rent-casablanca-marrakech-2026": "morocco", "morocco-money-cards-dirham-transfers-russians-2026": "morocco", "morocco-healthcare-insurance-clinics-2026": "morocco", "morocco-safety-best-cities-to-live-2026": "morocco",
+ "tanzania-zanzibar-visa-russians-2026-insurance-residence": "zanzibar", "zanzibar-cost-of-living-rent-paje-nungwi-stone-town-2026": "zanzibar", "zanzibar-money-cards-shillings-dollars-russians-2026": "zanzibar", "zanzibar-tanzania-healthcare-hospitals-evacuation-2026": "zanzibar", "zanzibar-tanzania-safety-best-places-to-live-2026": "zanzibar",
+ "cape-town-where-to-live-districts-rent-safety-2026": "seapoint", "cape-town-schools-admissions-international-school-fees-2026": "hero-capetown", "cape-town-load-shedding-water-electricity-guide-2026": "dam", "cape-town-healthcare-medical-aid-private-hospitals-2026": "hospital",
  "world-in-2027-expat-forecast": "world-2027",
  "south-africa-russian-tourist-arrivals-october-2026": "airport", "south-africa-one-million-tourists-october-2026": "camps-bay",
  "cape-town-property-prices-up-12-percent-2026": "seapoint", "bo-kaap-halts-external-tours-december-2026": "bokaap",
@@ -23,7 +30,8 @@ ART_IMG = {
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"south-africa": "hero-capetown"}
+COUNTRY_IMG = {"south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+CAPE_TOWN_IMG = "hero-capetown"
 
 def credit_text(key, l):
     c = CREDITS.get(key)

@@ -56,7 +56,7 @@ class CollectTests(unittest.TestCase):
 
     def test_expected_count(self):
         # 8 news + 8 guides + 5 Q&A + 7 directory categories
-        self.assertEqual(len(self.items), 28)
+        self.assertEqual(len(self.items), 52)
 
 
 class CaptionAndTopicsTests(unittest.TestCase):
@@ -100,6 +100,12 @@ class CaptionAndTopicsTests(unittest.TestCase):
         self.assertEqual(tg.topic_for(item(key="/ru/south-africa/spravochnik/banki/", topic_text="банки")), 16)
         self.assertEqual(tg.topic_for(item(topic_text="жители Бо-Капа кейптаун")), 4)
         self.assertEqual(tg.topic_for(item(topic_text="жизнь в Найроби, Кения")), 6)
+        self.assertEqual(tg.topic_for(item(key="/ru/kenya/x/", country="kenya", title="Виза в Кению")), 6)
+        self.assertEqual(tg.topic_for(item(key="/ru/egypt/x/", country="egypt", title="Медицина в Египте")), 7)
+        self.assertEqual(tg.topic_for(item(key="/ru/morocco/x/", country="morocco", title="Банки Марокко")), 8)
+        self.assertEqual(tg.topic_for(item(key="/ru/tanzania/x/", country="tanzania", title="Занзибар: аренда")), 9)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/cape-town-schools/", title="Школы в Кейптауне")), 4)
+        self.assertEqual(tg.topic_for(item(key="/ru/south-africa/x/", title="Аренда в Йоханнесбурге")), 5)
         self.assertIsNone(tg.topic_for(item(topic_text="Eskom 567 дней без load shedding ЮАР")))
 
     def test_plan_backfill_posts_old(self):
