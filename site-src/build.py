@@ -119,10 +119,16 @@ def write(path, content):
     open(fp, "w", encoding="utf-8").write(content)
 
 def org_ld(l):
-    return {"@type": "NewsMediaOrganization", "@id": url("/#org"), "name": brand(l), "url": url(f"/{l}/"),
+    org = {"@type": "NewsMediaOrganization", "@id": url("/#org"), "name": brand(l), "url": url(f"/{l}/"),
             "logo": {"@type": "ImageObject", "url": url("/assets/logo.png"), "width": 512, "height": 512},
             "publishingPrinciples": url(f"/{l}/about/"), "ethicsPolicy": url(f"/{l}/about/"),
-            "actionableFeedbackPolicy": url(f"/{l}/contacts/"), "inLanguage": l}
+            "actionableFeedbackPolicy": url(f"/{l}/contacts/"), "inLanguage": l,
+            "sameAs": ["https://t.me/outposttimes_africa"]}
+    email = (CFG.get("contact_email") or "").strip()
+    if email:
+        org["email"] = email
+        org["contactPoint"] = {"@type": "ContactPoint", "contactType": "editorial", "email": email, "url": url(f"/{l}/contacts/")}
+    return org
 
 def crumbs_ld(items):
     return {"@type": "BreadcrumbList", "itemListElement": [
@@ -143,8 +149,24 @@ def ga_snippet():
     return f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
 
 def verif_meta():
+    tags = []
     v = CFG.get("google_site_verification")
-    return f'<meta name="google-site-verification" content="{v}">' if v else ""
+    if v:
+        tags.append(f'<meta name="google-site-verification" content="{v}">')
+    y = CFG.get("yandex_verification")
+    if y:
+        tags.append(f'<meta name="yandex-verification" content="{y}">')
+    b = CFG.get("bing_verification")
+    if b:
+        tags.append(f'<meta name="msvalidate.01" content="{b}">')
+    pin = CFG.get("pinterest_verification")
+    if pin:
+        tags.append(f'<meta name="p:domain_verify" content="{pin}">')
+    return "".join(tags)
+
+def art_image(a):
+    ik = theme.ART_IMG.get(a.get("slug", ""))
+    return url(f"/assets/img/{ik}-og.jpg") if ik else url("/assets/og.png")
 
 def logo_html(l):
     b = brand(l); h, _, t = b.rpartition(' ')
@@ -162,12 +184,14 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
     th = (COUNTRIES.get(m.group(1), {}).get('theme') if m else None)
     bodycls = f'theme-{th}' if th else 'theme-base'
     full_title = title if title == brand(l) else f"{title} | {brand(l)}"
+    alt_locale = T[alt_l]["locale"]
     return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
 {'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'}
 <link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
-<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
+<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
 <link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml"><style>{CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
@@ -307,7 +331,10 @@ def build_article(a, l):
 <article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
 <p class="lead">{E(d['desc'])}</p>{art_fig}{render_body(d['body'])}{faq_html}
 <div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{chat_block(a['country'], l)}{rel_html}"""
-    extra = f'<meta property="article:published_time" content="{pub}"><meta property="article:section" content="{E(c[l])}">'
+    extra = (f'<meta property="article:published_time" content="{pub}">'
+             f'<meta property="article:modified_time" content="{pub}">'
+             f'<meta property="article:section" content="{E(c[l])}">'
+             f'<meta property="article:author" content="{E(brand(l))} — {E(t["team"])}">')
     write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra, img=ik))
 
 def build_home(l):
@@ -460,9 +487,58 @@ def build_static(key, l):
           "privacy": ("политика конфиденциальности, cookie, " + brand(l)) if l=="ru" else ("privacy policy, cookies, " + brand(l))}[key]
     write(path, page(l, path, title, desc, kw, body, ld))
 
+def rss_pubdate(d):
+    return datetime.datetime.fromisoformat(d + "T09:00:00+02:00").strftime("%a, %d %b %Y %H:%M:%S +0200")
+
+def rss_items(arts, l):
+    out = []
+    for a in arts:
+        img = art_image(a)
+        content = render_body(a[l]["body"])
+        out.append(
+            f"<item><title>{E(a[l]['title'])}</title>"
+            f"<link>{url(art_path(a, l))}</link>"
+            f'<guid isPermaLink="true">{url(art_path(a, l))}</guid>'
+            f"<pubDate>{rss_pubdate(a['date'])}</pubDate>"
+            f"<category>{E(COUNTRIES[a['country']][l])}</category>"
+            f"<dc:creator>{E(brand(l))} — {E(T[l]['team'])}</dc:creator>"
+            f"<description>{E(a[l]['desc'])}</description>"
+            f"<content:encoded><![CDATA[{content}]]></content:encoded>"
+            f'<enclosure url="{img}" type="image/jpeg" length="0"/>'
+            f'<media:content url="{img}" medium="image" type="image/jpeg"/>'
+            f"</item>"
+        )
+    return "".join(out)
+
+def write_rss(path, title, link, self_href, desc, lang, items):
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime("%a, %d %b %Y %H:%M:%S +0200")
+    email = (CFG.get("contact_email") or "").strip()
+    managing = f"<managingEditor>{E(email)} (editorial)</managingEditor>" if email else ""
+    write(path, (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+        'xmlns:content="http://purl.org/rss/1.0/modules/content/" '
+        'xmlns:dc="http://purl.org/dc/elements/1.1/" '
+        'xmlns:media="http://search.yahoo.com/mrss/">'
+        f"<channel><title>{E(title)}</title><link>{link}</link>"
+        f'<atom:link href="{self_href}" rel="self" type="application/rss+xml"/>'
+        f"<description>{E(desc)}</description><language>{lang}</language>"
+        f"<lastBuildDate>{now}</lastBuildDate>{managing}"
+        f"<image><url>{url('/assets/og.png')}</url><title>{E(title)}</title><link>{link}</link></image>"
+        f"{items}</channel></rss>"
+    ))
+
 def rss(l):
-    items = "".join(f"""<item><title>{E(a[l]['title'])}</title><link>{url(art_path(a,l))}</link><guid>{url(art_path(a,l))}</guid><pubDate>{datetime.datetime.fromisoformat(a['date']+'T09:00:00+02:00').strftime('%a, %d %b %Y %H:%M:%S +0200')}</pubDate><category>{E(COUNTRIES[a['country']][l])}</category><description>{E(a[l]['desc'])}</description></item>""" for a in ARTS)
-    write(f"/{l}/rss.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{E(brand(l))}</title><link>{url(f"/{l}/")}</link><atom:link href="{url(f"/{l}/rss.xml")}" rel="self" type="application/rss+xml"/><description>{E(CFG["tagline"][l])}</description><language>{l}</language>{items}</channel></rss>')
+    write_rss(f"/{l}/rss.xml", brand(l), url(f"/{l}/"), url(f"/{l}/rss.xml"), CFG["tagline"][l], l, rss_items(ARTS, l))
+    news = [a for a in ARTS if a["type"] == "news"]
+    ntitle = f"{brand(l)}: news" if l == "en" else f"{brand(l)}: новости"
+    write_rss(f"/{l}/news.xml", ntitle, url(f"/{l}/"), url(f"/{l}/news.xml"), CFG["tagline"][l], l, rss_items(news, l))
+
+def rss_root():
+    """Language-neutral feed for aggregators; English news first, then the rest."""
+    news_en = [a for a in ARTS if a["type"] == "news"]
+    write_rss("/rss.xml", brand("en"), url("/"), url("/rss.xml"), CFG["tagline"]["en"], "en", rss_items(news_en, "en"))
+    write_rss("/news.xml", f"{brand('en')}: news", url("/en/"), url("/news.xml"), CFG["tagline"]["en"], "en", rss_items(news_en, "en"))
 
 def sitemaps(paths):
     def alt(p):
@@ -479,7 +555,8 @@ def sitemaps(paths):
         return ""
     body = "".join(f"<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod>{alt(p)}</url>" for p, lm in paths)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{body}</urlset>')
-    news = [a for a in ARTS if a["type"] == "news"]
+    cutoff = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()
+    news = [a for a in ARTS if a["type"] == "news" and a["date"] >= cutoff]
     items = "".join(f"<url><loc>{url(art_path(a,l))}</loc><news:news><news:publication><news:name>{E(brand(l))}</news:name><news:language>{l}</news:language></news:publication><news:publication_date>{a['date']}T09:00:00{TZ}</news:publication_date><news:title>{E(a[l]['title'])}</news:title></news:news></url>" for a in news for l in LANGS)
     write("/news-sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{items}</urlset>')
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {url('/sitemap.xml')}\nSitemap: {url('/news-sitemap.xml')}\n")
@@ -532,7 +609,9 @@ def root_pages():
 <link rel="alternate" hreflang="ru" href="{url("/ru/")}">
 <link rel="alternate" hreflang="en" href="{url("/en/")}">
 <link rel="alternate" hreflang="x-default" href="{url("/")}">
-<meta property="og:type" content="website"><meta property="og:title" content="{E(b)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url("/")}"><meta property="og:site_name" content="{E(b)}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{ogimg}">
+<link rel="alternate" type="application/rss+xml" title="{E(b)}" href="{url('/rss.xml')}">
+<link rel="alternate" type="application/rss+xml" title="{E(b)} news" href="{url('/news.xml')}">
+<meta property="og:type" content="website"><meta property="og:title" content="{E(b)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url("/")}"><meta property="og:site_name" content="{E(b)}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(b)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(b)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}">
 <link rel="icon" href="{href("/assets/favicon.svg")}" type="image/svg+xml">
 <style>body{{margin:0;font:18px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b1f24;background:#fff}}
 .w{{max-width:800px;margin:0 auto;padding:36px 16px 48px}}h1{{font-size:32px;margin:0 0 8px}}
@@ -580,6 +659,7 @@ def main():
             build_article(a, l); paths.append((art_path(a, l), a["date"]))
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
+    rss_root()
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
     sitemaps(paths); root_pages()
