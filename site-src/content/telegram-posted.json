@@ -140,6 +140,11 @@
       "at": "2026-12-05T12:32:31Z",
       "message_id": "31",
       "status": "sent"
+    },
+    "/ru/world/world-in-2027-expat-forecast/": {
+      "at": "2026-12-05T15:58:00Z",
+      "message_id": "32",
+      "status": "sent"
     }
   }
 }
