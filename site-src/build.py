@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""Static site generator. Brand/domain/GA4 live in site.json; run: python3 build.py"""
+import json, html, os, shutil, datetime, re
+from urllib.parse import urlparse
+from content import serbia, brazil, el_salvador
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(os.path.dirname(ROOT), "docs")
+CFG = json.load(open(os.path.join(ROOT, "site.json"), encoding="utf-8"))
+BASE = CFG["base_url"].rstrip("/")
+BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
+LANGS = ["ru", "en"]
+COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES
+ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
+NOW = datetime.datetime.now().strftime("%Y-%m-%d")
+TZ = "+02:00"
+E = html.escape
+
+T = {
+ "ru": {"home": "Главная", "news": "Новости", "guides": "Гайды", "about": "О редакции", "contacts": "Контакты",
+        "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
+        "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
+        "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
+        "lang_name": "Русский", "locale": "ru_RU"},
+ "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
+        "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
+        "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
+        "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
+        "lang_name": "English", "locale": "en_US"},
+}
+
+def url(path):  # absolute
+    return BASE + path
+def href(path):  # site-relative incl. base path
+    return BPATH + path
+def brand(l): return CFG["brand"][l]
+
+def art_path(a, l): return f"/{l}/{a['country']}/{a['slug']}/"
+
+def write(path, content):
+    fp = os.path.join(OUT, path.lstrip("/"))
+    if path.endswith("/"): fp = os.path.join(fp, "index.html")
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    open(fp, "w", encoding="utf-8").write(content)
+
+def org_ld(l):
+    return {"@type": "NewsMediaOrganization", "@id": url("/#org"), "name": brand(l), "url": url(f"/{l}/"),
+            "logo": {"@type": "ImageObject", "url": url("/assets/logo.png"), "width": 512, "height": 512},
+            "publishingPrinciples": url(f"/{l}/about/"), "ethicsPolicy": url(f"/{l}/about/"),
+            "actionableFeedbackPolicy": url(f"/{l}/contacts/"), "inLanguage": l}
+
+def crumbs_ld(items):
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": url(p)} for i, (n, p) in enumerate(items)]}
+
+def faq_ld(faq):
+    return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+
+CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
+
+def ga_snippet():
+    g = CFG.get("ga4_id")
+    if not g: return "<!-- GA4: set ga4_id in site.json -->"
+    return f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
+
+def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head=""):
+    alt_l = "en" if l == "ru" else "ru"
+    alt_path = alt_path or path.replace(f"/{l}/", f"/{alt_l}/", 1)
+    t = T[l]
+    nav = " ".join(f'<a href="{href(f"/{l}/{c}/")}">{E(COUNTRIES[c][l])}</a>' for c in COUNTRIES)
+    nav += f' <a href="{href(f"/{l}/about/")}">{t["about"]}</a>'
+    graph = {"@context": "https://schema.org", "@graph": ld}
+    full_title = title if title == brand(l) else f"{title} | {brand(l)}"
+    return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">
+{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'}
+<link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
+<link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
+<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:image" content="{url('/assets/og.png')}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml"><style>{CSS}</style>{extra_head}
+<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
+<body><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{E(brand(l)[:-2])}<span>{E(brand(l)[-2:])}</span></a><nav>{nav}</nav><a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
+<main class="w">{body}</main>
+<footer><div class="w"><a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
+
+def fmt_date(d, l):
+    dt = datetime.date.fromisoformat(d)
+    if l == "ru":
+        m = ["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"][dt.month-1]
+        return f"{dt.day} {m} {dt.year}"
+    return dt.strftime("%-d %B %Y")
+
+def card(a, l):
+    d = a[l]; c = COUNTRIES[a["country"]]
+    tag = f'<span class="tag{" g" if a["type"]=="guide" else ""}">{c["flag"]} {E(c[l])} · {T[l]["guides" if a["type"]=="guide" else "news"]}</span>'
+    return f'<div class="card">{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
+
+def render_body(paras):
+    out, inlist = [], False
+    for p in paras:
+        if p.startswith("- "):
+            if not inlist: out.append("<ul>"); inlist = True
+            out.append(f"<li>{E(p[2:])}</li>"); continue
+        if inlist: out.append("</ul>"); inlist = False
+        if p.startswith("## "): out.append(f"<h2>{E(p[3:])}</h2>")
+        else: out.append(f"<p>{E(p)}</p>")
+    if inlist: out.append("</ul>")
+    return "\n".join(out)
+
+def wordcount(a, l): return len(re.findall(r"\w+", " ".join(a[l]["body"])))
+
+def build_article(a, l):
+    d, t, c = a[l], T[l], COUNTRIES[a["country"]]
+    path = art_path(a, l)
+    pub = f"{a['date']}T09:00:00{TZ}"
+    crumbs = [(brand(l), f"/{l}/"), (c[l], f"/{l}/{a['country']}/"), (d["title"], path)]
+    srcs = "".join(f'<li><a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(n)}</a></li>' for n, u in a["sources"])
+    faq_html = ""
+    ld = [org_ld(l), crumbs_ld(crumbs)]
+    art_ld = {"@type": "NewsArticle" if a["type"] == "news" else "Article", "headline": d["title"][:110], "description": d["desc"],
+              "datePublished": pub, "dateModified": pub, "inLanguage": l, "mainEntityOfPage": url(path),
+              "image": [url("/assets/og.png")], "keywords": d["keywords"],
+              "author": {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
+              "publisher": {"@id": url("/#org")}, "articleSection": c[l],
+              "contentLocation": {"@type": "Country", "name": c["en"]},
+              "isBasedOn": [u for _, u in a["sources"]], "citation": [u for _, u in a["sources"]]}
+    ld.append(art_ld)
+    if d.get("faq"):
+        ld.append(faq_ld(d["faq"]))
+        faq_html = f'<h2>{t["faq"]}</h2><dl class="faq">' + "".join(f"<dt>{E(q)}</dt><dd>{E(ans)}</dd>" for q, ans in d["faq"]) + "</dl>"
+    related = [x for x in ARTS if x["country"] == a["country"] and x is not a][:4]
+    rel_html = f'<h2>{E(c[l])}: {t["more"].lower()}</h2><div class="grid">' + "".join(card(x, l) for x in related) + "</div>" if related else ""
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
+<article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
+<p class="lead">{E(d['desc'])}</p>{render_body(d['body'])}{faq_html}
+<div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{rel_html}"""
+    extra = f'<meta property="article:published_time" content="{pub}"><meta property="article:section" content="{E(c[l])}">'
+    write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra))
+
+def build_home(l):
+    t = T[l]; path = f"/{l}/"
+    arts = [a for a in ARTS]
+    ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
+    news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
+    intro = ("Новости и практические гайды для русскоязычных релокантов и экспатов: визы, ВНЖ, банки, налоги и жизнь в странах, куда переезжают. Мы пишем коротко, по делу и всегда указываем источники."
+             if l == "ru" else "News and practical guides for expats and relocants: visas, residence permits, banking, taxes and everyday life in the countries people move to. Short, factual, and always sourced.")
+    body = f"""<h1>{E(CFG['tagline'][l])}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
+<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
+<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>"""
+    ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
+          "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
+          {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(news)]}]
+    kw = ("новости для релокантов, новости для экспатов, новости Сербии на русском, новости Бразилии на русском, новости Сальвадора, ВНЖ, переезд"
+          if l == "ru" else "expat news, relocation news, Serbia news, Brazil news, El Salvador news, residence permit, moving abroad")
+    write(path, page(l, path, brand(l), intro[:158], kw, body, ld))
+
+def build_country(slug, l):
+    c, t = COUNTRIES[slug], T[l]; path = f"/{l}/{slug}/"
+    arts = [a for a in ARTS if a["country"] == slug]
+    news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
+    title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для релокантов" if False else None)
+    titles = {"ru": {"serbia": "Новости Сербии на русском для релокантов", "brazil": "Новости Бразилии на русском для релокантов", "el-salvador": "Новости Сальвадора на русском для релокантов"},
+              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats"}}
+    title = titles[l][slug]
+    crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>
+<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div><h2>{t['news']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>"""
+    ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
+          "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
+          "hasPart": [{"@type": "NewsArticle" if a["type"]=="news" else "Article", "headline": a[l]["title"], "url": url(art_path(a, l))} for a in arts]}]
+    kw = ", ".join(sorted({k.strip() for a in arts for k in a[l]["keywords"].split(",")})[:14])
+    write(path, page(l, path, title, c["intro_" + l], kw, body, ld))
+
+STATIC = {
+ "about": {
+  "ru": ("О редакции", "Кто делает " , [
+    "{b} — независимое онлайн-издание для русскоязычных релокантов и экспатов. Мы рассказываем о новостях и правилах, которые влияют на жизнь иностранцев в разных странах: визы и виды на жительство, банки, налоги, безопасность, цены и важные политические события. Сейчас у нас есть разделы о Сербии, Бразилии и Сальвадоре, новые страны будут добавляться.",
+    "## Редакция",
+    "Материалы готовит {b} — Редакция (Editorial Team): небольшая команда авторов и редакторов, которые сами прошли через переезд. Мы публикуем материалы от имени редакции и отвечаем за них коллективно.",
+    "## Редакционные принципы",
+    "- Мы опираемся только на проверяемые источники: официальные сайты государственных органов, законы, крупные информационные агентства, местные СМИ и профильных юристов.",
+    "- В каждом материале указаны источники со ссылками. Тексты мы пишем своими словами, а не копируем.",
+    "- Мы не выдумываем факты и цифры. Если данные расходятся или не подтверждены, мы прямо об этом пишем.",
+    "- Справочные материалы о визах и ВНЖ не являются юридической консультацией; правила меняются, и мы указываем дату проверки.",
+    "- Реклама и партнёрские материалы, если появятся, будут явно помечены и не влияют на редакционные решения.",
+    "## Исправления",
+    "Если вы нашли ошибку или неточность, напишите нам через страницу «Контакты». Мы проверим информацию и исправим материал с пометкой об обновлении."]),
+  "en": ("About us", "", [
+    "{b} is an independent online publication for expats and relocants. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. We currently have sections on Serbia, Brazil and El Salvador, and more countries will follow.",
+    "## Editorial Team",
+    "Stories are produced by the {b} Editorial Team, a small group of writers and editors who have been through relocation themselves. We publish under the editorial team's name and take collective responsibility for our work.",
+    "## Editorial principles",
+    "- We rely only on verifiable sources: official government websites, laws, major news agencies, local media and specialist lawyers.",
+    "- Every story lists its sources with links. We write in our own words and do not copy.",
+    "- We never invent facts or figures. Where data conflict or are unconfirmed, we say so.",
+    "- Guides on visas and residency are general information, not legal advice; rules change, and we state when we checked them.",
+    "- Advertising and partner content, if any, will be clearly labelled and will not influence editorial decisions.",
+    "## Corrections",
+    "If you spot a mistake, please let us know via the Contact page. We will check and correct the story with an update note."])},
+ "contacts": {
+  "ru": ("Контакты", "", [
+    "Мы будем рады новостям, вопросам, исправлениям и предложениям о сотрудничестве.",
+    "{email}",
+    "Если вы сообщаете об ошибке, укажите ссылку на материал и, по возможности, источник с правильной информацией. Мы стараемся отвечать в течение нескольких рабочих дней.",
+    "Мы не оказываем юридических и миграционных услуг и не можем консультировать по личным делам. По вопросам ВНЖ и виз обращайтесь к лицензированным юристам или в официальные органы."]),
+  "en": ("Contact", "", [
+    "We welcome news tips, questions, corrections and partnership proposals.",
+    "{email}",
+    "If you are reporting an error, please include a link to the story and, if possible, a source with the correct information. We aim to reply within a few working days.",
+    "We do not provide legal or immigration services and cannot advise on personal cases. For residence and visa matters, please contact licensed lawyers or the official authorities."])},
+ "privacy": {
+  "ru": ("Политика конфиденциальности", "", [
+    "Последнее обновление: 5 декабря 2026 года.",
+    "Эта политика объясняет, какие данные может собирать сайт {b} и как они используются.",
+    "## Какие данные мы собираем",
+    "Мы не требуем регистрации и не собираем персональные данные напрямую. Если вы пишете нам по электронной почте, мы получаем ваш адрес и содержание письма и используем их только для ответа.",
+    "## Файлы cookie и аналитика",
+    "Мы можем использовать Google Analytics для анонимной статистики посещаемости (страницы, устройство, страна). Google может использовать cookie. Вы можете отключить cookie в настройках браузера или установить дополнение для отказа от Google Analytics.",
+    "## Реклама",
+    "В будущем на сайте может показываться реклама, в том числе через Google AdSense. Сторонние поставщики, включая Google, используют cookie для показа объявлений на основе предыдущих посещений этого и других сайтов. Использование рекламных cookie позволяет Google и его партнёрам показывать объявления на основе посещений наших и других сайтов. Вы можете отказаться от персонализированной рекламы в настройках объявлений Google (adssettings.google.com) или на сайте www.aboutads.info.",
+    "## Сторонние ссылки",
+    "Материалы содержат ссылки на источники и сторонние сайты. Мы не отвечаем за их политику конфиденциальности.",
+    "## Ваши права",
+    "Если вы находитесь в ЕС или другой стране с законами о защите данных, вы можете запросить доступ к своим данным, их исправление или удаление, написав нам через страницу «Контакты».",
+    "## Изменения",
+    "Мы можем обновлять эту политику. Дата последнего обновления указана вверху страницы."]),
+  "en": ("Privacy policy", "", [
+    "Last updated: 5 December 2026.",
+    "This policy explains what data {b} may collect and how it is used.",
+    "## Data we collect",
+    "We do not require registration and do not collect personal data directly. If you email us, we receive your address and message and use them only to reply.",
+    "## Cookies and analytics",
+    "We may use Google Analytics for anonymous traffic statistics (pages, device, country). Google may use cookies. You can disable cookies in your browser settings or install the Google Analytics opt-out add-on.",
+    "## Advertising",
+    "The site may show ads in the future, including through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on visits to our site and other sites. You can opt out of personalised advertising in Google Ads Settings (adssettings.google.com) or at www.aboutads.info.",
+    "## Third-party links",
+    "Our stories link to sources and third-party websites. We are not responsible for their privacy practices.",
+    "## Your rights",
+    "If you are in the EU or another jurisdiction with data protection laws, you can request access to, correction or deletion of your data by contacting us via the Contact page.",
+    "## Changes",
+    "We may update this policy. The date of the latest update is shown at the top of this page."])},
+}
+
+def build_static(key, l):
+    title, _, paras = STATIC[key][l]
+    email = CFG.get("contact_email")
+    if email:
+        em = ("Электронная почта редакции: " if l == "ru" else "Editorial email: ") + email
+    else:
+        em = ("Адрес электронной почты редакции появится здесь в ближайшее время." if l == "ru" else "Our editorial email address will be published here shortly.")
+    paras = [p.replace("{b}", brand(l)).replace("{email}", em) for p in paras]
+    path = f"/{l}/{key}/"
+    desc = paras[0][:155] if key != "privacy" else (f"Политика конфиденциальности сайта {brand(l)}: cookie, аналитика, реклама Google AdSense и ваши права." if l=="ru" else f"{brand(l)} privacy policy: cookies, analytics, Google AdSense advertising and your rights.")
+    crumbs = [(brand(l), f"/{l}/"), (title, path)]
+    body = f'<div class="crumbs"><a href="{href(f"/{l}/")}">{T[l]["home"]}</a> › {E(title)}</div><article><h1>{E(title)}</h1>{render_body(paras)}</article>'
+    if email: body = body.replace(E(email), f'<a href="mailto:{E(email)}">{E(email)}</a>')
+    ld = [org_ld(l), crumbs_ld(crumbs)]
+    if key == "about":
+        ld.append({"@type": "AboutPage", "name": title, "url": url(path), "inLanguage": l, "about": {"@id": url("/#org")}})
+    elif key == "contacts":
+        cp = {"@type": "ContactPage", "name": title, "url": url(path), "inLanguage": l}
+        ld.append(cp)
+    else:
+        ld.append({"@type": "WebPage", "name": title, "url": url(path), "inLanguage": l})
+    kw = {"about": ("о редакции, редакционная политика, " + brand(l)) if l=="ru" else ("about us, editorial policy, " + brand(l)),
+          "contacts": ("контакты, связаться с редакцией, " + brand(l)) if l=="ru" else ("contact, editorial team, " + brand(l)),
+          "privacy": ("политика конфиденциальности, cookie, " + brand(l)) if l=="ru" else ("privacy policy, cookies, " + brand(l))}[key]
+    write(path, page(l, path, title, desc, kw, body, ld))
+
+def rss(l):
+    items = "".join(f"""<item><title>{E(a[l]['title'])}</title><link>{url(art_path(a,l))}</link><guid>{url(art_path(a,l))}</guid><pubDate>{datetime.datetime.fromisoformat(a['date']+'T09:00:00+02:00').strftime('%a, %d %b %Y %H:%M:%S +0200')}</pubDate><category>{E(COUNTRIES[a['country']][l])}</category><description>{E(a[l]['desc'])}</description></item>""" for a in ARTS)
+    write(f"/{l}/rss.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{E(brand(l))}</title><link>{url(f"/{l}/")}</link><atom:link href="{url(f"/{l}/rss.xml")}" rel="self" type="application/rss+xml"/><description>{E(CFG["tagline"][l])}</description><language>{l}</language>{items}</channel></rss>')
+
+def sitemaps(paths):
+    def alt(p):
+        for l in LANGS:
+            if p.startswith(f"/{l}/"):
+                o = "en" if l == "ru" else "ru"
+                return f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(p)}"/><xhtml:link rel="alternate" hreflang="{o}" href="{url(p.replace(f"/{l}/", f"/{o}/", 1))}"/>'
+        return ""
+    body = "".join(f"<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod>{alt(p)}</url>" for p, lm in paths)
+    write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{body}</urlset>')
+    news = [a for a in ARTS if a["type"] == "news"]
+    items = "".join(f"<url><loc>{url(art_path(a,l))}</loc><news:news><news:publication><news:name>{E(brand(l))}</news:name><news:language>{l}</news:language></news:publication><news:publication_date>{a['date']}T09:00:00{TZ}</news:publication_date><news:title>{E(a[l]['title'])}</news:title></news:news></url>" for a in news for l in LANGS)
+    write("/news-sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{items}</urlset>')
+    write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {url('/sitemap.xml')}\nSitemap: {url('/news-sitemap.xml')}\n")
+
+def root_pages():
+    write("/index.html", f"""<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(brand('ru'))} · {E(brand('en'))}</title>
+<meta name="description" content="{E(CFG['tagline']['ru'])}. {E(CFG['tagline']['en'])}."><link rel="canonical" href="{url('/ru/')}"><link rel="alternate" hreflang="ru" href="{url('/ru/')}"><link rel="alternate" hreflang="en" href="{url('/en/')}"><link rel="alternate" hreflang="x-default" href="{url('/en/')}">
+<meta name="robots" content="noindex,follow"><script>var l=(navigator.language||'').toLowerCase();location.replace('{href('/')}'+(/^(ru|uk|be|kk)/.test(l)?'ru/':'en/'));</script><style>body{{font:18px Arial,sans-serif;text-align:center;padding:60px}}a{{margin:0 12px}}</style></head>
+<body><h1>{E(brand('ru'))}</h1><p><a href="{href('/ru/')}">Русский</a><a href="{href('/en/')}">English</a></p></body></html>""")
+    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title></head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
+    os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
+    open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b5cad"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">R</text></svg>')
+    open(os.path.join(OUT, ".nojekyll"), "w").write("")
+    host = urlparse(BASE).netloc
+    cname = os.path.join(OUT, "CNAME")
+    if not host.endswith("github.io"): open(cname, "w").write(host + "\n")
+    elif os.path.exists(cname): os.remove(cname)
+
+def main():
+    if os.path.exists(OUT):
+        for f in os.listdir(OUT):
+            if f == "assets": continue
+            p = os.path.join(OUT, f); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    paths = []
+    for l in LANGS:
+        build_home(l); paths.append((f"/{l}/", NOW))
+        for s in COUNTRIES: build_country(s, l); paths.append((f"/{l}/{s}/", NOW))
+        for a in ARTS:
+            assert wordcount(a, l) >= 300, (a["slug"], l, wordcount(a, l))
+            build_article(a, l); paths.append((art_path(a, l), a["date"]))
+        for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
+        rss(l)
+    sitemaps(paths); root_pages()
+    print(f"built {len(paths)} pages into {OUT}")
+    for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))
+
+if __name__ == "__main__":
+    main()

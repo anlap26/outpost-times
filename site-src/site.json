@@ -1,0 +1,19 @@
+{
+  "brand": {"ru": "Релокант24", "en": "Relocant24"},
+  "tagline": {"ru": "Новости для релокантов: Сербия, Бразилия, Сальвадор", "en": "News for expats and relocants: Serbia, Brazil, El Salvador"},
+  "base_url": "https://anlap26.github.io/expat-news",
+  "ga4_id": "",
+  "adsense_client": "",
+  "contact_email": "",
+  "countries": [
+    {"slug": "serbia", "ru": "Сербия", "en": "Serbia", "flag": "🇷🇸",
+     "intro_ru": "Новости Сербии для русскоязычных: ВНЖ, визараны, банки, политика и жизнь в Белграде и Нови-Саде.",
+     "intro_en": "Serbia news for expats: residence permits, visa runs, banking, politics and life in Belgrade and Novi Sad."},
+    {"slug": "brazil", "ru": "Бразилия", "en": "Brazil", "flag": "🇧🇷",
+     "intro_ru": "Новости Бразилии на русском: визы и резиденции, курс реала, жизнь в Рио, Сан-Паулу и Флорианополисе.",
+     "intro_en": "Brazil news for expats: visas and residency, the real exchange rate, life in Rio, São Paulo and Florianópolis."},
+    {"slug": "el-salvador", "ru": "Сальвадор", "en": "El Salvador", "flag": "🇸🇻",
+     "intro_ru": "Новости Сальвадора на русском: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
+     "intro_en": "El Salvador news for expats: rentista residency, safety, the economy and the 2027 elections."}
+  ]
+}
