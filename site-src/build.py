@@ -153,6 +153,12 @@ def ga_snippet():
     if not g: return "<!-- GA4: set ga4_id in site.json -->"
     return f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
 
+def adsense_snippet():
+    c = (CFG.get("adsense_client") or "").strip()
+    if not c.startswith("ca-pub-"):
+        return ""
+    return f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={c}" crossorigin="anonymous"></script>'
+
 def verif_meta():
     tags = []
     v = CFG.get("google_site_verification")
@@ -211,7 +217,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
 {icon_links()}<style>{CSS}</style>{extra_head}
-<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
+<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
 <footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
@@ -789,6 +795,10 @@ def sitemaps(paths):
     write("/news-sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{items}</urlset>')
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {url('/sitemap.xml')}\nSitemap: {url('/news-sitemap.xml')}\n")
 
+    ac = (CFG.get("adsense_client") or "").strip()
+    if ac.startswith("ca-pub-"):
+        write("/ads.txt", f"google.com, {ac[3:]}, DIRECT, f08c47fec0942fa0\n")
+
 def root_pages():
     """Language-neutral, indexable site root. No auto-redirect (Google rejected the old chooser)."""
     b = brand("en")
@@ -851,7 +861,7 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 .headlines li{{border-top:1px solid #e6e8eb;padding:10px 0}}.headlines small{{display:block;color:#5b6470;font-size:13px;margin-top:2px}}
 .sep{{color:#9aa3ad}}.ctry{{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0;font-size:15px}}
 </style>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{ga_snippet()}</head>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body><div class="w">
 <h1>{E(b)}</h1>
 <p class="tag">{E(CFG["tagline"]["ru"])}<br>{E(CFG["tagline"]["en"])}</p>
@@ -861,7 +871,7 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 <h2>Разделы / Sections</h2>
 <div class="ctry">{countries}</div>
 </div></body></html>""")
-    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title>{ga_snippet()}</head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
+    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title>{ga_snippet()}{adsense_snippet()}</head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
     gf = CFG.get("google_verification_file")
     if gf: open(os.path.join(OUT, gf), "w").write(f"google-site-verification: {gf}\n")
     ik = CFG.get("indexnow_key")
