@@ -399,7 +399,6 @@ def build_article(a, l):
 def build_home(l):
     t = T[l]; path = f"/{l}/"
     arts = [a for a in ARTS]
-    ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     intro = ("Главные мировые новости: коротко, по делу и всегда с источниками. Отдельные разделы — ЮАР и Африка с фокусом на Кейптауне, а также Бразилия, Сальвадор и Сербия."
              if l == "ru" else "Top world news: short, factual, and always sourced. Dedicated sections cover South Africa & Africa with a Cape Town focus, as well as Brazil, El Salvador and Serbia.")
@@ -420,7 +419,7 @@ def build_home(l):
     world_html = (f'<h2>{"Главное в мире" if l=="ru" else "World news"}</h2><div class="grid">{"".join(card(a,l) for a in wnews)}</div><p><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></p>') if wnews else ""
     news = [a for a in news if a["country"] != "world"]
     home_title = CFG["tagline"][l]
-    body = f"""<h1>{E(home_title)}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
+    body = f"""<h1>{E(home_title)}</h1>
 {special_block(l)}{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
 <h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
