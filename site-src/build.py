@@ -173,6 +173,8 @@ def logo_html(l):
     return f'{E(h)} <span>{E(t)}</span>' if h else E(b)
 
 def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head="", img=None):
+    email = (CFG.get("contact_email") or "").strip()
+    foot_mail = f'<a href="mailto:{E(email)}">{E(email)}</a>' if email else ""
     alt_l = "en" if l == "ru" else "ru"
     alt_path = alt_path or path.replace(f"/{l}/", f"/{alt_l}/", 1)
     t = T[l]
@@ -196,7 +198,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
-<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
+<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
 
 def fmt_date(d, l):
     dt = datetime.date.fromisoformat(d)
@@ -404,7 +406,7 @@ STATIC = {
     "- Справочные материалы о визах и ВНЖ не являются юридической консультацией; правила меняются, и мы указываем дату проверки.",
     "- Реклама и партнёрские материалы, если появятся, будут явно помечены и не влияют на редакционные решения.",
     "## Исправления",
-    "Если вы нашли ошибку или неточность, напишите нам через страницу «Контакты». Мы проверим информацию и исправим материал с пометкой об обновлении."]),
+    "Если вы нашли ошибку или неточность, напишите нам на {email_addr} или через страницу «Контакты». Мы проверим информацию и исправим материал с пометкой об обновлении."]),
   "en": ("About us", "", [
     "{b} is an independent online publication for people living abroad. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia, and more countries will follow.",
     "## Editorial Team",
@@ -416,7 +418,7 @@ STATIC = {
     "- Guides on visas and residency are general information, not legal advice; rules change, and we state when we checked them.",
     "- Advertising and partner content, if any, will be clearly labelled and will not influence editorial decisions.",
     "## Corrections",
-    "If you spot a mistake, please let us know via the Contact page. We will check and correct the story with an update note."])},
+    "If you spot a mistake, please write to {email_addr} or use the Contact page. We will check and correct the story with an update note."])},
  "contacts": {
   "ru": ("Контакты", "", [
     "Мы будем рады новостям, вопросам, исправлениям и предложениям о сотрудничестве.",
@@ -468,7 +470,7 @@ def build_static(key, l):
         em = ("Электронная почта редакции: " if l == "ru" else "Editorial email: ") + email
     else:
         em = ("Адрес электронной почты редакции появится здесь в ближайшее время." if l == "ru" else "Our editorial email address will be published here shortly.")
-    paras = [p.replace("{b}", brand(l)).replace("{email}", em) for p in paras]
+    paras = [p.replace("{b}", brand(l)).replace("{email}", em).replace("{email_addr}", email or "") for p in paras]
     path = f"/{l}/{key}/"
     desc = paras[0][:155] if key != "privacy" else (f"Политика конфиденциальности сайта {brand(l)}: cookie, аналитика, реклама Google AdSense и ваши права." if l=="ru" else f"{brand(l)} privacy policy: cookies, analytics, Google AdSense advertising and your rights.")
     crumbs = [(brand(l), f"/{l}/"), (title, path)]
@@ -479,6 +481,9 @@ def build_static(key, l):
         ld.append({"@type": "AboutPage", "name": title, "url": url(path), "inLanguage": l, "about": {"@id": url("/#org")}})
     elif key == "contacts":
         cp = {"@type": "ContactPage", "name": title, "url": url(path), "inLanguage": l}
+        if email:
+            cp["email"] = email
+            cp["contactPoint"] = {"@type": "ContactPoint", "contactType": "editorial", "email": email}
         ld.append(cp)
     else:
         ld.append({"@type": "WebPage", "name": title, "url": url(path), "inLanguage": l})
@@ -513,7 +518,8 @@ def rss_items(arts, l):
 def write_rss(path, title, link, self_href, desc, lang, items):
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2))).strftime("%a, %d %b %Y %H:%M:%S +0200")
     email = (CFG.get("contact_email") or "").strip()
-    managing = f"<managingEditor>{E(email)} (editorial)</managingEditor>" if email else ""
+    managing = (f"<managingEditor>{E(email)} (editorial)</managingEditor>"
+                f"<webMaster>{E(email)} (webmaster)</webMaster>") if email else ""
     write(path, (
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
