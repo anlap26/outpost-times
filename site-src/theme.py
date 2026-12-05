@@ -1,0 +1,63 @@
+"""Per-country themes and photo mapping. Theme is keyed by countries[].theme in site.json."""
+import json, os
+CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
+ALT = {
+ "hero-capetown": ("Кейптаун и Столовая гора", "Cape Town and Table Mountain"), "bokaap": ("Цветные дома Бо-Каап в Кейптауне", "Colourful houses of Bo-Kaap, Cape Town"),
+ "penguins": ("Пингвины на пляже Боулдерс", "Penguins at Boulders Beach"), "airport": ("Зона вылета международного аэропорта Кейптауна", "International departures at Cape Town Airport"),
+ "waterfront": ("Набережная Waterfront в Кейптауне", "V&A Waterfront, Cape Town"), "seapoint": ("Набережная Си-Пойнт в Кейптауне", "Sea Point Promenade, Cape Town"),
+ "camps-bay": ("Вид на Кэмпс-Бей с Столовой горы", "View of Camps Bay from Table Mountain"), "dam": ("Водохранилище Theewaterskloof в Западном Кейпе", "Theewaterskloof Dam, Western Cape"),
+ "savanna": ("Носорог в национальном парке Крюгер", "Rhino in Kruger National Park"), "rand": ("Банкнота в два южноафриканских ранда", "Two South African rand banknote"),
+ "hospital": ("Больница Groote Schuur в Кейптауне", "Groote Schuur Hospital, Cape Town"), "bus": ("Автобус и станция MyCiTi в Кейптауне", "MyCiTi bus and station, Cape Town"),
+ "canalwalk": ("Интерьер торгового центра Canal Walk", "Canal Walk shopping centre interior"), "lionshead": ("Лайонс-Хед на закате", "Lion's Head at dusk"),
+}
+ART_IMG = {
+ "south-africa-russian-tourist-arrivals-october-2026": "airport", "south-africa-one-million-tourists-october-2026": "camps-bay",
+ "cape-town-property-prices-up-12-percent-2026": "seapoint", "bo-kaap-halts-external-tours-december-2026": "bokaap",
+ "cape-town-credit-card-scam-festive-season-warning": "rand", "cape-town-level-1-water-restrictions-1-december-2026": "dam",
+ "south-africa-eta-evisa-portal-changes-2026": "airport", "south-africa-visa-entry-rules-for-russians-2026": "airport",
+ "cape-town-cost-of-living-and-rent-2026": "rand", "cape-town-safety-districts-and-places-2026": "lionshead",
+ "kak-vehat-v-yuar-grazhdaninu-rossii-2026": "airport", "bezopasen-li-keptaun-v-kakikh-rajonakh-zhit": "lionshead",
+ "skolko-stoit-zhizn-v-keptaune-v-randakh": "rand", "dengi-karty-i-banki-v-yuar": "rand", "sim-internet-transport-i-load-shedding-v-keptaune": "bus",
+ "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
+}
+DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
+COUNTRY_IMG = {"south-africa": "hero-capetown"}
+
+def credit_text(key, l):
+    c = CREDITS.get(key)
+    if not c: return ""
+    return f'{"Фото" if l=="ru" else "Photo"}: {c["artist"]}, <a href="{c["page"]}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a>, {c["lic"]}'
+
+CSS = """
+body.theme-warm-africa{--c:#B5601F;--t:#2e2218;--m:#6d5a49;--b:#e7d9c4;--bg:#FAF5EC;font-family:Georgia,'Times New Roman',serif}
+body.theme-warm-africa h1,body.theme-warm-africa h2,body.theme-warm-africa h3,body.theme-warm-africa .logo{font-family:Georgia,'Times New Roman',serif;color:#4a2c17}
+body.theme-warm-africa header{background:#FFF9F0;border-bottom:0;position:relative}
+body.theme-warm-africa header:after{content:"";display:block;height:10px;background:repeating-linear-gradient(135deg,#C8702A 0 14px,#2e2218 14px 20px,#E9B44C 20px 34px,#FAF5EC 34px 40px)}
+body.theme-warm-africa .card,body.theme-warm-africa .ent{border-radius:16px;background:#fff;border-color:#eadcc6}
+body.theme-warm-africa .src,body.theme-warm-africa .ver,body.theme-warm-africa .chatbox,body.theme-warm-africa .feature{background:#FFF3E0;border-color:#eadcc6;border-radius:12px}
+body.theme-warm-africa .btn,body.theme-warm-africa .chatbox a.btn{background:#C8702A}
+body.theme-warm-africa .dir-cats a.on{background:#C8702A}
+.hero{margin:0 0 18px;position:relative}.hero img{width:100%;height:auto;border-radius:16px;display:block;aspect-ratio:16/9;object-fit:cover;background:#eadcc6}
+.hero figcaption,.cap{font-size:12px;color:var(--m);margin-top:4px}.hero figcaption a,.cap a{color:var(--m);text-decoration:underline}
+.thumb{display:block;margin:-14px -16px 10px;overflow:hidden;border-radius:16px 16px 0 0}.thumb img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;background:#eef2f7;color:#34506f;letter-spacing:.02em}
+.pill.news{background:#fde8d4;color:#9a4a10}.pill.guide{background:#e1f0dc;color:#2b6a22}.pill.qa{background:#f6e6c3;color:#7a5a10}.pill.dir{background:#e6e0f3;color:#4a3a85}
+.cta{display:inline-block;margin:6px 0 4px;background:#C8702A;color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700}
+.ft-photo{margin:0 0 12px}.ft-photo img{width:100%;height:auto;border-radius:14px;aspect-ratio:16/9;object-fit:cover;display:block}
+"""
+
+def img_url(key, size, B):  # relative to site base
+    return B.href(f"/assets/img/{key}-{size}.webp")
+
+def fig(key, l, B, hero=True):
+    w, h = (1600, 900)
+    alt = ALT[key][0 if l == "ru" else 1]
+    src = img_url(key, 1200, B)
+    sset = f'{img_url(key,600,B)} 600w, {img_url(key,1200,B)} 1200w, {img_url(key,1600,B)} 1600w'
+    load = 'fetchpriority="high"' if hero else 'loading="lazy"'
+    cap = credit_text(key, l)
+    return f'<figure class="hero"><img src="{src}" srcset="{sset}" sizes="(max-width:960px) 100vw, 960px" width="{w}" height="{h}" alt="{B.E(alt)}" {load} decoding="async"><figcaption>{cap}</figcaption></figure>'
+
+def thumb(key, l, B, link):
+    alt = ALT[key][0 if l == "ru" else 1]
+    return f'<a class="thumb" href="{link}" tabindex="-1"><img src="{img_url(key,600,B)}" srcset="{img_url(key,600,B)} 600w, {img_url(key,1200,B)} 1200w" sizes="(max-width:600px) 100vw, 300px" width="1600" height="900" alt="{B.E(alt)}" loading="lazy" decoding="async"></a>'

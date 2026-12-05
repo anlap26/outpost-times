@@ -5,7 +5,7 @@ from urllib.parse import urlparse
 import sys
 from content import serbia, brazil, el_salvador, south_africa
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
-import directory
+import directory, theme
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "docs")
@@ -74,7 +74,7 @@ def faq_ld(faq):
 
 CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
 
-CSS += directory.DIRCSS
+CSS += directory.DIRCSS + theme.CSS
 
 def ga_snippet():
     g = CFG.get("ga4_id")
@@ -85,23 +85,31 @@ def verif_meta():
     v = CFG.get("google_site_verification")
     return f'<meta name="google-site-verification" content="{v}">' if v else ""
 
-def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head=""):
+def logo_html(l):
+    b = brand(l); h, _, t = b.rpartition(' ')
+    return f'{E(h)} <span>{E(t)}</span>' if h else E(b)
+
+def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head="", img=None):
     alt_l = "en" if l == "ru" else "ru"
     alt_path = alt_path or path.replace(f"/{l}/", f"/{alt_l}/", 1)
     t = T[l]
     nav = " ".join(f'<a href="{href(f"/{l}/{c}/")}">{E(COUNTRIES[c][l])}</a>' for c in COUNTRIES)
     nav += f' <a href="{href(f"/{l}/about/")}">{t["about"]}</a>'
     graph = {"@context": "https://schema.org", "@graph": ld}
+    ogimg = url(f'/assets/img/{img}-og.jpg') if img else url('/assets/og.png')
+    m = re.match(r'/(?:ru|en)/([a-z-]+)/', path)
+    th = (COUNTRIES.get(m.group(1), {}).get('theme') if m else None)
+    bodycls = f'theme-{th}' if th else 'theme-base'
     full_title = title if title == brand(l) else f"{title} | {brand(l)}"
     return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
 {'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'}
 <link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
-<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:image" content="{url('/assets/og.png')}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml"><style>{CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
-<body><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{E(brand(l)[:-2])}<span>{E(brand(l)[-2:])}</span></a><nav>{nav}</nav><a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
+<body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav><a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
 <footer><div class="w"><a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
 
@@ -117,8 +125,10 @@ def card(a, l):
     kind = a["type"]
     label = T[l]["qa"] if kind=="qa" else T[l]["guides" if kind=="guide" else "news"]
     extra = " q" if kind=="qa" else (" g" if kind=="guide" else "")
-    tag = f'<span class="tag{extra}">{c["flag"]} {E(c[l])} · {label}</span>'
-    return f'<div class="card">{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
+    tag = f'<span class="pill {kind}">{label}</span> <span class="tag">{c["flag"]} {E(c[l])}</span>'
+    ik = theme.ART_IMG.get(a["slug"])
+    th_html = theme.thumb(ik, l, sys.modules[__name__], href(art_path(a, l))) if ik else ""
+    return f'<div class="card">{th_html}{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
 
 def render_body(paras):
     out, inlist = [], False
@@ -144,7 +154,7 @@ def build_article(a, l):
     ld = [org_ld(l), crumbs_ld(crumbs)]
     art_ld = {"@type": "NewsArticle" if a["type"] == "news" else "Article", "headline": d["title"][:110], "description": d["desc"],
               "datePublished": pub, "dateModified": pub, "inLanguage": l, "mainEntityOfPage": url(path),
-              "image": [url("/assets/og.png")], "keywords": d["keywords"],
+              "image": [url(f"/assets/img/{theme.ART_IMG[a['slug']]}-og.jpg") if a["slug"] in theme.ART_IMG else url("/assets/og.png")], "keywords": d["keywords"],
               "author": {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
               "publisher": {"@id": url("/#org")}, "articleSection": c[l],
               "contentLocation": {"@type": "Country", "name": c["en"]},
@@ -155,26 +165,27 @@ def build_article(a, l):
         faq_html = f'<h2>{t["faq"]}</h2><dl class="faq">' + "".join(f"<dt>{E(q)}</dt><dd>{E(ans)}</dd>" for q, ans in d["faq"]) + "</dl>"
     related = [x for x in ARTS if x["country"] == a["country"] and x is not a][:4]
     rel_html = f'<h2>{E(c[l])}: {t["more"].lower()}</h2><div class="grid">' + "".join(card(x, l) for x in related) + "</div>" if related else ""
+    ik = theme.ART_IMG.get(a['slug']); art_fig = theme.fig(ik, l, sys.modules[__name__]) if ik else ''
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
 <article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
-<p class="lead">{E(d['desc'])}</p>{render_body(d['body'])}{faq_html}
+<p class="lead">{E(d['desc'])}</p>{art_fig}{render_body(d['body'])}{faq_html}
 <div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{chat_block(a['country'], l)}{rel_html}"""
     extra = f'<meta property="article:published_time" content="{pub}"><meta property="article:section" content="{E(c[l])}">'
-    write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra))
+    write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra, img=ik))
 
 def build_home(l):
     t = T[l]; path = f"/{l}/"
     arts = [a for a in ARTS]
     ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
-    intro = ("Новости и практические гайды для русскоязычных релокантов, экспатов и путешественников. Сейчас главный раздел — ЮАР и Африка с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Есть также материалы о Бразилии, Сальвадоре и Сербии. Мы пишем коротко, по делу и всегда указываем источники."
-             if l == "ru" else "News and practical guides for Russian-speaking and English-speaking expats, relocants and travellers. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia. Short, factual, and always sourced.")
+    intro = ("Новости и практические гайды для русскоязычных экспатов и путешественников. Сейчас главный раздел — ЮАР и Африка с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Есть также материалы о Бразилии, Сальвадоре и Сербии. Мы пишем коротко, по делу и всегда указываем источники."
+             if l == "ru" else "News and practical guides for Russian-speaking and English-speaking expats and travellers. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia. Short, factual, and always sourced.")
     sa_news = [a for a in news if a["country"]=="south-africa"][:3]
     sa_c = COUNTRIES.get("south-africa")
     if sa_c and sa_news:
-        feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
+        feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><div class="ft-photo"><img src="{theme.img_url("hero-capetown",1200,sys.modules[__name__])}" srcset="{theme.img_url("hero-capetown",600,sys.modules[__name__])} 600w, {theme.img_url("hero-capetown",1200,sys.modules[__name__])} 1200w" sizes="(max-width:960px) 100vw, 920px" width="1600" height="900" alt="{E(theme.ALT["hero-capetown"][0 if l=="ru" else 1])}" fetchpriority="high"><p class="cap">{theme.credit_text("hero-capetown", l)}</p></div><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
                 f'<p class="lead">{E(sa_c["intro_"+l])}</p>'
-                f'<p><a href="{href(f"/{l}/south-africa/")}">{t["more"]}</a> · <a href="{href(directory.cat_path(l, None))}">📖 {directory.L[l]["hub"]}</a></p>'
+                f'<p><a class="cta" href="{href(f"/{l}/south-africa/")}">{t["more"]} →</a> · <a href="{href(directory.cat_path(l, None))}">📖 {directory.L[l]["hub"]}</a></p>'
                 f'<div class="grid">{"".join(card(a,l) for a in sa_news)}</div></section>')
     else:
         feat = ""
@@ -186,7 +197,7 @@ def build_home(l):
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(news)]}]
-    kw = ("новости для релокантов, новости для экспатов, новости Сербии на русском, новости Бразилии на русском, новости Сальвадора, ВНЖ, переезд"
+    kw = ("новости для экспатов, новости Сербии на русском, новости Бразилии на русском, новости Сальвадора, ВНЖ, переезд"
           if l == "ru" else "expat news, relocation news, Serbia news, Brazil news, El Salvador news, residence permit, moving abroad")
     write(path, page(l, path, brand(l), intro[:158], kw, body, ld))
 
@@ -194,8 +205,8 @@ def build_country(slug, l):
     c, t = COUNTRIES[slug], T[l]; path = f"/{l}/{slug}/"
     arts = [a for a in ARTS if a["country"] == slug]
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
-    title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для релокантов" if False else None)
-    titles = {"ru": {"serbia": "Новости Сербии на русском для релокантов", "brazil": "Новости Бразилии на русском для релокантов", "el-salvador": "Новости Сальвадора на русском для релокантов", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
+    title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
+    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
               "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus"}}
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
@@ -204,18 +215,19 @@ def build_country(slug, l):
     guides_html = f"<h2>{t['guides']}</h2><div class=\"grid\">{''.join(card(a,l) for a in guides)}</div>" if guides else ""
     news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
     dir_html = directory.dir_block(l) if slug == "south-africa" else ""
-    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>
+    ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{hub_fig}
 {dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
           "hasPart": [{"@type": "NewsArticle" if a["type"]=="news" else "Article", "headline": a[l]["title"], "url": url(art_path(a, l))} for a in arts]}]
     kw = ", ".join(sorted({k.strip() for a in arts for k in a[l]["keywords"].split(",")})[:14])
-    write(path, page(l, path, title, c["intro_" + l], kw, body, ld))
+    write(path, page(l, path, title, c["intro_" + l], kw, body, ld, img=ck))
 
 STATIC = {
  "about": {
   "ru": ("О редакции", "Кто делает " , [
-    "{b} — независимое онлайн-издание для русскоязычных релокантов и экспатов. Мы рассказываем о новостях и правилах, которые влияют на жизнь иностранцев в разных странах: визы и виды на жительство, банки, налоги, безопасность, цены и важные политические события. Главный раздел сейчас — ЮАР и Африка, с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Также есть материалы о Бразилии, Сальвадоре и Сербии; новые страны будут добавляться.",
+    "{b} — независимое онлайн-издание для тех, кто живёт за границей. Мы рассказываем о новостях и правилах, которые влияют на жизнь иностранцев в разных странах: визы и виды на жительство, банки, налоги, безопасность, цены и важные политические события. Главный раздел сейчас — ЮАР и Африка, с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Также есть материалы о Бразилии, Сальвадоре и Сербии; новые страны будут добавляться.",
     "## Редакция",
     "Материалы готовит {b} — Редакция (Editorial Team): небольшая команда авторов и редакторов, которые сами прошли через переезд. Мы публикуем материалы от имени редакции и отвечаем за них коллективно.",
     "## Редакционные принципы",
@@ -227,7 +239,7 @@ STATIC = {
     "## Исправления",
     "Если вы нашли ошибку или неточность, напишите нам через страницу «Контакты». Мы проверим информацию и исправим материал с пометкой об обновлении."]),
   "en": ("About us", "", [
-    "{b} is an independent online publication for expats and relocants. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia, and more countries will follow.",
+    "{b} is an independent online publication for people living abroad. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia, and more countries will follow.",
     "## Editorial Team",
     "Stories are produced by the {b} Editorial Team, a small group of writers and editors who have been through relocation themselves. We publish under the editorial team's name and take collective responsibility for our work.",
     "## Editorial principles",
@@ -337,7 +349,7 @@ def root_pages():
     ik = CFG.get("indexnow_key")
     if ik: open(os.path.join(OUT, ik + ".txt"), "w").write(ik)
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
-    open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b5cad"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">R</text></svg>')
+    open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b5cad"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">O</text></svg>')
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     host = urlparse(BASE).netloc
     cname = os.path.join(OUT, "CNAME")

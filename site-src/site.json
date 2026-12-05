@@ -1,11 +1,11 @@
 {
   "brand": {
-    "ru": "Релокант24",
-    "en": "Relocant24"
+    "ru": "Outpost Times",
+    "en": "Outpost Times"
   },
   "tagline": {
-    "ru": "ЮАР и Африка: новости и гайды для русскоязычных. Кейптаун, визы, цены, безопасность",
-    "en": "South Africa & Africa: news and guides for Russian- and English-speaking travellers. Cape Town, visas, prices, safety"
+    "ru": "Новости и гиды для тех, кто живёт за границей",
+    "en": "News and guides for people living abroad"
   },
   "base_url": "https://anlap26.github.io/expat-news",
   "ga4_id": "G-NN4EQ28ZHL",
@@ -14,23 +14,23 @@
   "telegram_chats": {
     "south-africa": {
       "url": "",
-      "name_ru": "Релоканты Кейптаун | Relocant24",
-      "name_en": "Cape Town relocants | Relocant24"
+      "name_ru": "Русские в Кейптауне | Outpost Times",
+      "name_en": "Cape Town community | Outpost Times"
     },
     "serbia": {
       "url": "",
-      "name_ru": "Релоканты Сербия | Relocant24",
-      "name_en": "Relocants Serbia | Relocant24"
+      "name_ru": "Русские в Сербии | Outpost Times",
+      "name_en": "Serbia community | Outpost Times"
     },
     "brazil": {
       "url": "",
-      "name_ru": "Релоканты Бразилия | Relocant24",
-      "name_en": "Relocants Brazil | Relocant24"
+      "name_ru": "Русские в Бразилии | Outpost Times",
+      "name_en": "Brazil community | Outpost Times"
     },
     "el-salvador": {
       "url": "",
-      "name_ru": "Релоканты Сальвадор | Relocant24",
-      "name_en": "Relocants El Salvador | Relocant24"
+      "name_ru": "Русские в Сальвадоре | Outpost Times",
+      "name_en": "El Salvador community | Outpost Times"
     }
   },
   "countries": [
@@ -40,7 +40,8 @@
       "en": "South Africa & Africa",
       "flag": "🇿🇦",
       "intro_ru": "Новости ЮАР и Африки на русском, с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
-      "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move."
+      "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move.",
+      "theme": "warm-africa"
     },
     {
       "slug": "serbia",

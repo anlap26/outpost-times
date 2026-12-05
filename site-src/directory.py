@@ -1,6 +1,8 @@
 """Cape Town directory builder. Called from build.py: directory.build_all(build_module)."""
 import re
 from content import sa_directory as D
+import theme
+import sys
 
 SLUG = "south-africa"
 MOD = "2026-12-05"
@@ -78,8 +80,9 @@ def build_cat(c, l):
     for e in c["entries"] + c.get("extra", []):
         if e["s"]: srcs[e["s"][1]] = e["s"][0]
     src_html = '<div class="src"><strong>' + t["sources"] + ':</strong><ul>' + "".join(f'<li><a href="{B.E(u)}" rel="nofollow noopener" target="_blank">{B.E(n)}</a></li>' for u, n in srcs.items()) + '</ul><small>' + t["sec_note"] + '</small></div>'
+    ik = theme.DIR_IMG.get(c['slug']); figh = theme.fig(ik, l, B) if ik else ''
     body = f"""<div class="crumbs"><a href="{B.href(f'/{l}/')}">{t['home']}</a> › <a href="{B.href(f'/{l}/{SLUG}/')}">{B.E(ct[l])}</a> › <a href="{B.href(cat_path(l,None))}">{L[l]['hub']}</a></div>
-<h1>{c['ico']} {B.E(x['title'])}</h1>{pills(l, c)}<p class="lead">{B.E(x['intro'])}</p>
+<h1>{c['ico']} {B.E(x['title'])}</h1>{pills(l, c)}<p class="lead">{B.E(x['intro'])}</p>{figh}
 <div class="ver">{L[l]['ver']} · {len(c['entries'])} {L[l]['count']}. {L[l]['note']}</div>
 {extra}{html_g}{body_txt}{faq_html}{B.chat_block(SLUG, l)}{src_html}"""
     items = [{"@type": "ListItem", "position": i + 1, "item": ent_ld(c, e, l)} for i, e in enumerate(c["entries"])]
@@ -87,17 +90,17 @@ def build_cat(c, l):
           {"@type": "CollectionPage", "name": x["title"], "url": B.url(path), "inLanguage": l, "dateModified": MOD,
            "about": {"@type": "City", "name": "Cape Town"}, "isPartOf": {"@id": B.url(f"/{l}/#website")}, "publisher": {"@id": B.url("/#org")}},
           {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items), "itemListElement": items}]
-    B.write(path, B.page(l, path, x["title"], x["desc"], x["keywords"], body, ld, extra_head=f'<meta property="article:modified_time" content="{MOD}T09:00:00{B.TZ}">'))
+    B.write(path, B.page(l, path, x["title"], x["desc"], x["keywords"], body, ld, extra_head=f'<meta property="article:modified_time" content="{MOD}T09:00:00{B.TZ}">', img=ik))
 
 def build_hub(l):
     t, h, path = B.T[l], D.HUB[l], cat_path(l, None)
     ct = B.COUNTRIES[SLUG]
     crumbs = [(B.brand(l), f"/{l}/"), (ct[l], f"/{l}/{SLUG}/"), (L[l]["hub"], path)]
-    cards = "".join(f'<div class="card"><span class="tag">{c["ico"]} {len(c["entries"])} {L[l]["count"]}</span><h3><a href="{B.href(cat_path(l,c))}">{B.E(c[l]["name"])}</a></h3><p>{B.E(c[l]["desc"])}</p></div>' for c in D.CATS)
+    cards = "".join(f'<div class="card"><span class="pill dir">{"Справочник" if l=="ru" else "Directory"}</span> <span class="tag">{c["ico"]} {len(c["entries"])} {L[l]["count"]}</span><h3><a href="{B.href(cat_path(l,c))}">{B.E(c[l]["name"])}</a></h3><p>{B.E(c[l]["desc"])}</p></div>' for c in D.CATS)
     dist = "".join(f"<li>{B.E(v[0 if l=='ru' else 1])}</li>" for k, v in D.DIST.items() if k != "city")
     dist_h = ("<h2>Районы</h2><p>Адреса сгруппированы по районам:</p><ul>" if l == "ru" else "<h2>Areas</h2><p>Entries are grouped by area:</p><ul>") + dist + "</ul>"
     body = f"""<div class="crumbs"><a href="{B.href(f'/{l}/')}">{t['home']}</a> › <a href="{B.href(f'/{l}/{SLUG}/')}">{B.E(ct[l])}</a></div>
-<h1>📖 {B.E(h['title'])}</h1><p class="lead">{B.E(h['intro'])}</p><div class="ver">{L[l]['ver']}. {L[l]['note']}</div>
+<h1>📖 {B.E(h['title'])}</h1><p class="lead">{B.E(h['intro'])}</p>{theme.fig(theme.DIR_IMG[None], l, B)}<div class="ver">{L[l]['ver']}. {L[l]['note']}</div>
 <h2>{L[l]['cats']}</h2><div class="grid">{cards}</div>{dist_h}{B.chat_block(SLUG, l)}
 <p><a href="{B.href(f'/{l}/{SLUG}/')}">{L[l]['all']} →</a></p>"""
     items = [{"@type": "ListItem", "position": i + 1, "name": c[l]["title"], "url": B.url(cat_path(l, c))} for i, c in enumerate(D.CATS)]
@@ -105,7 +108,7 @@ def build_hub(l):
           {"@type": "CollectionPage", "name": h["title"], "url": B.url(path), "inLanguage": l, "dateModified": MOD,
            "about": {"@type": "City", "name": "Cape Town"}, "isPartOf": {"@id": B.url(f"/{l}/#website")}},
           {"@type": "ItemList", "name": h["title"], "numberOfItems": len(items), "itemListElement": items}]
-    B.write(path, B.page(l, path, h["title"], h["desc"], h["keywords"], body, ld, extra_head=f'<meta property="article:modified_time" content="{MOD}T09:00:00{B.TZ}">'))
+    B.write(path, B.page(l, path, h["title"], h["desc"], h["keywords"], body, ld, extra_head=f'<meta property="article:modified_time" content="{MOD}T09:00:00{B.TZ}">', img=theme.DIR_IMG[None]))
 
 def dir_block(l):
     h = D.HUB[l]
