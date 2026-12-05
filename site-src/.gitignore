@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+img-src/.watermark-manifest.json
+img-src/.watermark-manifest.tmp

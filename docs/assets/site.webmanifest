@@ -1,0 +1,21 @@
+{
+  "name": "Outpost Times",
+  "short_name": "Outpost Times",
+  "description": "News and guides for people living abroad",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FFF9ED",
+  "theme_color": "#C35646",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -138,7 +138,7 @@ def faq_ld(faq):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,
             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
-CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}.tbl{overflow-x:auto;margin:12px 0}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border:1px solid var(--b);padding:6px 10px;text-align:left;vertical-align:top}.tbl th{background:#f3f7fc}.special{background:#0a1628;color:#f5e8c8;border-radius:12px;padding:16px;margin:8px 0 26px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.special img{width:190px;height:auto;border-radius:8px;display:block}.special h2{margin:4px 0 8px;color:#f5e8c8}.special p{margin:0 0 10px;color:#d8dde6}.special .tag{color:#d6a03c}.special a.cta{background:#d6a03c;color:#0a1628!important}.special .st{flex:1;min-width:230px}.cover{margin:0 0 18px;text-align:center}.cover img{max-width:min(520px,100%);height:auto;border-radius:12px}"""
+CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--t);text-decoration:none}.logo img{width:44px;height:44px;display:block;flex:none;border-radius:50%}.logo:hover{text-decoration:none}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}.tbl{overflow-x:auto;margin:12px 0}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border:1px solid var(--b);padding:6px 10px;text-align:left;vertical-align:top}.tbl th{background:#f3f7fc}.special{background:#0a1628;color:#f5e8c8;border-radius:12px;padding:16px;margin:8px 0 26px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}.special img{width:190px;height:auto;border-radius:8px;display:block}.special h2{margin:4px 0 8px;color:#f5e8c8}.special p{margin:0 0 10px;color:#d8dde6}.special .tag{color:#d6a03c}.special a.cta{background:#d6a03c;color:#0a1628!important}.special .st{flex:1;min-width:230px}.cover{margin:0 0 18px;text-align:center}.cover img{max-width:min(520px,100%);height:auto;border-radius:12px}"""
 
 CSS += directory.DIRCSS + theme.CSS
 CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
@@ -169,8 +169,19 @@ def art_image(a):
     return url(f"/assets/img/{ik}-og.jpg") if ik else url("/assets/og.png")
 
 def logo_html(l):
-    b = brand(l); h, _, t = b.rpartition(' ')
-    return f'{E(h)} <span>{E(t)}</span>' if h else E(b)
+    b = brand(l); h, _, rest = b.rpartition(' ')
+    word = f'{E(h)} <span>{E(rest)}</span>' if h else E(b)
+    return f'<img src="{href("/assets/logo.png")}" width="44" height="44" alt="">{word}'
+
+def icon_links():
+    return (
+        f'<link rel="icon" href="{href("/assets/favicon.ico")}" sizes="any">'
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{href("/assets/favicon-32.png")}">'
+        f'<link rel="icon" type="image/png" sizes="16x16" href="{href("/assets/favicon-16.png")}">'
+        f'<link rel="apple-touch-icon" href="{href("/assets/apple-touch-icon.png")}">'
+        f'<link rel="manifest" href="{href("/assets/site.webmanifest")}">'
+        '<meta name="theme-color" content="#C35646">'
+    )
 
 def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head="", img=None):
     email = (CFG.get("contact_email") or "").strip()
@@ -194,7 +205,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
-<link rel="icon" href="{href('/assets/favicon.svg')}" type="image/svg+xml"><style>{CSS}</style>{extra_head}
+{icon_links()}<style>{CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
@@ -658,7 +669,7 @@ def root_pages():
 <link rel="alternate" type="application/rss+xml" title="{E(b)}" href="{url('/rss.xml')}">
 <link rel="alternate" type="application/rss+xml" title="{E(b)} news" href="{url('/news.xml')}">
 <meta property="og:type" content="website"><meta property="og:title" content="{E(b)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url("/")}"><meta property="og:site_name" content="{E(b)}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(b)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(b)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}">
-<link rel="icon" href="{href("/assets/favicon.svg")}" type="image/svg+xml">
+{icon_links()}
 <style>body{{margin:0;font:18px/1.55 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b1f24;background:#fff}}
 .w{{max-width:800px;margin:0 auto;padding:36px 16px 48px}}h1{{font-size:32px;margin:0 0 8px}}
 .tag{{color:#5b6470;margin:0 0 18px}}a{{color:#0b5cad;text-decoration:none}}a:hover{{text-decoration:underline}}
@@ -683,14 +694,51 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
     ik = CFG.get("indexnow_key")
     if ik: open(os.path.join(OUT, ik + ".txt"), "w").write(ik)
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
-    open(os.path.join(OUT, "assets/favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b5cad"/><text x="32" y="43" font-size="30" font-family="Arial" font-weight="700" fill="#fff" text-anchor="middle">O</text></svg>')
+    publish_brand_assets()
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     host = urlparse(BASE).netloc
     cname = os.path.join(OUT, "CNAME")
     if not host.endswith("github.io"): open(cname, "w").write(host + "\n")
     elif os.path.exists(cname): os.remove(cname)
 
+def publish_brand_assets():
+    """Copy the stamp logo, favicons and OG card; watermark article images."""
+    import watermark
+    watermark.run()
+    dest = os.path.join(OUT, "assets")
+    os.makedirs(dest, exist_ok=True)
+    src = os.path.join(ROOT, "assets")
+    names = [
+        "logo.png", "logo-white.png",
+        "favicon-16.png", "favicon-32.png", "favicon.ico",
+        "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png",
+    ]
+    for n in names:
+        p = os.path.join(src, n)
+        if os.path.exists(p):
+            shutil.copy2(p, os.path.join(dest, n))
+    old_svg = os.path.join(dest, "favicon.svg")
+    if os.path.exists(old_svg):
+        os.remove(old_svg)
+    man = {
+        "name": brand("en"),
+        "short_name": "Outpost Times",
+        "description": CFG["tagline"]["en"],
+        "start_url": href("/") or "/",
+        "display": "browser",
+        "background_color": "#FFF9ED",
+        "theme_color": "#C35646",
+        "icons": [
+            {"src": href("/assets/icon-192.png"), "sizes": "192x192", "type": "image/png"},
+            {"src": href("/assets/icon-512.png"), "sizes": "512x512", "type": "image/png"},
+        ],
+    }
+    open(os.path.join(dest, "site.webmanifest"), "w", encoding="utf-8").write(
+        json.dumps(man, ensure_ascii=False, indent=2)
+    )
+
 def main():
+
     directory.B = sys.modules[__name__]
     if os.path.exists(OUT):
         for f in os.listdir(OUT):

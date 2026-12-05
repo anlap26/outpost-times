@@ -2,7 +2,9 @@ import json,os,sys,urllib.request,io,time
 sys.path.insert(0,'.')
 from photos import cands,UA
 from PIL import Image
-OUT='/workspace/expat-news/docs/assets/img'; os.makedirs(OUT,exist_ok=True)
+# Write originals to img-src; site-src/build.py (or watermark.py) publishes watermarked copies to docs/assets/img.
+REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.join(REPO,'site-src','img-src'); os.makedirs(OUT,exist_ok=True)
 WANT={
  'hero-capetown':'Table Mountain Cape Town',
  'bokaap':'Bo-Kaap houses',
