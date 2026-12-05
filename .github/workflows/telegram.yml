@@ -21,6 +21,7 @@ on:
     branches: [main]
     paths-ignore:
       - "site-src/content/telegram-posted.json"
+      - "site-src/content/facebook-posted.json"
   workflow_dispatch:
     inputs:
       dry_run:

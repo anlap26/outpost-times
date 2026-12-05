@@ -1,0 +1,432 @@
+# -*- coding: utf-8 -*-
+"""Unit tests for the Facebook poster. No network and no posts to the Page."""
+from __future__ import annotations
+
+import datetime
+import html
+import json
+import os
+import tempfile
+import unittest
+from unittest import mock
+
+import facebook_post as fb
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE = os.path.join(HERE, "content", "facebook-posted.json")
+
+
+def page(title: str, path: str, *, noindex: bool = False, og: bool = True) -> bytes:
+    robots = "noindex,follow" if noindex else "index,follow,max-image-preview:large,max-snippet:-1"
+    escaped = html.escape(title, quote=True)
+    tags = ""
+    if og:
+        slug = path.rstrip("/").rsplit("/", 1)[-1]
+        tags = (
+            f'<meta property="og:title" content="{escaped}">'
+            f'<meta property="og:description" content="Lead.">'
+            f'<meta property="og:image" content="https://outposttimes.com/assets/img/{slug}-og.jpg">'
+        )
+    return (
+        f'<!doctype html><html lang="ru"><head><title>{escaped} | Outpost Times</title>'
+        f'<meta name="robots" content="{robots}">'
+        f'<link rel="canonical" href="https://outposttimes.com{path}">'
+        f"{tags}</head><body><h1>{escaped}</h1></body></html>"
+    ).encode("utf-8")
+
+
+def jpeg() -> bytes:
+    return b"\xff\xd8\xff" + b"x" * 120
+
+
+class Clock:
+    def __init__(self):
+        self.now = 0.0
+
+    def monotonic(self):
+        return self.now
+
+    def sleep(self, seconds):
+        self.now += seconds
+
+
+def item(**kwargs):
+    defaults = dict(
+        key="/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/",
+        date=datetime.date(2026, 12, 5),
+        title="Аптеки Найроби",
+        lede="В аптеках Goodlife принимают рецепты. Второй абзац к месту. Третий уже лишний.",
+        kind="guide",
+        country="kenya",
+        slug="kenya-pharmacies-nairobi-goodlife-prescriptions-2026",
+    )
+    defaults.update(kwargs)
+    return fb.Item(**defaults)
+
+
+class CollectAndSeedTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.items = fb.collect_items()
+        cls.keys = [i.key for i in cls.items]
+        cls.state = fb.load_state(STATE)
+
+    def test_only_russian_article_paths_and_no_hubs(self):
+        self.assertTrue(self.items)
+        for it in self.items:
+            self.assertTrue(it.key.startswith("/ru/"), it.key)
+            self.assertFalse(it.key.startswith("/en/"))
+            self.assertFalse(fb.is_hub(it.key), it.key)
+        self.assertNotIn("/ru/", self.keys)
+        self.assertNotIn("/ru/south-africa/", self.keys)
+        self.assertNotIn("/ru/south-africa/spravochnik/", self.keys)
+        self.assertIn("/ru/south-africa/spravochnik/apteki/", self.keys)
+        self.assertIn("/ru/serbia/serbia-residence-permit-russians-2026-guide/", self.keys)
+        self.assertIn("/ru/world/world-in-2027-expat-forecast/", self.keys)
+
+    def test_committed_backlog_lists_every_current_page(self):
+        self.assertEqual(set(self.state["backlog"]), set(self.keys))
+        self.assertEqual(self.state["posted"], {})
+        self.assertGreaterEqual(len(self.state["backlog"]), 90)
+
+    def test_backlog_priority_order(self):
+        ordered = [it.key for it in sorted(self.items, key=fb.backlog_sort_key)]
+        self.assertEqual(ordered, self.state["backlog"])
+        self.assertEqual(
+            ordered[0],
+            "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/",
+        )
+        # Country guides before city pages; Joburg before Pretoria; visa/stay
+        # for other countries ahead of leftover news.
+        self.assertLess(
+            ordered.index("/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/"),
+            ordered.index("/ru/south-africa/johannesburg-where-to-live-safe-districts-2026/"),
+        )
+        self.assertLess(
+            ordered.index("/ru/south-africa/johannesburg-where-to-live-safe-districts-2026/"),
+            ordered.index("/ru/south-africa/pretoria-where-to-live-districts-embassy-belt-2026/"),
+        )
+        self.assertLess(
+            ordered.index("/ru/south-africa/pretoria-embassies-home-affairs-vfs-visa-offices-2026/"),
+            ordered.index("/ru/serbia/serbia-residence-permit-russians-2026-guide/"),
+        )
+        self.assertLess(
+            ordered.index("/ru/serbia/serbia-residence-permit-russians-2026-guide/"),
+            ordered.index("/ru/south-africa/cape-town-cost-of-living-and-rent-2026/"),
+        )
+        self.assertLess(
+            ordered.index("/ru/south-africa/cape-town-cost-of-living-and-rent-2026/"),
+            ordered.index("/ru/world/world-in-2027-expat-forecast/"),
+        )
+
+
+class MessageTests(unittest.TestCase):
+    def test_title_lead_hashtags_and_link(self):
+        post = fb.build_post(item(), "https://outposttimes.com")
+        self.assertEqual(
+            post["link"],
+            "https://outposttimes.com/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/",
+        )
+        self.assertIn("Аптеки Найроби", post["message"])
+        self.assertIn("В аптеках Goodlife принимают рецепты.", post["message"])
+        self.assertIn("Второй абзац к месту.", post["message"])
+        self.assertNotIn("Третий уже лишний.", post["message"])
+        self.assertIn("#аптеки", post["message"])
+        self.assertIn("#Кения", post["message"])
+        tags = [part for part in post["message"].splitlines()[-1].split() if part.startswith("#")]
+        self.assertLessEqual(len(tags), 3)
+        self.assertNotIn("http", post["message"])
+
+    def test_lead_keeps_two_sentences_and_clips(self):
+        self.assertEqual(fb.lead_summary("Только одно."), "Только одно.")
+        self.assertEqual(fb.lead_summary("Правда? Да. Больше не надо."), "Правда? Да.")
+        long = "слово " * 400
+        self.assertLessEqual(len(fb.lead_summary(long)), fb.LEAD_LIMIT)
+        self.assertTrue(fb.lead_summary(long).endswith("…"))
+
+    def test_strips_language_mentions_from_the_message(self):
+        it = item(
+            title="Опрос в Белграде",
+            lede="На дискуссии о русской эмиграции представили опрос об отношении к новым русским переселенцам.",
+        )
+        post = fb.build_post(it, "https://outposttimes.com")
+        self.assertFalse(fb.mentions_language(post["message"]))
+        self.assertIn("об эмиграции", post["message"])
+        self.assertIn("к новым переселенцам", post["message"])
+        self.assertNotIn("русск", post["message"].casefold())
+
+    def test_real_messages_never_mention_language(self):
+        for it in fb.collect_items():
+            message = fb.build_post(it, "https://outposttimes.com")["message"]
+            self.assertFalse(fb.mentions_language(message), it.key)
+            tags = [part for part in message.splitlines()[-1].split() if part.startswith("#")]
+            self.assertLessEqual(len(tags), 3, it.key)
+
+    def test_open_graph_ready_requires_absolute_image(self):
+        title = "Аптеки Найроби"
+        path = "/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/"
+        self.assertTrue(fb.is_page_ready(page(title, path), path, title))
+        self.assertFalse(fb.is_page_ready(page(title, path, og=False), path, title))
+        self.assertFalse(fb.is_page_ready(page(title, path, noindex=True), path, title))
+        other = page("Другой заголовок", "/ru/kenya/other/")
+        self.assertFalse(fb.is_page_ready(other, path, title))
+        self.assertTrue(fb.is_image_ready(jpeg()))
+        self.assertFalse(fb.is_image_ready(b"<html>no</html>"))
+
+    def test_redact_hides_token_and_page_id(self):
+        token = "EAA" + "abcd" * 20
+        page_id = "1571415209377819"
+        raw = f"error token={token} url=https://graph.facebook.com/v19.0/{page_id}?access_token={token}"
+        hidden = fb.redact(raw, token, page_id)
+        self.assertNotIn(token, hidden)
+        self.assertNotIn(page_id, hidden)
+        self.assertIn("access_token=***", hidden)
+
+
+class PlanAndQuotaTests(unittest.TestCase):
+    def setUp(self):
+        self.today = datetime.date(2026, 12, 6)
+        self.existing = [
+            item(key="/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/",
+                 slug="south-africa-pharmacies-clicks-dis-chem-prescriptions-2026",
+                 country="south-africa", title="Аптеки ЮАР"),
+            item(key="/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/",
+                 slug="kenya-pharmacies-nairobi-goodlife-prescriptions-2026",
+                 country="kenya", title="Аптеки Кении"),
+            item(key="/ru/egypt/egypt-pharmacies-cairo-hurghada-el-ezaby-seif-2026/",
+                 slug="egypt-pharmacies-cairo-hurghada-el-ezaby-seif-2026",
+                 country="egypt", title="Аптеки Египта"),
+        ]
+        self.fresh = [
+            item(
+                key="/ru/kenya/kenya-new-guide-2026/",
+                slug="kenya-new-guide-2026",
+                country="kenya",
+                title="Новый гид",
+                date=datetime.date(2026, 12, 6),
+            ),
+            item(
+                key="/ru/morocco/morocco-new-guide-2026/",
+                slug="morocco-new-guide-2026",
+                country="morocco",
+                title="Ещё один гид",
+                date=datetime.date(2026, 12, 6),
+            ),
+        ]
+        self.state = fb.initial_state(self.existing)
+        self.items = self.existing + self.fresh
+
+    def test_push_sends_at_most_one_new_and_no_backlog(self):
+        actions = fb.plan(self.items, self.state, self.today, "push")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("new", "/ru/kenya/kenya-new-guide-2026/"),
+        ])
+        deferred_backlog = [a for a in actions if a.kind == "deferred" and a.bucket == "backlog"]
+        self.assertEqual(len(deferred_backlog), 3)
+
+    def test_schedule_sends_one_new_and_one_backlog(self):
+        actions = fb.plan(self.items, self.state, self.today, "schedule")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("new", "/ru/kenya/kenya-new-guide-2026/"),
+            ("backlog", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/"),
+        ])
+
+    def test_daily_caps_block_further_posts(self):
+        self.state["usage"] = {"2026-12-06": {"new": 4, "backlog": 4}}
+        actions = fb.plan(self.items, self.state, self.today, "schedule")
+        self.assertTrue(all(a.kind == "deferred" for a in actions))
+
+    def test_execute_push_on_seeded_state_posts_nothing(self):
+        logs: list[str] = []
+        sent = []
+
+        def get(url):
+            raise AssertionError(f"unexpected get {url}")
+
+        code = fb.execute(
+            self.existing,
+            self.state,
+            today=self.today,
+            now=datetime.datetime(2026, 12, 6, 7, 0, tzinfo=datetime.timezone.utc),
+            token="EAA-secret-token",
+            page_id="1571415209377819",
+            dry_run=False,
+            mode="push",
+            base="https://outposttimes.com",
+            max_wait=1,
+            delay=0,
+            skip_live_wait=True,
+            http_get=get,
+            sleep=lambda _s: None,
+            monotonic=lambda: 0.0,
+            send=lambda payload: sent.append(payload) or (True, "99"),
+            probe=lambda: (True, "Outpost Times"),
+            log=logs.append,
+            save=lambda: None,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(sent, [])
+        self.assertEqual(self.state["posted"], {})
+        self.assertTrue(any("sent 0 new, 0 backlog" in line for line in logs))
+        self.assertTrue(any("Outpost Times" in line for line in logs))
+        self.assertTrue(all("EAA-secret-token" not in line for line in logs))
+        self.assertTrue(all("1571415209377819" not in line for line in logs))
+
+    def test_graph_error_is_logged_and_does_not_mark_or_fail(self):
+        logs: list[str] = []
+        saves = []
+        fresh_state = fb.initial_state(self.existing)
+        clock = Clock()
+
+        def get(url):
+            if "graph.facebook.com" in url:
+                return 200, b'{"name":"Outpost Times"}'
+            path = "/ru/kenya/kenya-new-guide-2026/"
+            if url.endswith(".jpg"):
+                return 200, jpeg()
+            if path in url:
+                return 200, page("Новый гид", path)
+            if "/ru/south-africa/south-africa-pharmacies" in url or url.endswith("prescriptions-2026/"):
+                return 200, page("Аптеки ЮАР", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/")
+            return 200, page("Аптеки ЮАР", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/")
+
+        code = fb.execute(
+            self.items,
+            fresh_state,
+            today=self.today,
+            now=datetime.datetime(2026, 12, 6, 16, 0, tzinfo=datetime.timezone.utc),
+            token="EAA-secret-token",
+            page_id="1571415209377819",
+            dry_run=False,
+            mode="schedule",
+            base="https://outposttimes.com",
+            max_wait=1,
+            delay=0,
+            skip_live_wait=False,
+            http_get=get,
+            sleep=clock.sleep,
+            monotonic=clock.monotonic,
+            send=lambda payload: (False, "OAuthException; code=190"),
+            probe=lambda: (True, "Outpost Times"),
+            log=logs.append,
+            save=lambda: saves.append(True),
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(fresh_state["posted"], {})
+        self.assertEqual(saves, [])
+        self.assertTrue(any("OAuthException" in line for line in logs))
+        self.assertTrue(any("failed 2" in line or "failed 1" in line for line in logs))
+
+    def test_successful_schedule_marks_usage_and_redacts(self):
+        logs: list[str] = []
+        sent = []
+        clock = Clock()
+        path_new = "/ru/kenya/kenya-new-guide-2026/"
+        path_old = "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/"
+
+        def get(url):
+            if url.endswith(".jpg"):
+                return 200, jpeg()
+            if path_new in url:
+                return 200, page("Новый гид", path_new)
+            if path_old in url:
+                return 200, page("Аптеки ЮАР", path_old)
+            return 404, b""
+
+        now = datetime.datetime(2026, 12, 6, 16, 0, tzinfo=datetime.timezone.utc)
+        code = fb.execute(
+            self.items,
+            self.state,
+            today=self.today,
+            now=now,
+            token="EAA-secret-token",
+            page_id="1571415209377819",
+            dry_run=False,
+            mode="schedule",
+            base="https://outposttimes.com",
+            max_wait=30,
+            delay=0,
+            skip_live_wait=False,
+            http_get=get,
+            sleep=clock.sleep,
+            monotonic=clock.monotonic,
+            send=lambda payload: sent.append(payload) or (True, "111"),
+            probe=lambda: (True, "Outpost Times"),
+            log=logs.append,
+            save=lambda: None,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(sent), 2)
+        self.assertEqual(self.state["posted"][path_new]["bucket"], "new")
+        self.assertEqual(self.state["posted"][path_old]["bucket"], "backlog")
+        self.assertEqual(self.state["usage"]["2026-12-06"], {"new": 1, "backlog": 1})
+        self.assertTrue(all("EAA-secret-token" not in line for line in logs))
+
+    def test_missing_token_exits_green_without_writing(self):
+        logs: list[str] = []
+        wrote = []
+        code = fb.execute(
+            self.items,
+            self.state,
+            today=self.today,
+            now=datetime.datetime(2026, 12, 6, tzinfo=datetime.timezone.utc),
+            token="",
+            page_id="",
+            dry_run=False,
+            mode="schedule",
+            base="https://outposttimes.com",
+            max_wait=1,
+            delay=0,
+            skip_live_wait=True,
+            http_get=lambda url: (0, b""),
+            sleep=lambda _s: None,
+            monotonic=lambda: 0.0,
+            send=lambda payload: (True, "1"),
+            probe=lambda: (False, "no"),
+            log=logs.append,
+            save=lambda: wrote.append(True),
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(wrote, [])
+        self.assertTrue(any("not set" in line for line in logs))
+
+
+class ParseGraphTests(unittest.TestCase):
+    def test_parse_graph_and_page(self):
+        token = "EAA-secret"
+        page_id = "1571415209377819"
+        ok, info, transient = fb.parse_graph(
+            200,
+            json.dumps({"id": f"{page_id}_99"}).encode(),
+            token,
+            page_id,
+        )
+        self.assertTrue(ok)
+        self.assertEqual(info, "99")
+        self.assertFalse(transient)
+        ok, info, transient = fb.parse_graph(
+            400,
+            json.dumps({
+                "error": {
+                    "message": f"Invalid token {token}",
+                    "type": "OAuthException",
+                    "code": 190,
+                }
+            }).encode(),
+            token,
+            page_id,
+        )
+        self.assertFalse(ok)
+        self.assertNotIn(token, info)
+        self.assertFalse(transient)
+        ok, name = fb.parse_page(200, b'{"name":"Outpost Times","fan_count":12}', token, page_id)
+        self.assertTrue(ok)
+        self.assertEqual(name, "Outpost Times")
+        self.assertTrue(fb.page_name_ok("Outpost Times"))
+        self.assertFalse(fb.page_name_ok("CyNews24"))
+
+
+if __name__ == "__main__":
+    unittest.main()
