@@ -27,12 +27,12 @@ T = {
         "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
         "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
         "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
-        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "featured": "Главная тема"},
+        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "featured": "Главная тема", "related": "Читайте также"},
  "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
         "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
         "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
         "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
-        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "featured": "Featured"},
+        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "featured": "Featured", "related": "Related guides"},
 }
 
 def url(path):  # absolute
@@ -73,7 +73,7 @@ def faq_ld(faq):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,
             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
-CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
+CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}.related-pages{margin:28px 0 8px}"""
 
 CSS += directory.DIRCSS + theme.CSS
 
@@ -145,6 +145,81 @@ def render_body(paras):
 
 def wordcount(a, l): return len(re.findall(r"\w+", " ".join(a[l]["body"])))
 
+
+_REL_STOP = {
+    "the","a","an","and","or","of","to","in","on","for","with","from","by","at","is","are",
+    "was","were","be","this","that","it","as","how","what","why","when","where","who",
+    "news","guide","guides","для","или","как","что","это","и","в","на","по","с","от","из",
+    "south","africa","юар","африка","cape","town","кейптаун","кейптауне",
+}
+
+def _rel_tokens(*parts):
+    text = " ".join(str(x) for x in parts if x)
+    text = re.sub(r"[-_/]+", " ", text.lower())
+    return {w.casefold() for w in re.findall(r"[a-zа-яёά-ω]{3,}", text, re.I) if w.casefold() not in _REL_STOP}
+
+def related_score(cur, other, l):
+    score = 0
+    if other["country"] == cur["country"]:
+        score += 80
+    if cur["type"] == other["type"] == "guide":
+        score += 60
+    if cur["type"] == other["type"] == "news":
+        score += 40
+    if cur["type"] == "qa" and other["type"] == "guide":
+        score += 50
+    ct, ot = cur[l], other[l]
+    score += 8 * len(_rel_tokens(cur["slug"], ct["title"], ct.get("desc",""), " ".join(ct.get("keywords") or []))
+                     & _rel_tokens(other["slug"], ot["title"], ot.get("desc",""), " ".join(ot.get("keywords") or [])))
+    return score
+
+def pick_related(a, l, n=6):
+    cands = [x for x in ARTS if x is not a]
+    scored = sorted(cands, key=lambda x: (related_score(a, x, l), x["date"]), reverse=True)
+    picked = []
+    if a["type"] in ("guide", "qa"):
+        for x in scored:
+            if x["type"] in ("guide", "qa"):
+                picked.append(x)
+            if len(picked) >= n:
+                break
+        for x in scored:
+            if len(picked) >= n:
+                break
+            if x not in picked:
+                picked.append(x)
+    else:
+        news, guides = [], []
+        for x in scored:
+            if x["type"] == "guide":
+                if len(guides) < 2:
+                    guides.append(x)
+            elif x["type"] == "news" and len(news) < 4:
+                news.append(x)
+            if len(news) >= 4 and len(guides) >= 2:
+                break
+        picked = news + guides
+        for x in scored:
+            if len(picked) >= 4:
+                break
+            if x not in picked:
+                picked.append(x)
+    return picked[:n]
+
+def related_html(a, l):
+    items = pick_related(a, l)
+    if not items:
+        return "", None
+    t = T[l]
+    cards = "".join(card(x, l) for x in items)
+    html = (f'<!-- related:start --><section class="related-pages" aria-labelledby="related-h">'
+            f'<h2 id="related-h">{t["related"]}</h2><div class="grid">{cards}</div>'
+            f'</section><!-- related:end -->')
+    ld = {"@type": "ItemList", "name": t["related"],
+          "itemListElement": [{"@type": "ListItem", "position": i, "name": x[l]["title"],
+                               "url": url(art_path(x, l))} for i, x in enumerate(items, 1)]}
+    return html, ld
+
 def build_article(a, l):
     d, t, c = a[l], T[l], COUNTRIES[a["country"]]
     path = art_path(a, l)
@@ -164,8 +239,9 @@ def build_article(a, l):
     if d.get("faq"):
         ld.append(faq_ld(d["faq"]))
         faq_html = f'<h2>{t["faq"]}</h2><dl class="faq">' + "".join(f"<dt>{E(q)}</dt><dd>{E(ans)}</dd>" for q, ans in d["faq"]) + "</dl>"
-    related = [x for x in ARTS if x["country"] == a["country"] and x is not a][:4]
-    rel_html = f'<h2>{E(c[l])}: {t["more"].lower()}</h2><div class="grid">' + "".join(card(x, l) for x in related) + "</div>" if related else ""
+    rel_html, rel_ld = related_html(a, l)
+    if rel_ld:
+        ld.append(rel_ld)
     ik = theme.ART_IMG.get(a['slug']); art_fig = theme.fig(ik, l, sys.modules[__name__]) if ik else ''
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
 <article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>

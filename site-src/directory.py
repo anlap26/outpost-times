@@ -57,6 +57,34 @@ def pills(l, cur):
         items.append(f'<a href="{B.href(cat_path(l, c))}"' + (' class="on"' if c is cur else "") + f'>{c["ico"]} {B.E(c[l]["name"])}</a>')
     return '<div class="dir-cats">' + "".join(items) + "</div>"
 
+
+def related_dir_html(c, l):
+    """Other directory categories plus South Africa guides, 4–6 same-language links."""
+    items = []
+    others = [x for x in D.CATS if x is not c]
+    for x in others:
+        items.append(("dir", x[l]["name"], x[l]["desc"], cat_path(l, x)))
+    guides = [a for a in B.ARTS if a["country"] == SLUG and a["type"] == "guide"]
+    for a in guides:
+        items.append(("guide", a[l]["title"], a[l].get("desc") or "", B.art_path(a, l)))
+    # Prefer a mix: up to 3 other categories, fill with guides
+    picked = [it for it in items if it[0] == "dir"][:3] + [it for it in items if it[0] == "guide"]
+    picked = picked[:6]
+    if len(picked) < 4:
+        picked = items[:6]
+    if not picked:
+        return "", None
+    cards = "".join(
+        f'<div class="card"><h3><a href="{B.href(path)}">{B.E(name)}</a></h3><p>{B.E((desc or "")[:160])}</p></div>'
+        for _kind, name, desc, path in picked)
+    html = (f'<!-- related:start --><section class="related-pages" aria-labelledby="related-h">'
+            f'<h2 id="related-h">{B.T[l]["related"]}</h2><div class="grid">{cards}</div>'
+            f'</section><!-- related:end -->')
+    ld = {"@type": "ItemList", "name": B.T[l]["related"],
+          "itemListElement": [{"@type": "ListItem", "position": i, "name": name, "url": B.url(path)}
+                              for i, (_k, name, _d, path) in enumerate(picked, 1)]}
+    return html, ld
+
 def build_cat(c, l):
     t, x, path = B.T[l], c[l], cat_path(l, c)
     ct = B.COUNTRIES[SLUG]
@@ -81,15 +109,18 @@ def build_cat(c, l):
         if e["s"]: srcs[e["s"][1]] = e["s"][0]
     src_html = '<div class="src"><strong>' + t["sources"] + ':</strong><ul>' + "".join(f'<li><a href="{B.E(u)}" rel="nofollow noopener" target="_blank">{B.E(n)}</a></li>' for u, n in srcs.items()) + '</ul><small>' + t["sec_note"] + '</small></div>'
     ik = theme.DIR_IMG.get(c['slug']); figh = theme.fig(ik, l, B) if ik else ''
+    rel_html, rel_ld = related_dir_html(c, l)
     body = f"""<div class="crumbs"><a href="{B.href(f'/{l}/')}">{t['home']}</a> › <a href="{B.href(f'/{l}/{SLUG}/')}">{B.E(ct[l])}</a> › <a href="{B.href(cat_path(l,None))}">{L[l]['hub']}</a></div>
 <h1>{c['ico']} {B.E(x['title'])}</h1>{pills(l, c)}<p class="lead">{B.E(x['intro'])}</p>{figh}
 <div class="ver">{L[l]['ver']} · {len(c['entries'])} {L[l]['count']}. {L[l]['note']}</div>
-{extra}{html_g}{body_txt}{faq_html}{B.chat_block(SLUG, l)}{src_html}"""
+{extra}{html_g}{body_txt}{faq_html}{B.chat_block(SLUG, l)}{src_html}{rel_html}"""
     items = [{"@type": "ListItem", "position": i + 1, "item": ent_ld(c, e, l)} for i, e in enumerate(c["entries"])]
     ld = [B.org_ld(l), B.crumbs_ld(crumbs), B.faq_ld(faq),
           {"@type": "CollectionPage", "name": x["title"], "url": B.url(path), "inLanguage": l, "dateModified": MOD,
            "about": {"@type": "City", "name": "Cape Town"}, "isPartOf": {"@id": B.url(f"/{l}/#website")}, "publisher": {"@id": B.url("/#org")}},
           {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items), "itemListElement": items}]
+    if rel_ld:
+        ld.append(rel_ld)
     B.write(path, B.page(l, path, x["title"], x["desc"], x["keywords"], body, ld, extra_head=f'<meta property="article:modified_time" content="{MOD}T09:00:00{B.TZ}">', img=ik))
 
 def build_hub(l):
