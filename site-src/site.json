@@ -31,9 +31,22 @@
       "url": "",
       "name_ru": "Русские в Сальвадоре | Outpost Times",
       "name_en": "El Salvador community | Outpost Times"
+    },
+    "world": {
+      "url": "",
+      "name_ru": "Мир | Outpost Times",
+      "name_en": "World | Outpost Times"
     }
   },
   "countries": [
+    {
+      "slug": "world",
+      "flag": "🌍",
+      "ru": "Мир",
+      "en": "World",
+      "intro_ru": "Главные мировые новости на русском: события, которые важны тем, кто живёт и путешествует за границей. Только проверенные источники, краткие пересказы своими словами.",
+      "intro_en": "Top world news for people living and travelling abroad: the events that matter, in our own words, from verifiable sources."
+    },
     {
       "slug": "south-africa",
       "ru": "ЮАР и Африка",

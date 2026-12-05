@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://anlap26.github.io/expat-news/sitemap.xml
 Sitemap: https://anlap26.github.io/expat-news/news-sitemap.xml
+Sitemap: https://anlap26.github.io/expat-news/sitemap-south-africa.xml

@@ -1,4 +1,4 @@
-# expat-news (working name: Relocant24)
+# expat-news (Outpost Times)
 
 Static news site for Russian-speaking (ru) and English-speaking (en) expats/relocants.
 Country sections live at `/ru/<country>/` and `/en/<country>/`.

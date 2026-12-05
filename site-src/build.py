@@ -4,6 +4,7 @@ import json, html, os, shutil, datetime, re
 from urllib.parse import urlparse
 import sys
 from content import serbia, brazil, el_salvador, south_africa
+from content import world
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 import directory, theme
 
@@ -15,7 +16,7 @@ BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + world.ARTICLES
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -178,8 +179,8 @@ def build_home(l):
     arts = [a for a in ARTS]
     ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
-    intro = ("Новости и практические гайды для русскоязычных экспатов и путешественников. Сейчас главный раздел — ЮАР и Африка с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Есть также материалы о Бразилии, Сальвадоре и Сербии. Мы пишем коротко, по делу и всегда указываем источники."
-             if l == "ru" else "News and practical guides for Russian-speaking and English-speaking expats and travellers. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia. Short, factual, and always sourced.")
+    intro = ("Главные мировые новости и практические гайды для тех, кто живёт и путешествует за границей. Коротко, по делу и всегда с источниками. Отдельный раздел — ЮАР и Африка с фокусом на Кейптауне: справочник, визы, цены, безопасность."
+             if l == "ru" else "Top world news and practical guides for people living and travelling abroad. Short, factual, and always sourced. A dedicated section covers South Africa & Africa with a Cape Town focus: directory, visas, prices, safety.")
     sa_news = [a for a in news if a["country"]=="south-africa"][:3]
     sa_c = COUNTRIES.get("south-africa")
     if sa_c and sa_news:
@@ -191,14 +192,17 @@ def build_home(l):
         feat = ""
     qas = [a for a in arts if a["type"]=="qa"]
     qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
+    wnews = [a for a in news if a["country"] == "world"]
+    world_html = (f'<h2>{"Главное в мире" if l=="ru" else "World news"}</h2><div class="grid">{"".join(card(a,l) for a in wnews)}</div><p><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></p>') if wnews else ""
+    news = [a for a in news if a["country"] != "world"]
     body = f"""<h1>{E(CFG['tagline'][l])}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
-{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
+{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
 <h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
-          {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(news)]}]
-    kw = ("новости для экспатов, новости Сербии на русском, новости Бразилии на русском, новости Сальвадора, ВНЖ, переезд"
-          if l == "ru" else "expat news, relocation news, Serbia news, Brazil news, El Salvador news, residence permit, moving abroad")
+          {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(wnews + news)]}]
+    kw = ("мировые новости на русском, новости мира, новости для экспатов, ЮАР и Африка, Кейптаун, Outpost Times"
+          if l == "ru" else "world news, expat news, South Africa news, Cape Town, news for people living abroad, Outpost Times")
     write(path, page(l, path, brand(l), intro[:158], kw, body, ld))
 
 def build_country(slug, l):
@@ -206,8 +210,8 @@ def build_country(slug, l):
     arts = [a for a in ARTS if a["country"] == slug]
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
-    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
-              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus"}}
+    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
+              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus"}}
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]
@@ -367,12 +371,16 @@ def main():
         build_home(l); paths.append((f"/{l}/", NOW))
         for s in COUNTRIES: build_country(s, l); paths.append((f"/{l}/{s}/", NOW))
         for a in ARTS:
-            assert wordcount(a, l) >= 300, (a["slug"], l, wordcount(a, l))
+            assert wordcount(a, l) >= (200 if a["country"] == "world" else 300), (a["slug"], l, wordcount(a, l))
             build_article(a, l); paths.append((art_path(a, l), a["date"]))
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
     paths += directory.build_all(sys.modules[__name__])
     sitemaps(paths); root_pages()
+    sa = [(p, lm) for p, lm in paths if '/south-africa/' in p]
+    write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
+    rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\n"
+    open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))
 
