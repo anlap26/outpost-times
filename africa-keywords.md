@@ -7,13 +7,13 @@ Status: BUILT = live page; QUEUED = waiting for a verified official source (see 
 ## P1 — Cape Town directory (built)
 | # | Queries | Page | Status |
 |---|---|---|---|
-| 1 | справочник Кейптауна, жизнь в Кейптауне, Кейптаун для русских | /ru/south-africa/spravochnik/ | BUILT |
+| 1 | справочник Кейптауна, жизнь в Кейптауне, Кейптаун на русском | /ru/south-africa/spravochnik/ | BUILT |
 | 2 | аптеки Кейптаун, аптека круглосуточно Кейптаун, Clicks, Dis-Chem | /spravochnik/apteki/ | BUILT (17) |
 | 3 | больницы Кейптаун, врачи Кейптаун, скорая ЮАР, medical aid, медицинская страховка ЮАР | /spravochnik/vrachi-bolnitsy/ | BUILT (14 + 6 emergency numbers) |
 | 4 | банки ЮАР для иностранцев, открыть счёт в банке ЮАР, FNB/Standard Bank/Capitec | /spravochnik/banki/ | BUILT (6) |
 | 5 | магазины Кейптаун, супермаркеты, торговые центры, русские продукты/магазины Кейптаун | /spravochnik/magaziny/ | BUILT (16; no verified Russian shop yet) |
 | 6 | аренда квартиры Кейптаун, снять жильё, договор аренды, залог ЮАР, мошенничество | /spravochnik/arenda/ | BUILT (4 + guide) |
-| 7 | школы в Кейптауне для русских, международная школа, как записать ребёнка | /spravochnik/shkoly-detsady/ | BUILT (6) |
+| 7 | школы в Кейптауне для русскоязычных, международная школа, как записать ребёнка | /spravochnik/shkoly-detsady/ | BUILT (6) |
 | 8 | Home Affairs Кейптаун, VFS Кейптаун, SIM/eSIM ЮАР, MyCiTi, Uber/Bolt, консульство России Кейптаун | /spravochnik/uslugi-transport/ | BUILT (11) |
 
 ## P1 — practical guides and Q&A (built)
@@ -38,7 +38,7 @@ Status: BUILT = live page; QUEUED = waiting for a verified official source (see 
 | 21 | юар купить недвижимость, иностранец купить дом ЮАР | guide | SARB, SARS transfer duty, Property Practitioners Regulatory Authority |
 | 22 | юар открыть компанию, регистрация компании ЮАР | guide | CIPC, SARS |
 | 23 | юар налоги, налоги для экспатов | guide | SARS |
-| 24 | юар работа для русских, work visa | guide | DHA critical skills list, work visa |
+| 24 | работа в ЮАР для русскоязычных, work visa | guide | DHA critical skills list, work visa |
 | 25 | юар переезд из россии | guide (checklist hub) | combine 9, 10, 20 |
 | 26 | рейсы москва кейптаун, прямые рейсы, перелёт в юар из дубая / стамбула | guide | airline schedules (Emirates, Turkish, Qatar, flydubai) |
 | 27 | кейптаун врачи русскоговорящие | directory add-on | doctors' own confirmation |

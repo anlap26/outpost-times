@@ -6,8 +6,8 @@ ARTICLES = [
             ("Reuters", "https://www.reuters.com/world/serbia-presidential-election-set-december-27-2026-11-26/")],
 "ru": {
 "title": "Выборы президента Сербии назначены на 27 декабря: что важно знать иностранцам",
-"desc": "Сербия выберет президента 27 декабря 2026 года. Ключевые даты кампании, второй тур 10 января и что это значит для россиян с ВНЖ.",
-"keywords": "выборы президента Сербии 2026, Сербия выборы 27 декабря, Чупич, Вучич отставка, новости Сербии для россиян",
+"desc": "Сербия выберет президента 27 декабря 2026 года. Ключевые даты кампании, второй тур 10 января и что это значит для иностранцев с ВНЖ.",
+"keywords": "выборы президента Сербии 2026, Сербия выборы 27 декабря, Чупич, Вучич отставка, новости Сербии на русском",
 "body": [
 "Председатель Народной скупщины Сербии Александр Чупич 26 ноября 2026 года подписал решение о досрочных выборах президента. Голосование пройдёт в воскресенье, 27 декабря 2026 года. Об этом сообщила сербская наблюдательная организация CRTA, решение также подтвердило агентство Reuters.",
 "## Почему выборы досрочные",
@@ -83,8 +83,8 @@ ARTICLES = [
 "Чупич подчеркнул важность поддержки Россией территориальной целостности и суверенитета Сербии. Посол подтвердил, что Москва эту позицию сохранит. Обсуждался и европейский курс Сербии: по словам Боцан-Харченко, Россия никогда не будет ожидать от Сербии шагов, которые не отвечают её национальным интересам.",
 "## Выборы и наблюдатели",
 "Посол поздравил Чупича с избранием спикером. Говоря о предстоящих президентских выборах, он сообщил, что Россия будет участвовать в наблюдении за избирательным процессом как напрямую, так и через международные организации. Выборы президента Сербии назначены на 27 декабря 2026 года. Стороны также выразили надежду на активизацию работы межправительственного комитета по торгово-экономическому и научно-техническому сотрудничеству; российская сторона предложила провести следующее заседание в Москве.",
-"## Почему это важно для россиян в Сербии",
-"После победы «Студенческого списка» на парламентских выборах в октябре многие россияне в Сербии опасались резкой смены курса: введения виз, ужесточения правил или санкций. Заявление нового спикера, который сейчас исполняет обязанности президента, говорит о том, что по крайней мере в ближайшее время Белград не планирует менять политику в отношении России. При этом окончательный курс будет зависеть от нового президента и правительства, поэтому тем, кто живёт в Сербии долго, по-прежнему разумно оформить легальный статус, а не полагаться на безвизовый режим. Временный ВНЖ сейчас выдают на срок до трёх лет, а его держатели въезжают в страну по своей карточке. Подробнее об основаниях, документах и пошлинах читайте в нашем гайде о ВНЖ в Сербии для россиян."
+"## Почему это важно для русскоязычных в Сербии",
+"После победы «Студенческого списка» на парламентских выборах в октябре многие русскоязычные жители Сербии опасались резкой смены курса: введения виз, ужесточения правил или санкций. Заявление нового спикера, который сейчас исполняет обязанности президента, говорит о том, что по крайней мере в ближайшее время Белград не планирует менять политику в отношении России. При этом окончательный курс будет зависеть от нового президента и правительства, поэтому тем, кто живёт в Сербии долго, по-прежнему разумно оформить легальный статус, а не полагаться на безвизовый режим. Временный ВНЖ сейчас выдают на срок до трёх лет, а его держатели въезжают в страну по своей карточке. Подробнее об основаниях, документах и пошлинах читайте в нашем гайде о ВНЖ в Сербии."
 ]},
 "en": {
 "title": "Čupić: Serbia will not impose sanctions on Russia, gas supply unchanged",
@@ -97,8 +97,8 @@ ARTICLES = [
 "Čupić stressed the importance of Russia's support for Serbia's territorial integrity and sovereignty, and the ambassador confirmed that Moscow would maintain that position. The two also discussed Serbia's European path; Botsan-Kharchenko said Russia would never expect Serbia to take steps that are not in line with its national interests.",
 "## Elections and observers",
 "The ambassador congratulated Čupić on his election as speaker. Speaking about the upcoming presidential election, he said Russia would take part in monitoring the process, both directly and through international organisations. Serbia's presidential election is set for 27 December 2026. Both sides also expressed hope that the intergovernmental committee on trade, economic and scientific-technical cooperation would step up its work, with the Russian side offering to host its next session in Moscow.",
-"## Why it matters for Russians in Serbia",
-"After the student list won October's parliamentary election, many Russians in Serbia worried about an abrupt change of course, such as visas, stricter rules or sanctions. The statement by the new speaker, who is currently acting as head of state, suggests that Belgrade does not plan to change its Russia policy in the near term. The final direction will depend on the new president and government, so anyone living in Serbia long-term is still better off securing legal residence status rather than relying on visa-free entry."
+"## Why it matters for Russian-speaking residents",
+"After the student list won October's parliamentary election, many Russian-speaking residents worried about an abrupt change of course, such as visas, stricter rules or sanctions. The statement by the new speaker, who is currently acting as head of state, suggests that Belgrade does not plan to change its Russia policy in the near term. The final direction will depend on the new president and government, so anyone living in Serbia long-term is still better off securing legal residence status rather than relying on visa-free entry."
 ]}},
 {
 "slug": "serbia-survey-russian-community-attitudes",
@@ -141,16 +141,16 @@ ARTICLES = [
             ("Dačević Law Office", "https://www.advokat-novi-sad.com/en/blog/residence-permit-in-serbia-for-foreigners"),
             ("Warmshell", "https://warmshell.io/insights/life-in-serbia-for-russians-2026")],
 "ru": {
-"title": "ВНЖ в Сербии для россиян в 2026 году: основания, документы, пошлины",
+"title": "ВНЖ в Сербии в 2026 году: основания, документы, пошлины",
 "desc": "Как россиянину получить временный вид на жительство в Сербии в 2026 году: основания (ИП, компания, работа, недвижимость, семья), документы, пошлины и сроки.",
-"keywords": "ВНЖ Сербия 2026, вид на жительство Сербия россиянам, единое разрешение Сербия, белый картон, ПМЖ Сербия 3 года, пошлина ВНЖ Сербия",
+"keywords": "ВНЖ Сербия 2026, вид на жительство Сербия, единое разрешение Сербия, белый картон, ПМЖ Сербия 3 года, пошлина ВНЖ Сербия",
 "body": [
 "Получить вид на жительство в Сербии россиянину в 2026 году по-прежнему реально. Закон об иностранцах не вводит ограничений по гражданству: россияне подают документы на тех же основаниях, что и все остальные. Главные сложности сейчас не в миграционном законе, а в легализации российских документов и в банках.",
 "## Что изменилось с 2024 года",
 "С 1 февраля 2024 года действует новая редакция Закона об иностранцах. Временный ВНЖ теперь выдают на срок до трёх лет с продлением на такой же срок (раньше до одного года). Для работы введено единое разрешение (jedinstvena dozvola): один документ вместо отдельных разрешений на проживание и работу. Заявление на единое разрешение подают только онлайн через портал для иностранцев, а по закону решение по полному пакету принимают за 15 дней; по временному ВНЖ срок 30 дней. На практике, как отмечают юристы, это часто занимает больше времени. ПМЖ можно получить после трёх лет непрерывного временного проживания вместо пяти.",
 "## Основные основания",
 "- Работа по найму: единое разрешение, заявление может подать сам иностранец, работодатель или представитель.",
-"- Собственный бизнес: ИП (preduzetnik), в том числе на паушальном налоге, или компания DOO. По данным юристов, ИП — самый частый путь для россиян из IT, дизайна и консалтинга.",
+"- Собственный бизнес: ИП (preduzetnik), в том числе на паушальном налоге, или компания DOO. По данным юристов, ИП — самый частый путь для специалистов из IT, дизайна и консалтинга.",
 "- Недвижимость: владение квартирой или домом в Сербии; нужен заверенный договор купли-продажи, средства на проживание и медстраховка.",
 "- Воссоединение семьи: если супруг или родитель уже имеет ВНЖ или гражданство Сербии.",
 "## Документы",
@@ -166,7 +166,7 @@ ARTICLES = [
         ("Когда можно получить ПМЖ в Сербии?", "После трёх лет непрерывного временного проживания."),
         ("Можно ли апостилировать российские документы в Сербии?", "Нет. Апостиль ставят в стране, выдавшей документ, то есть в России.")]},
 "en": {
-"title": "Serbia residence permit for Russians in 2026: grounds, documents and fees",
+"title": "Serbia residence permit in 2026: grounds, documents and fees",
 "desc": "How a Russian citizen can get temporary residence in Serbia in 2026: grounds (sole trader, company, employment, property, family), documents, fees and timelines.",
 "keywords": "Serbia residence permit 2026, Serbia temporary residence Russians, Serbia single permit, white card Serbia, Serbia permanent residence 3 years, Serbia residence fees",
 "body": [
@@ -175,7 +175,7 @@ ARTICLES = [
 "An amended Law on Foreigners has applied since 1 February 2024. Temporary residence is now granted for up to three years and can be renewed for the same period (previously up to one year). For work, Serbia introduced a single permit (jedinstvena dozvola) that replaces separate residence and work permits. Single permit applications are filed online only through the portal for foreigners, and by law a decision on a complete application is due within 15 days; for temporary residence the deadline is 30 days. Lawyers note that in practice it often takes longer. Permanent residence is available after three years of continuous temporary residence instead of five.",
 "## Main grounds",
 "- Employment: the single permit; the application can be filed by the foreigner, the employer or a representative.",
-"- Your own business: a sole proprietorship (preduzetnik), including under the lump-sum tax regime, or a limited company (DOO). Lawyers say the sole proprietorship is the most common route for Russians in IT, design and consulting.",
+"- Your own business: a sole proprietorship (preduzetnik), including under the lump-sum tax regime, or a limited company (DOO). Lawyers say the sole proprietorship is the most common route for people in IT, design and consulting.",
 "- Property: owning a flat or house in Serbia, with a certified purchase contract, enough money to live on and health insurance.",
 "- Family reunification: when a spouse or parent already holds Serbian residence or citizenship.",
 "## Documents",
@@ -210,7 +210,7 @@ ARTICLES = [
 "## Введут ли визы для россиян",
 "Слухи об отмене безвиза появляются регулярно. По данным ProNomad, в июне 2026 года депутат Драган Станоевич рассказал, что такую меру обсуждают в связи с требованиями ЕС, но сам оговорился, что решение не предопределено. Каждый раз сербские власти выходили с опровержением. Warmshell пишет, что Вучич в июне 2026 года заявил, что вводить визы для россиян не планируется, и это повторил один из министров в июле. Не путайте Сербию с Черногорией, которая вводит визы для россиян.",
 "## Что делать, если вы живёте в Сербии долго",
-"Оформить временный ВНЖ. Основания: работа, своё ИП или компания, недвижимость, семья. ВНЖ дают до трёх лет, а держатели ВНЖ въезжают по своей карточке, так что изменения визового режима их, как правило, не касаются. Подробнее — в нашем гайде про ВНЖ в Сербии для россиян.",
+"Оформить временный ВНЖ. Основания: работа, своё ИП или компания, недвижимость, семья. ВНЖ дают до трёх лет, а держатели ВНЖ въезжают по своей карточке, так что изменения визового режима их, как правило, не касаются. Подробнее — в нашем гайде про ВНЖ в Сербии.",
 "И не забывайте про белый картон: регистрацию адреса нужно сделать в течение 24 часов после приезда. Если вы живёте в гостинице или у арендодателя, сдающего жильё, это делают они; в остальных случаях — вы сами в полиции.",
 "Материал носит справочный характер и не является юридической консультацией."
 ],
@@ -231,7 +231,7 @@ ARTICLES = [
 "## Will Serbia introduce visas for Russians?",
 "Rumours about ending visa-free travel come up regularly. According to ProNomad, in June 2026 MP Dragan Stanojević said the idea was being discussed because of EU requirements, while noting that no decision had been made. Each time, Serbian authorities issued a denial. Warmshell reports that Vučić said in June 2026 that there were no plans to introduce visas for Russians, and a government minister repeated this in July. Do not confuse Serbia with Montenegro, which is introducing visas for Russians.",
 "## What to do if you live in Serbia long-term",
-"Get temporary residence. The grounds include employment, your own sole proprietorship or company, property and family. Residence is granted for up to three years, and permit holders enter on their residence card, so changes to the visa regime generally do not affect them. See our guide to the Serbia residence permit for Russians.",
+"Get temporary residence. The grounds include employment, your own sole proprietorship or company, property and family. Residence is granted for up to three years, and permit holders enter on their residence card, so changes to the visa regime generally do not affect them. See our guide to the Serbia residence permit.",
 "Also remember the white card: address registration must be done within 24 hours of arrival. Hotels and landlords who rent out accommodation register you themselves; otherwise you register at the police.",
 "This guide is general information, not legal advice."
 ],
