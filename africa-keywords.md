@@ -1,7 +1,7 @@
 # Africa / South Africa: keyword clusters (ru primary, en mirror)
 
 Research date: 5 Dec 2026. Method: Google Suggest (ru) for ~40 seed queries (data-src/kw.json, 97 unique suggestions), plus the topic list from Kelli. Search volumes are NOT available from Suggest; priority is judged by intent (commercial/practical > informational), Suggest presence and our verified-data availability.
-Base: https://anlap26.github.io/expat-news/  (ru: /ru/south-africa/..., en: /en/south-africa/...)
+Base: https://anlap26.github.io/outpost-times/  (ru: /ru/south-africa/..., en: /en/south-africa/...)
 Status: BUILT = live page; QUEUED = waiting for a verified official source (see africa-queue.md).
 
 ## P1 — Cape Town directory (built)

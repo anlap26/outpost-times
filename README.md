@@ -1,6 +1,6 @@
-# expat-news (Outpost Times)
+# Outpost Times
 
-Static news site for Russian-speaking (ru) and English-speaking (en) expats/relocants.
+Static bilingual (ru + en) news site: Outpost Times. Live at https://anlap26.github.io/outpost-times/
 Country sections live at `/ru/<country>/` and `/en/<country>/`.
 
 - Brand, base URL (domain), GA4 ID, AdSense client and contact email: `site-src/site.json` (single place to change).
