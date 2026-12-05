@@ -8,7 +8,7 @@ from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz
-GUIDE_MODS = [guides_za, guides_ke, guides_eg]
+GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz]
 import directory, theme
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
