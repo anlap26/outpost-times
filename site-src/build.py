@@ -2,7 +2,7 @@
 """Static site generator. Brand/domain/GA4 live in site.json; run: python3 build.py"""
 import json, html, os, shutil, datetime, re
 from urllib.parse import urlparse
-from content import serbia, brazil, el_salvador
+from content import serbia, brazil, el_salvador, south_africa
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(os.path.dirname(ROOT), "docs")
@@ -11,7 +11,7 @@ BASE = CFG["base_url"].rstrip("/")
 BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -22,12 +22,12 @@ T = {
         "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
         "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
         "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
-        "lang_name": "Русский", "locale": "ru_RU"},
+        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "featured": "Главная тема"},
  "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
         "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
         "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
         "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
-        "lang_name": "English", "locale": "en_US"},
+        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "featured": "Featured"},
 }
 
 def url(path):  # absolute
@@ -35,6 +35,16 @@ def url(path):  # absolute
 def href(path):  # site-relative incl. base path
     return BPATH + path
 def brand(l): return CFG["brand"][l]
+
+def chat_block(slug, l):
+    t = T[l]
+    chats = CFG.get("telegram_chats") or {}
+    chat = chats.get(slug) or {}
+    name = chat.get("name_"+l) or chat.get("name_ru") or ""
+    url_tg = (chat.get("url") or "").strip()
+    inner = f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{t["chat_go"]}' + (f' — {E(name)}' if name else "") + "</a>" if url_tg else f'<p>{t["chat_soon"]}</p>'
+    return f'<aside class="chatbox"><h2>{t["chat_title"]}</h2>{inner}</aside>'
+
 
 def art_path(a, l): return f"/{l}/{a['country']}/{a['slug']}/"
 
@@ -58,7 +68,7 @@ def faq_ld(faq):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,
             "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
-CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
+CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--t);background:var(--bg)}a{color:var(--c);text-decoration:none}a:hover{text-decoration:underline}.w{max-width:960px;margin:0 auto;padding:0 16px}header{border-bottom:1px solid var(--b);background:#fafbfc}header .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;padding-bottom:10px}.logo{font-weight:800;font-size:22px;color:var(--t)}.logo span{color:var(--c)}nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}.lang{margin-left:auto;font-size:14px;border:1px solid var(--b);padding:2px 10px;border-radius:14px}main{padding:18px 0 40px}h1{font-size:30px;line-height:1.25;margin:10px 0 12px}h2{font-size:22px;margin:28px 0 8px}.crumbs{font-size:13px;color:var(--m)}.crumbs a{color:var(--m)}.meta{color:var(--m);font-size:14px;margin-bottom:16px}.lead{font-size:19px;color:#333}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}.card{border:1px solid var(--b);border-radius:10px;padding:14px 16px;background:#fff}.card h3{font-size:18px;line-height:1.3;margin:6px 0}.card p{margin:4px 0;color:var(--m);font-size:15px}.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--c);font-weight:700}.tag.g{color:#2b8a3e}.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 20px}.ctry a{border:1px solid var(--b);border-radius:20px;padding:6px 14px;font-weight:600}.src{background:#f6f8fa;border-left:3px solid var(--c);padding:10px 14px;font-size:15px;margin-top:26px}.faq dt{font-weight:700;margin-top:12px}.faq dd{margin:4px 0 0}article ul{padding-left:22px}footer{border-top:1px solid var(--b);color:var(--m);font-size:14px;padding:18px 0 30px;background:#fafbfc}footer a{color:var(--m);margin-right:14px}.tag.q{color:#8a4b12}.feature{background:#f3f7fc;border:1px solid var(--b);border-radius:12px;padding:18px 18px 8px;margin:8px 0 28px}.feature .grid{margin-top:12px;margin-bottom:8px}.chatbox{border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin:28px 0 8px;background:#f7fbff}.chatbox h2{margin:0 0 8px;font-size:18px}.chatbox p{margin:0;color:var(--m)}.chatbox a.btn{display:inline-block;margin-top:8px;background:var(--c);color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none}@media(max-width:600px){h1{font-size:25px}body{font-size:16px}}"""
 
 def ga_snippet():
     g = CFG.get("ga4_id")
@@ -94,7 +104,10 @@ def fmt_date(d, l):
 
 def card(a, l):
     d = a[l]; c = COUNTRIES[a["country"]]
-    tag = f'<span class="tag{" g" if a["type"]=="guide" else ""}">{c["flag"]} {E(c[l])} · {T[l]["guides" if a["type"]=="guide" else "news"]}</span>'
+    kind = a["type"]
+    label = T[l]["qa"] if kind=="qa" else T[l]["guides" if kind=="guide" else "news"]
+    extra = " q" if kind=="qa" else (" g" if kind=="guide" else "")
+    tag = f'<span class="tag{extra}">{c["flag"]} {E(c[l])} · {label}</span>'
     return f'<div class="card">{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
 
 def render_body(paras):
@@ -135,7 +148,7 @@ def build_article(a, l):
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
 <article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
 <p class="lead">{E(d['desc'])}</p>{render_body(d['body'])}{faq_html}
-<div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{rel_html}"""
+<div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{chat_block(a['country'], l)}{rel_html}"""
     extra = f'<meta property="article:published_time" content="{pub}"><meta property="article:section" content="{E(c[l])}">'
     write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra))
 
@@ -144,11 +157,22 @@ def build_home(l):
     arts = [a for a in ARTS]
     ctry = "".join(f'<a href="{href(f"/{l}/{s}/")}">{c["flag"]} {E(c[l])}</a>' for s, c in COUNTRIES.items())
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
-    intro = ("Новости и практические гайды для русскоязычных релокантов и экспатов: визы, ВНЖ, банки, налоги и жизнь в странах, куда переезжают. Мы пишем коротко, по делу и всегда указываем источники."
-             if l == "ru" else "News and practical guides for expats and relocants: visas, residence permits, banking, taxes and everyday life in the countries people move to. Short, factual, and always sourced.")
+    intro = ("Новости и практические гайды для русскоязычных релокантов, экспатов и путешественников. Сейчас главный раздел — ЮАР и Африка с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Есть также материалы о Бразилии, Сальвадоре и Сербии. Мы пишем коротко, по делу и всегда указываем источники."
+             if l == "ru" else "News and practical guides for Russian-speaking and English-speaking expats, relocants and travellers. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia. Short, factual, and always sourced.")
+    sa_news = [a for a in news if a["country"]=="south-africa"][:3]
+    sa_c = COUNTRIES.get("south-africa")
+    if sa_c and sa_news:
+        feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
+                f'<p class="lead">{E(sa_c["intro_"+l])}</p>'
+                f'<p><a href="{href(f"/{l}/south-africa/")}">{t["more"]}</a></p>'
+                f'<div class="grid">{"".join(card(a,l) for a in sa_news)}</div></section>')
+    else:
+        feat = ""
+    qas = [a for a in arts if a["type"]=="qa"]
+    qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
     body = f"""<h1>{E(CFG['tagline'][l])}</h1><p class="lead">{E(intro)}</p><div class="ctry">{ctry}</div>
-<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
-<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>"""
+{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
+<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": CFG["tagline"][l]},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(news)]}]
@@ -161,12 +185,16 @@ def build_country(slug, l):
     arts = [a for a in ARTS if a["country"] == slug]
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для релокантов" if False else None)
-    titles = {"ru": {"serbia": "Новости Сербии на русском для релокантов", "brazil": "Новости Бразилии на русском для релокантов", "el-salvador": "Новости Сальвадора на русском для релокантов"},
-              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats"}}
-    title = titles[l][slug]
+    titles = {"ru": {"serbia": "Новости Сербии на русском для релокантов", "brazil": "Новости Бразилии на русском для релокантов", "el-salvador": "Новости Сальвадора на русском для релокантов", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне"},
+              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus"}}
+    title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
+    qas = [a for a in arts if a["type"]=="qa"]
+    qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
+    guides_html = f"<h2>{t['guides']}</h2><div class=\"grid\">{''.join(card(a,l) for a in guides)}</div>" if guides else ""
+    news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>
-<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div><h2>{t['news']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>"""
+{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
           "hasPart": [{"@type": "NewsArticle" if a["type"]=="news" else "Article", "headline": a[l]["title"], "url": url(art_path(a, l))} for a in arts]}]
@@ -176,7 +204,7 @@ def build_country(slug, l):
 STATIC = {
  "about": {
   "ru": ("О редакции", "Кто делает " , [
-    "{b} — независимое онлайн-издание для русскоязычных релокантов и экспатов. Мы рассказываем о новостях и правилах, которые влияют на жизнь иностранцев в разных странах: визы и виды на жительство, банки, налоги, безопасность, цены и важные политические события. Сейчас у нас есть разделы о Сербии, Бразилии и Сальвадоре, новые страны будут добавляться.",
+    "{b} — независимое онлайн-издание для русскоязычных релокантов и экспатов. Мы рассказываем о новостях и правилах, которые влияют на жизнь иностранцев в разных странах: визы и виды на жительство, банки, налоги, безопасность, цены и важные политические события. Главный раздел сейчас — ЮАР и Африка, с фокусом на Кейптауне: новости, визы, цены, безопасность и жизнь в стране. Также есть материалы о Бразилии, Сальвадоре и Сербии; новые страны будут добавляться.",
     "## Редакция",
     "Материалы готовит {b} — Редакция (Editorial Team): небольшая команда авторов и редакторов, которые сами прошли через переезд. Мы публикуем материалы от имени редакции и отвечаем за них коллективно.",
     "## Редакционные принципы",
@@ -188,7 +216,7 @@ STATIC = {
     "## Исправления",
     "Если вы нашли ошибку или неточность, напишите нам через страницу «Контакты». Мы проверим информацию и исправим материал с пометкой об обновлении."]),
   "en": ("About us", "", [
-    "{b} is an independent online publication for expats and relocants. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. We currently have sections on Serbia, Brazil and El Salvador, and more countries will follow.",
+    "{b} is an independent online publication for expats and relocants. We cover the news and rules that shape the lives of foreigners in different countries: visas and residence permits, banking, taxes, safety, prices and major political events. Our lead section is South Africa & Africa, with a Cape Town focus: news, visas, prices, safety and everyday life. We also cover Brazil, El Salvador and Serbia, and more countries will follow.",
     "## Editorial Team",
     "Stories are produced by the {b} Editorial Team, a small group of writers and editors who have been through relocation themselves. We publish under the editorial team's name and take collective responsibility for our work.",
     "## Editorial principles",
