@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://outposttimes.com/sitemap.xml
 Sitemap: https://outposttimes.com/news-sitemap.xml
 Sitemap: https://outposttimes.com/sitemap-south-africa.xml
+Sitemap: https://outposttimes.com/sitemap-africa.xml
