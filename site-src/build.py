@@ -7,8 +7,8 @@ from content import serbia, brazil, el_salvador, south_africa
 from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
-from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz
-GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz]
+from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
+GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c]
 import directory, theme
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -599,8 +599,8 @@ def build_country(slug, l):
     arts = [a for a in ARTS if a["country"] == slug]
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
-    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Новости Бразилии на русском для живущих за границей", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне", "kenya": "Кения для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "egypt": "Египет для русскоязычных: гайды по визе, жизни в Хургаде и Шарме, деньгам", "morocco": "Марокко для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "tanzania": "Танзания и Занзибар для русскоязычных: визы, жизнь, деньги, безопасность"},
-              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil news for expats", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
+    titles = {"ru": {"serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне", "kenya": "Кения для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "egypt": "Египет для русскоязычных: гайды по визе, жизни в Хургаде и Шарме, деньгам", "morocco": "Марокко для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "tanzania": "Танзания и Занзибар для русскоязычных: визы, жизнь, деньги, безопасность"},
+              "en": {"serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]
@@ -612,6 +612,16 @@ def build_country(slug, l):
         dir_html = ct_feature(l) + city_feature(l, 'jhb') + city_feature(l, 'pta') + africa_block(l) + dir_html
     elif slug in AFRICA_NEW:
         guides_html += africa_related_html(l, slug)
+    elif slug == "brazil" and guides:
+        gmap = {a["slug"]: a for a in guides}; used = set(); parts = []
+        for (gru, gen), sl in guides_br_c.BR_GROUPS:
+            items = [gmap[x] for x in sl if x in gmap]
+            if not items: continue
+            used.update(a["slug"] for a in items)
+            parts.append(f"<h3>{E(gru if l == 'ru' else gen)}</h3><div class=\"grid\">{''.join(card(a,l) for a in items)}</div>")
+        rest = [a for a in guides if a["slug"] not in used]
+        if rest: parts.append(f"<h3>{'Другое' if l == 'ru' else 'More'}</h3><div class=\"grid\">{''.join(card(a,l) for a in rest)}</div>")
+        guides_html = f"<h2>{t['guides']}</h2>" + "".join(parts)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{hub_fig}
 {dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
@@ -939,7 +949,7 @@ def main():
         for k in STATIC: build_static(k, l); paths.append((f"/{l}/{k}/", NOW))
         rss(l)
     rss_root()
-    for s_ in AFRICA_NEW + ["south-africa"]:
+    for s_ in AFRICA_NEW + ["south-africa", "brazil"]:
         for l in LANGS:
             cas = [a for a in ARTS if a["country"] == s_]
             write_rss(f"/{l}/{s_}/rss.xml", f"{brand(l)}: {COUNTRIES[s_][l]}", url(f"/{l}/{s_}/"), url(f"/{l}/{s_}/rss.xml"), COUNTRIES[s_]["intro_" + l], l, rss_items(cas, l))
@@ -950,7 +960,9 @@ def main():
     write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
     af = [(p, lm) for p, lm in paths if any(f'/{x}/' in p for x in AFRICA_NEW)]
     write('/sitemap-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in af) + '</urlset>')
-    rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\n"
+    br = [(p, lm) for p, lm in paths if '/brazil/' in p]
+    write('/sitemap-brazil.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in br) + '</urlset>')
+    rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\nSitemap: {url('/sitemap-brazil.xml')}\n"
     open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))

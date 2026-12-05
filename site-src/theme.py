@@ -17,6 +17,12 @@ ALT = {
  "canalwalk": ("Интерьер торгового центра Canal Walk", "Canal Walk shopping centre interior"), "lionshead": ("Лайонс-Хед на закате", "Lion's Head at dusk"),
  "kenya": ("Панорама Найроби", "Nairobi skyline"), "egypt": ("Марина в Хургаде", "Hurghada Marina"),
  "morocco": ("Площадь Джема-эль-Фна в Марракеше", "Jemaa el-Fnaa square, Marrakech"), "zanzibar": ("Пляж Нунгви на Занзибаре", "Nungwi Beach, Zanzibar"),
+ "br-rio": ("Рио-де-Жанейро и статуя Христа-Искупителя, вид с Сахарной головы", "Rio de Janeiro and Christ the Redeemer seen from Sugarloaf Mountain"),
+ "br-copacabana": ("Пляж Копакабана в Рио-де-Жанейро", "Copacabana beach, Rio de Janeiro"),
+ "br-saopaulo": ("Парк Ибирапуэра и Авенида Паулиста в Сан-Паулу", "Ibirapuera Park and Avenida Paulista, São Paulo"),
+ "br-floripa": ("Мост Эрсилиу Луз во Флорианополисе", "Hercílio Luz Bridge, Florianópolis"),
+ "br-iguacu": ("Водопады Игуасу с бразильской стороны", "Iguaçu Falls from the Brazilian side"),
+ "br-salvador": ("Площадь Ларгу-ду-Пелуриньу в Салвадоре", "Largo do Pelourinho, Salvador"),
 }
 ART_IMG = {
  "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",
@@ -34,10 +40,11 @@ ART_IMG = {
  "cape-town-cost-of-living-and-rent-2026": "rand", "cape-town-safety-districts-and-places-2026": "lionshead",
  "kak-vehat-v-yuar-grazhdaninu-rossii-2026": "airport", "bezopasen-li-keptaun-v-kakikh-rajonakh-zhit": "lionshead",
  "skolko-stoit-zhizn-v-keptaune-v-randakh": "rand", "dengi-karty-i-banki-v-yuar": "rand", "sim-internet-transport-i-load-shedding-v-keptaune": "bus",
+ "brazil-digital-nomad-visa-guide-2026": "br-floripa",
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+COUNTRY_IMG = {"brazil": "br-rio", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
 CAPE_TOWN_IMG = "hero-capetown"
 JOHANNESBURG_IMG = "jhb-hero"
 PRETORIA_IMG = "pta-hero"

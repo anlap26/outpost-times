@@ -238,5 +238,53 @@
   "artist": "SpringbokSam",
   "page": "https://commons.wikimedia.org/wiki/File:Streetscape_in_Brooklyn,_Pretoria.jpg",
   "query": "Streetscape in Brooklyn, Pretoria.jpg"
+ },
+ "br-rio": {
+  "file": "Rio skyline and Cristo Redentor from Sugarloaf Mountain, Brazil.jpg",
+  "lic": "CC0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg",
+  "query": "Rio de Janeiro skyline Cristo Redentor"
+ },
+ "br-copacabana": {
+  "file": "Copacabana, Rio de Janeiro.jpg",
+  "lic": "CC0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Copacabana%2C_Rio_de_Janeiro.jpg",
+  "query": "Copacabana beach"
+ },
+ "br-saopaulo": {
+  "file": "Parque Ibirapuera com Avenida Paulista.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Sérgio Valle Duarte",
+  "page": "https://commons.wikimedia.org/wiki/File:Parque_Ibirapuera_com_Avenida_Paulista.jpg",
+  "query": "Ibirapuera Avenida Paulista"
+ },
+ "br-floripa": {
+  "file": "Ponte Hercílio Luz - Florianópolis - 20220911165825.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Agnaldo Servo",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponte_Herc%C3%ADlio_Luz_-_Florian%C3%B3polis_-_20220911165825.jpg",
+  "query": "Ponte Hercilio Luz Florianopolis"
+ },
+ "br-iguacu": {
+  "file": "00 1838 Iguazu Falls from the Brazilian side.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "W. Bulach",
+  "page": "https://commons.wikimedia.org/wiki/File:00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg",
+  "query": "Iguazu Falls Brazilian side"
+ },
+ "br-salvador": {
+  "file": "Apr2024. View of Largo do Pelourinho, Salvador, Bahia, Brazil 06.jpg",
+  "lic": "CC0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Ridiculopathy",
+  "page": "https://commons.wikimedia.org/wiki/File:Apr2024._View_of_Largo_do_Pelourinho%2C_Salvador%2C_Bahia%2C_Brazil_06.jpg",
+  "query": "Pelourinho Salvador"
  }
 }
