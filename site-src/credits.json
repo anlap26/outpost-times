@@ -166,5 +166,77 @@
   "artist": "Paul W",
   "page": "https://commons.wikimedia.org/wiki/File:Bathers_on_Nungwi_Beach,_Zanzibar,_Tanzania.jpg",
   "query": "zanzibar"
+ },
+ "jhb-hero": {
+  "file": "Johannesburg skyline 2017.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Mark Hillary",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannesburg_skyline_2017.jpg",
+  "query": "Johannesburg skyline 2017.jpg"
+ },
+ "jhb-rosebank": {
+  "file": "Tyrwhitt Street in Rosebank June 2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nick-D",
+  "page": "https://commons.wikimedia.org/wiki/File:Tyrwhitt_Street_in_Rosebank_June_2026.jpg",
+  "query": "Tyrwhitt Street in Rosebank June 2026.jpg"
+ },
+ "jhb-sandton": {
+  "file": "Nelson Mandela Square, Sandton City Johannesburg.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mmaua1",
+  "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_Square,_Sandton_City_Johannesburg.jpg",
+  "query": "Nelson Mandela Square, Sandton City Johannesburg.jpg"
+ },
+ "jhb-gautrain": {
+  "file": "Sandton Gautrain Station.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nolween",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandton_Gautrain_Station.JPG",
+  "query": "Sandton Gautrain Station.JPG"
+ },
+ "jhb-hospital": {
+  "file": "Charlotte.Maxeke. Joburg.Hospital.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ekem",
+  "page": "https://commons.wikimedia.org/wiki/File:Charlotte.Maxeke._Joburg.Hospital.JPG",
+  "query": "Charlotte.Maxeke. Joburg.Hospital.JPG"
+ },
+ "pta-hero": {
+  "file": "Union Buildings Pretoria 03.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ruby D-Brown",
+  "page": "https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_03.jpg",
+  "query": "Union Buildings Pretoria 03.jpg"
+ },
+ "pta-jacaranda": {
+  "file": "Jacaranda Trees, Becket Street Pretoria.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Paul Saad",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacaranda_Trees,_Becket_Street_Pretoria.jpg",
+  "query": "Jacaranda Trees, Becket Street Pretoria.jpg"
+ },
+ "pta-menlyn": {
+  "file": "Menlyn Maine, Pretoria.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SpringbokSam",
+  "page": "https://commons.wikimedia.org/wiki/File:Menlyn_Maine,_Pretoria.jpg",
+  "query": "Menlyn Maine, Pretoria.jpg"
+ },
+ "pta-brooklyn": {
+  "file": "Streetscape in Brooklyn, Pretoria.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "SpringbokSam",
+  "page": "https://commons.wikimedia.org/wiki/File:Streetscape_in_Brooklyn,_Pretoria.jpg",
+  "query": "Streetscape in Brooklyn, Pretoria.jpg"
  }
 }

@@ -2,6 +2,11 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "jhb-hero": ("Панорама центра Йоханнесбурга", "Aerial view of central Johannesburg"), "jhb-rosebank": ("Улица Тирвитт в Роузбанке, Йоханнесбург", "Tyrwhitt Street in Rosebank, Johannesburg"),
+ "jhb-sandton": ("Площадь Нельсона Манделы в Сандтон-сити, Йоханнесбург", "Nelson Mandela Square, Sandton City, Johannesburg"), "jhb-gautrain": ("Станция Gautrain в Сандтоне", "Sandton Gautrain station"),
+ "jhb-hospital": ("Больница Charlotte Maxeke в Йоханнесбурге", "Charlotte Maxeke Johannesburg Academic Hospital"), "pta-hero": ("Здание Union Buildings в Претории", "The Union Buildings, Pretoria"),
+ "pta-jacaranda": ("Цветущие джакаранды на улице в Претории", "Jacaranda trees in bloom on a Pretoria street"), "pta-menlyn": ("Район Менлин-Мейн в Претории", "Menlyn Maine, Pretoria"),
+ "pta-brooklyn": ("Зелёная аллея в районе Бруклин, Претория", "A tree-lined path in Brooklyn, Pretoria"),
  "world-2027": ("Обложка спецвыпуска «Мир в 2027»", "Cover of the special issue The World in 2027"),
  "hero-capetown": ("Кейптаун и Столовая гора", "Cape Town and Table Mountain"), "bokaap": ("Цветные дома Бо-Каап в Кейптауне", "Colourful houses of Bo-Kaap, Cape Town"),
  "penguins": ("Пингвины на пляже Боулдерс", "Penguins at Boulders Beach"), "airport": ("Зона вылета международного аэропорта Кейптауна", "International departures at Cape Town Airport"),
@@ -14,6 +19,8 @@ ALT = {
  "morocco": ("Площадь Джема-эль-Фна в Марракеше", "Jemaa el-Fnaa square, Marrakech"), "zanzibar": ("Пляж Нунгви на Занзибаре", "Nungwi Beach, Zanzibar"),
 }
 ART_IMG = {
+ "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",
+ "pretoria-where-to-live-districts-embassy-belt-2026": "pta-jacaranda", "pretoria-rent-cost-of-living-2026": "pta-menlyn", "pretoria-embassies-home-affairs-vfs-visa-offices-2026": "pta-brooklyn",
  "kenya-eta-class-n-digital-nomad-permit-russians-2026": "kenya", "nairobi-cost-of-living-rent-2026": "kenya", "kenya-money-cards-transfers-russians-2026": "kenya", "kenya-healthcare-insurance-nairobi-hospitals-2026": "kenya", "kenya-safety-best-areas-nairobi-mombasa-diani-2026": "kenya",
  "egypt-visa-russians-2026-sinai-stamp-residence-by-property": "egypt", "egypt-cost-of-living-hurghada-cairo-rent-2026": "egypt", "egypt-money-cards-russians-mir-unionpay-vtb-qr-2026": "egypt", "egypt-healthcare-hurghada-sharm-cairo-hospitals-2026": "egypt", "egypt-safety-best-places-hurghada-sharm-cairo-2026": "egypt",
  "morocco-visa-free-90-days-residence-card-russians-2026": "morocco", "morocco-cost-of-living-rent-casablanca-marrakech-2026": "morocco", "morocco-money-cards-dirham-transfers-russians-2026": "morocco", "morocco-healthcare-insurance-clinics-2026": "morocco", "morocco-safety-best-cities-to-live-2026": "morocco",
@@ -32,6 +39,8 @@ ART_IMG = {
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
 COUNTRY_IMG = {"south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
 CAPE_TOWN_IMG = "hero-capetown"
+JOHANNESBURG_IMG = "jhb-hero"
+PRETORIA_IMG = "pta-hero"
 
 def credit_text(key, l):
     c = CREDITS.get(key)

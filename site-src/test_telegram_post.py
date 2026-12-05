@@ -56,7 +56,7 @@ class CollectTests(unittest.TestCase):
 
     def test_expected_count(self):
         # 8 news + 8 guides + 5 Q&A + 7 directory categories
-        self.assertEqual(len(self.items), 52)
+        self.assertEqual(len(self.items), 59)
 
 
 class CaptionAndTopicsTests(unittest.TestCase):

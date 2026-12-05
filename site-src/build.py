@@ -6,7 +6,7 @@ import sys
 from content import serbia, brazil, el_salvador, south_africa
 from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
-from content import kenya, egypt, morocco, tanzania, cape_town
+from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 import directory, theme
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -17,7 +17,7 @@ BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + world.ARTICLES + world_2027.ARTICLES
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + johannesburg.ARTICLES + pretoria.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + world.ARTICLES + world_2027.ARTICLES
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -443,7 +443,7 @@ CT_TXT = {
         "kw": "Кейптаун, переезд в Кейптаун, жизнь в Кейптауне, где жить в Кейптауне, аренда в Кейптауне, школы Кейптаун, медицина Кейптаун, load shedding Кейптаун, вода Кейптаун, Кейптаун для русских, справочник Кейптаун",
         "intro": "Кейптаун — главный город нашего раздела об Африке. Здесь собраны гайды для переезда и жизни, свежие новости и справочник с адресами. Все материалы со ссылками на источники; цены в рандах даны как ориентиры.",
         "h_guides": "Практические гайды", "h_news": "Новости Кейптауна", "h_more": "Ещё о ЮАР и Кейптауне", "h_dir": "Справочник Кейптауна", "h_faq": "Коротко о Кейптауне",
-        "johannesburg": "Йоханнесбург и Претория: отдельные материалы пока не опубликованы; они готовятся.",
+        "johannesburg": "Другие города ЮАР:",
         "faq": [("С чего начать переезд в Кейптаун?", "С визы и въезда (см. гайд по визе в ЮАР), затем с выбора района и аренды: ориентиры по ценам собраны в гайде «Где жить в Кейптауне»."),
                 ("Есть ли в Кейптауне load shedding?", "По Eskom, на 4 декабря 2026 года ЮАР живёт 567 дней без load shedding; Западный Кейп выведен из load reduction. Водные ограничения первого уровня действуют с 1 декабря 2026 года."),
                 ("Где найти врача, школу или обмен валюты в Кейптауне?", "В нашем справочнике Кейптауна: больницы, банки, магазины, жильё, школы и транспорт, с адресами по районам.")]},
@@ -452,7 +452,7 @@ CT_TXT = {
         "kw": "Cape Town, moving to Cape Town, living in Cape Town, where to live in Cape Town, rent in Cape Town, schools Cape Town, healthcare Cape Town, load shedding Cape Town, water Cape Town, Cape Town for expats, Cape Town directory",
         "intro": "Cape Town is the lead city of our Africa section. This page gathers guides for moving and living, the latest news and an address directory. All materials link to their sources; rand prices are given as guides.",
         "h_guides": "Practical guides", "h_news": "Cape Town news", "h_more": "More on South Africa and Cape Town", "h_dir": "Cape Town directory", "h_faq": "Cape Town in brief",
-        "johannesburg": "Johannesburg and Pretoria: dedicated materials are not published yet; they are in preparation.",
+        "johannesburg": "Other South African cities:",
         "faq": [("Where do I start a move to Cape Town?", "With the visa and entry rules (see the South Africa visa guide), then choosing a district and a rental: price guides are in the guide “Where to live in Cape Town”."),
                 ("Is there load shedding in Cape Town?", "According to Eskom, as of 4 December 2026 South Africa has gone 567 days without load shedding; the Western Cape is out of load reduction. Level 1 water restrictions apply from 1 December 2026."),
                 ("Where do I find a doctor, a school or currency exchange in Cape Town?", "In our Cape Town directory: hospitals, banks, shops, housing, schools and transport, with addresses by area.")]},
@@ -493,7 +493,7 @@ def build_ct_hub(l):
 <h1>🏙 {E(x['title'])}</h1><p class="lead">{E(x['intro'])}</p>{theme.fig(theme.CAPE_TOWN_IMG, l, sys.modules[__name__])}
 <h2>{x['h_guides']}</h2>{grid(new)}<h2>{x['h_news']}</h2>{grid(news)}<h2>{x['h_more']}</h2>{grid(old)}
 <h2>{x['h_dir']}</h2><div class="grid">{dcards}</div><p><a href="{href(directory.cat_path(l, None))}">{E(directory.D.HUB[l]['title'])} →</a></p>
-<h2>{x['h_faq']}</h2>{''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq)}<p>{E(x['johannesburg'])}</p>{chat_block('south-africa', l)}"""
+<h2>{x['h_faq']}</h2>{''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq)}<p>{E(x['johannesburg'])} <a href="{href(JHB_PATH(l))}">{"Йоханнесбург" if l == "ru" else "Johannesburg"}</a> · <a href="{href(PTA_PATH(l))}">{"Претория" if l == "ru" else "Pretoria"}</a></p>{chat_block('south-africa', l)}"""
     rel = africa_related_html(l, "south-africa")
     body += rel
     items = new + news + old
@@ -505,6 +505,85 @@ def build_ct_hub(l):
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a[l]["title"], "url": url(art_path(a, l))} for i, a in enumerate(items)]},
           faq_ld(faq)]
     write(path, page(l, path, x["title"], x["desc"], x["kw"], body, ld, img=theme.CAPE_TOWN_IMG))
+
+JHB_PATH = lambda l: f"/{l}/south-africa/johannesburg/"
+PTA_PATH = lambda l: f"/{l}/south-africa/pretoria/"
+CITY_NEWS = ["eskom-567-days-without-load-shedding-december-2026", "south-africa-eta-evisa-portal-changes-2026"]
+CITY_MORE = ["south-africa-visa-entry-rules-for-russians-2026", "south-africa-remote-work-visa-digital-nomad-2026", "dengi-karty-i-banki-v-yuar",
+             "south-africa-driving-licence-car-rental-2026", "russian-consulate-cape-town-embassy-pretoria-contacts"]
+CITY = {
+ "jhb": {"path": JHB_PATH, "mod": johannesburg, "img": theme.JOHANNESBURG_IMG, "en_name": "Johannesburg", "ru_name": "Йоханнесбург", "other": "pta",
+         "news": CITY_NEWS, "more": CITY_MORE,
+         "ru": {"title": "Йоханнесбург для переезда и жизни: районы, аренда, транспорт, безопасность и медицина",
+                "desc": "Практические гайды по Йоханнесбургу: где жить, сколько стоит аренда и жизнь в рандах, Gautrain и безопасность на дорогах, частные больницы и страховка. Данные 2026 года со ссылками на источники.",
+                "kw": "Йоханнесбург, переезд в Йоханнесбург, жизнь в Йоханнесбурге, где жить в Йоханнесбурге, аренда в Йоханнесбурге, Сандтон, Роузбанк, Gautrain, медицина Йоханнесбург, безопасность Йоханнесбург",
+                "intro": "Йоханнесбург — крупнейший город ЮАР и её деловой центр. Здесь собраны практические гайды для переезда: районы и безопасность, бюджет в рандах, транспорт и медицина. Цены даны как ориентиры на конец 2026 года, под каждым гайдом указаны источники.",
+                "h_guides": "Практические гайды", "h_news": "Новости ЮАР, важные для переезда", "h_more": "Ещё о ЮАР", "h_faq": "Коротко о Йоханнесбурге", "h_next": "Столица рядом:",
+                "faq": [("С чего начать переезд в Йоханнесбург?", "С въезда и документов (см. гайд по визе в ЮАР), затем с района и аренды: ориентиры по ценам собраны в гайдах «Где жить» и «Сколько стоит жизнь». Заявления на визы и разрешения внутри страны принимает VFS Global, его центр в Йоханнесбурге находится в Rivonia Village."),
+                        ("Нужна ли машина в Йоханнесбурге?", "На практике да: город разбросан, а общественный транспорт хорошо работает в основном вдоль линии Gautrain между Роузбанком, Сандтоном и аэропортом."),
+                        ("Есть ли в Йоханнесбурге load shedding?", "По Eskom, на 4 декабря 2026 года ЮАР живёт 567 дней без load shedding. Но в части Гаутенга бывают ограничения нагрузки, поэтому резервное питание остаётся обычной статьёй расходов.")]},
+         "en": {"title": "Johannesburg for moving and living: districts, rents, transport, safety and healthcare",
+                "desc": "Practical guides to Johannesburg: where to live, rents and the cost of living in rand, the Gautrain and road safety, private hospitals and medical aid. 2026 data with source links.",
+                "kw": "Johannesburg, moving to Johannesburg, living in Johannesburg, where to live in Johannesburg, rent in Johannesburg, Sandton, Rosebank, Gautrain, healthcare Johannesburg, safety Johannesburg",
+                "intro": "Johannesburg is South Africa's biggest city and its business hub. This page gathers practical guides for moving: districts and safety, a budget in rand, transport and healthcare. Prices are given as guides for late 2026, and every guide lists its sources.",
+                "h_guides": "Practical guides", "h_news": "South Africa news that matters for a move", "h_more": "More on South Africa", "h_faq": "Johannesburg in brief", "h_next": "The capital next door:",
+                "faq": [("Where do I start a move to Johannesburg?", "With entry and documents (see the South Africa visa guide), then a district and a rental: price guides are in “Where to live” and “Cost of living”. Visa and permit applications inside the country go through VFS Global, whose Johannesburg centre is in Rivonia Village."),
+                        ("Do I need a car in Johannesburg?", "In practice yes: the city is spread out, and public transport works well mainly along the Gautrain line between Rosebank, Sandton and the airport."),
+                        ("Is there load shedding in Johannesburg?", "According to Eskom, as of 4 December 2026 South Africa has gone 567 days without load shedding. But load reduction can still hit parts of Gauteng, so backup power remains an ordinary expense.")]}},
+ "pta": {"path": PTA_PATH, "mod": pretoria, "img": theme.PRETORIA_IMG, "en_name": "Pretoria", "ru_name": "Претория", "other": "jhb",
+         "news": CITY_NEWS[1:], "more": CITY_MORE,
+         "ru": {"title": "Претория: районы, аренда, посольства и Home Affairs для жизни и переезда",
+                "desc": "Практические гайды по Претории: районы и безопасность, аренда и цены в рандах, адреса посольств, Home Affairs и визовые центры VFS Global. Данные 2026 года со ссылками на источники.",
+                "kw": "Претория, переезд в Преторию, жизнь в Претории, где жить в Претории, аренда в Претории, посольства в Претории, Home Affairs Претория, VFS Global Претория, Уотерклуф, Менлин",
+                "intro": "Претория — административная столица ЮАР: министерства, Union Buildings и больше сотни посольств. Здесь собраны гайды по районам, аренде и расходам, а также адреса посольств, Home Affairs и визовых центров. Цены даны как ориентиры на конец 2026 года, под каждым гайдом указаны источники.",
+                "h_guides": "Практические гайды", "h_news": "Новости ЮАР, важные для переезда", "h_more": "Ещё о ЮАР", "h_faq": "Коротко о Претории", "h_next": "Коммерческая столица рядом:",
+                "faq": [("Где в Претории посольства?", "Основной посольский район — Макленик, Хилкрест и Аркадия рядом с Университетом Претории; ряд посольств находится в Бруклине и Уотерклуфе. Адреса посольств России, Украины, Беларуси, Казахстана, Великобритании и США собраны в нашем гайде."),
+                        ("Куда подавать документы на визу, если я в Претории?", "По разъяснению DHA, все иммиграционные заявления принимает VFS Global. Центр в Претории находится в Cherry Lane Office Park, 114 Fehrsen Street, Nieuw Muckleneuk."),
+                        ("Почему в Претории пропадает свет, если нет load shedding?", "Городская сеть Тшване работает с перебоями независимо от Eskom: сказываются износ сети и аварии на подстанциях. Перед арендой спросите у хозяина про резервное питание.")]},
+         "en": {"title": "Pretoria: districts, rents, embassies and Home Affairs for living and moving",
+                "desc": "Practical guides to Pretoria: districts and safety, rents and prices in rand, embassy addresses, Home Affairs and VFS Global visa centres. 2026 data with source links.",
+                "kw": "Pretoria, moving to Pretoria, living in Pretoria, where to live in Pretoria, rent in Pretoria, embassies in Pretoria, Home Affairs Pretoria, VFS Global Pretoria, Waterkloof, Menlyn",
+                "intro": "Pretoria is South Africa's administrative capital: the ministries, the Union Buildings and well over 100 embassies. This page gathers guides to districts, rents and costs, plus addresses for embassies, Home Affairs and visa centres. Prices are given as guides for late 2026, and every guide lists its sources.",
+                "h_guides": "Practical guides", "h_news": "South Africa news that matters for a move", "h_more": "More on South Africa", "h_faq": "Pretoria in brief", "h_next": "The business capital next door:",
+                "faq": [("Where are the embassies in Pretoria?", "The main embassy district is Muckleneuk, Hillcrest and Arcadia next to the University of Pretoria; some missions are in Brooklyn and Waterkloof. Addresses for the embassies of Russia, Ukraine, Belarus, Kazakhstan, the UK and the US are in our guide."),
+                        ("Where do I lodge a visa application if I am in Pretoria?", "According to DHA, VFS Global takes all immigration applications. The Pretoria centre is at Cherry Lane Office Park, 114 Fehrsen Street, Nieuw Muckleneuk."),
+                        ("Why does Pretoria have power cuts when there is no load shedding?", "The City of Tshwane's own network is struggling independently of Eskom, because of ageing infrastructure and substation failures. Ask the landlord about backup power before renting.")]}},
+}
+
+def city_feature(l, key):
+    c = CITY[key]; x = c[l]
+    return (f'<section class="feature"><p class="tag">🏙 {c["ru_name"] if l == "ru" else c["en_name"]}</p><h2><a href="{href(c["path"](l))}">{E(x["title"])}</a></h2>'
+            f'<p>{E(x["desc"])}</p></section>')
+
+def city_related_html(l, slugs):
+    cards = "".join(card(a, l) for a in _by(slugs))
+    return (f'<!-- related:start --><section class="related-pages" aria-labelledby="related-h"><h2 id="related-h">{T[l]["related"]}</h2>'
+            f'<div class="grid">{cards}</div></section><!-- related:end -->')
+
+def build_city_hub(l, key):
+    t, c = T[l], CITY[key]; x = c[l]; path = c["path"](l); sa = COUNTRIES["south-africa"]
+    name = c["ru_name"] if l == "ru" else c["en_name"]; other = CITY[c["other"]]
+    crumbs = [(brand(l), f"/{l}/"), (sa[l], f"/{l}/south-africa/"), (name, path)]
+    new = _by([a["slug"] for a in c["mod"].ARTICLES]); news = _by(c["news"]); more = _by(c["more"])
+    grid = lambda arts: f'<div class="grid">{"".join(card(a, l) for a in arts)}</div>'
+    faq = x["faq"]
+    ct_name = "Кейптаун" if l == "ru" else "Cape Town"
+    nxt = (f'<p>{x["h_next"]} <a href="{href(other["path"](l))}">{other["ru_name"] if l == "ru" else other["en_name"]}</a> · '
+           f'<a href="{href(CT_PATH(l))}">{ct_name}</a></p>')
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/south-africa/')}">{E(sa[l])}</a> › {E(name)}</div>
+<h1>🏙 {E(x['title'])}</h1><p class="lead">{E(x['intro'])}</p>{theme.fig(c['img'], l, sys.modules[__name__])}
+<h2>{x['h_guides']}</h2>{grid(new)}<h2>{x['h_news']}</h2>{grid(news)}<h2>{x['h_more']}</h2>{grid(more)}
+<h2>{x['h_faq']}</h2>{''.join(f'<h3>{E(q)}</h3><p>{E(a)}</p>' for q, a in faq)}{nxt}{chat_block('south-africa', l)}"""
+    body += city_related_html(l, [a["slug"] for a in new[:2]] + [a["slug"] for a in other["mod"].ARTICLES[:2]] + ["cape-town-where-to-live-districts-rent-safety-2026", "south-africa-visa-entry-rules-for-russians-2026"])
+    items = new + news + more
+    ld = [org_ld(l), crumbs_ld(crumbs),
+          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": NOW,
+           "about": {"@type": "City", "name": c["en_name"], "containedInPlace": {"@type": "Country", "name": "South Africa"}},
+           "isPartOf": {"@id": url(f"/{l}/#website")}},
+          {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items),
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a[l]["title"], "url": url(art_path(a, l))} for i, a in enumerate(items)]},
+          faq_ld(faq)]
+    write(path, page(l, path, x["title"], x["desc"], x["kw"], body, ld, img=c["img"]))
 
 def build_country(slug, l):
     c, t = COUNTRIES[slug], T[l]; path = f"/{l}/{slug}/"
@@ -521,7 +600,7 @@ def build_country(slug, l):
     news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
     dir_html = directory.dir_block(l) if slug == "south-africa" else ""
     if slug == "south-africa":
-        dir_html = ct_feature(l) + africa_block(l) + dir_html
+        dir_html = ct_feature(l) + city_feature(l, 'jhb') + city_feature(l, 'pta') + africa_block(l) + dir_html
     elif slug in AFRICA_NEW:
         guides_html += africa_related_html(l, slug)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
@@ -840,6 +919,7 @@ def main():
         build_home(l); paths.append((f"/{l}/", NOW))
         for s in COUNTRIES: build_country(s, l); paths.append((f"/{l}/{s}/", NOW))
         build_ct_hub(l); paths.append((CT_PATH(l), NOW))
+        for ck in CITY: build_city_hub(l, ck); paths.append((CITY[ck]["path"](l), NOW))
         for a in ARTS:
             assert wordcount(a, l) >= (200 if a["country"] == "world" else 300), (a["slug"], l, wordcount(a, l))
             build_article(a, l); paths.append((art_path(a, l), a["date"]))

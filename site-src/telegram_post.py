@@ -226,7 +226,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     import theme
     from content import brazil, el_salvador, sa_directory, sa_guides_a, sa_guides_b
     from content import sa_guides_c, sa_guides_d, serbia, south_africa, world
-    from content import cape_town, egypt, kenya, morocco, tanzania
+    from content import cape_town, egypt, johannesburg, kenya, morocco, pretoria, tanzania
 
     cfg = cfg if cfg is not None else load_site()
     extras = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
@@ -237,6 +237,8 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + south_africa.ARTICLES
         + extras
         + cape_town.ARTICLES
+        + johannesburg.ARTICLES
+        + pretoria.ARTICLES
         + kenya.ARTICLES
         + egypt.ARTICLES
         + morocco.ARTICLES
