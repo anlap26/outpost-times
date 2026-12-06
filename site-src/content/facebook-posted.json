@@ -128,6 +128,12 @@
       "post_id": "122095401903579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-residence-permit-renewal-mcs-permits-new-application-2026/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095403085579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -205,7 +211,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 4
+      "news": 5
     }
   }
 }
