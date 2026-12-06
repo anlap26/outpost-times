@@ -403,11 +403,17 @@
       "bucket": "news",
       "post_id": "122095432935579274",
       "status": "sent"
+    },
+    "/ru/world/world-in-2027-expat-forecast/": {
+      "at": "2026-12-06T14:39:15Z",
+      "bucket": "backlog",
+      "post_id": "122095679181579274",
+      "status": "sent"
     }
   },
   "usage": {
     "2026-12-06": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 4,
       "news": 35
     }
