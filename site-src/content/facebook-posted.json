@@ -236,6 +236,12 @@
       "post_id": "122095440051579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-economy-growth-imf-4-5-percent/": {
+      "at": "2026-12-06T09:49:28Z",
+      "bucket": "backlog",
+      "post_id": "122095498365579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-zero-homicides-289-days-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -395,7 +401,7 @@
   },
   "usage": {
     "2026-12-06": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 4,
       "news": 35
     }
