@@ -1,0 +1,68 @@
+"""Hero and in-body photos for the Serbia section (all Wikimedia Commons, credits in credits.json)."""
+ALT = {
+ "rs-belgrade": ("Крепость Калемегдан в Белграде", "Kalemegdan fortress in Belgrade"),
+ "rs-petrovaradin": ("Петроварадинская крепость в Нови-Саде", "Petrovaradin fortress in Novi Sad"),
+ "rs-nis": ("Ворота Нишской крепости", "The gate of Niš fortress"),
+ "rs-tram": ("Трамвай второй линии в Белграде", "A line 2 tram in Belgrade"),
+ "rs-kalenic": ("Прилавки на Каленичевом рынке в Белграде", "Stalls at Kalenić green market in Belgrade"),
+ "rs-zemun": ("Башня Гардош над Земуном", "Gardoš tower above Zemun"),
+ "rs-usce": ("Башня Ушће в Новом Белграде", "Ušće tower in New Belgrade"),
+ "rs-airport": ("Терминал 2 аэропорта Белграда", "Terminal 2 at Belgrade airport"),
+ "rs-sava": ("Мозаики в куполе Храма Святого Саввы", "Mosaics in the dome of the Temple of Saint Sava"),
+ "rs-zlatibor": ("Холмы Златибора", "The hills of Zlatibor"),
+ "rs-knez": ("Улица Кнез Михаила в Белграде в дождь", "Knez Mihailova street in Belgrade on a rainy day"),
+ "rs-assembly": ("Здание Народной скупщины Сербии", "The National Assembly building of Serbia"),
+ "rs-novisad": ("Площадь Свободы в Нови-Саде", "Freedom Square in Novi Sad"),
+ "rs-horgos": ("Пограничный пункт Хоргош на границе с Венгрией", "Horgoš border crossing with Hungary"),
+ "rs-tara": ("Смотровая площадка Баньска стена на Таре", "Banjska stena viewpoint on Tara"),
+ "rs-drina": ("Домик на скале посреди Дрины", "The house on a rock in the Drina river"),
+ "rs-nbs": ("Интерьер здания Народного банка Сербии", "Inside the National Bank of Serbia building"),
+ "rs-bus": ("Городской автобус в Белграде", "A city bus in Belgrade"),
+ "rs-kopaonik": ("Горнолыжная трасса на Копаонике", "A ski run at Kopaonik"),
+ "rs-studenica": ("Монастырь Студеница", "Studenica monastery"),
+ "rs-dorcol": ("Жилые дома на Дорчоле", "Apartment blocks in Dorćol"),
+ "rs-prokop": ("Поезд на станции Белград-Центр (Прокоп)", "A train at Belgrade Centre station (Prokop)"),
+ "rs-djavolja": ("Земляные пирамиды Дьявольского города", "The earth pyramids of Devil's Town"),
+}
+P = "serbia-"
+_M = {
+ "entry-rules-visa-free-by-citizenship-2026": ("rs-airport", "rs-horgos", "rs-knez"),
+ "white-card-address-registration-2026": ("rs-dorcol", "rs-knez", "rs-assembly"),
+ "single-permit-work-employment-foreigners-2026": ("rs-usce", "rs-assembly", "rs-tram"),
+ "ebs-pib-e-signature-documents-foreigners-2026": ("rs-assembly", "rs-nbs", "rs-knez"),
+ "permanent-residence-citizenship-2026": ("rs-sava", "rs-assembly", "rs-belgrade"),
+ "family-reunification-residence-2026": ("rs-novisad", "rs-dorcol", "rs-kalenic"),
+ "residence-diploma-investor-startup-property-2026": ("rs-usce", "rs-nbs", "rs-dorcol"),
+ "remote-work-digital-nomads-2026": ("rs-knez", "rs-usce", "rs-zlatibor"),
+ "bank-account-foreigners-2026": ("rs-nbs", "rs-usce", "rs-knez"),
+ "cards-money-transfers-from-russia-2026": ("rs-nbs", "rs-knez", "rs-airport"),
+ "pausal-flat-rate-entrepreneur-tax-2026": ("rs-usce", "rs-nbs", "rs-assembly"),
+ "company-doo-registration-taxes-2026": ("rs-usce", "rs-assembly", "rs-nbs"),
+ "tax-residency-income-tax-2026": ("rs-assembly", "rs-nbs", "rs-usce"),
+ "health-insurance-rfzo-2026": ("rs-belgrade", "rs-assembly", "rs-tram"),
+ "pharmacies-prescriptions-medicines-2026": ("rs-knez", "rs-dorcol", "rs-kalenic"),
+ "renting-apartment-belgrade-2026": ("rs-dorcol", "rs-zemun", "rs-usce"),
+ "buying-property-foreigners-2026": ("rs-zemun", "rs-dorcol", "rs-zlatibor"),
+ "cost-of-living-2026": ("rs-kalenic", "rs-tram", "rs-dorcol"),
+ "supermarkets-markets-food-prices-2026": ("rs-kalenic", "rs-knez", "rs-novisad"),
+ "sim-card-esim-mts-yettel-a1-2026": ("rs-airport", "rs-knez", "rs-tram"),
+ "public-transport-taxi-driving-licence-2026": ("rs-tram", "rs-bus", "rs-prokop"),
+ "safety-emergency-numbers-2026": ("rs-knez", "rs-horgos", "rs-kopaonik"),
+ "public-holidays-2027": ("rs-sava", "rs-studenica", "rs-belgrade"),
+ "schools-kindergartens-foreigners-2026": ("rs-belgrade", "rs-dorcol", "rs-novisad"),
+ "pets-dogs-cats-entry-2026": ("rs-tara", "rs-zemun", "rs-airport"),
+ "belgrade-neighbourhoods-guide-2026": ("rs-belgrade", "rs-dorcol", "rs-zemun"),
+ "novi-sad-living-guide-2026": ("rs-novisad", "rs-petrovaradin", "rs-prokop"),
+ "nis-living-guide-2026": ("rs-nis", "rs-djavolja", "rs-kopaonik"),
+ "first-trip-what-to-see-2026": ("rs-tara", "rs-belgrade", "rs-djavolja"),
+ "residence-permit-russians-2026-guide": ("rs-assembly", "rs-dorcol", "rs-knez"),
+ "visa-runs-what-changed-2026": ("rs-horgos", "rs-airport", "rs-belgrade"),
+}
+HERO = {P + k: v[0] for k, v in _M.items()}
+BODY = {P + k: list(v[1:]) for k, v in _M.items()}
+
+def wire(arts):
+    from content import _bodyimg
+    img = {}
+    _bodyimg.apply(arts, img, body=BODY, hero=HERO, alt=ALT)
+    return img

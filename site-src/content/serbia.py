@@ -1,5 +1,123 @@
 ARTICLES = [
 {
+"slug": "serbia-black-ice-red-alert-302-accidents-december-2026",
+"related": ["serbia-public-transport-taxi-driving-licence-2026", "serbia-safety-emergency-numbers-2026", "serbia-health-insurance-rfzo-2026", "serbia-belgrade-neighbourhoods-guide-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-06",
+"sources": [("SNM", "https://snm.rs/na-crnom-vrhu-minus-sedam-crveni-meteo-alarm-zbog-poledice/"),
+            ("UNA", "https://www.una.rs/vesti/crna-hronika/mup-apeluje-na-gradane-da-ne-krecu-na-put-od-ponoci-302-saobracajne-nesrece-jedna-osoba-poginula"),
+            ("B92", "https://www.b92.net/info/drustvo/290930/mup-uputio-hitan-apel-gradjanima-na-oprez-zbog-poledice/vest")],
+"ru": {
+"title": "Гололёд в Сербии: красный метеоалерт и 302 аварии за день, в Белграде больше 220",
+"desc": "5 декабря в Белграде, Банате, Шумадии, Поморавье и на западе Сербии действовал красный метеоалерт из-за гололёда. МВД сообщило о 302 авариях с полуночи и попросило не выезжать без нужды.",
+"keywords": "гололёд Сербия, красный метеоалерт Белград, аварии Сербия декабрь 2026, погода Белград, зимняя резина Сербия, МВД Сербии предупреждение",
+"body": [
+"Пятница, 5 декабря, стала одним из самых тяжёлых дней этой зимы на дорогах Сербии. Ледяной дождь при минусовой температуре покрыл льдом дороги и тротуары почти по всей стране, а гидрометеослужба объявила красный метеоалерт — уровень «очень опасная погода» — для Белграда, Баната, западной Сербии, Шумадии и Поморавья.",
+"## Что произошло",
+"По данным портала SNM, самым холодным местом утром был Црни-Врх, где термометр показал минус семь. Около минус двух было в Белграде, Нови-Саде, Крагуеваце, Нише, Валево и ряде других городов. Предприятие «Путеви Србиjе» попросило водителей не выезжать без крайней необходимости, а тех, кто всё же едет, — пользоваться зимней резиной и цепями в холмистых и горных районах.",
+"Министерство внутренних дел и Дирекция полиции во второй половине дня выпустили срочное обращение. С полуночи на дорогах страны произошли 302 аварии: один человек погиб, ещё около 35 пострадали. Особенно тяжёлой ситуация была в Белграде, где с полуночи до 13 часов зарегистрировали 221 ДТП, и ещё десятки — в следующие полтора часа. Дорожная полиция усилила патрули и отдельно проверяет, есть ли у машин зимнее оснащение.",
+"## Что дальше",
+"Синоптики предупреждали, что холодная погода с возможным мокрым снегом и ледяным дождём сохранится и в ближайшие дни, поэтому гололёд утром и вечером остаётся вероятным даже после отмены красного уровня. Актуальные предупреждения публикует Республиканский гидрометеорологический институт (RHMZ) на своём сайте.",
+"## Что это значит для живущих в Сербии",
+"- Если вы водите, проверьте резину: зимнее оснащение в Сербии обязательно с 1 ноября по 1 апреля, и полиция сейчас проверяет его особенно внимательно. Без него грозит штраф, а полиция может запретить ехать дальше.",
+"- Если можно отложить поездку на машине в гололёд, отложите: в такие дни аварийность в Белграде вырастает в разы, а вызов эвакуатора или такси занимает долгие часы.",
+"- Пешеходам: тротуары в старых районах Белграда, особенно на спусках Врачара и Дорчола, часто не посыпают. Нескользкая обувь и осторожность на ступенях сэкономят визит в травмпункт. Скорая помощь — 194, полиция — 192, единый номер — 112.",
+"- Городской транспорт в такие дни ходит с задержками, закладывайте время на дорогу к врачу, в банк или на подачу документов.",
+]},
+"en": {
+"title": "Black ice in Serbia: a red weather alert and 302 crashes in a day, over 220 in Belgrade",
+"desc": "On 5 December a red weather alert for black ice covered Belgrade, Banat, Šumadija, Pomoravlje and western Serbia. Police reported 302 crashes since midnight and asked people not to travel unless necessary.",
+"keywords": "black ice Serbia, red weather alert Belgrade, Serbia road accidents December 2026, Belgrade weather, winter tyres Serbia, Serbia police warning",
+"body": [
+"Friday 5 December was one of the worst days of the winter so far on Serbia's roads. Freezing rain coated roads and pavements across most of the country, and the weather service issued a red alert, meaning very dangerous weather, for Belgrade, Banat, western Serbia, Šumadija and Pomoravlje.",
+"## What happened",
+"According to SNM, the coldest spot in the morning was Crni Vrh at minus seven. Belgrade, Novi Sad, Kragujevac, Niš, Valjevo and several other towns were around minus two. Roads operator Putevi Srbije asked drivers not to travel unless absolutely necessary, and told anyone who did to use winter tyres, plus chains in hilly and mountain areas.",
+"The Interior Ministry and the Police Directorate issued an urgent appeal in the afternoon. Since midnight there had been 302 crashes on the country's roads: one person was killed and around 35 were injured. Belgrade was hit hardest, with 221 crashes reported between midnight and 1 pm and dozens more in the following hour and a half. Traffic police stepped up patrols and are checking in particular whether vehicles have winter equipment.",
+"## What next",
+"Forecasters warned that cold weather with possible sleet and freezing rain would continue over the following days, so morning and evening ice remains likely even after the red level is lifted. Current warnings are published by the Republic Hydrometeorological Service (RHMZ) on its website.",
+"## What it means for people living in Serbia",
+"- If you drive, check your tyres: winter equipment is mandatory in Serbia from 1 November to 1 April, and police are checking it closely right now. Without it you face a fine, and police can stop you from driving on.",
+"- If a car trip can wait until the ice is gone, let it wait: on days like this the number of crashes in Belgrade multiplies, and tow trucks and taxis take hours to arrive.",
+"- On foot: pavements in older parts of Belgrade, especially the slopes of Vračar and Dorćol, are often not gritted. Non-slip shoes and care on steps can save you a trip to A&E. Ambulance 194, police 192, general emergency number 112.",
+"- Public transport runs late on days like this, so allow extra time to get to a doctor, a bank or a document appointment.",
+]}},
+{
+"slug": "serbia-presidential-candidates-deadline-december-2026",
+"related": ["serbia-presidential-election-27-december-2026", "serbia-residence-permit-russians-2026-guide", "serbia-white-card-address-registration-2026", "serbia-public-holidays-2027"],
+"country": "serbia", "type": "news", "date": "2026-12-06",
+"sources": [("B92 / Tanjug", "https://www.b92.net/info/politika/290857/u-nedelju-u-ponoc-istice-rok-za-podnosenje-kandidatura-za-predsednicke-izbore/vest"),
+            ("RTS", "https://www.rts.rs/lat/vesti/predsednicki-izbori-2026/6097687/rik-prihvatila-kandidaturu-radomira-saicica-za-predsednicke-izbore.html"),
+            ("Mondo", "https://mondo.rs/Info/Politika/a2321465/dacic-predao-rik-u-17-396-potpisa-za-predsednicke-izbore.html")],
+"ru": {
+"title": "Кто идёт в президенты Сербии: сегодня в полночь закрывается приём кандидатур",
+"desc": "6 декабря в полночь истекает срок подачи кандидатур на выборы президента Сербии 27 декабря. Утверждён пока только Радомир Саичич, Дачич сдал подписи, СНС в выборах не участвует.",
+"keywords": "кандидаты в президенты Сербии, выборы президента Сербии 27 декабря, Саичич, Дачич, СНС выборы, РИК Сербия",
+"body": [
+"В воскресенье, 6 декабря, в полночь истекает срок подачи кандидатур на досрочные выборы президента Сербии, назначенные на 27 декабря. После этого станет понятно, из кого придётся выбирать.",
+"## Кто уже в списке",
+"Пока Республиканская избирательная комиссия (РИК) утвердила только одного кандидата. 2 декабря кандидатом объявили академика, профессора химического факультета Радомира Саичича, которого выдвинула группа граждан «Студенты снова побеждают». По данным RTS, вместе с документами в комиссию поступили 61 855 действительных подписей избирателей.",
+"5 декабря документы подал лидер Социалистической партии Сербии Ивица Дачич, сдав, по данным Mondo, 17 396 подписей. О намерении баллотироваться объявили бывший министр строительства и транспорта Зорана Михайлович (как независимый кандидат), бизнесмен Богольюб Карич, лидер движения «Мы — сила народа» Бранимир Несторович и до недавнего времени депутат Бранко Павлович. Лидер движения «Любовь, вера, надежда» Неманья Шарович 2 декабря снял свою кандидатуру. Сербская прогрессивная партия (СНС), как пишет B92, в выборах не участвует.",
+"## Как устроены выборы",
+"Выдвинуть кандидата могут партия, коалиция или группа граждан, собравшая не менее 10 000 заверенных подписей. По графику РИК жеребьёвка порядка кандидатов в бюллетене и окончательный список должны быть утверждены не позднее 11 декабря, в тот же день закрывается список избирателей. Если 27 декабря никто не наберёт больше половины голосов, второй тур пройдёт 10 января.",
+"## Что это значит для живущих в Сербии",
+"Голосуют только граждане Сербии, так что иностранцев с ВНЖ выборы напрямую не касаются: на продление документов, белый картон и работу полиции по делам иностранцев они не влияют. Косвенно влияют: до формирования нового правительства действует кабинет в техническом мандате, поэтому крупных изменений в миграционных правилах в ближайшие недели ждать не стоит. В дни кампании в Белграде и Нови-Саде возможны митинги и перекрытия улиц — проверяйте новости перед поездками в центр. Если у вас назначен визит в МУП на конец декабря, держите при себе копии документов и подтверждение записи: праздники и выборы совпадают, и очереди могут вырасти.",
+]},
+"en": {
+"title": "Who is running for president of Serbia: nominations close at midnight tonight",
+"desc": "Nominations for Serbia's 27 December presidential election close at midnight on 6 December. Only Radomir Saičić has been confirmed so far, Dačić has filed his signatures and the SNS is not taking part.",
+"keywords": "Serbia presidential candidates, Serbia presidential election 27 December, Saičić, Dačić, SNS election, Serbia electoral commission",
+"body": [
+"Nominations for Serbia's early presidential election on 27 December close at midnight on Sunday 6 December. After that, voters will know who they are choosing between.",
+"## Who is on the list so far",
+"The Republic Electoral Commission (RIK) has confirmed only one candidate so far. On 2 December it declared Radomir Saičić, an academic and chemistry professor nominated by the citizens' group \"Students Win Again\", as a candidate. According to RTS, his nomination came with 61,855 valid voter signatures.",
+"On 5 December Socialist Party of Serbia leader Ivica Dačić filed his nomination with 17,396 signatures, Mondo reported. Former construction and transport minister Zorana Mihajlović (as an independent), businessman Bogoljub Karić, Branimir Nestorović of the \"We, the Power of the People\" movement and recent MP Branko Pavlović have all said they will run. Nemanja Šarović of the \"Love, Faith, Hope\" movement withdrew on 2 December. The Serbian Progressive Party (SNS), B92 reports, is not taking part.",
+"## How the election works",
+"A party, coalition or citizens' group can nominate a candidate with at least 10,000 certified signatures. Under the RIK timetable, the draw for the ballot order and the final list must be settled by 11 December, the same day the voter register closes. If no one wins more than half the vote on 27 December, a runoff will be held on 10 January.",
+"## What it means for people living in Serbia",
+"Only Serbian citizens vote, so the election does not directly affect foreigners with residence permits: it changes nothing about permit renewals, the white card or the police foreigners' office. Indirectly, a caretaker government stays in place until a new one is formed, so don't expect major changes to migration rules in the coming weeks. During the campaign there may be rallies and road closures in Belgrade and Novi Sad, so check the news before heading into the centre. If you have a police appointment in late December, keep copies of your documents and your booking confirmation with you: the holidays and the election coincide, and queues may grow.",
+]}},
+{
+"slug": "serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026",
+"related": ["serbia-cost-of-living-2026", "serbia-public-transport-taxi-driving-licence-2026", "serbia-supermarkets-markets-food-prices-2026", "serbia-first-trip-what-to-see-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-06",
+"sources": [("Espreso", "https://www.espreso.co.rs/vesti/ekonomija/1633323/benzin-u-srbiji-jeftiniji-za-3-dinara"),
+            ("Vojvodina uživo", "https://vojvodinauzivo.rs/nove-cene-goriva-u-srbiji-benzin-pojeftinio-za-tri-dinara-dizel-ostaje-na-istoj-ceni/")],
+"ru": {
+"title": "Бензин в Сербии подешевел на 3 динара, дизель не изменился: цены до 11 декабря",
+"desc": "С 4 декабря максимальная цена бензина БМБ-95 в Сербии — 198 динаров за литр, евродизеля — 233. Сниженный акциз продлили до 13 декабря; без него топливо подорожало бы примерно на 20 динаров.",
+"keywords": "цены на бензин Сербия, цена дизеля Сербия декабрь 2026, топливо Сербия, акциз на топливо Сербия, сколько стоит бензин в Сербии",
+"body": [
+"В Сербии правительство каждую неделю, как правило по пятницам, устанавливает максимальные розничные цены на топливо на ближайшую неделю. Новые цены вступили в силу 4 декабря в 15:00 и действуют до пятницы, 11 декабря 2026 года.",
+"## Новые цены",
+"- Бензин БМБ-95: не дороже 198 динаров за литр, на три динара дешевле, чем неделей раньше.",
+"- Евродизель: не дороже 233 динаров за литр, без изменений.",
+"Это потолок цены: на отдельных заправках, в том числе у трасс, литр может стоить меньше, но не больше установленного уровня. Следующие цены объявят к 11 декабря, когда истекает срок действия нынешних.",
+"## Почему цены держатся",
+"По данным Espreso, правительство в техническом мандате на том же заседании продлило временное снижение акциза на часть нефтепродуктов на 25% — теперь до 13 декабря. Решение о сниженном акцизе продлевают по неделям, и государство теряет на этом значительную часть доходов. Эксперты, которых цитирует издание, предупреждают: если вернуть полный акциз, топливо может сразу подорожать примерно на 20 динаров за литр. Сильного снижения цен в ближайшее время они не ждут: многое зависит от налоговой политики, то есть от уровня акциза.",
+"## Что это значит для живущих в Сербии",
+"- Для тех, кто ездит на машине каждый день, разница в 3 динара на бензине почти незаметна: полный бак на 50 литров обходится примерно в 9900 динаров вместо 10 050. Дизель стоит столько же, сколько неделей раньше.",
+"- Главный риск — 13 декабря. Если правительство не продлит сниженный акциз, цены на следующей неделе могут вырасти заметно. Если планируете дальнюю поездку на праздники, заправиться разумно до этой даты.",
+"- Цены публикуются каждую неделю; проверять их удобно в новостях в четверг или пятницу. Цены на топливо в Сербии одни по всей стране, так что ехать за дешёвым бензином в другой город смысла нет.",
+"- Стоимость доставки, такси и продуктов в Сербии чувствительна к цене дизеля, поэтому возврат полного акциза рано или поздно отразится и на этих расходах.",
+]},
+"en": {
+"title": "Petrol in Serbia down 3 dinars, diesel unchanged: prices until 11 December",
+"desc": "From 4 December the maximum price of BMB 95 petrol in Serbia is 198 dinars a litre and eurodiesel 233. The excise cut was extended to 13 December; without it fuel would cost about 20 dinars more.",
+"keywords": "petrol prices Serbia, diesel price Serbia December 2026, fuel Serbia, fuel excise Serbia, how much is petrol in Serbia",
+"body": [
+"In Serbia the government sets maximum retail fuel prices for the coming week, usually on Fridays. The new prices took effect at 3 pm on 4 December and apply until Friday 11 December 2026.",
+"## The new prices",
+"- BMB 95 petrol: no more than 198 dinars a litre, three dinars cheaper than the week before.",
+"- Eurodiesel: no more than 233 dinars a litre, unchanged.",
+"These are price caps: some stations, including those on motorways, can charge less but not more.",
+"## Why prices are holding",
+"According to Espreso, the caretaker government at the same session extended the temporary 25% excise cut on some petroleum products, now until 13 December. The reduced excise is renewed week by week, and the state gives up a substantial share of revenue to do it. Experts quoted by the outlet warn that if the full excise came back, fuel could immediately rise by about 20 dinars a litre. They don't expect a big drop in prices any time soon, since much depends on tax policy and the level of excise.",
+"## What it means for people living in Serbia",
+"- For daily drivers, 3 dinars off petrol is barely noticeable: a 50-litre tank costs about 9,900 dinars instead of 10,050. Diesel costs the same as a week ago.",
+"- The main risk is 13 December. If the government doesn't extend the excise cut, prices could rise noticeably the following week. If you're planning a long drive over the holidays, filling up before then makes sense.",
+"- Prices are published weekly, so check the news on Thursday or Friday. Fuel caps are the same nationwide, so there's no point driving to another town for cheaper petrol.",
+"- Delivery, taxi and grocery costs in Serbia are sensitive to diesel prices, so a return to the full excise would eventually show up there too.",
+]}},
+{
 "slug": "serbia-presidential-election-27-december-2026",
 "country": "serbia", "type": "news", "date": "2026-12-05",
 "sources": [("CRTA", "https://crta.plus/updates/presidential-elections-called-for-27-december-2026/"),
@@ -7,7 +125,7 @@ ARTICLES = [
 "ru": {
 "title": "Выборы президента Сербии назначены на 27 декабря: что важно знать иностранцам",
 "desc": "Сербия выберет президента 27 декабря 2026 года. Ключевые даты кампании, второй тур 10 января и что это значит для иностранцев с ВНЖ.",
-"keywords": "выборы президента Сербии 2026, Сербия выборы 27 декабря, Чупич, Вучич отставка, новости Сербии на русском",
+"keywords": "выборы президента Сербии 2026, Сербия выборы 27 декабря, Чупич, Вучич отставка, новости Сербии",
 "body": [
 "Председатель Народной скупщины Сербии Александр Чупич 26 ноября 2026 года подписал решение о досрочных выборах президента. Голосование пройдёт в воскресенье, 27 декабря 2026 года. Об этом сообщила сербская наблюдательная организация CRTA, решение также подтвердило агентство Reuters.",
 "## Почему выборы досрочные",
@@ -15,7 +133,7 @@ ARTICLES = [
 "## Ключевые даты",
 "По данным CRTA, выборы назначены на последний разрешённый законом день: голосование должно пройти не раньше чем через 30 и не позже чем через 60 дней после объявления и в пределах трёх месяцев после окончания мандата прежнего президента. Кампания продлится 31 день. Кандидаты должны подать документы в Республиканскую избирательную комиссию до 6 декабря, и каждого должны поддержать не менее 10 000 избирателей. 11 декабря комиссия утвердит список кандидатов, и в тот же день закроется реестр избирателей. Иностранные наблюдатели могут подать заявку до 16 декабря, местные до 19 декабря.",
 "Если ни один кандидат не наберёт больше половины голосов, второй тур между двумя лидерами ожидается 10 января 2027 года. Если в отдельных участках голосование придётся повторить, дата может сдвинуться на 17 января.",
-"## Что это значит для релокантов",
+"## Что это значит для живущих в Сербии",
 "Голосовать на выборах могут только граждане Сербии, поэтому для россиян, украинцев и других иностранцев с видом на жительство участие в выборах не предусмотрено. Однако от результата зависит, каким будет курс нового руководства страны, в том числе в вопросах миграции и отношений с Россией. На момент публикации официальных заявлений о смене правил для иностранцев в связи с выборами не было. Мы будем следить за кампанией и сообщим, если появятся решения, которые касаются ВНЖ, въезда или банков.",
 "В дни выборов в крупных городах возможны митинги и перекрытия улиц. Если вы живёте в Белграде или Нови-Саде, следите за сообщениями местных властей и полиции."
 ]},
@@ -30,7 +148,7 @@ ARTICLES = [
 "## The calendar",
 "CRTA notes that the vote was set for the last date the law allowed. An election must take place between 30 and 60 days after it is called and within three months of the end of the previous president's mandate. The campaign therefore lasts 31 days. Candidates must file with the Republic Electoral Commission by 6 December, each backed by at least 10,000 voter signatures. On 11 December the commission publishes the final list of candidates and the voter register closes. Foreign observers can apply until 16 December and domestic observers until 19 December.",
 "If nobody wins more than half of the votes cast, a runoff between the two leading candidates is expected on 10 January 2027. It could move to 17 January if voting has to be repeated at individual polling stations.",
-"## What it means for foreign residents",
+"## What it means for people living in Serbia",
 "Only Serbian citizens can vote, so residents holding a temporary or permanent residence permit do not take part. The outcome still matters for expats, because the new leadership will shape policy on migration, banking and relations with Russia and the EU. At the time of publication there had been no official announcement of new rules for foreigners linked to the election. We will follow the campaign and report any decisions that affect residence permits, entry or banking.",
 "Rallies and road closures are possible in larger cities around election day. If you live in Belgrade or Novi Sad, keep an eye on announcements from local authorities and the police."
 ]}},
@@ -49,7 +167,7 @@ ARTICLES = [
 "## Как прошла операция",
 "Задержания провели во вторник в рамках совместной международной операции властей Сербии и Германии. В ходе той же операции обыски прошли также в Чехии и Украине. В квартире, которую использовали подозреваемые, изъяли компьютеры, мобильные телефоны и другую электронику, которая, как считает следствие, использовалась для преступлений.",
 "Также, по данным BIRN, изъяли криптовалюту примерно на 21 900 долларов (около 20 000 евро) и наличные: 12 835 евро, 475 020 рублей (около 5 300 евро) и 48 770 сербских динаров. Суд пока не выносил решения, и задержанные считаются невиновными, пока их вина не доказана.",
-"## Почему это важно для русскоязычной общины",
+"## Что это значит для живущих в Сербии",
 "В Сербии живут десятки тысяч россиян, и большинство из них работают легально: в IT, дизайне, консалтинге, через собственные ИП и компании. Такие громкие дела не меняют правил для законопослушных резидентов, но могут повлиять на то, как банки проверяют клиентов и происхождение средств. Ещё до этой новости юристы и сервисы релокации отмечали, что сербские банки строже относятся к нерезидентам и деньгам из России. Если вы получаете доход в криптовалюте, держите под рукой документы о происхождении средств и пользуйтесь только официальными, регулируемыми сервисами.",
 "Напомним, что криптовалютные платформы, работающие без лицензии и рекламирующиеся в Telegram, — это риск и для обычных пользователей: средства могут заморозить в ходе расследования, а сами операции вызвать вопросы у банка. Перед обменом проверяйте, есть ли у сервиса лицензия и понятная юридическая информация. Мы будем следить за делом и сообщим, если появятся новые подробности."
 ]},
@@ -64,7 +182,7 @@ ARTICLES = [
 "## How the operation unfolded",
 "The arrests were carried out on Tuesday as part of a joint international operation by authorities in Serbia and Germany. Searches were also conducted in Czechia and Ukraine as part of the same action. In an apartment used by the suspects, officers seized computers, mobile phones and other electronic equipment that investigators believe was used in the crimes.",
 "BIRN reports that authorities also seized about $21,900 (around €20,000) in cryptocurrency, plus cash: €12,835, 475,020 Russian roubles (about €5,300) and 48,770 Serbian dinars. No court has ruled on the case, and the suspects are presumed innocent until proven guilty.",
-"## Why it matters for the expat community",
+"## What it means for people living in Serbia",
 "Tens of thousands of Russians live in Serbia, and most of them work legally in IT, design and consulting, often through their own sole proprietorships or companies. A high-profile case like this does not change the rules for law-abiding residents, but it may influence how banks check customers and the origin of their funds. Even before this case, immigration lawyers and relocation services were warning that Serbian banks apply stricter compliance to non-residents and to money coming from Russia. If you earn income in crypto, keep documents proving where the funds come from and use only official, regulated services.",
 "We will follow the case and report any new details."
 ]}},
@@ -83,8 +201,8 @@ ARTICLES = [
 "Чупич подчеркнул важность поддержки Россией территориальной целостности и суверенитета Сербии. Посол подтвердил, что Москва эту позицию сохранит. Обсуждался и европейский курс Сербии: по словам Боцан-Харченко, Россия никогда не будет ожидать от Сербии шагов, которые не отвечают её национальным интересам.",
 "## Выборы и наблюдатели",
 "Посол поздравил Чупича с избранием спикером. Говоря о предстоящих президентских выборах, он сообщил, что Россия будет участвовать в наблюдении за избирательным процессом как напрямую, так и через международные организации. Выборы президента Сербии назначены на 27 декабря 2026 года. Стороны также выразили надежду на активизацию работы межправительственного комитета по торгово-экономическому и научно-техническому сотрудничеству; российская сторона предложила провести следующее заседание в Москве.",
-"## Почему это важно для русскоязычных в Сербии",
-"После победы «Студенческого списка» на парламентских выборах в октябре многие русскоязычные жители Сербии опасались резкой смены курса: введения виз, ужесточения правил или санкций. Заявление нового спикера, который сейчас исполняет обязанности президента, говорит о том, что по крайней мере в ближайшее время Белград не планирует менять политику в отношении России. При этом окончательный курс будет зависеть от нового президента и правительства, поэтому тем, кто живёт в Сербии долго, по-прежнему разумно оформить легальный статус, а не полагаться на безвизовый режим. Временный ВНЖ сейчас выдают на срок до трёх лет, а его держатели въезжают в страну по своей карточке. Подробнее об основаниях, документах и пошлинах читайте в нашем гайде о ВНЖ в Сербии."
+"## Что это значит для живущих в Сербии",
+"После победы «Студенческого списка» на парламентских выборах в октябре многие жители Сербии из России опасались резкой смены курса: введения виз, ужесточения правил или санкций. Заявление нового спикера, который сейчас исполняет обязанности президента, говорит о том, что по крайней мере в ближайшее время Белград не планирует менять политику в отношении России. При этом окончательный курс будет зависеть от нового президента и правительства, поэтому тем, кто живёт в Сербии долго, по-прежнему разумно оформить легальный статус, а не полагаться на безвизовый режим. Временный ВНЖ сейчас выдают на срок до трёх лет, а его держатели въезжают в страну по своей карточке. Подробнее об основаниях, документах и пошлинах читайте в нашем гайде о ВНЖ в Сербии."
 ]},
 "en": {
 "title": "Čupić: Serbia will not impose sanctions on Russia, gas supply unchanged",
@@ -97,8 +215,8 @@ ARTICLES = [
 "Čupić stressed the importance of Russia's support for Serbia's territorial integrity and sovereignty, and the ambassador confirmed that Moscow would maintain that position. The two also discussed Serbia's European path; Botsan-Kharchenko said Russia would never expect Serbia to take steps that are not in line with its national interests.",
 "## Elections and observers",
 "The ambassador congratulated Čupić on his election as speaker. Speaking about the upcoming presidential election, he said Russia would take part in monitoring the process, both directly and through international organisations. Serbia's presidential election is set for 27 December 2026. Both sides also expressed hope that the intergovernmental committee on trade, economic and scientific-technical cooperation would step up its work, with the Russian side offering to host its next session in Moscow.",
-"## Why it matters for Russian-speaking residents",
-"After the student list won October's parliamentary election, many Russian-speaking residents worried about an abrupt change of course, such as visas, stricter rules or sanctions. The statement by the new speaker, who is currently acting as head of state, suggests that Belgrade does not plan to change its Russia policy in the near term. The final direction will depend on the new president and government, so anyone living in Serbia long-term is still better off securing legal residence status rather than relying on visa-free entry."
+"## What it means for people living in Serbia",
+"After the student list won October's parliamentary election, many residents from Russia worried about an abrupt change of course, such as visas, stricter rules or sanctions. The statement by the new speaker, who is currently acting as head of state, suggests that Belgrade does not plan to change its Russia policy in the near term. The final direction will depend on the new president and government, so anyone living in Serbia long-term is still better off securing legal residence status rather than relying on visa-free entry."
 ]}},
 {
 "slug": "serbia-survey-russian-community-attitudes",
@@ -106,18 +224,18 @@ ARTICLES = [
 "sources": [("Diplomacy&Commerce", "https://www.diplomacyandcommerce.rs/discussion-on-white-russian-emigres-and-the-renaissance-of-serbian-theatre-held-at-princess-ljubicas-residence/")],
 "ru": {
 "title": "Опрос: 44% сербов считают, что россияне обогатили общество, треть — что они слишком замкнуты",
-"desc": "На дискуссии в Белграде о русской эмиграции представили опрос об отношении сербов к новым русским переселенцам: 44% видят пользу, 18% хотят их отъезда.",
-"keywords": "отношение сербов к россиянам, русская община Сербия, опрос Сербия россияне, релоканты Сербия, русская эмиграция Белград",
+"desc": "На дискуссии в Белграде об эмиграции из России представили опрос об отношении сербов к новым переселенцам из России: 44% видят пользу, 18% хотят их отъезда.",
+"keywords": "отношение сербов к россиянам, россияне в Сербии, опрос Сербия россияне, релоканты Сербия, эмиграция из России Белград",
 "body": [
-"30 ноября в Резиденции княгини Любицы в Белграде прошла дискуссия «Белая русская эмиграция и возрождение сербского театра». Как сообщает издание Diplomacy&Commerce, на ней представили результаты опроса о том, как сербское общество относится к россиянам, переехавшим в страну в последние годы.",
+"30 ноября в Резиденции княгини Любицы в Белграде прошла дискуссия о белой эмиграции из России и возрождении сербского театра. Как сообщает издание Diplomacy&Commerce, на ней представили результаты опроса о том, как сербское общество относится к россиянам, переехавшим в страну в последние годы.",
 "## Что показал опрос",
 "По данным, приведённым на мероприятии, 44% респондентов считают, что россияне обогатили сербское общество. 33% полагают, что они слишком держатся особняком, а 18% считают, что россиянам следует как можно скорее вернуться в свои страны. Издание не уточняет, кто проводил опрос и сколько человек в нём участвовало, поэтому цифры стоит воспринимать как ориентир, а не как точное исследование.",
 "## О чём говорили на дискуссии",
-"Основной темой стал вклад русских эмигрантов в развитие сербского театра между двумя мировыми войнами. О наследии русских артистов и их влиянии на сегодняшнюю культурную сцену говорили театральные режиссёры Небойша Брадич и Филип Виноградов, Бранислав Холодков, внук Павла Холодкова, и куратор Музея Воеводины Александр Петиевич.",
+"Основной темой стал вклад эмигрантов из России в развитие сербского театра между двумя мировыми войнами. О наследии артистов-эмигрантов и их влиянии на сегодняшнюю культурную сцену говорили театральные режиссёры Небойша Брадич и Филип Виноградов, Бранислав Холодков, внук Павла Холодкова, и куратор Музея Воеводины Александр Петиевич.",
 "Разговор вышел за рамки истории. Отдельно обсуждали россиян, которые переехали в Сербию в последние годы: их участие в культурной и общественной жизни, возросший интерес к театру и трудности с интеграцией, в том числе склонность жить относительно закрытыми сообществами.",
-"## Что из этого следует",
-"Результаты совпадают с тем, о чём часто говорят сами релоканты: бытовое отношение к россиянам в Сербии в целом дружелюбное, но новая волна переселенцев нередко живёт внутри своего круга. Сербский язык близок к русскому, и базовый уровень даётся быстро, а участие в местной жизни, от языковых курсов до культурных событий, помогает и с бытом, и с отношением соседей. Для тех, кто планирует остаться надолго, это не менее важно, чем документы.",
-"Перед дискуссией в резиденции прошло мероприятие «Дворцы и резиденции Белграда». Организаторы объединили оба события общей темой сохранения культурной идентичности и исторического наследия. Сама тема выбрана не случайно: после революции 1917 года Сербия, тогда Королевство сербов, хорватов и словенцев, приняла многих русских эмигрантов, и, как напомнили участники дискуссии, их вклад в сербский театр между войнами был заметным."
+"## Что это значит для живущих в Сербии",
+"Результаты совпадают с тем, о чём часто говорят сами релоканты: бытовое отношение к россиянам в Сербии в целом дружелюбное, но новая волна переселенцев нередко живёт внутри своего круга. Участие в местной жизни, от языковых курсов до культурных событий, помогает и с бытом, и с отношением соседей. Для тех, кто планирует остаться надолго, это не менее важно, чем документы.",
+"Перед дискуссией в резиденции прошло мероприятие «Дворцы и резиденции Белграда». Организаторы объединили оба события общей темой сохранения культурной идентичности и исторического наследия. Сама тема выбрана не случайно: после революции 1917 года Сербия, тогда Королевство сербов, хорватов и словенцев, приняла многих эмигрантов из России, и, как напомнили участники дискуссии, их вклад в сербский театр между войнами был заметным."
 ]},
 "en": {
 "title": "Survey: 44% in Serbia say Russians enriched society, a third say they keep to themselves",
@@ -130,8 +248,8 @@ ARTICLES = [
 "## What the discussion covered",
 "The main topic was the contribution of Russian emigres to Serbian theatre between the two World Wars. Theatre directors Nebojša Bradić and Filip Vinogradov, Branislav Holodkov, grandson of Pavel Holodkov, and Aleksandar Petijević, a curator at the Museum of Vojvodina, discussed the legacy of Russian artists and their influence on today's cultural scene.",
 "The conversation went beyond history. Speakers also discussed Russians who have moved to Serbia recently: their presence in cultural and social life, renewed interest in theatre, and the challenges of integration, including a tendency to live in relatively closed communities.",
-"## What it means",
-"The results match what many relocants say themselves: everyday attitudes towards Russians in Serbia are generally friendly, but the newest arrivals often stay within their own circles. Serbian is close to Russian and basic fluency comes quickly, and taking part in local life, from language classes to cultural events, helps both with daily matters and with how neighbours see newcomers. For anyone planning to stay long-term, this matters as much as paperwork.",
+"## What it means for people living in Serbia",
+"The results match what many relocants say themselves: everyday attitudes towards Russians in Serbia are generally friendly, but the newest arrivals often stay within their own circles. Taking part in local life, from language classes to cultural events, helps both with daily matters and with how neighbours see newcomers. For anyone planning to stay long-term, this matters as much as paperwork.",
 "The discussion was preceded by an event called “Belgrade's Palaces and Residences”. Organisers linked the two with a shared focus on preserving cultural identity and historical heritage."
 ]}},
 {
@@ -239,3 +357,11 @@ ARTICLES = [
         ("Can you live in Serbia on visa runs in 2026?", "It is risky: according to Warmshell and ProNomad, police add up days in the country and fine people living on visa runs."),
         ("Has Serbia ended visa-free entry for Russians?", "No. As of 25 November 2026 there was no decision to end it.")]}},
 ]
+
+IMG = {a["slug"]: "rs-belgrade" for a in ARTICLES}
+IMG.update({"serbia-black-ice-red-alert-302-accidents-december-2026": "rs-tram", "serbia-presidential-candidates-deadline-december-2026": "rs-assembly",
+ "serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026": "rs-horgos", "serbia-presidential-election-27-december-2026": "rs-assembly",
+ "serbia-arrests-russians-crypto-laundering-seva": "rs-usce", "serbia-no-sanctions-on-russia-cupic-gas": "rs-assembly",
+ "serbia-survey-russian-community-attitudes": "rs-sava"})
+from content import _rsimg
+IMG.update(_rsimg.wire([a for a in ARTICLES if a["type"] == "guide"]))

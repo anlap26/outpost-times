@@ -1438,5 +1438,189 @@
   "artist": "Marcelo Campi from Costa de Oro, Uruguay",
   "page": "https://commons.wikimedia.org/wiki/File:Jose_Ignacio_Lighthouse_(20984723592).jpg",
   "query": "Jose Ignacio"
+ },
+ "rs-belgrade": {
+  "file": "Belgrade Fortress Kalemegdan-9878.NEF.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zcvetkovic",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Fortress_Kalemegdan-9878.NEF.jpg",
+  "query": "Belgrade Kalemegdan"
+ },
+ "rs-petrovaradin": {
+  "file": "Petrovaradin Fortress II, Novi Sad, Serbia 14.09.2016.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zeljko511",
+  "page": "https://commons.wikimedia.org/wiki/File:Petrovaradin_Fortress_II,_Novi_Sad,_Serbia_14.09.2016.jpg",
+  "query": "Petrovaradin"
+ },
+ "rs-nis": {
+  "file": "Niš Fortress, Niš, Serbia.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "MrPanyGoff",
+  "page": "https://commons.wikimedia.org/wiki/File:Niš_Fortress,_Niš,_Serbia.jpg",
+  "query": "Nis fortress"
+ },
+ "rs-tram": {
+  "file": "Belgrade Tram Line 2.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Fred Cherrygarden",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Tram_Line_2.jpg",
+  "query": "Belgrade tram"
+ },
+ "rs-kalenic": {
+  "file": "Belgrade Kalenić Green Market (55665734288).jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jorge Franganillo",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Kalenić_Green_Market_(55665734288).jpg",
+  "query": "Kalenic market"
+ },
+ "rs-zemun": {
+  "file": "Gardoš-kula - panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Sava",
+  "page": "https://commons.wikimedia.org/wiki/File:Gardoš-kula_-_panoramio.jpg",
+  "query": "Gardos tower"
+ },
+ "rs-usce": {
+  "file": "Ušće.JPG",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Orlovic",
+  "page": "https://commons.wikimedia.org/wiki/File:Ušće.JPG",
+  "query": "New Belgrade Usce"
+ },
+ "rs-airport": {
+  "file": "Belgrade Airport Terminal 2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Luka Popovic",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Airport_Terminal_2.jpg",
+  "query": "Belgrade airport"
+ },
+ "rs-sava": {
+  "file": "Church of Saint Sava 1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_1.jpg",
+  "query": "Saint Sava temple"
+ },
+ "rs-zlatibor": {
+  "file": "Planina Zlatibor, Srbija.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lola Stanković",
+  "page": "https://commons.wikimedia.org/wiki/File:Planina_Zlatibor,_Srbija.jpg",
+  "query": "Zlatibor"
+ },
+ "rs-knez": {
+  "file": "Bělehrad, Knez Mihailova IV.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gallery.",
+  "page": "https://commons.wikimedia.org/wiki/File:Bělehrad,_Knez_Mihailova_IV.jpg",
+  "query": "Knez Mihailova"
+ },
+ "rs-assembly": {
+  "file": "House of the National Assembly of the Republic of Serbia Belgrade 1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:House_of_the_National_Assembly_of_the_Republic_of_Serbia_Belgrade_1.jpg",
+  "query": "National Assembly Serbia"
+ },
+ "rs-novisad": {
+  "file": "Freedom Square, Novi Sad 1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Vacant0",
+  "page": "https://commons.wikimedia.org/wiki/File:Freedom_Square,_Novi_Sad_1.jpg",
+  "query": "Novi Sad Freedom Square"
+ },
+ "rs-horgos": {
+  "file": "Hungarian-Serbian border post at Horgos.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jcornelius",
+  "page": "https://commons.wikimedia.org/wiki/File:Hungarian-Serbian_border_post_at_Horgos.jpg",
+  "query": "Horgos border"
+ },
+ "rs-tara": {
+  "file": "Banjska stena, vidikovac na Tari 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gzanag",
+  "page": "https://commons.wikimedia.org/wiki/File:Banjska_stena,_vidikovac_na_Tari_01.jpg",
+  "query": "Tara Banjska stena"
+ },
+ "rs-drina": {
+  "file": "House on river Drina 2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Rasevic",
+  "page": "https://commons.wikimedia.org/wiki/File:House_on_river_Drina_2.jpg",
+  "query": "Drina house"
+ },
+ "rs-nbs": {
+  "file": "Beograd Narodna banka Srbije Kralja Petra 12 06.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Nemezis",
+  "page": "https://commons.wikimedia.org/wiki/File:Beograd_Narodna_banka_Srbije_Kralja_Petra_12_06.jpg",
+  "query": "x"
+ },
+ "rs-bus": {
+  "file": "IK-112M GSP-3241.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Srđan Popović",
+  "page": "https://commons.wikimedia.org/wiki/File:IK-112M_GSP-3241.jpg",
+  "query": "x"
+ },
+ "rs-kopaonik": {
+  "file": "Kopaonik ski staza - panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "DJUKI",
+  "page": "https://commons.wikimedia.org/wiki/File:Kopaonik_ski_staza_-_panoramio.jpg",
+  "query": "x"
+ },
+ "rs-studenica": {
+  "file": "Monastir Studenica I.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Cornelius Bechtler",
+  "page": "https://commons.wikimedia.org/wiki/File:Monastir_Studenica_I.JPG",
+  "query": "x"
+ },
+ "rs-dorcol": {
+  "file": "Beograd - Dorćol - 2025-03 - p1.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Александр Сигачёв",
+  "page": "https://commons.wikimedia.org/wiki/File:Beograd_-_Dorćol_-_2025-03_-_p1.jpg",
+  "query": "x"
+ },
+ "rs-prokop": {
+  "file": "Prokop 3 Belgrade centre railway station.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "P.Cikovac",
+  "page": "https://commons.wikimedia.org/wiki/File:Prokop_3_Belgrade_centre_railway_station.jpg",
+  "query": "x"
+ },
+ "rs-djavolja": {
+  "file": "Đavolja varoš 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mickey Mystique",
+  "page": "https://commons.wikimedia.org/wiki/File:Đavolja_varoš_01.jpg",
+  "query": "x"
  }
 }

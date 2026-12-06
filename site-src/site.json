@@ -22,7 +22,7 @@
     },
     "serbia": {
       "url": "",
-      "name_ru": "Русскоязычные в Сербии | Outpost Times",
+      "name_ru": "Сербия | Outpost Times",
       "name_en": "Serbia community | Outpost Times"
     },
     "brazil": {
@@ -32,7 +32,7 @@
     },
     "el-salvador": {
       "url": "",
-      "name_ru": "Русскоязычные в Сальвадоре | Outpost Times",
+      "name_ru": "Сальвадор | Outpost Times",
       "name_en": "El Salvador community | Outpost Times"
     },
     "world": {
@@ -82,8 +82,8 @@
       "ru": "Сербия",
       "en": "Serbia",
       "flag": "🇷🇸",
-      "intro_ru": "Новости Сербии для русскоязычных: ВНЖ, визараны, банки, политика и жизнь в Белграде и Нови-Саде.",
-      "intro_en": "Serbia news for expats: residence permits, visa runs, banking, politics and life in Belgrade and Novi Sad."
+      "intro_ru": "Всё для тех, кто едет в Сербию, переезжает или уже живёт там: въезд по гражданству, белый картон, ВНЖ и единое разрешение на работу, паушал и налоги, банки, медицина, аренда, цены, Белград, Нови-Сад и Ниш. Только проверенные источники.",
+      "intro_en": "Serbia for people moving there or already living there: entry rules by citizenship, the white card, residence and the single work permit, flat-rate tax, banks, healthcare, renting, prices, Belgrade, Novi Sad and Niš."
     },
     {
       "slug": "brazil",
@@ -138,7 +138,7 @@
       "ru": "Сальвадор",
       "en": "El Salvador",
       "flag": "🇸🇻",
-      "intro_ru": "Новости Сальвадора на русском: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
+      "intro_ru": "Новости Сальвадора для живущих там и тех, кто собирается переехать: резиденция рентиста, безопасность, экономика и выборы 2027 года.",
       "intro_en": "El Salvador news for expats: rentista residency, safety, the economy and the 2027 elections."
     },
     {
