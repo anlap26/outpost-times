@@ -1,0 +1,190 @@
+"""Extra sections for batch 1 guides (inserted before each guide's closing section)."""
+X = {
+"hurghada-weather-sea-temperature-by-month": ([
+ "## Ветер и выбор района",
+ "Зимой погоду в Хургаде определяет не столько температура, сколько ветер. Северный ветер дует вдоль побережья, поэтому на открытых пляжах в январе бывает зябко, даже если термометр показывает 22. Эль-Гуна на севере — место для кайтсёрфинга именно благодаря ветру. Бухты к югу от города — Сахль-Хашиш, Макади, Сома-Бей — лучше прикрыты, и там зимой заметно комфортнее загорать. Старые районы Эль-Дахар и Секалла — городская Хургада с рынками и кафе, пляжи там узкие.",
+ "## Север и юг Красного моря",
+ "Чем южнее, тем теплее вода зимой. По многолетним данным seatemperature.info, в январе в Дахабе около 22,7 градуса, в Хургаде 23,1, в Шарм-эль-Шейхе 23,5, в Марса-Аламе 23,4. Разница небольшая, но для тех, кто плавает с маской подолгу, ощутимая. Летом картина обратная по ощущениям: в Марса-Аламе в августе до 30 градусов.",
+ "## Солнце",
+ "Даже в декабре в Хургаде больше 240 солнечных часов за месяц, по данным той же климатической таблицы. Световой день зимой — около 10,5–11 часов, солнце садится примерно в 17 часов по местному времени, поэтому экскурсии и пляж лучше планировать на утро."],
+ ["## Wind and choosing an area",
+ "In winter Hurghada's weather is shaped as much by wind as by temperature. The northerly blows along the coast, so open beaches can feel chilly in January even at 22°C. El Gouna in the north is a kitesurfing spot precisely because of that wind. The bays south of town, Sahl Hasheesh, Makadi and Soma Bay, are better sheltered and noticeably more comfortable for sunbathing in winter. The old districts of El Dahar and Sekalla are the town proper, with markets and cafés and narrow beaches.",
+ "## North and south of the Red Sea",
+ "The further south, the warmer the winter water. By seatemperature.info's long-term data, January averages about 22.7°C in Dahab, 23.1°C in Hurghada, 23.5°C in Sharm el-Sheikh and 23.4°C in Marsa Alam. The difference is small but noticeable for long snorkelling sessions. In summer Marsa Alam reaches 30°C in August.",
+ "## Sunshine",
+ "Even in December Hurghada gets more than 240 hours of sunshine a month, according to the same climate table. Winter days last about 10.5–11 hours and the sun sets around 5 pm local time, so plan excursions and beach time for the morning."]),
+"egypt-in-january-weather-sea-prices": ([
+ "## Дахаб и Марса-Алам в январе",
+ "Дахаб — любимое место дайверов и тех, кто едет надолго. В январе там днём около 21 градуса, ночью 10, море около 22,7 — чуть прохладнее, чем в Шарме, и ветрено: залив популярен у виндсёрферов и кайтеров. Марса-Алам на юге материкового побережья — спокойные отели у рифов, дюгони и черепахи в бухте Абу-Даббаб; море в январе около 23,4 градуса. В Дахаб можно въехать по штампу Sinai Only через аэропорт Шарм-эль-Шейха.",
+ "## С детьми в январе",
+ "Для детей главное — подогреваемый бассейн и защищённый от ветра пляж. В Хургаде выбирайте отели в бухтах к югу от города, в Шарме — отели с пологим песчаным входом, а не с понтоном на риф. Вечером детям нужна тёплая одежда. Экскурсия в Луксор занимает 14 часов, для маленьких детей это тяжело; лучше короткие морские прогулки на полдня.",
+ "## Сколько дней нужно",
+ "Неделя — минимум для пляжа плюс одной большой экскурсии. Если хотите и Каир, и Луксор, закладывайте 10–12 дней или комбинируйте пляж с коротким нильским круизом."],
+ ["## Dahab and Marsa Alam in January",
+ "Dahab is a favourite with divers and long-stay visitors. In January it sees about 21°C by day, 10°C at night and a sea of about 22.7°C, slightly cooler than Sharm, and it is windy: the bay is popular with windsurfers and kiters. Marsa Alam, on the southern mainland coast, has quiet reef hotels, plus dugongs and turtles at Abu Dabbab bay; the January sea is about 23.4°C. Dahab can be visited on the Sinai-only stamp via Sharm el-Sheikh airport.",
+ "## With children in January",
+ "For children the key things are a heated pool and a beach sheltered from the wind. In Hurghada pick hotels in the bays south of town; in Sharm, hotels with a gently shelving sandy entry rather than a pontoon onto the reef. Children need warm clothes in the evening. A Luxor trip takes 14 hours, hard for small children; half-day boat trips are better.",
+ "## How many days",
+ "A week is the minimum for the beach plus one big excursion. If you want both Cairo and Luxor, allow 10–12 days or combine the beach with a short Nile cruise."]),
+"egypt-in-february-weather-sea-ramadan": ([
+ "## Египет и соседи в феврале",
+ "| Направление | Днём, °C | Ночью, °C | Море, °C |",
+ "| --- | --- | --- | --- |",
+ "| Хургада | 23,5 | 12,4 | 22,4 |",
+ "| Дубай | 25,0 | 15,5 | 21,8 |",
+ "| Анталья | 15,9 | 6,5 | 17,2 |",
+ "| Занзибар | 33,2 | 24,3 | 28,8 |",
+ "Данные — климатические таблицы Wikipedia и многолетние средние seatemperature.info. Видно, что в феврале Египет и Дубай похожи, Анталья — уже не пляж, а за тёплым морем нужно лететь на экватор.",
+ "## Чек-лист перед поездкой",
+ "- Наличные доллары на визу: 33 доллара с 1 января 2027 года, лучше с запасом.",
+ "- Если отдыхаете только в Шарме до 15 дней — штамп Sinai Only бесплатно.",
+ "- Местная SIM-карта по паспорту в аэропорту.",
+ "- Мелкие фунты на чаевые.",
+ "- Тёплая кофта на вечер и на экскурсии в пустыню.",
+ "- Гидромайка или гидрокостюм для снорклинга."],
+ ["## Egypt and its neighbours in February",
+ "| Destination | Day, °C | Night, °C | Sea, °C |",
+ "| --- | --- | --- | --- |",
+ "| Hurghada | 23.5 | 12.4 | 22.4 |",
+ "| Dubai | 25.0 | 15.5 | 21.8 |",
+ "| Antalya | 15.9 | 6.5 | 17.2 |",
+ "| Zanzibar | 33.2 | 24.3 | 28.8 |",
+ "Data from Wikipedia climate tables and seatemperature.info long-term averages. In February Egypt and Dubai are similar, Antalya is no longer beach weather, and for a warm sea you need to fly to the equator.",
+ "## Pre-trip checklist",
+ "- US dollar cash for the visa: US$33 from 1 January 2027, with some spare.",
+ "- Staying only in Sharm for under 15 days: the free Sinai-only stamp.",
+ "- A local SIM at the airport with your passport.",
+ "- Small pound notes for tips.",
+ "- A warm layer for evenings and desert trips.",
+ "- A rash vest or wetsuit for snorkelling."]),
+"egypt-vs-turkey-vs-uae-winter": ([
+ "## С детьми",
+ "С маленькими детьми зимой удобнее Египет и ОАЭ: короткий по меркам дальних направлений перелёт и тёплый день. В Египте больше отелей «всё включено» с детскими клубами и аквапарками, в Дубае — городские развлечения и аквапарки, но дороже. В Турции зимой ставка на крытые бассейны и экскурсии."],
+ ["## With children",
+ "With small children Egypt and the UAE are easier in winter: a relatively short flight and warm days. Egypt has more all-inclusive hotels with kids' clubs and water parks; Dubai has city attractions and water parks at higher prices. In Turkey in winter the focus is indoor pools and sightseeing."]),
+"hurghada-or-sharm-el-sheikh-new-year-holidays": ([
+ "## С детьми и без",
+ "С маленькими детьми удобнее Хургада: пологий песчаный вход в море, много отелей с аквапарками и мелкими лагунами, особенно в Макади и Сахль-Хашише. В Шарме выбирайте отели с песчаным пляжем — в Наама-Бей или в бухте Набк, — а не с понтоном на риф. Для пар и компаний без детей Шарм интереснее вечером: Наама-Бей и Старый рынок живут допоздна.",
+ "## Новогодняя ночь",
+ "В обоих городах крупные отели устраивают новогодний ужин и программу; часто он обязателен и оплачивается отдельно от тура. Уточняйте у туроператора стоимость гала-ужина заранее: в праздничные даты она заметно влияет на итоговый бюджет. В городах на набережных бывают салюты, но масштаб скромнее, чем в Дубае.",
+ "## Сколько дней",
+ "Неделя — оптимально для обоих курортов. Если хотите и отдых, и Луксор или Каир, выбирайте Хургаду и 9–10 ночей."],
+ ["## With or without children",
+ "With small children Hurghada is easier: gently shelving sandy beaches and many hotels with water parks and shallow lagoons, especially in Makadi and Sahl Hasheesh. In Sharm choose a hotel with a sandy beach, in Naama Bay or Nabq, rather than a reef pontoon. For couples and groups without children Sharm has more going on at night: Naama Bay and the Old Market stay busy late.",
+ "## New Year's Eve",
+ "In both resorts large hotels hold a New Year dinner and show, often compulsory and charged separately from the package. Ask your operator about the gala dinner price in advance: on holiday dates it makes a real difference to the budget. Promenades sometimes have fireworks, though on a smaller scale than Dubai.",
+ "## How many days",
+ "A week is about right for either resort. If you want the beach plus Luxor or Cairo, pick Hurghada and 9–10 nights."]),
+"hurghada-excursions-prices": ([
+ "## Безопасность на воде",
+ "На лодке надевайте спасательный жилет при снорклинге, если не уверены в себе, и держитесь группы. Не трогайте кораллы и не вставайте на риф: это вредит рифу, а за нарушения в национальных парках штрафуют. Морской ёж и огневик — главные неприятные встречи, поэтому пригодятся тапочки для кораллов. Солнце на воде обгорает быстрее, чем кажется, даже зимой.",
+ "## Что взять с собой",
+ "- Паспорт или его копию: на дорогах в Луксор и Каир есть посты.",
+ "- Наличные фунты и доллары на входные, сувениры и чаевые.",
+ "- Кофту: в автобусе сильный кондиционер, в пустыне вечером холодно.",
+ "- Воду и солнцезащитный крем.",
+ "- Для Луксора — удобную обувь и головной убор.",
+ "## Экскурсии с детьми",
+ "Для детей лучше подходят короткие форматы: лодка со стеклянным дном, полдня на острове, дельфинарий, верблюды на закате. Однодневные поездки в Каир и Луксор с маленькими детьми утомительны: подъём в 3–4 часа утра и почти весь день в дороге."],
+ ["## Safety on the water",
+ "On boats wear a life jacket while snorkelling if you are not a confident swimmer, and stay with the group. Do not touch coral or stand on the reef: it damages the reef and national parks fine offenders. Sea urchins and fire coral are the main hazards, so reef shoes help. The sun on the water burns faster than you think, even in winter.",
+ "## What to bring",
+ "- Your passport or a copy: there are checkpoints on the roads to Luxor and Cairo.",
+ "- Cash in pounds and dollars for entry fees, souvenirs and tips.",
+ "- A warm layer: coach air conditioning is strong and desert evenings are cold.",
+ "- Water and sunscreen.",
+ "- For Luxor, comfortable shoes and a hat.",
+ "## Excursions with children",
+ "Shorter formats suit children better: a glass-bottom boat, half a day on an island, camels at sunset. Day trips to Cairo and Luxor are exhausting with small children: a 3–4 am start and almost the whole day on the road."]),
+"egypt-sim-card-esim-tourists": ([
+ "## Такси и приложения",
+ "В Каире работают Uber и Careem, поэтому местный номер и интернет экономят много денег и нервов. На курортах выбор приложений меньше, и цену такси часто приходится обсуждать заранее; спросите в отеле, какие сервисы работают в вашем городе. Для общения с гидом и отелем египтяне обычно используют WhatsApp.",
+ "## Сколько трафика нужно",
+ "Для карт, мессенджеров и переводчика на неделю обычно хватает нескольких гигабайт. Если вы выкладываете видео или работаете удалённо, берите пакет крупнее — 20 ГБ у WE на 30 дней. Это наша оценка, а не данные оператора: реальный расход зависит от привычек.",
+ "## Если телефон не ловит",
+ "Проверьте, что в настройках включён роуминг данных для местной SIM, а APN настроен автоматически. В салоне оператора помогут бесплатно. На лодке у островов и в пустыне сигнала может не быть совсем."],
+ ["## Taxis and apps",
+ "Uber and Careem operate in Cairo, so a local number and data save a lot of money and hassle. Resorts have fewer app options and taxi fares are often agreed in advance; ask your hotel which services work in your town. Egyptians usually use WhatsApp to talk to guides and hotels.",
+ "## How much data you need",
+ "For maps, messaging and translation a few gigabytes usually cover a week. If you post videos or work remotely, take a bigger bundle, such as WE's 20 GB for 30 days. This is our estimate, not operator data: real use depends on your habits.",
+ "## If the phone has no signal",
+ "Check that data roaming is enabled for the local SIM and that the APN is set automatically. Network stores will help for free. On boats near the islands and in the desert there may be no signal at all."]),
+"egypt-tipping-how-much-baksheesh": ([
+ "## Дайвинг, снорклинг и лодки",
+ "На дайв-сафари и однодневных лодках принято оставлять чаевые экипажу в общую коробку в конце дня, а отдельно — дайв-гиду или инструктору, если он с вами работал. Размер зависит от длительности и качества, ориентир — сумма того же порядка, что гиду на суше за день.",
+ "## Такси и рынки",
+ "Чаевые и торг — разные вещи. Цену такси без счётчика и сувениров на рынке обсуждают до начала поездки или покупки; чаевые сверх договорённой суммы — по желанию. На рынке торговаться нормально, но вежливо.",
+ "## Если сервис был плохим",
+ "Чаевые не обязательны. Если обслуживание было плохим, можно оставить меньше или не оставлять ничего — объяснять это не нужно."],
+ ["## Diving, snorkelling and boats",
+ "On dive safaris and day boats, crew tips usually go into a shared box at the end of the day, with a separate tip for a dive guide or instructor who worked with you. The amount depends on length and quality; a sensible guide is the same order as a full-day land guide.",
+ "## Taxis and markets",
+ "Tips and bargaining are different things. Agree the fare for an unmetered taxi and the price of market souvenirs before the ride or purchase; a tip on top is optional. Bargaining in markets is normal, just stay polite.",
+ "## If the service was poor",
+ "Tips are not compulsory. If the service was poor you can leave less or nothing, and you do not need to explain."]),
+"zanzibar-when-to-go-weather-by-month": ([
+ "## Пляж и сафари в одной поездке",
+ "Многие совмещают Занзибар с сафари на материке. Сухой сезон с июня по октябрь хорош для обоих, а январь и февраль — для пляжа и сафари в Серенгети и Нгоронгоро. Учтите, что страховку нужно покупать по первому пункту въезда, а виза однократная по прилёте покрывает и материк, и остров."],
+ ["## Beach and safari in one trip",
+ "Many visitors combine Zanzibar with a mainland safari. The dry season from June to October suits both, and January and February work for the beach and for Serengeti and Ngorongoro. Remember that insurance is bought for your first point of entry, and one tourist visa covers both the mainland and the island."]),
+"zanzibar-where-to-stay-nungwi-kendwa-paje": ([
+ "## Юг острова",
+ "Кизимкази на юго-западе известна лодочными выездами к дельфинам, а Джамбиани и Мичамви — тихими пляжами и рыбацкими деревнями. Отсюда дальше до Стоун-Тауна, зато меньше туристов. Wikivoyage оценивает дорогу от Нунгви до Кизимкази в два часа.",
+ "## Правила поведения",
+ "Занзибар — преимущественно мусульманский остров. В деревнях и в Стоун-Тауне не ходите в купальнике, прикрывайте плечи и колени. Во время Рамадана, который в 2027 году ожидается примерно с 8 февраля, днём не ешьте и не пейте на улице. На пляжах подходят продавцы экскурсий — «бич-бои»; вежливый отказ работает, а покупать лучше в отеле или у агентства с отзывами.",
+ "## Жильё",
+ "На острове есть всё: от небольших гестхаусов в Джамбиани и Паже до крупных курортов в Кендве, Нунгви и Матемве. Цены на Новый год максимальные, многие отели требуют минимум ночей. Сравните цены в нашем гиде о стоимости жизни на Занзибаре."],
+ ["## The south of the island",
+ "Kizimkazi in the south-west is known for boat trips to see dolphins, and Jambiani and Michamvi for quiet beaches and fishing villages. It is further from Stone Town but less crowded. Wikivoyage puts the drive from Nungwi to Kizimkazi at two hours.",
+ "## Etiquette",
+ "Zanzibar is a mainly Muslim island. In villages and Stone Town do not walk around in swimwear; cover shoulders and knees. During Ramadan, expected to start around 8 February in 2027, do not eat or drink in the street by day. Excursion sellers, the beach boys, approach on the beaches; a polite no works, and it is better to book through your hotel or a reviewed agency.",
+ "## Accommodation",
+ "The island has everything from small guesthouses in Jambiani and Paje to large resorts in Kendwa, Nungwi and Matemwe. New Year prices peak and many hotels set minimum stays. Compare figures in our guide to the cost of living in Zanzibar."]),
+"zanzibar-how-to-get-there-flights-ferry": ([
+ "## Деньги в дорогу",
+ "Российские карты на Занзибаре и в странах пересадки не работают. Возьмите наличные доллары новых годов выпуска: ими оплачивают визу по прилёте, страховку на месте, такси и многие отели. Шиллинги можно получить в банкоматах местных банков по карте зарубежного банка или обменять в обменниках Стоун-Тауна.",
+ "## Обратная дорога",
+ "Страховка ZIC действует до 92 дней, виза — до 90 дней: если остаётесь дольше, заранее продлевайте статус в иммиграционной службе. Приезжайте в аэропорт Занзибара заранее: зал небольшой, а в высокий сезон очереди на регистрацию длинные.",
+ "## С детьми",
+ "Прямой рейс из Москвы — самый простой вариант с детьми: никаких пересадок и ночёвок в аэропортах. Страховка ZIC для детей 3–17 лет стоит 22 доллара, до трёх лет — бесплатно."],
+ ["## Money for the journey",
+ "Russian cards work neither in Zanzibar nor in the connecting countries. Bring US dollars in recent-series notes: they pay for a visa on arrival, insurance on the spot, taxis and many hotels. Shillings come from local bank ATMs with a foreign-bank card or from Stone Town bureaux.",
+ "## The way home",
+ "ZIC insurance lasts up to 92 days and the visa up to 90 days: if you stay longer, extend your status with immigration in advance. Get to Zanzibar airport early: the terminal is small and check-in queues are long in high season.",
+ "## With children",
+ "The non-stop from Moscow is the easiest option with children: no connections and no nights in airports. ZIC insurance for children aged 3–17 costs US$22, and under-threes are free."]),
+"new-year-2027-warm-destinations": ([
+ "Перед покупкой билетов проверьте правила въезда на сайте консульства: они меняются."],
+ ["Before buying tickets, check entry rules on the consulate's website: they change."]),
+"tanzania-zanzibar-visa-russians-2026-insurance-residence": ([
+ "Сохраните копии визы и страховки в облаке и на бумаге."],
+ ["Keep copies of the visa and insurance in the cloud and on paper."]),
+}
+
+def apply(arts):
+    for a in arts:
+        x = X.get(a["slug"])
+        if not x or a.get("_extra"): continue
+        for l, add in zip(("ru", "en"), x):
+            b = a[l]["body"]
+            idx = max(i for i, p in enumerate(b) if p.startswith("## "))
+            a[l]["body"] = b[:idx] + add + b[idx:]
+        a["_extra"] = True
+
+MORE = {
+"egypt-in-february-weather-sea-ramadan": ["## Дайвинг в феврале", "Февраль — время хорошей видимости под водой на рифах Шарма, Дахаба и Хургады. Вода прохладная, поэтому дайв-центры выдают гидрокостюмы 5–7 мм, а между погружениями на лодке нужна ветровка. Если вы только учитесь, зимой курс проходит медленнее из-за холода: закладывайте лишний день."],
+"egypt-vs-turkey-vs-uae-winter": ["Ещё один вариант — совместить: несколько дней в Дубае и неделю на Красном море; между ОАЭ и Египтом много прямых рейсов."],
+"hurghada-or-sharm-el-sheikh-new-year-holidays": ["Из Шарма также удобно съездить в Дахаб на день."],
+"egypt-sim-card-esim-tourists": ["Сохраните номер горячей линии своего оператора."],
+"egypt-tipping-how-much-baksheesh": ["## Нильский круиз", "На пятизвёздочных круизных судах обычно просят не давать чаевые отдельным сотрудникам каждый день, а оставить один конверт на ресепшене в конце круиза — около 10 долларов на человека за день. Его делят между всем персоналом. Гиду на круизе дают отдельно."],
+"zanzibar-where-to-stay-nungwi-kendwa-paje": ["Для дайвинга у атолла Мнемба удобнее всего Матемве и Нунгви."],
+"zanzibar-how-to-get-there-flights-ferry": ["## Если рейс задержали", "Сохраняйте посадочные талоны и чеки. При задержке на пересадке в Дар-эс-Саламе последний паром на Занзибар может уйти — тогда выручает местный рейс или ночёвка в городе. Проверьте, покрывает ли ваш собственный туристический полис задержку рейса: страховка ZIC — это прежде всего медицинский полис."],
+}
+_apply0 = apply
+def apply(arts):
+    for a in arts:
+        m = MORE.get(a["slug"])
+        if m and not a.get("_more"):
+            b = a["ru"]["body"]; idx = max(i for i, p in enumerate(b) if p.startswith("## "))
+            a["ru"]["body"] = b[:idx] + m + b[idx:]; a["_more"] = True
+    _apply0(arts)

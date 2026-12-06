@@ -390,5 +390,229 @@
   "artist": "Marcelo Camargo/Agência Brasil",
   "page": "https://commons.wikimedia.org/wiki/File:Passaporte_brasileiro_2015.jpg",
   "query": "Passaporte brasileiro 2015"
+ },
+ "eg-hrg-beach": {
+  "file": "Hurghada Beach Albatros 01.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Olaf Tausch",
+  "page": "https://commons.wikimedia.org/wiki/File:Hurghada_Beach_Albatros_01.jpg",
+  "query": "Hurghada beach"
+ },
+ "eg-hrg-aerial": {
+  "file": "Hurghada Aerial View R02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marc Ryckaert",
+  "page": "https://commons.wikimedia.org/wiki/File:Hurghada_Aerial_View_R02.jpg",
+  "query": "Hurghada aerial"
+ },
+ "eg-hrg-dahar": {
+  "file": "Dahar centrum , místní částHurghady - panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "1089hruskapetr",
+  "page": "https://commons.wikimedia.org/wiki/File:Dahar_centrum_,_místní_částHurghady_-_panoramio.jpg",
+  "query": "Hurghada Dahar"
+ },
+ "eg-giftun": {
+  "file": "Red Sea - Giftun Island trip (2743504311).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "V Manninen from Funland",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Sea_-_Giftun_Island_trip_(2743504311).jpg",
+  "query": "Giftun"
+ },
+ "eg-naama": {
+  "file": "Naama Bay Beach R01.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert",
+  "page": "https://commons.wikimedia.org/wiki/File:Naama_Bay_Beach_R01.jpg",
+  "query": "Naama Bay"
+ },
+ "eg-sharm-oldmarket": {
+  "file": "Sharm El Sheikh Old Market - panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Tanya Dedyukhina",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharm_El_Sheikh_Old_Market_-_panoramio.jpg",
+  "query": "Sharm old market"
+ },
+ "eg-rasmohammed": {
+  "file": "Ras mohammed coral reef landscape.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sovernigo",
+  "page": "https://commons.wikimedia.org/wiki/File:Ras_mohammed_coral_reef_landscape.jpg",
+  "query": "Ras Mohammed"
+ },
+ "eg-reef-eel": {
+  "file": "Morey Eel in Red Sea, Naama Bay, Sharm-el-Sheikh.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "74papa",
+  "page": "https://commons.wikimedia.org/wiki/File:Morey_Eel_in_Red_Sea,_Naama_Bay,_Sharm-el-Sheikh.jpg",
+  "query": "Red Sea reef"
+ },
+ "eg-giza": {
+  "file": "All Gizah Pyramids.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Ricardo Liberato",
+  "page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+  "query": "Giza"
+ },
+ "eg-karnak": {
+  "file": "Karnak Khonsu Temple R01.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marc Ryckaert (MJJR)",
+  "page": "https://commons.wikimedia.org/wiki/File:Karnak_Khonsu_Temple_R01.jpg",
+  "query": "Karnak"
+ },
+ "eg-luxor-nile": {
+  "file": "Luxor, Egypt, Nile River.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luxor,_Egypt,_Nile_River.jpg",
+  "query": "Luxor Nile"
+ },
+ "eg-pound": {
+  "file": "Egypt pound banknote 1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AmrAmin",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt_pound_banknote_1.jpg",
+  "query": "Egyptian pound"
+ },
+ "eg-cairo-airport": {
+  "file": "Cairo Airport Terminal 3.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alensha",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Airport_Terminal_3.jpg",
+  "query": "Cairo airport"
+ },
+ "eg-sharm-airport": {
+  "file": "Sharm el-Sheikh Airport-01.jpg",
+  "lic": "Public domain",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Doomych",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharm_el-Sheikh_Airport-01.jpg",
+  "query": "Sharm airport"
+ },
+ "eg-makadi": {
+  "file": "Makadi Bay from sea.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "kallerna",
+  "page": "https://commons.wikimedia.org/wiki/File:Makadi_Bay_from_sea.jpg",
+  "query": "Makadi Bay"
+ },
+ "eg-desert-safari": {
+  "file": "Dessert Safari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Norhan Elmaghrabi",
+  "page": "https://commons.wikimedia.org/wiki/File:Dessert_Safari.jpg",
+  "query": "desert safari"
+ },
+ "sim-card": {
+  "file": "SIM card Virgin Mobile Polska.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Warszawska róg Szerokiej w Tomaszowie Mazowieckim, w województwie łódzkim, PL, EU",
+  "page": "https://commons.wikimedia.org/wiki/File:SIM_card_Virgin_Mobile_Polska.jpg",
+  "query": "SIM card"
+ },
+ "tr-antalya": {
+  "file": "Antalya kaleiçi 2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "REHBER0770",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_kaleiçi_2.jpg",
+  "query": "Antalya Kaleici"
+ },
+ "ae-dubai-marina": {
+  "file": "Dubai Marina Skyline.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Norlando Pobre",
+  "page": "https://commons.wikimedia.org/wiki/File:Dubai_Marina_Skyline.jpg",
+  "query": "Dubai Marina"
+ },
+ "tz-paje": {
+  "file": "Jouer avec le vent à Paje, Zanzibar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Cécile Furet",
+  "page": "https://commons.wikimedia.org/wiki/File:Jouer_avec_le_vent_à_Paje,_Zanzibar.jpg",
+  "query": "Paje"
+ },
+ "tz-kendwa": {
+  "file": "Carmen fiano kendwa zanzibar tanzania.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Giuseppe palumbo",
+  "page": "https://commons.wikimedia.org/wiki/File:Carmen_fiano_kendwa_zanzibar_tanzania.jpg",
+  "query": "Kendwa"
+ },
+ "tz-stonetown-door": {
+  "file": "Carved wooden door, Stone Town, Zanzibar (21) (28817507760).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Richard Mortel from Riyadh, Saudi Arabia",
+  "page": "https://commons.wikimedia.org/wiki/File:Carved_wooden_door,_Stone_Town,_Zanzibar_(21)_(28817507760).jpg",
+  "query": "Stone Town"
+ },
+ "tz-stonetown-harbour": {
+  "file": "Zanzibar 1 Ferry Stone Town Harbour Oct26 OM3 1114.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+  "page": "https://commons.wikimedia.org/wiki/File:Zanzibar_1_Ferry_Stone_Town_Harbour_Oct26_OM3_1114.jpg",
+  "query": "Stone Town harbour"
+ },
+ "tz-airport": {
+  "file": "Abeid Amani Karume International Airport, Zanzibar, Tanzania.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fatih Renkligil",
+  "page": "https://commons.wikimedia.org/wiki/File:Abeid_Amani_Karume_International_Airport,_Zanzibar,_Tanzania.jpg",
+  "query": "Zanzibar airport"
+ },
+ "tz-dhow": {
+  "file": "Dhow Sunset, Zanzibar (10164046475).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Rod Waddington from Kergunyah, Australia",
+  "page": "https://commons.wikimedia.org/wiki/File:Dhow_Sunset,_Zanzibar_(10164046475).jpg",
+  "query": "dhow"
+ },
+ "tz-matemwe": {
+  "file": "Matemwe Scene, Kaskazini A, Unguja North, Zanzibar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mangapwani",
+  "page": "https://commons.wikimedia.org/wiki/File:Matemwe_Scene,_Kaskazini_A,_Unguja_North,_Zanzibar.jpg",
+  "query": "Matemwe"
+ },
+ "tz-ferry": {
+  "file": "Azam Sealink 2 is one of the vessels transporting people and vehicles between Dar es Salaam and Zanzibar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sarvesh Lutchmun",
+  "page": "https://commons.wikimedia.org/wiki/File:Azam_Sealink_2_is_one_of_the_vessels_transporting_people_and_vehicles_between_Dar_es_Salaam_and_Zanzibar.jpg",
+  "query": "ferry"
+ },
+ "tz-paje-lowtide": {
+  "file": "Paje beach at low tide.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Matt Kieffer from London, United Kingdom",
+  "page": "https://commons.wikimedia.org/wiki/File:Paje_beach_at_low_tide.jpg",
+  "query": "Paje low tide"
  }
 }

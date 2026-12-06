@@ -236,4 +236,5 @@ _EXTRA = {
 for _a in (VISA, COST, BANK, HEALTH, SAFE):
     if _a["slug"] in _EXTRA:
         _a["ru"]["body"].append(_EXTRA[_a["slug"]][0]); _a["en"]["body"].append(_EXTRA[_a["slug"]][1])
+from .visa_ext import TZ_VISA as VISA  # extended Dec 2026: query-phrased title, RU/UA/BY sections
 ARTICLES = [VISA, COST, BANK, HEALTH, SAFE]

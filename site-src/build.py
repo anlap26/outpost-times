@@ -8,7 +8,8 @@ from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
-GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c]
+from content import travel_b1
+GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -42,7 +43,8 @@ LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
 ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + johannesburg.ARTICLES + pretoria.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + world.ARTICLES + world_2027.ARTICLES + [a for m in SECTION_NEWS for a in m.ARTICLES] + [a for m in GUIDE_MODS for a in m.ARTICLES]
-for _m in GUIDE_MODS + SECTION_NEWS: theme.ART_IMG.update(getattr(_m, "IMG", {}))
+for _m in GUIDE_MODS + SECTION_NEWS:
+    theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
@@ -257,7 +259,7 @@ def card(a, l):
     label = T[l]["qa"] if kind=="qa" else T[l]["guides" if kind=="guide" else "news"]
     extra = " q" if kind=="qa" else (" g" if kind=="guide" else "")
     tag = f'<span class="pill {kind}">{label}</span> <span class="tag">{c["flag"]} {E(c[l])}</span>'
-    ik = theme.ART_IMG.get(a["slug"])
+    ik = theme.ART_IMG.get(a["slug"]) or theme.COUNTRY_IMG.get(a["country"])
     th_html = theme.thumb(ik, l, sys.modules[__name__], href(art_path(a, l))) if ik else ""
     return f'<div class="card">{th_html}{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
 
@@ -267,6 +269,8 @@ def inline(text):
     """Escape text; turn [label](https://url) into an external link."""
     t = E(text)
     return _LINK_RE.sub(lambda m: f'<a href="{m.group(2)}" rel="nofollow noopener" target="_blank">{m.group(1)}</a>', t)
+
+CUR_LANG = ['ru']
 
 def render_body(paras):
     out, inlist, intable = [], False, False
@@ -287,6 +291,11 @@ def render_body(paras):
             if not inlist: out.append("<ul>"); inlist = True
             out.append(f"<li>{inline(p[2:])}</li>"); continue
         if inlist: out.append("</ul>"); inlist = False
+        if p.startswith("!img:"):  # in-body photo: "!img:key" (licensed, credited, lazy-loaded)
+            k = p[5:].strip()
+            if k in theme.ALT and k in theme.CREDITS:
+                out.append(theme.fig(k, CUR_LANG[0], sys.modules[__name__], hero=False))
+            continue
         if p.startswith("## "): out.append(f"<h2>{E(p[3:])}</h2>")
         else: out.append(f"<p>{inline(p)}</p>")
     if inlist: out.append("</ul>")
@@ -414,6 +423,7 @@ def build_article(a, l):
     rel_html, rel_ld = related_html(a, l)
     if rel_ld:
         ld.append(rel_ld)
+    CUR_LANG[0] = l
     ik = theme.ART_IMG.get(a['slug']); art_fig = theme.fig(ik, l, sys.modules[__name__]) if ik else ''
     if a.get('special'):
         art_fig = special_cover(l, d['title'])

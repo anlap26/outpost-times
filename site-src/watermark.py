@@ -30,7 +30,8 @@ SRC_DIR = ROOT / "img-src"
 OUT_DIR = REPO / "docs" / "assets" / "img"
 ASSETS = ROOT / "assets"
 MANIFEST_PATH = SRC_DIR / ".watermark-manifest.json"
-WM_VERSION = "v2"
+WM_VERSION = "v4"
+MAX_WEBP = 200 * 1024  # bytes
 STAMP_RATIO = 0.13          # ~12–15% of image width
 STAMP_OPACITY = 0.70        # 60–70%
 MARGIN_RATIO = 0.025
@@ -221,8 +222,19 @@ def save_watermarked(im: Image.Image, dest: Path, like: Path | None = None) -> N
             dest, "JPEG", quality=90, optimize=True, comment=WM_TAG.encode(), xmp=xmp
         )
     elif ext == ".webp":
-        kw = {"quality": 80, "method": 6, "xmp": xmp}
-        im.save(dest, "WEBP", **kw)
+        # Keep every published WebP at or under MAX_WEBP bytes (page-weight budget).
+        import io
+        q, img = 80, im
+        while True:
+            buf = io.BytesIO()
+            img.save(buf, "WEBP", quality=q, method=6, xmp=xmp)
+            if buf.tell() <= MAX_WEBP:
+                break
+            if q > 30:
+                q -= 7
+            else:  # very detailed photos: shrink slightly (same aspect ratio) instead of crushing quality
+                img = img.resize((int(img.width * 0.9), int(img.height * 0.9)), Image.LANCZOS)
+        dest.write_bytes(buf.getvalue())
     elif ext == ".png":
         im.save(dest, "PNG", xmp=xmp)
     else:
