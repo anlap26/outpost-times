@@ -9,7 +9,7 @@ from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
 from content import travel_b1, travel_b2, travel_b4
-from content import sa_guides_e, world_guides_2027, popular_links
+from content import sa_guides_e, world_guides_2027, popular_links, sa_photos
 GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2, travel_b4]
 GUIDE_MODS += [sa_guides_e, world_guides_2027]
 import importlib
@@ -54,6 +54,7 @@ for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador]:
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 popular_links.apply(ARTS)
+sa_photos.apply(ARTS)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
 import pillars, regions

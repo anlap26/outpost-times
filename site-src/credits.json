@@ -2086,5 +2086,229 @@
     "artist": "Asdfjrjjj",
     "page": "https://commons.wikimedia.org/wiki/File:Caye_Caulker_water_taxi_dock_Nov_2019.png",
     "query": "Belize water taxi"
+  },
+  "za-ortambo": {
+    "file": "Concourse in Terminal A of OR Tambo Airport June 2026.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nick-D",
+    "page": "https://commons.wikimedia.org/wiki/File:Concourse_in_Terminal_A_of_OR_Tambo_Airport_June_2026.jpg",
+    "query": "Concourse in Terminal A of OR Tambo Airport June 2026.jpg"
+  },
+  "za-ortambo-b": {
+    "file": "Waiting area in Terminal B of OR Tambo International Airport June 2026.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nick-D",
+    "page": "https://commons.wikimedia.org/wiki/File:Waiting_area_in_Terminal_B_of_OR_Tambo_International_Airport_June_2026.jpg",
+    "query": "Waiting area in Terminal B of OR Tambo International Airport June 2026.jpg"
+  },
+  "ct-tablecloth": {
+    "file": "Clouds at Table Mountain 1.jpg",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "shi zhao",
+    "page": "https://commons.wikimedia.org/wiki/File:Clouds_at_Table_Mountain_1.jpg",
+    "query": "Clouds at Table Mountain 1.jpg"
+  },
+  "kr-elephant": {
+    "file": "An elephant in Kruger National Park.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dario Crespi",
+    "page": "https://commons.wikimedia.org/wiki/File:An_elephant_in_Kruger_National_Park.jpg",
+    "query": "An elephant in Kruger National Park.jpg"
+  },
+  "kr-lion": {
+    "file": "Lion Female Kruger National Park.jpg",
+    "lic": "CC BY-SA 3.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "freestock.ca",
+    "page": "https://commons.wikimedia.org/wiki/File:Lion_Female_Kruger_National_Park.jpg",
+    "query": "Lion Female Kruger National Park.jpg"
+  },
+  "kr-skukuza": {
+    "file": "Skukuza Camp Kruger NP.JPG",
+    "lic": "Public domain",
+    "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "artist": "Altaileopard",
+    "page": "https://commons.wikimedia.org/wiki/File:Skukuza_Camp_Kruger_NP.JPG",
+    "query": "Skukuza Camp Kruger NP.JPG"
+  },
+  "kr-orpen": {
+    "file": "Petrol station at the Orpen Gate of Kruger National Park June 2026.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nick-D",
+    "page": "https://commons.wikimedia.org/wiki/File:Petrol_station_at_the_Orpen_Gate_of_Kruger_National_Park_June_2026.jpg",
+    "query": "Petrol station at the Orpen Gate of Kruger National Park June 2026.jpg"
+  },
+  "za-petrol": {
+    "file": "Astron Energy petrol station, Observatory, Cape Town.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Axxter99",
+    "page": "https://commons.wikimedia.org/wiki/File:Astron_Energy_petrol_station,_Observatory,_Cape_Town.jpg",
+    "query": "Astron Energy petrol station, Observatory, Cape Town.jpg"
+  },
+  "za-n2": {
+    "file": "View of Langa from N2.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Discott",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Langa_from_N2.jpg",
+    "query": "View of Langa from N2.jpg"
+  },
+  "jhb-taxi": {
+    "file": "Minibus, Johannesburg.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ossewa",
+    "page": "https://commons.wikimedia.org/wiki/File:Minibus,_Johannesburg.jpg",
+    "query": "Minibus, Johannesburg.jpg"
+  },
+  "jhb-rv": {
+    "file": "Rea Vaya bus stop - Library Gardens Westbound, Johannesburg.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ossewa",
+    "page": "https://commons.wikimedia.org/wiki/File:Rea_Vaya_bus_stop_-_Library_Gardens_Westbound,_Johannesburg.jpg",
+    "query": "Rea Vaya bus stop - Library Gardens Westbound, Johannesburg.jpg"
+  },
+  "ct-uct": {
+    "file": "Aerial view of the University of Cape Town Upper and Middle Campuses.jpg",
+    "lic": "CC BY 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Mike",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_University_of_Cape_Town_Upper_and_Middle_Campuses.jpg",
+    "query": "Aerial view of the University of Cape Town Upper and Middle Campuses.jpg"
+  },
+  "ct-koeberg": {
+    "file": "Koeberg Nuclear Power Plant 2010-2.jpg",
+    "lic": "CC BY-SA 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Paul Scott from South Africa",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeberg_Nuclear_Power_Plant_2010-2.jpg",
+    "query": "Koeberg Nuclear Power Plant 2010-2.jpg"
+  },
+  "za-solar": {
+    "file": "DomesticSolarHeater SouthAfrica.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Martinvl",
+    "page": "https://commons.wikimedia.org/wiki/File:DomesticSolarHeater_SouthAfrica.jpg",
+    "query": "DomesticSolarHeater SouthAfrica.jpg"
+  },
+  "ct-clicks": {
+    "file": "Clicks Store in Constantia Village, Constantia, Cape Town (1).jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Husskeyy",
+    "page": "https://commons.wikimedia.org/wiki/File:Clicks_Store_in_Constantia_Village,_Constantia,_Cape_Town_(1).jpg",
+    "query": "Clicks Store in Constantia Village, Constantia, Cape Town (1).jpg"
+  },
+  "ct-mediclinic": {
+    "file": "Mediclinic International Head Office.JPG",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mediclinic International",
+    "page": "https://commons.wikimedia.org/wiki/File:Mediclinic_International_Head_Office.JPG",
+    "query": "Mediclinic International Head Office.JPG"
+  },
+  "za-woolworths": {
+    "file": "Entrance to Woolworths Food Store and Cafe in Claremont, Cape Town.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Husskeyy",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Woolworths_Food_Store_and_Cafe_in_Claremont,_Cape_Town.jpg",
+    "query": "Entrance to Woolworths Food Store and Cafe in Claremont, Cape Town.jpg"
+  },
+  "za-checkers": {
+    "file": "Fresh Produce Section in a Checkers in Durbanville, Cape Town.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Husskeyy",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresh_Produce_Section_in_a_Checkers_in_Durbanville,_Cape_Town.jpg",
+    "query": "Fresh Produce Section in a Checkers in Durbanville, Cape Town.jpg"
+  },
+  "za-pnp": {
+    "file": "Pick n Pay Store in Cape Town.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Husskeyy",
+    "page": "https://commons.wikimedia.org/wiki/File:Pick_n_Pay_Store_in_Cape_Town.jpg",
+    "query": "Pick n Pay Store in Cape Town.jpg"
+  },
+  "jhb-melville": {
+    "file": "7th Street (Johannesburg).jpg",
+    "lic": "CC BY 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "LittleT889",
+    "page": "https://commons.wikimedia.org/wiki/File:7th_Street_(Johannesburg).jpg",
+    "query": "7th Street (Johannesburg).jpg"
+  },
+  "jhb-maboneng": {
+    "file": "Maboneng Art Installation Median.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Gsalamander",
+    "page": "https://commons.wikimedia.org/wiki/File:Maboneng_Art_Installation_Median.jpg",
+    "query": "Maboneng Art Installation Median.jpg"
+  },
+  "jhb-park": {
+    "file": "Old Park Station in Johannesburg June 2026.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Nick-D",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Park_Station_in_Johannesburg_June_2026.jpg",
+    "query": "Old Park Station in Johannesburg June 2026.jpg"
+  },
+  "jhb-bryanston": {
+    "file": "Street lined with Jacarandas, Bryanston, South Africa.jpg",
+    "lic": "CC BY 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Martie Swart from Johannesburg, South Africa",
+    "page": "https://commons.wikimedia.org/wiki/File:Street_lined_with_Jacarandas,_Bryanston,_South_Africa.jpg",
+    "query": "Street lined with Jacarandas, Bryanston, South Africa.jpg"
+  },
+  "pta-hatfield": {
+    "file": "University of Pretoria Hatfield Campus.png",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Cnrza UP",
+    "page": "https://commons.wikimedia.org/wiki/File:University_of_Pretoria_Hatfield_Campus.png",
+    "query": "University of Pretoria Hatfield Campus.png"
+  },
+  "pta-church": {
+    "file": "Church Square Pretoria.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Donald Sepeng",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_Square_Pretoria.jpg",
+    "query": "Church Square Pretoria.jpg"
+  },
+  "ct-constantia": {
+    "file": "Constantia vineyards.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Barry haynes",
+    "page": "https://commons.wikimedia.org/wiki/File:Constantia_vineyards.jpg",
+    "query": "Constantia vineyards.jpg"
+  },
+  "ct-kirsten": {
+    "file": "Kirstenbosch National Botanical Garden, Cape Town (P1060025).jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Matti Blume",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirstenbosch_National_Botanical_Garden,_Cape_Town_(P1060025).jpg",
+    "query": "Kirstenbosch National Botanical Garden, Cape Town (P1060025).jpg"
+  },
+  "ct-woodstock": {
+    "file": "Cedar Coffee Roasters, Woodstock (Cape Town).jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Olga Ernst",
+    "page": "https://commons.wikimedia.org/wiki/File:Cedar_Coffee_Roasters,_Woodstock_(Cape_Town).jpg",
+    "query": "Cedar Coffee Roasters, Woodstock (Cape Town).jpg"
   }
 }
