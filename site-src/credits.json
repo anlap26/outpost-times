@@ -1374,5 +1374,69 @@
   "artist": "Green Mostaza",
   "page": "https://commons.wikimedia.org/wiki/File:Casa_Rosada_(3),_AA_2014.jpg",
   "query": "Casa Rosada"
+ },
+ "uy-salvo": {
+  "file": "2016 Palacio Salvo Plaza de la Independecia Montevideo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Felipe Restrepo Acosta",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Palacio_Salvo_Plaza_de_la_Independecia_Montevideo.jpg",
+  "query": "Palacio Salvo"
+ },
+ "uy-pocitos": {
+  "file": "2016 Rambla de Pocitos Montevideo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Felipe Restrepo Acosta",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Rambla_de_Pocitos_Montevideo.jpg",
+  "query": "Pocitos"
+ },
+ "uy-colonia": {
+  "file": "Calle De Los Suspiros, Colonia del Sacramento.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Banfield",
+  "page": "https://commons.wikimedia.org/wiki/File:Calle_De_Los_Suspiros,_Colonia_del_Sacramento.jpg",
+  "query": "Colonia"
+ },
+ "uy-punta": {
+  "file": "La mano de Punta del Este.JPG",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "María Cecilia",
+  "page": "https://commons.wikimedia.org/wiki/File:La_mano_de_Punta_del_Este.JPG",
+  "query": "Punta del Este"
+ },
+ "uy-polonio": {
+  "file": "Cabo Polonio - 2011 - Niamfrifruli 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Niamfrifruli",
+  "page": "https://commons.wikimedia.org/wiki/File:Cabo_Polonio_-_2011_-_Niamfrifruli_01.jpg",
+  "query": "Cabo Polonio"
+ },
+ "uy-mercado": {
+  "file": "2016 Mercado del Puerto de Montevideo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Felipe Restrepo Acosta",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Mercado_del_Puerto_de_Montevideo.jpg",
+  "query": "Mercado del Puerto"
+ },
+ "uy-bus": {
+  "file": "Buses CUTCSA de Montevideo, Uruguay.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Intendencia de Montevideo",
+  "page": "https://commons.wikimedia.org/wiki/File:Buses_CUTCSA_de_Montevideo,_Uruguay.jpg",
+  "query": "CUTCSA"
+ },
+ "uy-faro": {
+  "file": "Jose Ignacio Lighthouse (20984723592).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Marcelo Campi from Costa de Oro, Uruguay",
+  "page": "https://commons.wikimedia.org/wiki/File:Jose_Ignacio_Lighthouse_(20984723592).jpg",
+  "query": "Jose Ignacio"
  }
 }
