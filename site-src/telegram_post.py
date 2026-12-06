@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Post new Outpost Times Africa articles to Telegram.
+"""Post new Outpost Times articles to regional Telegram channels.
 
 Russian pages under /ru/south-africa/ and future /ru/<african-country>/,
 plus Africa-related items in /ru/world/, go to @outposttimes_africa.
+Russian pages under /ru/serbia/ go to @outposttimes_serbia.
 Directory category pages are posted as guides. Country hubs, the
 directory hub, language homes and other index/rubric pages are skipped.
 
@@ -53,6 +54,9 @@ CHANNEL = "@outposttimes_africa"
 CHANNEL_ID = -1005978389695
 CHAT_ID = -1006079150622
 CHAT_INVITE = "https://t.me/+MFThVBZKJWNlY2Fk"
+SERBIA_CHANNEL = "@outposttimes_serbia"
+SERBIA_CHANNEL_ID = -1005722895591
+SERBIA_CHAT_ID = -1005948620319  # linked discussion group; bot must be an admin to post topics
 BTN_READ = "Читать на сайте"
 BTN_CHAT = "💬 Обсудить в чате"
 CAPTION_LIMIT = 1024
@@ -61,8 +65,9 @@ COMMIT_MESSAGE = "Telegram: отмечены отправленные стать
 PAUSE_SECONDS = 4  # 3–5 s between posts, within Telegram limits
 
 NOTE = (
-    "Paths already handled for the Africa Telegram channel "
-    "@outposttimes_africa (Russian pages only). An entry means do not post again."
+    "Paths already handled for the regional Telegram channels "
+    "@outposttimes_africa and @outposttimes_serbia (Russian pages only). "
+    "An entry means do not post again."
 )
 
 # Shared with build.py; keep in sync when a new African country section is added.
@@ -174,11 +179,51 @@ def site_base(cfg: dict | None = None) -> str:
     return str(data.get("base_url") or "https://outposttimes.com").rstrip("/")
 
 
-def chat_invite(cfg: dict | None = None) -> str:
+def chat_invite(cfg: dict | None = None, slug: str = "africa") -> str:
     data = cfg if cfg is not None else load_site()
     chats = data.get("telegram_chats") or {}
+    if slug in {"serbia"}:
+        chat = chats.get("serbia") or {}
+        return (chat.get("url") or "").strip()
     africa = chats.get("south-africa") or chats.get("africa") or {}
     return (africa.get("url") or CHAT_INVITE).strip() or CHAT_INVITE
+
+
+def destination_for(item: "Item", cfg: dict | None = None) -> dict:
+    """Channel, invite link and forum chat for an item's regional destination."""
+    data = cfg if cfg is not None else load_site()
+    chats = data.get("telegram_chats") or {}
+    dest = getattr(item, "destination", "") or (
+        "serbia" if item.country == "serbia" else "africa"
+    )
+    if dest == "serbia":
+        chat = chats.get("serbia") or {}
+        topics = chat.get("topics") or {}
+        news_topic = topics.get("news")
+        try:
+            news_topic = int(news_topic) if news_topic not in (None, "") else None
+        except (TypeError, ValueError):
+            news_topic = None
+        forum_id = chat.get("chat_id") or SERBIA_CHAT_ID
+        try:
+            forum_id = int(forum_id) if forum_id not in (None, "") else SERBIA_CHAT_ID
+        except (TypeError, ValueError):
+            forum_id = SERBIA_CHAT_ID
+        return {
+            "name": "serbia",
+            "channel": (chat.get("channel_username") or SERBIA_CHANNEL).strip() or SERBIA_CHANNEL,
+            "invite": (chat.get("url") or "").strip(),
+            "forum_chat_id": forum_id,
+            "news_topic_id": news_topic,
+        }
+    chat = chats.get("south-africa") or chats.get("africa") or {}
+    return {
+        "name": "africa",
+        "channel": CHANNEL,
+        "invite": (chat.get("url") or CHAT_INVITE).strip() or CHAT_INVITE,
+        "forum_chat_id": CHAT_ID,
+        "news_topic_id": None,
+    }
 
 
 def is_african_slug(slug: str, cfg: dict | None = None) -> bool:
@@ -211,6 +256,7 @@ class Item:
     country: str
     slug: str
     topic_text: str
+    destination: str = "africa"
 
 
 def _text_join(block: dict) -> str:
@@ -222,16 +268,20 @@ def _text_join(block: dict) -> str:
 
 
 def collect_items(cfg: dict | None = None) -> list[Item]:
-    """All Russian Africa posts: articles, Q&A, guides, directory categories."""
+    """All Russian Africa and Serbia posts: articles, Q&A, guides, directory categories."""
     import theme
     from content import brazil, el_salvador, sa_directory, sa_guides_a, sa_guides_b
     from content import sa_guides_c, sa_guides_d, serbia, south_africa, world
     from content import cape_town, egypt, johannesburg, kenya, morocco, pretoria, tanzania
+    from content import guides_rs_a, guides_rs_b, guides_rs_c
 
     cfg = cfg if cfg is not None else load_site()
     extras = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
     articles = (
         serbia.ARTICLES
+        + guides_rs_a.ARTICLES
+        + guides_rs_b.ARTICLES
+        + guides_rs_c.ARTICLES
         + brazil.ARTICLES
         + el_salvador.ARTICLES
         + south_africa.ARTICLES
@@ -265,7 +315,12 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
             )
             if not is_africa_related_text(head):
                 continue
-        elif not is_african_slug(country, cfg):
+            dest = "africa"
+        elif is_african_slug(country, cfg):
+            dest = "africa"
+        elif country == "serbia":
+            dest = "serbia"
+        else:
             continue
         slug = art["slug"]
         path = f"/ru/{country}/{slug}/"
@@ -284,6 +339,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
                 country=country,
                 slug=slug,
                 topic_text=" ".join([path, title, lede, _text_join(ru)]),
+                destination=dest,
             )
         )
 
@@ -324,15 +380,22 @@ _CT_HEAD_RE = re.compile(r"кейптаун|cape[\s-]?town|keptaun", re.I)
 _JNB_HEAD_RE = re.compile(r"йоханнесбург|претори|johannesburg|pretoria", re.I)
 
 
-def topic_for(item: Item) -> int | None:
+def topic_for(item: Item, cfg: dict | None = None) -> int | None:
     """Forum topic id for a short cross-post, or None when no rule fits.
 
-    New country sections go to their own topic (Kenya 6, Egypt 7, Morocco 8,
-    Tanzania and Zanzibar 9) whatever the theme. Inside South Africa a page whose
-    path, title or lede is about Cape Town goes to topic 4, and one about
-    Johannesburg or Pretoria (and not Cape Town) to topic 5, ahead of the
+    Serbia items go to the «Новости» topic once its id is stored in
+    site.json telegram_chats.serbia.topics.news. Until then nothing is
+    cross-posted (the discussion group may not have topics yet).
+
+    For Africa, new country sections go to their own topic (Kenya 6, Egypt 7,
+    Morocco 8, Tanzania and Zanzibar 9) whatever the theme. Inside South Africa
+    a page whose path, title or lede is about Cape Town goes to topic 4, and one
+    about Johannesburg or Pretoria (and not Cape Town) to topic 5, ahead of the
     thematic topics. Body text is not used for these two checks.
     """
+    dest = destination_for(item, cfg)
+    if dest["name"] == "serbia":
+        return dest.get("news_topic_id")
     if item.country in COUNTRY_TOPICS:
         return COUNTRY_TOPICS[item.country]
     if item.country == "south-africa":
@@ -405,13 +468,13 @@ def image_url(base: str, key: str) -> str:
     return f"{base.rstrip('/')}/assets/img/{key}-og.jpg"
 
 
-def build_post(item: Item, base: str, invite: str) -> dict:
+def build_post(item: Item, base: str, invite: str, channel: str | None = None) -> dict:
     url = page_url(base, item.key)
     caption = render_caption(item.title, item.lede, url)
     markup = inline_keyboard(url, invite)
     post = {
         "method": "sendPhoto" if item.image_key else "sendMessage",
-        "chat_id": CHANNEL,
+        "chat_id": channel or CHANNEL,
         "parse_mode": "HTML",
         "url": url,
         "reply_markup": markup,
@@ -425,13 +488,21 @@ def build_post(item: Item, base: str, invite: str) -> dict:
     return post
 
 
-def build_topic_note(item: Item, base: str, topic_id: int) -> dict:
+def build_topic_note(
+    item: Item,
+    base: str,
+    topic_id: int,
+    *,
+    channel: str | None = None,
+    chat_id: int | str | None = None,
+) -> dict:
     url = page_url(base, item.key)
     title = escape_text(item.title)
-    text = f'📝 В канале: <a href="{escape_attr(url)}">{title}</a>\n{escape_text(CHANNEL)}'
+    channel_ref = channel or CHANNEL
+    text = f'📝 В канале: <a href="{escape_attr(url)}">{title}</a>\n{escape_text(channel_ref)}'
     return {
         "method": "sendMessage",
-        "chat_id": CHAT_ID,
+        "chat_id": CHAT_ID if chat_id is None else chat_id,
         "message_thread_id": topic_id,
         "parse_mode": "HTML",
         "text": text,
@@ -830,20 +901,23 @@ def commit_and_push(repo: str, path: str) -> None:
     raise SystemExit("could not push telegram state")
 
 
-def _dry_line(action: Action, base: str, invite: str, get, topics: bool) -> str:
+def _dry_line(action: Action, base: str, invite: str, get, topics: bool, cfg: dict | None = None) -> str:
     item = action.item
+    dest = destination_for(item, cfg)
+    channel = dest["channel"]
+    invite = dest["invite"]
     if action.kind == "stale":
         return (
-            f"DRY RUN skip {CHANNEL} {item.key}: "
+            f"DRY RUN skip {channel} {item.key}: "
             f"older than 3 days ({item.date.isoformat()}); would mark posted without sending"
         )
-    post = build_post(item, base, invite)
+    post = build_post(item, base, invite, channel=channel)
     status, body = get(post["url"])
     live = status == 200 and is_page_ready(body, item.key, item.title)
     if live and item.image_key:
         image_status, image_body = get(post["photo"])
         live = image_status == 200 and is_image_ready(image_body)
-    topic = topic_for(item) if topics else None
+    topic = topic_for(item, cfg) if topics else None
     lines = [
         f"DRY RUN {post['chat_id']} {post['method']} {item.kind} {item.key} "
         f"live={'yes' if live else 'no'} topic={topic or '-'}"
@@ -884,6 +958,7 @@ def execute(
     send,
     log,
     save,
+    cfg: dict | None = None,
 ) -> int:
     actions = plan(items, state, today, backfill=backfill)
     log(
@@ -895,7 +970,7 @@ def execute(
         if not actions:
             log("DRY RUN nothing new to post.")
         for action in actions:
-            log(_dry_line(action, base, invite, http_get, topics))
+            log(_dry_line(action, base, invite, http_get, topics, cfg))
         log(
             "DRY RUN summary: "
             f"would send {sum(item.kind == 'send' for item in actions)}, "
@@ -934,8 +1009,9 @@ def execute(
             mark(state, item.key, "skipped-old", now)
             dirty = True
             stale += 1
+            dest = destination_for(item, cfg)
             log(
-                f"mark {CHANNEL} {item.key} posted without sending "
+                f"mark {dest['channel']} {item.key} posted without sending "
                 f"(older than 3 days: {item.date.isoformat()})"
             )
             continue
@@ -947,7 +1023,8 @@ def execute(
             failures.append(f"{item.key}: page was not live in time")
             log(f"::error title=Telegram::{failures[-1]}")
             continue
-        post = build_post(item, base, invite)
+        dest = destination_for(item, cfg)
+        post = build_post(item, base, dest["invite"], channel=dest["channel"])
         ok, info = send(post)
         if not ok:
             failures.append(f"{item.key}: {info}")
@@ -958,9 +1035,13 @@ def execute(
         sent += 1
         log(f"sent {post['chat_id']} {post['method']} {item.key} message_id={info or '-'}")
         if topics:
-            topic_id = topic_for(item)
+            topic_id = topic_for(item, cfg)
             if topic_id:
-                note = build_topic_note(item, base, topic_id)
+                note = build_topic_note(
+                    item, base, topic_id,
+                    channel=dest["channel"],
+                    chat_id=dest["forum_chat_id"],
+                )
                 tok_ok, tok_info = send(note)
                 if tok_ok:
                     topics_sent += 1
@@ -980,7 +1061,7 @@ def execute(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Post new Outpost Times Africa articles to Telegram.")
+    parser = argparse.ArgumentParser(description="Post new Outpost Times articles to regional Telegram channels.")
     parser.add_argument("--dry-run", action="store_true", help="print messages without sending or writing state")
     parser.add_argument("--backfill", action="store_true", help="post every unmarked item, ignoring the 3-day window")
     parser.add_argument("--topics", action="store_true", help="also post a short note into the matching forum topic")
@@ -1038,6 +1119,7 @@ def main(argv: list[str] | None = None) -> int:
         send=send,
         log=lambda message: print(message, flush=True),
         save=save,
+        cfg=cfg,
     )
 
 

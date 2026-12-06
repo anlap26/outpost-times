@@ -46,8 +46,17 @@ class CollectTests(unittest.TestCase):
         self.assertIn("/ru/south-africa/south-africa-visa-entry-rules-for-russians-2026/", self.keys)
         # Current world items are not Africa-related.
         self.assertFalse(any(k.startswith("/ru/world/") for k in self.keys))
-        # Other countries stay off the Africa channel.
-        self.assertFalse(any("/serbia/" in k or "/brazil/" in k for k in self.keys))
+        # Brazil stays off every channel until its own is wired.
+        self.assertFalse(any("/brazil/" in k for k in self.keys))
+        self.assertNotIn("/ru/serbia/", self.keys)
+        self.assertTrue(any(k.startswith("/ru/serbia/") for k in self.keys))
+        serbia = [i for i in self.items if i.destination == "serbia"]
+        self.assertTrue(serbia)
+        self.assertTrue(all(i.country == "serbia" for i in serbia))
+        self.assertTrue(all(i.key.startswith("/ru/serbia/") for i in serbia))
+        africa = [i for i in self.items if i.destination == "africa"]
+        self.assertTrue(africa)
+        self.assertFalse(any(i.country == "serbia" for i in africa))
 
     def test_oldest_to_newest(self):
         dates = [i.date for i in self.items]
@@ -55,8 +64,11 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(self.items[0].slug, "cape-town-property-prices-up-12-percent-2026")
 
     def test_expected_count(self):
-        # 8 news + 8 guides + 5 Q&A + 7 directory categories
-        self.assertEqual(len(self.items), 59)
+        # Africa: 8 news + 8 guides + 5 Q&A + 7 directory categories = 59
+        # Serbia: 9 items in serbia.py + 8 + 11 + 10 guides = 38
+        self.assertEqual(len(self.items), 97)
+        self.assertEqual(sum(i.destination == "serbia" for i in self.items), 38)
+        self.assertEqual(sum(i.destination == "africa" for i in self.items), 59)
 
 
 class CaptionAndTopicsTests(unittest.TestCase):
@@ -144,6 +156,44 @@ class CaptionAndTopicsTests(unittest.TestCase):
             tg.page_mismatch(html.encode(), "/ru/south-africa/spravochnik/apteki/", title),
             "",
         )
+
+
+    def test_serbia_destination_and_no_africa_topics(self):
+        it = item(
+            key="/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/",
+            country="serbia",
+            slug="serbia-black-ice-red-alert-302-accidents-december-2026",
+            title="Гололёд в Сербии",
+            destination="serbia",
+        )
+        dest = tg.destination_for(it, {
+            "telegram_chats": {
+                "serbia": {
+                    "channel_username": "@outposttimes_serbia",
+                    "url": "",
+                    "topics": {},
+                }
+            }
+        })
+        self.assertEqual(dest["name"], "serbia")
+        self.assertEqual(dest["channel"], "@outposttimes_serbia")
+        self.assertEqual(dest["invite"], "")
+        self.assertIsNone(dest["news_topic_id"])
+        self.assertIsNone(tg.topic_for(it, {"telegram_chats": {"serbia": {"topics": {}}}}))
+        post = tg.build_post(it, "https://outposttimes.com", dest["invite"], channel=dest["channel"])
+        self.assertEqual(post["chat_id"], "@outposttimes_serbia")
+        row = post["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(len(row), 1)
+        self.assertEqual(row[0]["text"], "Читать на сайте")
+
+    def test_serbia_news_topic_when_configured(self):
+        it = item(country="serbia", destination="serbia", key="/ru/serbia/example/")
+        cfg = {"telegram_chats": {"serbia": {"topics": {"news": 12}, "chat_id": -1005948620319}}}
+        self.assertEqual(tg.topic_for(it, cfg), 12)
+        note = tg.build_topic_note(it, "https://outposttimes.com", 12, channel="@outposttimes_serbia", chat_id=-1005948620319)
+        self.assertEqual(note["chat_id"], -1005948620319)
+        self.assertEqual(note["message_thread_id"], 12)
+        self.assertIn("@outposttimes_serbia", note["text"])
 
 
 if __name__ == "__main__":

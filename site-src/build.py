@@ -177,10 +177,8 @@ def chat_block(slug, l):
     return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
 
 def tg_nav(l, path):
-    """Compact channel + chat links for the Africa section header and footer."""
+    """Compact channel + chat links in the header and footer of sections with a Telegram channel."""
     slug = path_section(path)
-    if not is_african(slug):
-        return ""
     t = T[l]
     chat = chat_cfg(slug)
     if not chat_ready(chat):
@@ -188,10 +186,8 @@ def tg_nav(l, path):
     return '<span class="tg-links">' + "".join(tg_btns(chat, l, kind="")) + "</span>"
 
 def tg_strip(l, path):
-    """Visible subscribe strip under the header on Africa pages only."""
+    """Visible subscribe strip under the header on pages with a configured Telegram channel."""
     slug = path_section(path)
-    if not is_african(slug):
-        return ""
     chat = chat_cfg(slug)
     if not chat_ready(chat):
         return ""

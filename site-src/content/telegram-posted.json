@@ -1,5 +1,5 @@
 {
-  "note": "Paths already handled for the Africa Telegram channel @outposttimes_africa (Russian pages only). An entry means do not post again.",
+  "note": "Paths already handled for the regional Telegram channels @outposttimes_africa and @outposttimes_serbia (Russian pages only). An entry means do not post again.",
   "posted": {
     "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
       "at": "2026-12-05T17:00:00Z",
@@ -63,6 +63,161 @@
       "at": "2026-12-05T16:17:30Z",
       "message_id": "42",
       "status": "sent"
+    },
+    "/ru/serbia/serbia-arrests-russians-crypto-laundering-seva/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-bank-account-foreigners-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-belgrade-neighbourhoods-guide-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
+      "at": "2026-12-06T09:18:31Z",
+      "message_id": "2",
+      "status": "sent"
+    },
+    "/ru/serbia/serbia-buying-property-foreigners-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-cards-money-transfers-from-russia-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-company-doo-registration-taxes-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-cost-of-living-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-ebs-pib-e-signature-documents-foreigners-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-entry-rules-visa-free-by-citizenship-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-family-reunification-residence-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-first-trip-what-to-see-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026/": {
+      "at": "2026-12-06T09:18:31Z",
+      "message_id": "3",
+      "status": "sent"
+    },
+    "/ru/serbia/serbia-health-insurance-rfzo-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-nis-living-guide-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-no-sanctions-on-russia-cupic-gas/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-novi-sad-living-guide-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-pausal-flat-rate-entrepreneur-tax-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-permanent-residence-citizenship-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-pets-dogs-cats-entry-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-pharmacies-prescriptions-medicines-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-presidential-candidates-deadline-december-2026/": {
+      "at": "2026-12-06T09:18:31Z",
+      "message_id": "4",
+      "status": "sent"
+    },
+    "/ru/serbia/serbia-presidential-election-27-december-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-public-holidays-2027/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-public-transport-taxi-driving-licence-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-remote-work-digital-nomads-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-renting-apartment-belgrade-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-residence-diploma-investor-startup-property-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-residence-permit-russians-2026-guide/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-safety-emergency-numbers-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-schools-kindergartens-foreigners-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-sim-card-esim-mts-yettel-a1-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-single-permit-work-employment-foreigners-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-supermarkets-markets-food-prices-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-survey-russian-community-attitudes/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-tax-residency-income-tax-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-visa-runs-what-changed-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
+    },
+    "/ru/serbia/serbia-white-card-address-registration-2026/": {
+      "at": "2026-12-06T09:00:00Z",
+      "status": "skipped-old"
     },
     "/ru/south-africa/bezopasen-li-keptaun-v-kakikh-rajonakh-zhit/": {
       "at": "2026-12-05T12:28:59Z",

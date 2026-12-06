@@ -1,10 +1,11 @@
-# Posts each new Africa / South Africa article once to @outposttimes_africa
-# after the pages in docs/ have been pushed to main (GitHub Pages).
+# Posts each new regional article once to its Telegram channel after the
+# pages in docs/ have been pushed to main (GitHub Pages).
 #
-# Eligible Russian pages: /ru/south-africa/..., future /ru/<african-country>/...,
-# and Africa-related items under /ru/world/. Directory category pages are
-# posted as guides. Country hubs, the directory hub and other index pages
-# are skipped.
+# Africa: /ru/south-africa/..., future /ru/<african-country>/..., and
+# Africa-related items under /ru/world/ go to @outposttimes_africa.
+# Serbia: /ru/serbia/... goes to @outposttimes_serbia.
+# Directory category pages are posted as guides. Country hubs, the
+# directory hub and other index pages are skipped.
 #
 # Dedup state lives in site-src/content/telegram-posted.json. This workflow
 # commits that file with GITHUB_TOKEN, which does not start other workflows.
