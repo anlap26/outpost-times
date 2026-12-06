@@ -20,7 +20,7 @@ SECTION_SPEC = {
     "georgia": ("georgia", ["guides_ge_a", "guides_ge_b", "guides_ge_c"]),
     "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c"]),
     "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"]),
-    "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c"]),
+    "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c", "guides_rs_d"]),
     "el-salvador": (None, ["guides_sv_a", "guides_sv_b", "guides_sv_c"]),
     "argentina": ("argentina", []),
     "uruguay": ("uruguay", []),
