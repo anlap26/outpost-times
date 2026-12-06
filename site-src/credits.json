@@ -366,5 +366,29 @@
   "artist": "Vyacheslav Argenberg",
   "page": "https://commons.wikimedia.org/wiki/File:Tbilisi,_Rustaveli_Avenue,_Georgia.jpg",
   "query": "Rustaveli Avenue Tbilisi"
+ },
+ "br-esplanada": {
+  "file": "Esplanada dos Ministérios em 2018.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Edilson Rodrigues/Agência Senado",
+  "page": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Minist%C3%A9rios_em_2018.jpg",
+  "query": "Esplanada dos Ministérios em 2018"
+ },
+ "br-metro-rush": {
+  "file": "Evening rush on the Line 4-Yellow platform at Pinheiros station, São Paulo.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Evening_rush_on_the_Line_4-Yellow_platform_at_Pinheiros_station,_S%C3%A3o_Paulo.jpg",
+  "query": "Evening rush on the Line 4-Yellow platfo"
+ },
+ "br-passport": {
+  "file": "Passaporte brasileiro 2015.jpg",
+  "lic": "CC BY 3.0 br",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+  "artist": "Marcelo Camargo/Agência Brasil",
+  "page": "https://commons.wikimedia.org/wiki/File:Passaporte_brasileiro_2015.jpg",
+  "query": "Passaporte brasileiro 2015"
  }
 }

@@ -33,6 +33,9 @@ ALT = {
  "br-congonhas": ("Самолёты у терминала аэропорта Конгоньяс в Сан-Паулу (архивное фото)", "Aircraft at Congonhas Airport, São Paulo (archive photo)"),
  "br-rain-sp": ("Автобусная остановка под дождём в Сан-Паулу", "A bus stop in the rain, São Paulo"),
  "br-salvador": ("Площадь Ларгу-ду-Пелуриньу в Салвадоре", "Largo do Pelourinho, Salvador"),
+ "br-esplanada": ("Эспланада министерств в Бразилиа", "Esplanada dos Ministérios, Brasília"),
+ "br-metro-rush": ("Пассажиры в час пик на станции Пиньейрус в Сан-Паулу", "Evening rush hour at Pinheiros station, São Paulo"),
+ "br-passport": ("Бразильский паспорт (архивное фото)", "A Brazilian passport (archive photo)"),
 }
 ART_IMG = {
  "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",
@@ -53,6 +56,7 @@ ART_IMG = {
  "brazil-digital-nomad-visa-guide-2026": "br-floripa",
  "brazil-real-falls-dollar-5-68-fiscal-tension": "br-saopaulo", "brazil-digital-nomad-residency-stricter-documents": "br-floripa", "brazil-stj-guarulhos-airport-refugee-requests": "br-airport-guarulhos",
  "brazil-pf-sismigra-gov-br-login-migration-appointments": "br-airport-guarulhos", "brazil-mp-1404-airlines-credit-fuel-fares": "br-congonhas", "brazil-storm-alerts-southeast-south-weekend-december-2026": "br-rain-sp",
+ "brazil-dollar-above-5-70-fiscal-package-monday": "br-esplanada", "brazil-42-hour-week-16-december-special-regimes-ordinance": "br-metro-rush", "brazil-pf-teresina-fake-documents-passport-arrests": "br-passport",
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}

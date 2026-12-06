@@ -1,5 +1,111 @@
 ARTICLES = [
 {
+"slug": "brazil-dollar-above-5-70-fiscal-package-monday",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("Agência Brasil: dólar fecha acima de R$ 5,70 e sobe 3,5% na semana", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana"),
+            ("Valor Econômico: Lula bate o martelo sobre PEC de ajuste fiscal", "https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml"),
+            ("Agência Brasil: BC mantém juros básicos em 13,75% ao ano", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bc-surpreende-e-mantem-juros-basicos-em-1375-ao-ano")],
+"ru": {
+"title": "Доллар выше R$5,70: что известно о бюджетном пакете, который правительство Бразилии представит 7 декабря",
+"desc": "Реал пятый день подряд слабеет, за неделю доллар вырос на 3,5%. Правительство в понедельник покажет вторую часть бюджетных мер: сокращение расходов примерно на R$80 млрд в 2027 году без изменений в пенсиях, BPC и минимальной зарплате.",
+"keywords": "курс доллара Бразилия, курс реала, доллар R$5,70, бюджетный пакет Бразилия, Трабуку, PEC бюджет, ставка Selic, Copom декабрь 2026, новости Бразилии",
+"body": [
+"Бразильский реал закончил неделю заметно слабее. По данным Agência Brasil, в пятницу, 4 декабря, коммерческий доллар вырос на 0,39% и закрылся на отметке R$5,708. Это пятый подряд день роста: за неделю доллар подорожал на 3,50%, с начала года примерно на 4%. Индекс Ibovespa упал на 0,25%, до 170 284 пунктов, четвёртую сессию подряд, а за неделю потерял 3,56%.",
+"Утром доллар доходил до R$5,714, затем опускался до R$5,668, когда стало известно, что нынешняя экономическая команда обсудит меры с будущим министром финансов Луисом Карлусом Трабуку в выходные. К закрытию рост возобновился. Внешний фон был скорее благоприятным: отчёт о занятости в США показал сокращение 6 тысяч рабочих мест в ноябре при ожидаемом росте на 90 тысяч, и доллар слабел к основным валютам. Давление на реал, таким образом, в основном внутреннее.",
+"## Что будет в пакете",
+"По информации газеты Valor Econômico, президент Лула утвердил содержание поправки к Конституции (PEC), которая станет второй частью бюджетных мер. Её объявление ожидается в понедельник, 7 декабря. В проект войдут механизмы, автоматически сдерживающие расходы при росте госдолга, и другие меры экономии. Потенциальный эффект оценивается примерно в R$80 млрд в 2027 году. Согласованы, по данным издания, сокращение на 30% депутатских поправок к бюджету и на 30% административных расходов правительства, урезание партийного и избирательного фондов, а также постоянные программы проверки выплат пенсий и пособия BPC. Со стороны доходов обсуждается дальнейшее сокращение налоговых льгот.",
+"Администрация президента исключила изменения в пенсионной системе, в BPC, в правилах повышения минимальной зарплаты и в обязательных минимумах расходов на здравоохранение и образование. Valor пишет, что рынок рассчитывал на более жёсткие меры после назначения Трабуку. Цель правительства — провести пакет через Конгресс до конца года.",
+"## Что это значит для живущих в Бразилии",
+"Для тех, кто получает доход в долларах или евро и тратит в реалах, слабый реал означает более дешёвую жизнь. Тем, кто зарабатывает в реалах и платит за что-то за рубежом или картой в иностранной валюте, покупки обходятся дороже. На этой неделе курс может резко двигаться в обе стороны: в понедельник объявят пакет, а 8–9 декабря пройдёт последнее в этом году заседание Copom центрального банка. В ноябре ставка Selic была сохранена на уровне 13,75%, и от этого решения зависят ставки по кредитам и картам. Крупные суммы разумнее менять частями и сравнивать курс у нескольких провайдеров. Пенсий, BPC и минимальной зарплаты пакет, судя по имеющимся данным, не коснётся."
+]},
+"en": {
+"title": "Dollar tops R$5.70: what we know about the fiscal package Brazil's government presents on 7 December",
+"desc": "The real weakened for a fifth day and the dollar gained 3.5% on the week. On Monday the government is due to unveil the second round of fiscal measures: about R$80bn in savings in 2027, with no changes to pensions, BPC or the minimum wage.",
+"keywords": "Brazil dollar exchange rate, Brazilian real, dollar R$5.70, Brazil fiscal package, Trabuco, fiscal PEC, Selic rate, Copom December 2026, Brazil news for expats",
+"body": [
+"The Brazilian real ended the week noticeably weaker. According to Agência Brasil, on Friday 4 December the commercial dollar rose 0.39% to close at R$5.708. It was the fifth straight daily gain: the dollar is up 3.50% on the week and about 4% since the start of the year. The Ibovespa fell 0.25% to 170,284 points, its fourth losing session in a row, and lost 3.56% over the week.",
+"In the morning the dollar reached R$5.714, then dipped to R$5.668 on news that the current economic team would discuss the measures with incoming finance minister Luiz Carlos Trabuco over the weekend. It climbed again before the close. The global backdrop was, if anything, helpful: the US jobs report showed 6,000 jobs lost in November against an expected gain of 90,000, and the dollar weakened against major currencies. The pressure on the real is mostly domestic.",
+"## What the package will contain",
+"According to Valor Econômico, President Lula has signed off on the content of a constitutional amendment (PEC) that forms the second round of fiscal measures. It is expected to be announced on Monday 7 December. The text will include triggers that automatically restrain spending when public debt grows, plus other savings measures, with a potential effect of around R$80bn in 2027. The paper reports agreement on a 30% cut in congressional budget amendments and a 30% cut in government administrative costs, some reduction in the party and election funds, and permanent review programmes for pension and BPC benefit payments. On the revenue side, further cuts to tax breaks are under discussion.",
+"The presidency has ruled out changes to pensions, to BPC, to the minimum wage rule and to the constitutional spending floors for health and education. Valor says markets had hoped for tougher measures after Trabuco's appointment. The government wants Congress to pass the package before the end of the year.",
+"## What it means for people living in Brazil",
+"If you earn in dollars or euros and spend in reais, a weak real makes life in Brazil cheaper. If you earn in reais and pay for things abroad or by card in foreign currency, those purchases cost more. The rate could swing sharply this week: the package is due on Monday, and the central bank's Copom holds its last meeting of the year on 8–9 December. The Selic rate was held at 13.75% in November, and the decision feeds into loan and card rates. It makes sense to change large sums in instalments and compare rates across several providers. Based on what has been reported, pensions, BPC and the minimum wage are not affected."
+]},
+"related": ["brazil-money-transfers-cards-cash-iof-2026", "brazil-real-falls-dollar-5-68-fiscal-tension", "brazil-cost-of-living-rent-by-city-2026", "brazil-banks-for-foreigners-nubank-inter-c6-2026", "brazil-tax-residency-irpf-carne-leao-2026"]
+},
+{
+"slug": "brazil-42-hour-week-16-december-special-regimes-ordinance",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("g1: fim da 6x1, o que muda para telemarketing, motoristas e outras profissões", "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml"),
+            ("Exame: governo publica regras de transição para o fim da escala 6x1", "https://exame.com/brasil/governo-publica-regras-de-transicao-para-o-fim-da-escala-6x1-veja-o-que-muda/"),
+            ("Folha: regras do fim da 6x1 para categorias especiais", "https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml"),
+            ("Secretaria-Geral da Presidência (gov.br): decreto regulamenta o fim da escala 6x1", "https://www.gov.br/secretariageral/pt-br/noticias/2026/novembro/lula-assina-decreto-que-regulamenta-o-fim-da-escala-6x1-e-garante-dois-dias-de-descanso-aos-trabalhadores")],
+"ru": {
+"title": "С 16 декабря в Бразилии 42-часовая рабочая неделя и два выходных: опубликованы правила для особых профессий",
+"desc": "Министерство труда Бразилии утвердило порядок перехода с графика 6x1 для телефонистов, операторов колл-центров, журналистов, водителей дальних рейсов и нефтяников. Общий лимит рабочей недели снижается с 44 до 42 часов с 16 декабря 2026 года.",
+"keywords": "график 6x1 Бразилия, рабочая неделя 42 часа, трудовое законодательство Бразилии, CLT, два выходных Бразилия, Portaria MTE 2.141, работа в Бразилии, новости Бразилии",
+"body": [
+"Через десять дней в Бразилии меняется рабочая неделя. С 16 декабря 2026 года максимальная продолжительность работы снижается с 44 до 42 часов, а работник получает два оплачиваемых выходных в неделю. Ещё через год, с 16 декабря 2027 года, лимит опустится до 40 часов. Зарплата при этом сокращаться не должна. Так работает поправка к Конституции EC 141, которую Конгресс принял в октябре и которая отменила распространённый график 6x1 (шесть дней работы, один выходной).",
+"На этой неделе Министерство труда и занятости опубликовало в экстренном выпуске официального вестника Diário Oficial da União приказ Portaria MTE 2.141 за подписью министра Луиса Мариньо. Он дополняет ноябрьские указ 13.173 и приказ 2.041 и описывает переход для профессий с особым режимом.",
+"## Кого касаются новые правила",
+"Для семи групп с собственным законодательством о рабочем времени часы можно перераспределять по коллективному договору: телефонисты, операторы колл-центров и телемаркетинга, шахтёры подземных работ, артисты и технический персонал зрелищных мероприятий, работники радио, журналисты и работники наземного обслуживания авиаперевозок. В среднем за месяц нагрузка должна укладываться в конституционный лимит, а два выходных в неделю сохраняются.",
+"Для колл-центров предусмотрено поэтапное сокращение: с 16 декабря 2026 года до 7 часов 12 минут в день и 36 часов в неделю, с 16 декабря 2027 года до 6 часов 48 минут и 34 часов, а с 16 декабря 2028 года не больше 6 часов в день и 30 часов в неделю с учётом перерывов, без снижения оплаты.",
+"Водители дальних рейсов, нефтяники на морских платформах, экипажи судов, члены лётных экипажей и горняки в удалённых районах, которые проводят вне дома больше семи дней подряд, смогут по коллективному договору копить выходные. Их нужно предоставить сразу по возвращении, переносить остаток на следующий цикл нельзя, а при увольнении неиспользованные дни оплачиваются.",
+"## Что это значит для живущих в Бразилии",
+"Если вы работаете в Бразилии по трудовому договору CLT, с 16 декабря работодатель должен уложить вашу неделю в 42 часа и дать два выходных по 24 часа подряд, один из них предпочтительно в воскресенье. Стоит заранее уточнить в отделе кадров новый график и то, как будут учитываться часы сверх лимита. По данным правительства, график 6x1 касался примерно 14,8 млн человек. Режим 12x36 для сиделок, больниц и охраны сохраняется в пределах недельного лимита."
+]},
+"en": {
+"title": "Brazil moves to a 42-hour week with two days off on 16 December: rules for special professions published",
+"desc": "Brazil's labour ministry has set out how the end of the 6x1 schedule applies to telephone operators, call-centre staff, journalists, long-haul drivers and oil workers. The general weekly limit falls from 44 to 42 hours on 16 December 2026.",
+"keywords": "Brazil 6x1 schedule, 42-hour week Brazil, Brazil labour law, CLT, two days off Brazil, Portaria MTE 2.141, working in Brazil, Brazil news for expats",
+"body": [
+"Brazil's working week changes in ten days. From 16 December 2026 the maximum working week falls from 44 to 42 hours, and employees get two paid days off a week. A year later, on 16 December 2027, the limit drops to 40 hours. Pay is not supposed to fall. This is how constitutional amendment EC 141 works: Congress passed it in October, ending the widespread 6x1 schedule (six days on, one day off).",
+"This week the Ministry of Labour and Employment published Portaria MTE 2.141, signed by minister Luiz Marinho, in an extra edition of the official gazette, the Diário Oficial da União. It builds on November's Decree 13.173 and Portaria 2.041 and sets out the transition for professions with special working regimes.",
+"## Who the new rules cover",
+"For seven groups that have their own working-time laws, hours can be redistributed under a collective agreement: telephone operators, call-centre and telemarketing staff, underground miners, performers and technical crew in entertainment, radio workers, journalists, and ground staff in air transport services. Over a month, hours must average out within the constitutional limit, and the two weekly days off still apply.",
+"Call centres get a phased cut: from 16 December 2026 up to 7 hours 12 minutes a day and 36 hours a week; from 16 December 2027 up to 6 hours 48 minutes and 34 hours; and from 16 December 2028 no more than 6 hours a day and 30 hours a week including breaks, with no cut in pay.",
+"Long-haul drivers, offshore oil workers, crews on vessels, aircrew and miners at remote sites who spend more than seven consecutive days away from home can bank their days off under a collective agreement. They must be taken immediately after the work cycle ends, cannot be carried over to the next cycle, and must be paid if the contract ends first.",
+"## What it means for people living in Brazil",
+"If you work in Brazil on a CLT employment contract, from 16 December your employer has to fit your week into 42 hours and give you two rest days of 24 consecutive hours each, one of them preferably on a Sunday. It is worth checking your new schedule with HR in advance, along with how hours above the limit will be recorded. The government says about 14.8 million people worked a 6x1 schedule. The 12x36 shift pattern used by carers, hospitals and security staff remains, within the weekly limit."
+]},
+"related": ["brazil-ctps-sus-card-documents-2026", "brazil-work-visa-vitem-v-2026", "brazil-tax-residency-irpf-carne-leao-2026", "brazil-cost-of-living-rent-by-city-2026", "sao-paulo-living-guide-neighbourhoods-2026"]
+},
+{
+"slug": "brazil-pf-teresina-fake-documents-passport-arrests",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("Polícia Federal (gov.br): PF prende dois estrangeiros por fraude na obtenção de passaportes brasileiros em Teresina", "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-dois-estrangeiros-por-fraude-na-obtencao-de-passaportes-brasileiros-em-teresina"),
+            ("g1 Piauí: libaneses são presos pela PF ao tentar receber passaportes brasileiros", "https://g1.globo.com/pi/piaui/noticia/2026/12/05/estrangeiros-presos-policia-federal-teresina.ghtml")],
+"ru": {
+"title": "Федеральная полиция Бразилии задержала двух иностранцев, пришедших за паспортами по поддельным документам",
+"desc": "В Терезине двух граждан Ливана задержали в миграционном отделе Федеральной полиции, когда они пришли получать бразильские паспорта. По версии следствия, гражданство Бразилии подтверждалось сомнительными записями актов гражданского состояния.",
+"keywords": "Федеральная полиция Бразилии, паспорт Бразилии, гражданство Бразилии, поддельные документы, Терезина, натурализация Бразилия, cartório, новости Бразилии",
+"body": [
+"Федеральная полиция Бразилии (PF) задержала в пятницу, 4 декабря, двух граждан Ливана в Терезине, столице штата Пиауи. Как сообщила PF, задержание произошло прямо в Центре единого обслуживания регионального управления полиции, где работает миграционный отдел. Иностранцы пришли туда получать бразильские паспорта.",
+"## Что установило следствие",
+"По данным полиции, паспорта были оформлены на основании записей актов гражданского состояния и документов, которые, как считает следствие, использовались мошеннически, чтобы доказать якобы имеющееся бразильское гражданство. Происхождение документов PF называет прямо: записи сделаны в 1-м отделе регистрации актов гражданского состояния Бразилиа, а свидетельства приписываются регистрационной конторе (cartório) округа Таржинус в муниципалитете Канинде, штат Сеара. В ходе расследования эти бумаги стали предметом проверки.",
+"Анализ PF показал, что с помощью этих документов задержанные получили бразильские записи о рождении, удостоверения личности и паспорта, хотя в цепочке документов были признаки нарушений. Обоим предъявлено обвинение в мошенничестве в ущерб государственной администрации, они переданы в распоряжение федерального суда. Имена задержанных не раскрываются.",
+"## Как гражданство получают законно",
+"Конституция Бразилии признаёт гражданами родившихся на территории страны, а также детей бразильцев, родившихся за рубежом, если их зарегистрировали в консульстве или если они переехали в Бразилию и подтвердили выбор гражданства. Иностранец может натурализоваться по Закону о миграции 13.445/2017: обычно нужны не менее четырёх лет проживания в стране, знание португальского и отсутствие судимости. Срок сокращается до одного года, если у заявителя есть ребёнок или супруг с бразильским гражданством. Знание языка обычно подтверждают сертификатом Celpe-Bras. Заявление подаётся через gov.br, решение принимает Министерство юстиции.",
+"## Что это значит для живущих в Бразилии",
+"Предложения «быстро сделать бразильский паспорт» или «восстановить запись о рождении» через посредников — прямой путь к уголовному делу, а не к гражданству. Этот случай показывает, что PF проверяет происхождение документов даже на этапе выдачи паспорта. Если вы готовите документы на ВНЖ или натурализацию, пользуйтесь только официальными каналами, храните оригиналы с апостилем и присяжными переводами и записывайтесь на приём через SISMIGRA самостоятельно."
+]},
+"en": {
+"title": "Brazil's Federal Police arrest two foreigners collecting passports obtained with suspect documents",
+"desc": "Two Lebanese nationals were arrested at the Federal Police migration office in Teresina when they came to collect Brazilian passports. Investigators say their claimed Brazilian nationality rested on questionable civil registry records.",
+"keywords": "Brazil Federal Police, Brazilian passport, Brazilian citizenship, fake documents, Teresina, Brazil naturalisation, cartório, Brazil news for expats",
+"body": [
+"Brazil's Federal Police (PF) arrested two Lebanese nationals in Teresina, the capital of Piauí state, on Friday 4 December. According to the PF, the arrests were made at the regional police headquarters' single service centre, which houses the migration office. The two men had come to collect Brazilian passports.",
+"## What investigators found",
+"The police say the passports were issued on the basis of civil registry records and documents that investigators believe were used fraudulently to show a supposed Brazilian nationality. The PF names the source of the paperwork: records made at the 1st civil registry office in Brasília, and certificates attributed to the civil registry office (cartório) of the Targinos district in the municipality of Canindé, Ceará. These documents came under scrutiny during the investigation.",
+"The PF's analysis found that the paperwork allowed the pair to obtain Brazilian civil records, identity documents and passports, despite signs of irregularities in the chain of documents. Both were charged with fraud against the public administration and handed over to the federal courts. Their names have not been released.",
+"## How citizenship is obtained legally",
+"Brazil's Constitution recognises as citizens those born in the country, and children of Brazilians born abroad if they are registered at a consulate or move to Brazil and confirm their choice of nationality. A foreigner can naturalise under Migration Law 13.445/2017: the usual requirements are at least four years of residence in the country, Portuguese and a clean criminal record. The residence period falls to one year for applicants with a Brazilian child or spouse. Language skills are usually proven with the Celpe-Bras certificate. Applications are filed through gov.br, and the Ministry of Justice makes the decision.",
+"## What it means for people living in Brazil",
+"Offers to \"get you a Brazilian passport fast\" or \"recover a birth record\" through intermediaries lead to a criminal case, not citizenship. This case shows that the PF checks where documents come from even at the passport-issuing stage. If you are preparing papers for residence or naturalisation, use official channels only, keep originals with apostilles and sworn translations, and book your appointments in SISMIGRA yourself."
+]},
+"related": ["brazil-citizenship-naturalization-celpe-bras-2026", "brazil-federal-police-registration-crnm-2026", "brazil-permanent-residence-indefinite-term-2026", "brazil-childbirth-child-born-citizenship-family-residence-2026", "brazil-pf-sismigra-gov-br-login-migration-appointments", "brazil-safety-scams-emergency-numbers-2026"]
+},
+{
 "slug": "brazil-pf-sismigra-gov-br-login-migration-appointments",
 "country": "brazil", "type": "news", "date": "2026-12-06",
 "sources": [("Polícia Federal (gov.br): nota à imprensa, 1 dez 2026", "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-aprimora-seguranca-e-acesso-aos-servicos-de-registro-migratorio"),
