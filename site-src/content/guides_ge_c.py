@@ -634,3 +634,6 @@ GROUPS = [
  (("Повседневная жизнь", "Everyday life"), ["georgia-sim-card-esim-magti-silknet-cellfie-2026", "georgia-transport-metro-bolt-trains-driving-licence-2026", "georgia-safety-scams-emergency-112-2026", "georgia-public-holidays-2026-2027", "georgia-schools-kindergartens-learning-georgian-2026", "georgia-moving-with-pets-2026"]),
  (("Путешествия", "Travel"), ["georgia-first-trip-when-to-go-kazbegi-wine-2026"]),
 ]
+
+from content import _bodyimg
+_bodyimg.apply(ARTICLES, IMG)

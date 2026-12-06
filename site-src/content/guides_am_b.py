@@ -591,3 +591,6 @@ FOOD = G("armenia-supermarkets-markets-food-2026",
 ARTICLES = [BANK, CARDS, IE, TAXRES, HEALTH, PHARM, RENT, BUY, COL, FOOD]
 IMG = {a["slug"]: "am-yerevan" for a in ARTICLES}
 IMG.update({"armenia-supermarkets-markets-food-2026": "am-gum", "armenia-cost-of-living-2026": "am-gum", "armenia-cards-mir-money-transfers-2026": "am-republic", "armenia-bank-account-foreigners-2026": "am-republic"})
+
+from content import _bodyimg
+_bodyimg.apply(ARTICLES, IMG)

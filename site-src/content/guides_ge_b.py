@@ -617,3 +617,6 @@ SUPER = G("georgia-supermarkets-markets-food-prices-2026",
 ARTICLES = [BANK, MONEY, IE, TAX, HEALTH, PHARM, RENT, BUY, COST, SUPER]
 IMG = {a["slug"]: "ge-tbilisi" for a in ARTICLES}
 IMG.update({"georgia-supermarkets-markets-food-prices-2026": "ge-tklapi", "georgia-buying-property-foreigners-2026": "ge-batumi", "georgia-renting-apartment-tbilisi-batumi-2026": "ge-batumi", "georgia-cards-money-transfers-cash-2026": "ge-metro"})
+
+from content import _bodyimg
+_bodyimg.apply(ARTICLES, IMG)

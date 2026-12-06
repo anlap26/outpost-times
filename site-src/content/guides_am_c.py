@@ -554,3 +554,6 @@ GROUPS = [
  (("Повседневная жизнь", "Everyday life"), ["armenia-sim-card-esim-viva-team-ucom-2026", "armenia-transport-yerevan-metro-taxi-driving-licence-2026", "armenia-safety-border-emergency-numbers-2026", "armenia-public-holidays-2026-2027", "armenia-schools-kindergartens-2026", "armenia-moving-with-pets-2026"]),
  (("Путешествия", "Travel"), ["armenia-first-trip-garni-geghard-sevan-tatev-2026"]),
 ]
+
+from content import _bodyimg
+_bodyimg.apply(ARTICLES, IMG)
