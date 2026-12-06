@@ -51,6 +51,16 @@ PLAN = {
  "pretoria-where-to-live-districts-embassy-belt-2026": (None, ["pta-hero", "pta-menlyn"]),
  "pretoria-rent-cost-of-living-2026": (None, ["pta-hatfield", "pta-church"]),
  "pretoria-embassies-home-affairs-vfs-visa-offices-2026": (None, ["pta-hero", "pta-church"]),
+ # general, Kruger, visas
+ "south-africa-visa-entry-rules-for-russians-2026": (None, ["za-ortambo", "za-ortambo-b"]),
+ "south-africa-visa-centres-vfs-embassies-moscow-kyiv-2026": (None, ["za-ortambo-b", "pta-brooklyn"]),
+ "south-africa-residence-visas-work-retired-how-to-move-2026": (None, ["za-rent-bree", "jhb-hero"]),
+ "south-africa-permanent-residence-citizenship-2026": (None, ["pta-hero", "jhb-hero"]),
+ "south-africa-pharmacies-clicks-dis-chem-prescriptions-2026": (None, ["ct-clicks", "ct-mediclinic"]),
+ "south-africa-supermarkets-checkers-pick-n-pay-woolworths-delivery-2026": (None, ["za-woolworths", "za-checkers", "za-pnp"]),
+ "kruger-park-fees-safari-planning-2026": (None, ["kr-elephant", "kr-lion", "kr-skukuza"]),
+ "south-africa-driving-licence-car-rental-2026": ("za-n2", ["za-petrol", "kr-orpen"]),
+ "russian-consulate-cape-town-embassy-pretoria-contacts": ("pta-hero", ["pta-brooklyn", "hero-capetown"]),
 }
 EXTRA_HERO = {"eskom-567-days-without-load-shedding-december-2026": "ct-koeberg"}
 
