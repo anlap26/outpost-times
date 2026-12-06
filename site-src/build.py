@@ -47,6 +47,12 @@ for _m in GUIDE_MODS + SECTION_NEWS:
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
+import merges; merges.apply(ARTS)
+import pillars, regions
+PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania"]
+pillars.TRAVEL_SLUGS.update(x["slug"] for m in (travel_b1, travel_b2) for x in m.ARTICLES)
+SECTION_GROUPS["brazil"] = [(("С чего начать", "Getting started"), ["moving-to-brazil-step-by-step-plan", "living-in-brazil-pros-and-cons"])] + [
+    (g, sl + (["rio-new-year-reveillon-2027-copacabana", "rio-carnival-2027-dates-sambadrome-tickets"] if g[1] == "Travel" else [])) for g, sl in SECTION_GROUPS["brazil"]]
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
 E = html.escape
@@ -355,11 +361,11 @@ def pick_related(a, l, n=6):
         news, guides = [], []
         for x in scored:
             if x["type"] == "guide":
-                if len(guides) < 2:
+                if len(guides) < 3 and (x["country"] == a["country"] or a["country"] == "world"):
                     guides.append(x)
-            elif x["type"] == "news" and len(news) < 4:
+            elif x["type"] == "news" and len(news) < 3:
                 news.append(x)
-            if len(news) >= 4 and len(guides) >= 2:
+            if len(news) >= 3 and len(guides) >= 3:
                 break
         picked = news + guides
         for x in scored:
@@ -467,7 +473,7 @@ def build_home(l):
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": intro},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(wnews + news)]}]
-    kw = ("мировые новости на русском, новости мира, международные новости, ЮАР и Африка, Кейптаун, Outpost Times"
+    kw = ("мировые новости, новости мира, международные новости, ЮАР и Африка, Кейптаун, Outpost Times"
           if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
     write(path, page(l, path, home_title, intro[:158], kw, body, ld))
 
@@ -481,8 +487,8 @@ CT_NEWS = ["cape-town-level-1-water-restrictions-1-december-2026", "eskom-567-da
 CT_PATH = lambda l: f"/{l}/south-africa/cape-town/"
 CT_TXT = {
  "ru": {"title": "Кейптаун для переезда и жизни: районы, аренда, школы, медицина, свет и вода",
-        "desc": "Всё о Кейптауне на русском в одном месте: где жить, сколько стоит аренда, школы, медицина, load shedding и вода, безопасность, виза и справочник адресов.",
-        "kw": "Кейптаун, переезд в Кейптаун, жизнь в Кейптауне, где жить в Кейптауне, аренда в Кейптауне, школы Кейптаун, медицина Кейптаун, load shedding Кейптаун, вода Кейптаун, Кейптаун для русских, справочник Кейптаун",
+        "desc": "Всё о Кейптауне в одном месте: где жить, сколько стоит аренда, школы, медицина, load shedding и вода, безопасность, виза и справочник адресов.",
+        "kw": "Кейптаун, переезд в Кейптаун, жизнь в Кейптауне, где жить в Кейптауне, аренда в Кейптауне, школы Кейптаун, медицина Кейптаун, load shedding Кейптаун, вода Кейптаун, справочник Кейптаун",
         "intro": "Кейптаун — главный город нашего раздела об Африке. Здесь собраны гайды для переезда и жизни, свежие новости и справочник с адресами. Все материалы со ссылками на источники; цены в рандах даны как ориентиры.",
         "h_guides": "Практические гайды", "h_news": "Новости Кейптауна", "h_more": "Ещё о ЮАР и Кейптауне", "h_dir": "Справочник Кейптауна", "h_faq": "Коротко о Кейптауне",
         "johannesburg": "Другие города ЮАР:",
@@ -633,8 +639,8 @@ def build_country(slug, l):
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     if slug in SECTIONS: news.sort(key=lambda a: a["date"], reverse=True)  # newest first on the daily-news hub
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
-    titles = {"ru": {"armenia": "Армения: въезд, ВНЖ, ИП, налоги, жильё и жизнь — гайды и новости", "georgia": "Грузия: визы, ВНЖ, работа, налоги, жильё и жизнь — гайды и новости", "serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости на русском", "south-africa": "ЮАР и Африка: новости и гайды для русскоязычных, фокус на Кейптауне", "kenya": "Кения для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "egypt": "Египет для русскоязычных: гайды по визе, жизни в Хургаде и Шарме, деньгам", "morocco": "Марокко для русскоязычных: гайды по визе, жизни, деньгам и безопасности", "tanzania": "Танзания и Занзибар для русскоязычных: визы, жизнь, деньги, безопасность"},
-              "en": {"armenia": "Armenia: entry, residence, sole proprietors, taxes, housing and daily life — guides and news", "georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news in English", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
+    titles = {"ru": {"armenia": "Армения: въезд, ВНЖ, ИП, налоги, жильё и жизнь — гайды и новости", "georgia": "Грузия: визы, ВНЖ, работа, налоги, жильё и жизнь — гайды и новости", "serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды о переезде, жизни и путешествиях, фокус на Кейптауне", "kenya": "Кения: переезд, жизнь и сафари — гайды по визе, деньгам и безопасности", "egypt": "Египет: переезд, жизнь и отдых — виза, Хургада и Шарм, деньги", "morocco": "Марокко: переезд, жизнь и путешествия — виза, деньги, безопасность", "tanzania": "Танзания и Занзибар: переезд, жизнь и отдых — визы, деньги, безопасность"},
+              "en": {"georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news for people living abroad", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]
@@ -642,11 +648,13 @@ def build_country(slug, l):
     guides_html = f"<h2>{t['guides']}</h2><div class=\"grid\">{''.join(card(a,l) for a in guides)}</div>" if guides else ""
     news_html = f"<h2>{t['news']}</h2><div class=\"grid\">{''.join(card(a,l) for a in news)}</div>" if news else ""
     dir_html = directory.dir_block(l) if slug == "south-africa" else ""
+    if slug in PILLAR_HUBS and guides:  # Moving / Living / Travel split (Dec 2026 SEO plan)
+        guides_html = pillars.html_for(slug, l, guides, card, SECTION_GROUPS.get(slug))
     if slug == "south-africa":
         dir_html = ct_feature(l) + city_feature(l, 'jhb') + city_feature(l, 'pta') + africa_block(l) + dir_html
     elif slug in AFRICA_NEW:
         guides_html += africa_related_html(l, slug)
-    elif slug in SECTION_GROUPS and guides:
+    elif slug in SECTION_GROUPS and guides and slug not in PILLAR_HUBS:
         gmap = {a["slug"]: a for a in guides}; used = set(); parts = []
         for (gru, gen), sl in SECTION_GROUPS[slug]:
             items = [gmap[x] for x in sl if x in gmap]
@@ -657,7 +665,7 @@ def build_country(slug, l):
         if rest: parts.append(f"<h3>{'Другое' if l == 'ru' else 'More'}</h3><div class=\"grid\">{''.join(card(a,l) for a in rest)}</div>")
         guides_html = f"<h2>{t['guides']}</h2>" + "".join(parts)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
-    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{hub_fig}
+    body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{regions.region_link(sys.modules[__name__], slug, l)}{hub_fig}
 {dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
@@ -975,6 +983,7 @@ def main():
     for l in LANGS:
         build_home(l); paths.append((f"/{l}/", NOW))
         for s in COUNTRIES: build_country(s, l); paths.append((f"/{l}/{s}/", NOW))
+        for _r in regions.REGIONS: paths.append((regions.build(sys.modules[__name__], _r, l), NOW))
         build_ct_hub(l); paths.append((CT_PATH(l), NOW))
         for ck in CITY: build_city_hub(l, ck); paths.append((CITY[ck]["path"](l), NOW))
         for a in ARTS:
@@ -990,6 +999,7 @@ def main():
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
     sitemaps(paths); root_pages()
+    merges.write_stubs(sys.modules[__name__])
     sa = [(p, lm) for p, lm in paths if '/south-africa/' in p]
     write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
     af = [(p, lm) for p, lm in paths if any(f'/{x}/' in p for x in AFRICA_NEW)]

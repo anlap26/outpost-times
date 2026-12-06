@@ -1,0 +1,70 @@
+"""Batch 3 (Dec 2026): region hubs /{l}/africa/ and /{l}/latin-america/."""
+import html
+E = html.escape
+REGIONS = {
+ "africa": dict(countries=["south-africa", "egypt", "morocco", "kenya", "tanzania"],
+   ru=("Африка: переезд, жизнь и путешествия — ЮАР, Египет, Марокко, Кения, Занзибар",
+       "Гайды по странам Африки: визы и въезд для граждан России, Украины и Беларуси, ВНЖ, деньги, жильё, безопасность, сафари и пляжный отдых.",
+       "Африка переезд, жизнь в Африке, путешествие в Африку, виза ЮАР, виза Египет, виза Марокко, виза Кения, Занзибар виза, сафари Кения, отдых в Египте",
+       ["Здесь собраны наши гайды по пяти странам Африки. В каждой стране материалы разделены на три части: «Переезд» (въезд, визы, ВНЖ, документы), «Жизнь» (деньги и банки, жильё, медицина, связь, безопасность) и «Путешествие» (погода по месяцам, маршруты, экскурсии, цены).",
+        "Правила въезда отличаются для граждан России, Украины и Беларуси, поэтому в визовых гайдах мы разбираем каждый случай отдельно и указываем дату проверки и официальные источники.",
+        "Если вы выбираете страну для зимнего отдыха, начните с Египта и Занзибара; для сафари — с Кении и Танзании; для переезда и долгой жизни — с ЮАР и Марокко."]),
+   en=("Africa: moving, living and travel — South Africa, Egypt, Morocco, Kenya, Zanzibar",
+       "Country guides for Africa: entry rules for citizens of Russia, Ukraine and Belarus, residence, money, housing, safety, safaris and beach holidays.",
+       "moving to Africa, living in Africa, Africa travel, South Africa visa, Egypt visa, Morocco visa, Kenya visa, Zanzibar visa, Kenya safari, Egypt holiday",
+       ["Our guides to five African countries are collected here. For each country they are split into three parts: Moving (entry, visas, residence, documents), Living (money and banks, housing, healthcare, SIM cards, safety) and Travel (weather by month, routes, excursions, prices).",
+        "Entry rules differ for citizens of Russia, Ukraine and Belarus, so our visa guides treat each case separately and show the date we checked them and the official sources.",
+        "Choosing a winter holiday? Start with Egypt and Zanzibar. For a safari, Kenya and Tanzania. For moving and long stays, South Africa and Morocco."])),
+ "latin-america": dict(countries=["brazil", "argentina", "uruguay", "paraguay", "belize", "el-salvador"],
+   ru=("Латинская Америка: переезд, жизнь и путешествия — Бразилия, Аргентина, Уругвай, Парагвай, Белиз",
+       "Гайды по странам Латинской Америки: въезд для граждан России, Украины и Беларуси, ВНЖ и гражданство, банки, жильё, медицина, безопасность и путешествия.",
+       "переезд в Латинскую Америку, жизнь в Латинской Америке, Бразилия ВНЖ, Аргентина ВНЖ, Уругвай ВНЖ, Парагвай ВНЖ, Белиз переезд, безвиз Латинская Америка",
+       ["Здесь собраны наши гайды по странам Латинской Америки. В каждой стране материалы разделены на «Переезд», «Жизнь» и «Путешествие».",
+        "Во многих странах региона граждане России, Украины и Беларуси въезжают без визы, но сроки пребывания и требования отличаются; в гайдах по въезду мы разбираем каждый паспорт отдельно и даём ссылки на официальные источники.",
+        "Для переезда с ВНЖ и последующим гражданством чаще всего сравнивают Бразилию, Аргентину, Уругвай и Парагвай; Белиз выбирают ради английского языка в официальных документах и близости к Карибскому морю."]),
+   en=("Latin America: moving, living and travel — Brazil, Argentina, Uruguay, Paraguay, Belize",
+       "Country guides for Latin America: entry for citizens of Russia, Ukraine and Belarus, residence and citizenship, banks, housing, healthcare, safety and travel.",
+       "moving to Latin America, living in Latin America, Brazil residence, Argentina residence, Uruguay residence, Paraguay residence, moving to Belize, visa-free Latin America",
+       ["Our guides to Latin American countries are collected here. For each country they are split into Moving, Living and Travel.",
+        "Citizens of Russia, Ukraine and Belarus can enter many countries in the region without a visa, but the length of stay and requirements differ; our entry guides treat each passport separately and link to official sources.",
+        "For moving with residence and later citizenship, people most often compare Brazil, Argentina, Uruguay and Paraguay; Belize appeals because English is its official language and it sits on the Caribbean."])),
+}
+ALT = {"sv-cathedral": ("Кафедральный собор в центре Сан-Сальвадора", "Metropolitan Cathedral in central San Salvador")}
+REGION_IMG = {"el-salvador": "sv-cathedral"}
+REGION_OF = {c: r for r, v in REGIONS.items() for c in v["countries"]}
+NAME = {"africa": ("Африка", "Africa"), "latin-america": ("Латинская Америка", "Latin America")}
+
+def region_link(B, slug, l):
+    r = REGION_OF.get(slug)
+    if not r: return ""
+    n = NAME[r][0 if l == "ru" else 1]
+    return f'<p class="region-link">{"Регион" if l == "ru" else "Region"}: <a href="{B.href(f"/{l}/{r}/")}">{E(n)}</a></p>'
+
+def build(B, r, l):
+    import pillars
+    B.theme.ALT.update(ALT)
+    v = REGIONS[r]; title, desc, kw, intro = v[l]; path = f"/{l}/{r}/"
+    T = B.T[l]; cs = [c for c in v["countries"] if c in B.COUNTRIES]
+    cards, featured = [], []
+    for c in cs:
+        C = B.COUNTRIES[c]; g = [a for a in B.ARTS if a["country"] == c and a["type"] == "guide"]
+        ik = B.theme.COUNTRY_IMG.get(c) or REGION_IMG.get(c) or next((B.theme.ART_IMG[a["slug"]] for a in g if a["slug"] in B.theme.ART_IMG), None)
+        th = B.theme.thumb(ik, l, B, B.href(f"/{l}/{c}/")) if ik else ""
+        picks = []
+        for p in ("move", "life", "travel"):
+            x = next((a for a in g if pillars.pillar(a) == p and a not in picks), None)
+            if x: picks.append(x)
+        featured += picks
+        lis = "".join(f'<li><a href="{B.href(B.art_path(a, l))}">{E(a[l]["title"])}</a></li>' for a in picks)
+        cards.append(f'<div class="card">{th}<h3><a href="{B.href(f"/{l}/{c}/")}">{C["flag"]} {E(C[l])}</a></h3><p>{E(C["intro_" + l])}</p><ul>{lis}</ul></div>')
+    body = (f'<div class="crumbs"><a href="{B.href(f"/{l}/")}">{T["home"]}</a> › {E(NAME[r][0 if l == "ru" else 1])}</div><h1>{E(title)}</h1>'
+            + "".join(f"<p>{E(p)}</p>" for p in intro)
+            + f'<h2>{"Страны" if l == "ru" else "Countries"}</h2><div class="grid">{"".join(cards)}</div>')
+    crumbs = [(B.brand(l), f"/{l}/"), (NAME[r][0 if l == "ru" else 1], path)]
+    ld = [B.org_ld(l), B.crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": B.url(path), "inLanguage": l,
+          "isPartOf": {"@id": B.url(f"/{l}/#website")},
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": B.COUNTRIES[c][l], "url": B.url(f"/{l}/{c}/")} for i, c in enumerate(cs)]},
+          "hasPart": [{"@type": "Article", "headline": a[l]["title"], "url": B.url(B.art_path(a, l))} for a in featured]}]
+    ik = B.theme.COUNTRY_IMG.get(cs[0]) if cs else None
+    B.write(path, B.page(l, path, title, desc, kw, body, ld, img=ik))
+    return path

@@ -798,5 +798,13 @@
   "artist": "User:Matthias Süßen",
   "page": "https://commons.wikimedia.org/wiki/File:Garni_Armenien_msu-2018-3149.jpg",
   "query": "x"
+ },
+ "sv-cathedral": {
+  "file": "Catedral Metropolitana de San Salvador, El Salvador.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Óscar Badillo Pérez",
+  "page": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_San_Salvador,_El_Salvador.jpg",
+  "query": "San Salvador cathedral"
  }
 }

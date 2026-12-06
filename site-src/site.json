@@ -65,7 +65,7 @@
       "flag": "🌍",
       "ru": "Мир",
       "en": "World",
-      "intro_ru": "Главные мировые новости на русском: события, которые важны тем, кто живёт и путешествует за границей. Только проверенные источники, краткие пересказы своими словами.",
+      "intro_ru": "Главные мировые новости: события, которые важны тем, кто живёт и путешествует за границей. Только проверенные источники, краткие пересказы своими словами.",
       "intro_en": "Top world news for people living and travelling abroad: the events that matter, in our own words, from verifiable sources."
     },
     {
@@ -73,7 +73,7 @@
       "ru": "ЮАР и Африка",
       "en": "South Africa & Africa",
       "flag": "🇿🇦",
-      "intro_ru": "Новости ЮАР и Африки на русском, с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
+      "intro_ru": "Новости ЮАР и Африки с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
       "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move.",
       "theme": "warm-africa"
     },
