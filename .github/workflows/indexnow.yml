@@ -1,0 +1,33 @@
+# Tells IndexNow (Bing, Yandex and others) about changed pages on outposttimes.com.
+# The site is built locally and committed under docs/; GitHub Pages serves main:/docs.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wait for Pages, then submit changed URLs
+        env:
+          INDEXNOW_BEFORE: ${{ github.event_name == 'push' && github.event.before || '' }}
+        run: sleep 60 && python3 site-src/indexnow_submit.py --wait

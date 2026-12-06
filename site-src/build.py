@@ -343,7 +343,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 {tg_strip(l, path)}<main class="w">{body}</main>
-<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><a href="{href(f'/{l}/privacy/')}" data-cookie-settings>{CONSENT_TEXT[l][4]}</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer>{consent_banner(l)}</body></html>"""
+<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/editorial-policy/')}">{STATIC['editorial-policy'][l][0]}</a><a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/cookies/')}">{STATIC['cookies'][l][0]}</a><a href="{href(f'/{l}/terms/')}">{STATIC['terms'][l][0]}</a><a href="{href(f'/{l}/advertising/')}">{STATIC['advertising'][l][0]}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><a href="{href(f'/{l}/cookies/')}" data-cookie-settings>{CONSENT_TEXT[l][4]}</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer>{consent_banner(l)}</body></html>"""
 
 def fmt_date(d, l):
     dt = datetime.date.fromisoformat(d)
@@ -835,6 +835,133 @@ STATIC = {
     "If you are in the EU or another jurisdiction with data protection laws, you can request access to, correction or deletion of your data by contacting us via the Contact page.",
     "## Changes",
     "We may update this policy. The date of the latest update is shown at the top of this page."])},
+ "editorial-policy": {
+  "ru": ("Редакционная политика", "", [
+    "Последнее обновление: 6 декабря 2026 года.",
+    "{b} публикует новости и практические гайды для людей, которые живут, работают или учатся за границей. Здесь описано, как Редакция {b} выбирает темы, проверяет факты и исправляет ошибки.",
+    "## Кто готовит материалы",
+    "Все тексты выходят от имени «Редакция {b}» (Editorial Team). Редакция отвечает за каждый опубликованный материал коллективно.",
+    "## Выбор тем",
+    "Мы пишем о том, что влияет на повседневную жизнь иностранцев в стране: визы и сроки пребывания, документы, медицина и экстренная помощь, жильё, транспорт, банки, налоги, цены, безопасность и крупные политические события. Сенсации ради кликов мы не публикуем.",
+    "## Источники и проверка",
+    "- Основа каждого материала — первоисточники: сайты государственных органов, законы и постановления, официальные заявления, крупные информационные агентства и местные СМИ.",
+    "- Цифры, даты, суммы и сроки мы сверяем с первоисточником. Если источники расходятся, мы прямо пишем об этом.",
+    "- Под каждым материалом есть блок «Источники» со ссылками.",
+    "- Мы пишем своими словами и не копируем чужие тексты.",
+    "## Как мы используем автоматизацию",
+    "При подготовке материалов редакция пользуется программными инструментами: для поиска источников, перевода и черновиков. Каждый текст перед публикацией проверяет редакция; за факты отвечаем мы, а не инструменты.",
+    "## Практические гайды",
+    "Гайды о визах, медицине, документах и правах — это общая справочная информация, а не юридическая или медицинская консультация. В гайдах указана дата проверки; при важных изменениях правил мы обновляем текст и дату.",
+    "## Исправления",
+    "Заметили ошибку? Напишите на {email_addr} или через страницу «Контакты» и приложите ссылку на материал. Существенные исправления мы отмечаем в тексте.",
+    "## Реклама и независимость",
+    "Реклама и партнёрские ссылки не влияют на выбор тем и выводы. Подробнее — на странице «Реклама»."]),
+  "en": ("Editorial policy", "", [
+    "Last updated: 6 December 2026.",
+    "{b} publishes news and practical guides for people who live, work or study abroad. This page explains how the {b} Editorial Team chooses topics, checks facts and corrects mistakes.",
+    "## Who writes our stories",
+    "All stories are published under the name of the {b} Editorial Team, which takes collective responsibility for everything we publish.",
+    "## Choosing topics",
+    "We cover what affects foreigners' everyday life in a country: visas and permitted stay, documents, healthcare and emergency help, housing, transport, banking, taxes, prices, safety and major political events. We do not publish sensational stories for clicks.",
+    "## Sources and fact-checking",
+    "- Every story is based on primary sources: government websites, laws and regulations, official statements, major news agencies and local media.",
+    "- Figures, dates, amounts and deadlines are checked against the primary source. Where sources disagree, we say so.",
+    "- Every story ends with a Sources box with links.",
+    "- We write in our own words and do not copy other publications.",
+    "## How we use automation",
+    "The editorial team uses software tools to find sources, translate and draft. Every text is reviewed by the editorial team before publication; we, not the tools, are responsible for the facts.",
+    "## Practical guides",
+    "Guides on visas, healthcare, documents and rights are general information, not legal or medical advice. Each guide shows when it was checked; when rules change we update the text and the date.",
+    "## Corrections",
+    "Spotted a mistake? Write to {email_addr} or use the Contact page and include a link to the story. Significant corrections are noted in the text.",
+    "## Advertising and independence",
+    "Advertising and partner links do not influence our topics or conclusions. See the Advertising page for details."])},
+ "terms": {
+  "ru": ("Условия использования", "", [
+    "Последнее обновление: 6 декабря 2026 года.",
+    "Пользуясь сайтом {b} (outposttimes.com), вы соглашаетесь с этими условиями.",
+    "## Информация на сайте",
+    "Материалы {b} носят информационный характер и не являются юридической, налоговой, медицинской или иммиграционной консультацией. Правила в разных странах меняются; перед важными решениями проверяйте информацию в официальных органах или у лицензированных специалистов.",
+    "## Авторские права",
+    "Тексты, иллюстрации и оформление сайта принадлежат {b}, если не указано иное. Фотографии используются по лицензиям, указанным у снимков. Цитирование с активной ссылкой на материал разрешено; полное копирование без согласия редакции — нет.",
+    "## Ссылки на другие сайты",
+    "Мы ссылаемся на источники и сторонние сайты. Мы не отвечаем за их содержание, доступность и политику конфиденциальности.",
+    "## Реклама",
+    "На сайте может показываться реклама, в том числе Google AdSense. Объявления помечены и не являются рекомендацией редакции.",
+    "## Ограничение ответственности",
+    "Мы стараемся поддерживать точность материалов, но не гарантируем отсутствие ошибок и не отвечаем за решения, принятые только на основании информации с сайта.",
+    "## Изменения условий",
+    "Мы можем обновлять эти условия. Дата последнего обновления указана вверху страницы. Вопросы: {email_addr}."]),
+  "en": ("Terms of use", "", [
+    "Last updated: 6 December 2026.",
+    "By using {b} (outposttimes.com) you agree to these terms.",
+    "## Information on this site",
+    "{b} content is for general information and is not legal, tax, medical or immigration advice. Rules differ between countries and change; check with the official authorities or licensed professionals before making important decisions.",
+    "## Copyright",
+    "Texts, graphics and site design belong to {b} unless stated otherwise. Photographs are used under the licences shown with them. Quoting with a link to the story is welcome; republishing in full without the editorial team's permission is not.",
+    "## Links to other websites",
+    "We link to sources and third-party websites. We are not responsible for their content, availability or privacy practices.",
+    "## Advertising",
+    "The site may show advertising, including Google AdSense. Ads are labelled and are not editorial recommendations.",
+    "## Limitation of liability",
+    "We work to keep our stories accurate but cannot guarantee they are free of errors and are not liable for decisions made solely on the basis of information on this site.",
+    "## Changes",
+    "We may update these terms. The date of the latest update is shown at the top of this page. Questions: {email_addr}."])},
+ "cookies": {
+  "ru": ("Политика cookie", "", [
+    "Последнее обновление: 6 декабря 2026 года.",
+    "Здесь описано, какие файлы cookie и похожие технологии использует {b} и как ими управлять.",
+    "## Что такое cookie",
+    "Cookie — небольшие файлы, которые сайт сохраняет в браузере. Они помогают считать посещения и показывать рекламу.",
+    "## Какие cookie мы используем",
+    "- Необходимые: запоминают ваш выбор в строке согласия (хранится в localStorage браузера).",
+    "- Аналитика: Google Analytics 4. Cookie включаются только после нажатия «Принять». До этого Google может получать анонимные сигналы без cookie (Consent Mode).",
+    "- Реклама: Google AdSense и его партнёры могут использовать cookie для показа и измерения рекламы. Без согласия показывается неперсонализированная реклама.",
+    "## Как изменить выбор",
+    "Нажмите «Настройки cookie» внизу любой страницы и выберите «Принять» или «Отклонить». Также можно удалить cookie в настройках браузера. Отказаться от персонализированной рекламы Google можно на adssettings.google.com.",
+    "## Подробнее",
+    "Как мы обращаемся с данными, описано в «Политике конфиденциальности». Вопросы: {email_addr}."]),
+  "en": ("Cookie policy", "", [
+    "Last updated: 6 December 2026.",
+    "This page explains which cookies and similar technologies {b} uses and how to control them.",
+    "## What cookies are",
+    "Cookies are small files a website stores in your browser. They help count visits and serve advertising.",
+    "## Cookies we use",
+    "- Necessary: remember your choice in the consent strip (stored in your browser's localStorage).",
+    "- Analytics: Google Analytics 4. Cookies are set only after you press Accept. Before that, Google may receive anonymous cookieless pings (Consent Mode).",
+    "- Advertising: Google AdSense and its partners may use cookies to serve and measure ads. Without consent, non-personalised ads are shown.",
+    "## Changing your choice",
+    "Use Cookie settings at the bottom of any page and choose Accept or Reject. You can also delete cookies in your browser settings, and opt out of personalised Google ads at adssettings.google.com.",
+    "## More information",
+    "How we handle data is described in our Privacy policy. Questions: {email_addr}."])},
+ "advertising": {
+  "ru": ("Реклама и партнёрские ссылки", "", [
+    "Последнее обновление: 6 декабря 2026 года.",
+    "{b} — бесплатное издание. Работу редакции поддерживает реклама.",
+    "## Как устроена реклама",
+    "- На сайте может показываться реклама Google AdSense. Объявления подбирает Google; редакция не выбирает конкретных рекламодателей.",
+    "- Рекламные блоки визуально отделены от текста и помечены.",
+    "- Реклама не показывается на служебных страницах (политики, контакты).",
+    "## Партнёрские ссылки",
+    "В некоторых гайдах могут быть партнёрские ссылки на сервисы (например, бронирование или связь). Если вы что-то покупаете по такой ссылке, мы можем получить комиссию; цена для вас не меняется. Такие ссылки помечены.",
+    "## Независимость",
+    "Рекламодатели и партнёры не влияют на темы, содержание и выводы материалов. Платных статей без пометки мы не публикуем.",
+    "## Сотрудничество",
+    "Предложения о сотрудничестве присылайте на {email_addr}."]),
+  "en": ("Advertising and affiliate links", "", [
+    "Last updated: 6 December 2026.",
+    "{b} is free to read. Advertising supports the editorial team's work.",
+    "## How advertising works",
+    "- The site may show Google AdSense ads. Google selects the ads; the editorial team does not choose individual advertisers.",
+    "- Ad units are visually separated from the text and labelled.",
+    "- Ads are not shown on service pages (policies, contact).",
+    "## Affiliate links",
+    "Some guides may contain affiliate links to services (for example bookings or mobile data). If you buy through such a link we may earn a commission at no extra cost to you. These links are labelled.",
+    "## Independence",
+    "Advertisers and partners do not influence our topics, content or conclusions. We do not publish unlabelled paid content.",
+    "## Partnerships",
+    "Send partnership proposals to {email_addr}."])},
+
 }
 
 def build_static(key, l):
@@ -846,7 +973,7 @@ def build_static(key, l):
         em = ("Адрес электронной почты редакции появится здесь в ближайшее время." if l == "ru" else "Our editorial email address will be published here shortly.")
     paras = [p.replace("{b}", brand(l)).replace("{email}", em).replace("{email_addr}", email or "") for p in paras]
     path = f"/{l}/{key}/"
-    desc = paras[0][:155] if key != "privacy" else (f"Политика конфиденциальности сайта {brand(l)}: cookie, аналитика, реклама Google AdSense и ваши права." if l=="ru" else f"{brand(l)} privacy policy: cookies, analytics, Google AdSense advertising and your rights.")
+    desc = (paras[1] if paras[0].startswith(("Последнее обновление", "Last updated")) else paras[0])[:155] if key != "privacy" else (f"Политика конфиденциальности сайта {brand(l)}: cookie, аналитика, реклама Google AdSense и ваши права." if l=="ru" else f"{brand(l)} privacy policy: cookies, analytics, Google AdSense advertising and your rights.")
     crumbs = [(brand(l), f"/{l}/"), (title, path)]
     body = f'<div class="crumbs"><a href="{href(f"/{l}/")}">{T[l]["home"]}</a> › {E(title)}</div><article><h1>{E(title)}</h1>{render_body(paras)}</article>'
     if email: body = body.replace(E(email), f'<a href="mailto:{E(email)}">{E(email)}</a>')
@@ -863,7 +990,11 @@ def build_static(key, l):
         ld.append({"@type": "WebPage", "name": title, "url": url(path), "inLanguage": l})
     kw = {"about": ("о редакции, редакционная политика, " + brand(l)) if l=="ru" else ("about us, editorial policy, " + brand(l)),
           "contacts": ("контакты, связаться с редакцией, " + brand(l)) if l=="ru" else ("contact, editorial team, " + brand(l)),
-          "privacy": ("политика конфиденциальности, cookie, " + brand(l)) if l=="ru" else ("privacy policy, cookies, " + brand(l))}[key]
+          "privacy": ("политика конфиденциальности, cookie, " + brand(l)) if l=="ru" else ("privacy policy, cookies, " + brand(l)),
+          "editorial-policy": ("редакционная политика, проверка фактов, исправления, источники, " + brand(l)) if l=="ru" else ("editorial policy, fact-checking, corrections, sources, " + brand(l)),
+          "terms": ("условия использования, авторские права, ответственность, " + brand(l)) if l=="ru" else ("terms of use, copyright, liability, " + brand(l)),
+          "cookies": ("политика cookie, файлы cookie, Google Analytics, AdSense, согласие, " + brand(l)) if l=="ru" else ("cookie policy, cookies, Google Analytics, AdSense, consent, " + brand(l)),
+          "advertising": ("реклама, партнёрские ссылки, AdSense, независимость редакции, " + brand(l)) if l=="ru" else ("advertising, affiliate links, AdSense, editorial independence, " + brand(l))}[key]
     write(path, page(l, path, title, desc, kw, body, ld))
 
 def rss_pubdate(d):
@@ -931,7 +1062,9 @@ def sitemaps(paths):
         for l in LANGS:
             if p.startswith(f"/{l}/"):
                 o = "en" if l == "ru" else "ru"
-                return f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(p)}"/><xhtml:link rel="alternate" hreflang="{o}" href="{url(p.replace(f"/{l}/", f"/{o}/", 1))}"/>'
+                en_p = p if l == "en" else p.replace(f"/{l}/", "/en/", 1)
+                return (f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(p)}"/><xhtml:link rel="alternate" hreflang="{o}" href="{url(p.replace(f"/{l}/", f"/{o}/", 1))}"/>'
+                        f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(en_p)}"/>')
         return ""
     body = "".join(f"<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod>{alt(p)}</url>" for p, lm in paths)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{body}</urlset>')
@@ -1016,6 +1149,8 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 {news_html}
 <h2>Разделы / Sections</h2>
 <div class="ctry">{countries}</div>
+<p class="ctry" style="margin-top:28px;font-size:14px">{"".join(f'<a href="{href(f"/en/{k}/")}">{E(STATIC[k]["en"][0])}</a>' for k in STATIC)}</p>
+<p class="ctry" style="font-size:14px">{"".join(f'<a href="{href(f"/ru/{k}/")}" lang="ru">{E(STATIC[k]["ru"][0])}</a>' for k in STATIC)}</p>
 </div>{consent_banner("both")}</body></html>""")
     # Old project-site paths (/outpost-times/...) from the github.io era: real redirect pages + a 404 catch-all.
     for _old, _new, _lbl in (("/outpost-times/", "/", "Outpost Times"), ("/outpost-times/en/", "/en/", "Outpost Times (English)"), ("/outpost-times/ru/", "/ru/", "Outpost Times (Русский)")):
@@ -1101,7 +1236,14 @@ def main():
             write_rss(f"/{l}/{s_}/rss.xml", f"{brand(l)}: {COUNTRIES[s_][l]}", url(f"/{l}/{s_}/"), url(f"/{l}/{s_}/rss.xml"), COUNTRIES[s_]["intro_" + l], l, rss_items(cas, l))
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
-    sitemaps(paths); root_pages()
+    root_pages()
+    # Stable lastmod: articles keep their date; hubs, static and directory pages that would
+    # carry the build date keep the date of the last build in which their <main> text changed.
+    import lastmod_state
+    _lm = lastmod_state.LastmodStore(os.environ.get("LASTMOD_STATE") or os.path.join(ROOT, "lastmod-state.json"), NOW)
+    paths = [(p_, _lm.date(p_, os.path.join(OUT, p_.lstrip("/"), "index.html")) if lm_ == NOW else lm_) for p_, lm_ in paths]
+    _lm.save()
+    sitemaps(paths)
     merges.write_stubs(sys.modules[__name__])
     sa = [(p, lm) for p, lm in paths if '/south-africa/' in p]
     write('/sitemap-south-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in sa) + '</urlset>')
