@@ -9,7 +9,7 @@ enabled (is_forum). The bot can already post to the channel
 Usage (token is read from the environment, never printed):
 
   TELEGRAM_BOT_TOKEN=... python3 site-src/serbia_forum_setup.py \\
-      --chat -1005948620319
+      --chat -1005849595139
 
   python3 site-src/serbia_forum_setup.py --chat @outposttimes_serbia
 
@@ -36,7 +36,7 @@ import urllib.request
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE_JSON = os.path.join(SRC, "site.json")
 DEFAULT_CHANNEL = "@outposttimes_serbia"
-DEFAULT_CHAT_ID = -1005948620319
+DEFAULT_CHAT_ID = -1005849595139
 
 TOPICS = [
     {
@@ -134,15 +134,16 @@ def load_site() -> dict:
         return json.load(handle)
 
 
-def save_site_topics(topic_ids: dict[str, int]) -> None:
+def save_site_topics(topic_ids: dict[str, int], chat_id: int | None = None, url: str = "") -> None:
     data = load_site()
     chats = data.setdefault("telegram_chats", {})
     serbia = chats.setdefault("serbia", {})
     topics = dict(serbia.get("topics") or {})
     topics.update(topic_ids)
     serbia["topics"] = topics
-    if "chat_id" not in serbia or not serbia.get("chat_id"):
-        serbia["chat_id"] = DEFAULT_CHAT_ID
+    serbia["chat_id"] = int(chat_id) if chat_id is not None else DEFAULT_CHAT_ID
+    if url:
+        serbia["url"] = url
     temporary = SITE_JSON + ".tmp"
     with open(temporary, "w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, indent=2)
@@ -249,9 +250,23 @@ def main(argv: list[str] | None = None) -> int:
 
     topic_ids: dict[str, int] = {}
     for topic in TOPICS:
-        created = api(token, "createForumTopic", chat_id=chat_ref, name=topic["name"])
-        if not created.get("ok"):
-            print(f"createForumTopic {topic['name']}: FAIL — {created.get('description')}", file=sys.stderr)
+        created = None
+        for attempt in range(1, 5):
+            created = api(token, "createForumTopic", chat_id=chat_ref, name=topic["name"])
+            if created.get("ok"):
+                break
+            desc = created.get("description") or ""
+            print(
+                f"createForumTopic {topic['name']} attempt {attempt}: FAIL — {desc}",
+                file=sys.stderr,
+            )
+            # CHANNEL_FORUM_MISSING / "chat is not a forum" can be transient
+            # right after Topics are toggled. Wait and retry.
+            if attempt < 4 and (
+                "CHANNEL_FORUM_MISSING" in desc or "not a forum" in desc.lower()
+            ):
+                time.sleep(max(args.pause, 3) * attempt)
+                continue
             return 1
         result = created["result"]
         thread_id = result.get("message_thread_id")
@@ -275,7 +290,15 @@ def main(argv: list[str] | None = None) -> int:
 
     print("topic ids:", json.dumps(topic_ids, ensure_ascii=False))
     if args.update_site_json:
-        save_site_topics(topic_ids)
+        try:
+            numeric_chat = int(chat_ref)
+        except (TypeError, ValueError):
+            numeric_chat = DEFAULT_CHAT_ID
+        invite = ""
+        info = chat.get("result") or {}
+        if info.get("invite_link"):
+            invite = info["invite_link"]
+        save_site_topics(topic_ids, chat_id=numeric_chat, url=invite)
         print("Wrote topic ids to site.json telegram_chats.serbia.topics")
         print("Re-run the site build and commit the updated site.json if you want news routed to «📰 Новости».")
     else:

@@ -188,12 +188,47 @@ class CaptionAndTopicsTests(unittest.TestCase):
 
     def test_serbia_news_topic_when_configured(self):
         it = item(country="serbia", destination="serbia", key="/ru/serbia/example/")
-        cfg = {"telegram_chats": {"serbia": {"topics": {"news": 12}, "chat_id": -1005948620319}}}
+        cfg = {"telegram_chats": {"serbia": {"topics": {"news": 12}, "chat_id": -1005849595139}}}
         self.assertEqual(tg.topic_for(it, cfg), 12)
-        note = tg.build_topic_note(it, "https://outposttimes.com", 12, channel="@outposttimes_serbia", chat_id=-1005948620319)
-        self.assertEqual(note["chat_id"], -1005948620319)
+        note = tg.build_topic_note(it, "https://outposttimes.com", 12, channel="@outposttimes_serbia", chat_id=-1005849595139)
+        self.assertEqual(note["chat_id"], -1005849595139)
         self.assertEqual(note["message_thread_id"], 12)
         self.assertIn("@outposttimes_serbia", note["text"])
+
+
+    def test_serbia_chat_button_when_invite_configured(self):
+        it = item(country="serbia", destination="serbia", key="/ru/serbia/example/")
+        invite = "https://t.me/+vuMWMicOWgpjNjVk"
+        cfg = {
+            "telegram_chats": {
+                "serbia": {
+                    "channel_username": "@outposttimes_serbia",
+                    "url": invite,
+                    "chat_id": -1005849595139,
+                    "topics": {},
+                }
+            }
+        }
+        dest = tg.destination_for(it, cfg)
+        self.assertEqual(dest["invite"], invite)
+        self.assertEqual(dest["forum_chat_id"], -1005849595139)
+        self.assertEqual(tg.SERBIA_CHAT_ID, -1005849595139)
+        post = tg.build_post(it, "https://outposttimes.com", dest["invite"], channel=dest["channel"])
+        row = post["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(len(row), 2)
+        self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
+        self.assertEqual(row[1]["url"], invite)
+
+    def test_serbia_site_json_invite_and_chat_id(self):
+        cfg = tg.load_site()
+        invite = "https://t.me/+vuMWMicOWgpjNjVk"
+        self.assertEqual(tg.chat_invite(cfg, "serbia"), invite)
+        it = item(country="serbia", destination="serbia", key="/ru/serbia/example/")
+        dest = tg.destination_for(it, cfg)
+        self.assertEqual(dest["forum_chat_id"], -1005849595139)
+        self.assertEqual(dest["invite"], invite)
+        self.assertEqual(dest["channel"], "@outposttimes_serbia")
+
 
 
 if __name__ == "__main__":
