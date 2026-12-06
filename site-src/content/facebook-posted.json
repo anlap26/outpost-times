@@ -110,6 +110,12 @@
       "post_id": "122095338765579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-childbirth-child-born-citizenship-family-residence-2026/": {
+      "at": "2026-12-06T05:35:30Z",
+      "bucket": "new",
+      "post_id": "122095360221579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -162,7 +168,7 @@
   "usage": {
     "2026-12-06": {
       "backlog": 0,
-      "new": 1
+      "new": 2
     }
   }
 }
