@@ -68,7 +68,7 @@ ART_IMG = {
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"new-zealand": "nz-milford", "brazil": "br-rio", "georgia": "ge-tbilisi", "armenia": "am-yerevan", "serbia": "rs-belgrade", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+COUNTRY_IMG = {"new-zealand": "nz-milford", "brazil": "br-rio", "georgia": "ge-tbilisi", "armenia": "am-yerevan", "serbia": "rs-belgrade", "el-salvador": "sv-palacio", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
 CAPE_TOWN_IMG = "hero-capetown"
 JOHANNESBURG_IMG = "jhb-hero"
 PRETORIA_IMG = "pta-hero"

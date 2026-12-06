@@ -1,6 +1,121 @@
 ARTICLES = [
 {
+"slug": "el-salvador-zero-homicides-289-days-december-2026",
+"related": ["el-salvador-safety-state-of-exception-emergency-2026", "el-salvador-san-salvador-living-guide-2026", "el-salvador-mass-trial-barrio-18", "el-salvador-renting-san-salvador-neighbourhoods-2026"],
+"country": "el-salvador", "type": "news", "date": "2026-12-06",
+"sources": [("Diario El Salvador: El Salvador cierra sin homicidios el 4 de diciembre 2026", "https://diarioelsalvador.com/depais/el-salvador-cierra-sin-homicidios-el-4-de-diciembre-2026/884093"),
+            ("GOV.UK: El Salvador travel advice, safety and security", "https://www.gov.uk/foreign-travel-advice/el-salvador/safety-and-security")],
+"ru": {
+"title": "Сальвадор закрыл 4 декабря без убийств: власти насчитали 289 таких дней за 2026 год",
+"desc": "Национальная полиция Сальвадора сообщила, что 4 декабря в стране не было ни одного убийства. По подсчёту, который приводит Diario El Salvador, в 2026 году таких дней уже 289. Что это значит для живущих в стране.",
+"keywords": "убийства Сальвадор 2026, Сальвадор без убийств, режим чрезвычайного положения Сальвадор, безопасность Сальвадор, PNC Сальвадор",
+"body": [
+"Национальная гражданская полиция (PNC) Сальвадора сообщила, что пятница, 4 декабря, «завершилась с нулём убийств в стране». Об этом 5 декабря написала газета Diario El Salvador. По её данным, в этом году власти уже отчитались о 289 днях без убийств.",
+"## Что сообщили власти",
+"Газета приводит помесячную статистику, которую публикуют власти. В ноябре было 25 дней без убийств, в октябре 27, в сентябре 24, в августе 25, в июле 27, в июне 28, в мае 26, в апреле 27, в марте 23, в феврале 24 и в январе 27. В декабре подряд отчитались о четырёх днях без убийств; другое сообщение того же издания о 3 декабре добавляет, что с начала месяца смертей от насилия не зафиксировано. Результат власти и издание объясняют Планом контроля территории, который действует с 2019 года, и режимом чрезвычайного положения, введённым в марте 2022 года и действующим до сих пор.",
+"## Как это сочетается с другими оценками",
+"Британский МИД (FCDO) в своих рекомендациях пишет, что безопасность в Сальвадоре существенно улучшилась и преступность сильно снизилась, но риски насильственных и мелких преступлений остаются. Там же отмечено, что режим чрезвычайного положения даёт полиции дополнительные полномочия, из-за чего растёт число арестов, иногда при слабых доказательствах, а срок содержания до суда увеличен. FCDO напоминает, что операции безопасности обычно не затрагивают туристов, но иностранцам не разрешено участвовать в политической деятельности, включая демонстрации. Цифры полиции нельзя проверить независимо, поэтому читайте их как официальную статистику.",
+"## Что это значит для живущих в Сальвадоре",
+"- Бытовые правила остаются прежними: не гуляйте в одиночку по безлюдным местам, снимайте деньги в банкоматах в торговых центрах и держите документы при себе на блокпостах.",
+"- Сообщения о «нуле убийств» не отменяют режим чрезвычайного положения. Если вас или знакомого задержали, обратитесь в посольство и к местному юристу сразу: консульский доступ в стране бывает затруднён.",
+"- Улучшение безопасности сказывается на рынке жилья и туризма: тот же Diario El Salvador в эти дни пишет о рекордном импорте строительных кранов и росте числа проектов в столице, поэтому цены на аренду в популярных районах Сан-Сальвадора лучше сверять с объявлениями.",
+"- Для планов на год: правила проживания и безопасности меняются, поэтому раз в несколько месяцев проверяйте рекомендации вашего МИД и FCDO.",
+]},
+"en": {
+"title": "El Salvador ends 4 December with no homicides: authorities count 289 such days in 2026",
+"desc": "El Salvador's national police said there were no homicides on 4 December. By the count Diario El Salvador cites, there have been 289 such days in 2026. What it means for people living in the country.",
+"keywords": "homicides El Salvador 2026, El Salvador zero homicides, state of exception El Salvador, safety El Salvador, PNC El Salvador",
+"body": [
+"El Salvador's National Civil Police (PNC) said that Friday 4 December “ended with zero homicides in the country”. Diario El Salvador reported it on 5 December. By its account, authorities have already reported 289 days without homicides this year.",
+"## What the authorities said",
+"The paper lists the monthly figures published by the authorities. November had 25 days without homicides, October 27, September 24, August 25, July 27, June 28, May 26, April 27, March 23, February 24 and January 27. In December four days in a row have been reported; another report by the same outlet on 3 December adds that no violent deaths had been recorded so far this month. The authorities and the paper credit the result to the Territorial Control Plan, in place since 2019, and the state of exception, approved in March 2022 and still in force.",
+"## How that fits other assessments",
+"The UK Foreign Office (FCDO) writes in its advice that security in El Salvador has improved considerably and crime has fallen sharply, but risks of violent and petty crime remain. It also notes that the state of exception gives police extra powers, which has meant many more arrests, sometimes on thin evidence, and longer pre-trial detention. The FCDO adds that security operations do not usually affect tourists, but foreigners may not take part in political activity, including demonstrations. The police figures cannot be independently checked, so read them as official statistics.",
+"## What it means for people living in El Salvador",
+"- Everyday rules stay the same: don't walk alone in empty places, withdraw cash at ATMs in malls and carry your documents at checkpoints.",
+"- “Zero homicides” reports do not end the state of exception. If you or someone you know is detained, contact your embassy and a local lawyer at once: consular access in the country can be difficult.",
+"- Better security feeds the housing and tourism market: the same Diario El Salvador these days reports record imports of construction cranes and a growing number of projects in the capital, so check rents in popular San Salvador districts against listings.",
+"- For your plans for the year: rules on residence and safety change, so every few months check your own government's advice and the FCDO's.",
+]}},
+{
+"slug": "el-salvador-construction-boom-cranes-opamss-8000-million-december-2026",
+"related": ["el-salvador-renting-san-salvador-neighbourhoods-2026", "el-salvador-buying-property-foreigners-2026", "el-salvador-cost-of-living-2026", "el-salvador-economy-growth-imf-4-5-percent"],
+"country": "el-salvador", "type": "news", "date": "2026-12-06",
+"sources": [("Diario El Salvador: Importación de grúas nuevas alcanza récord de $3.28 millones en 2026", "https://diarioelsalvador.com/dedinero/importacion-de-gruas-nuevas-alcanza-record-de-3-28-millones-en-2026/883913"),
+            ("Expatsi: San Salvador, living and costs (updated 3 Nov 2026)", "https://expatsi.com/cities/el-salvador/san-salvador")],
+"ru": {
+"title": "Стройка в Сан-Сальвадоре: импорт кранов вырос на 67%, а частные инвестиции достигли 8 002,5 млн долларов",
+"desc": "Импорт новых строительных кранов в Сальвадор достиг рекордных 3,28 млн долларов, а в столичной агломерации идут 800 строек. Что это значит для арендаторов и покупателей жилья.",
+"keywords": "строительство Сан-Сальвадор 2026, недвижимость Сальвадор, Opamss, краны импорт Сальвадор, аренда Сан-Сальвадор, инвестиции Сальвадор",
+"body": [
+"Импорт новых кранов для строительства в Сальвадоре в 2026 году достиг 3,28 млн долларов, самой высокой суммы за последние три года. По данным Центрального резервного банка (BCR), это на 67,3% больше, чем 1,96 млн долларов в 2025 году, пишет Diario El Salvador. Данные обработало Управление планирования столичной агломерации Сан-Сальвадора (Opamss).",
+"## Что показывают цифры",
+"Рост 2026 года почти в семь раз быстрее, чем в 2025-м, когда рынок кранов вырос на 9,7%. За два года ввоз вырос с 1,79 млн долларов в 2024-м до 3,28 млн — на 83,5%. Директор Opamss Луис Родригес назвал это термометром деловой активности и признаком того, что отрасль расширяет возможности для более крупных проектов. Opamss недавно сообщила о выдаче разрешений на 8 002,5 млн долларов частных инвестиций в столичной агломерации: там одновременно строятся 800 объектов, 187 из них — высотные. Цель в 8 000 млн долларов была рассчитана на 2024–2029 годы, но её превысили за два года; к концу 2026 года ожидают 8 500 млн.",
+"## Что дальше",
+"Для 2027 года Родригес ожидает, что это будет год инноваций и индустриализации строительства. К частным вложениям добавятся 2 742 млн долларов государственных инвестиций: в списке новый Национальный стадион, выставочный центр CIFCO, объездная дорога Апопа и метрокабель. По данным издания, кредитные линии БИР и Всемирного банка на около 350 млн долларов ускорят проекты социального жилья.",
+"## Что это значит для живущих в Сальвадоре",
+"- Предложение жилья в столице растёт, но цены остаются высокими: Expatsi оценивает однокомнатную в центре Сан-Сальвадора примерно в 900 долларов, а в Эскалоне и Сан-Бенито большинство двух- и трёхкомнатных сдаётся за 1 500–3 000 долларов. Новые башни не обязательно удешевят аренду, поэтому сравнивайте несколько объявлений.",
+"- Если вы покупаете, помните про налог на передачу 3% со стоимости свыше 28 571,43 доллара и обязательную регистрацию в CNR. Читайте договор и проверяйте обременения у нотариуса, особенно при покупке на этапе котлована.",
+"- Стройка шумит: перед подписанием договора посмотрите, нет ли рядом новых проектов, и спросите, что планируется на соседних участках.",
+"- Заметьте, что цифры в статье оптимистичны и принадлежат ведомству, заинтересованному в притоке инвестиций; независимой проверки они не прошли.",
+]},
+"en": {
+"title": "San Salvador's building boom: crane imports up 67% as private investment reaches USD 8,002.5 million",
+"desc": "Imports of new construction cranes into El Salvador hit a record USD 3.28 million, and 800 projects are under way in the capital area. What it means for renters and buyers.",
+"keywords": "construction San Salvador 2026, real estate El Salvador, Opamss, crane imports El Salvador, rent San Salvador, investment El Salvador",
+"body": [
+"Imports of new construction cranes into El Salvador reached USD 3.28 million in 2026, the highest in three years. According to the Central Reserve Bank (BCR), that is 67.3% more than USD 1.96 million in 2025, Diario El Salvador reports. The data was processed by the San Salvador Metropolitan Area Planning Office (Opamss).",
+"## What the numbers show",
+"The 2026 rise is almost seven times faster than in 2025, when the crane market grew 9.7%. Over two years imports grew from USD 1.79 million in 2024 to 3.28 million, up 83.5%. Opamss director Luis Rodríguez called it a thermometer of economic activity and a sign that the sector is expanding its ability to handle larger projects. Opamss recently reported the release of USD 8,002.5 million of private investment in the metropolitan area, where 800 construction projects are under way at once, 187 of them high-rise. The USD 8,000 million goal had been set for 2024–2029 but was beaten in two years; USD 8,500 million is expected by the end of 2026.",
+"## What next",
+"For 2027 Rodríguez expects a year of innovation and industrialisation in construction. Private money will be joined by USD 2,742 million of public investment: the list includes the new National Stadium, the CIFCO fairgrounds, the Apopa bypass and the metrocable. According to the paper, credit lines from the IDB and World Bank worth about USD 350 million will speed up social-housing projects.",
+"## What it means for people living in El Salvador",
+"- Housing supply in the capital is growing, but prices stay high: Expatsi puts a one-bedroom in central San Salvador at about USD 900, and most two- and three-bedroom flats in Escalón and San Benito rent for USD 1,500–3,000. New towers won't necessarily make rent cheaper, so compare several listings.",
+"- If you buy, remember the 3% transfer tax on value above USD 28,571.43 and mandatory CNR registration. Read the contract and have a notary check encumbrances, especially when buying off-plan.",
+"- Construction is noisy: before signing a lease check for new projects nearby and ask what is planned on neighbouring plots.",
+"- Note that the figures in the article are upbeat and come from an agency with an interest in attracting investment; they have not been independently checked.",
+]}},
+{
+"slug": "el-salvador-air-europa-madrid-direct-flights-december-2026",
+"related": ["el-salvador-first-trip-what-to-see-2026", "el-salvador-entry-rules-visa-free-by-citizenship-2026", "el-salvador-pets-dogs-cats-import-2026", "el-salvador-public-holidays-2027"],
+"country": "el-salvador", "type": "news", "date": "2026-12-06",
+"sources": [("elsalvador.com: De San Salvador a Madrid desde unos $625", "https://www.elsalvador.com/turismo/rutas-y-aventuras/vuelo-directo-san-salvador-madrid/1307139/2026/"),
+            ("Diario El Salvador: El Salvador reporta la mayor exportación de café en 13 años (link to Roatán flights)", "https://diarioelsalvador.com/dedinero/el-salvador-reporta-la-mayor-exportacion-de-cafe-en-13-anos/883492")],
+"ru": {
+"title": "Air Europa открывает прямые рейсы Сан-Сальвадор — Мадрид с 18 декабря: три раза в неделю и от 625 долларов",
+"desc": "С 18 декабря Air Europa будет летать из Сан-Сальвадора в Мадрид три раза в неделю на Boeing 787-8. Ориентир по цене — около 625 долларов туда и обратно. Что это значит для живущих в Сальвадоре.",
+"keywords": "рейс Сан-Сальвадор Мадрид, Air Europa Сальвадор, прямой рейс Сальвадор Европа, авиабилеты Сальвадор, туризм Сальвадор 2026",
+"body": [
+"Air Europa с 18 декабря откроет прямое сообщение между Сан-Сальвадором и Мадридом. Об этом 4 декабря написал портал elsalvador.com. Авиакомпания будет выполнять три рейса в неделю, по средам, пятницам и воскресеньям, на самолёте Boeing 787-8 Dreamliner.",
+"## Что известно о маршруте",
+"По данным издания, авиакомпания опубликовала ориентир по цене: около 625 долларов за человека туда и обратно в экономическом классе. Для первого визита в Мадрид издание советует Пласа-Майор, картину «Менины» в музее Прадо и парк Ретиро. Маршрут открывается в рождественский сезон, а министр туризма Морена Вальдес, по данным издания, сообщила, что Сальвадор уже достиг цели в 4,2 млн иностранных посетителей. В ссылке на материал о кофе Diario El Salvador добавляет, что на декабрь и январь 2027 года подтверждено 1 050 бронирований на прямые рейсы между Сальвадором и Роатаном.",
+"## Что стоит проверить",
+"Цена в 625 долларов — справочная, реальные тарифы в праздничные недели обычно выше, а расписание и цена могут измениться. Для пассажиров с паспортами России, Украины и Беларуси главный вопрос — не рейс, а виза в Испанию и транзит: прямой рейс удобен, если у вас есть шенгенская виза или вид на жительство в Европе. Условия въезда в Сальвадор разобраны в отдельном гайде.",
+"## Что это значит для живущих в Сальвадоре",
+"- Тем, у кого есть шенгенская виза или европейский вид на жительство, появляется прямой путь в Европу без пересадки в США или Центральной Америке.",
+"- Если вы возите питомца, помните, что для ввоза в Сальвадор нужно разрешение министерства сельского хозяйства MAG за 9,04 доллара, а правила Евросоюза проверяйте у перевозчика и ветеринара отдельно.",
+"- Бронируйте заранее на рождественские каникулы: спрос на новом направлении может быть высоким. Сверяйте тарифы на сайте авиакомпании, а не по справочной цифре из статьи.",
+"- Если вы планируете ехать в Европу по делам резиденции, сверьте число дней: с 31 марта 2026 года временный резидент обязан проводить в Сальвадоре не менее 90 дней в году.",
+]},
+"en": {
+"title": "Air Europa opens direct San Salvador–Madrid flights on 18 December: three a week from about USD 625",
+"desc": "From 18 December Air Europa will fly from San Salvador to Madrid three times a week on a Boeing 787-8. The reference fare is about USD 625 return. What it means for people living in El Salvador.",
+"keywords": "flight San Salvador Madrid, Air Europa El Salvador, direct flight El Salvador Europe, flights El Salvador, tourism El Salvador 2026",
+"body": [
+"Air Europa will open a direct service between San Salvador and Madrid on 18 December, elsalvador.com reported on 4 December. The airline will operate three flights a week, on Wednesdays, Fridays and Sundays, on a Boeing 787-8 Dreamliner.",
+"## What is known about the route",
+"According to the outlet, the airline published a reference fare of about USD 625 per person return in economy. For a first visit to Madrid the outlet suggests the Plaza Mayor, “Las Meninas” at the Prado and El Retiro park. The route opens in the Christmas season, and tourism minister Morena Valdez said, according to the outlet, that El Salvador has already reached its goal of 4.2 million international visitors. In a link to its coffee story Diario El Salvador adds that 1,050 passenger bookings are confirmed for December and January 2027 on direct flights between El Salvador and Roatán.",
+"## What to check",
+"The USD 625 is a reference; actual fares in holiday weeks are usually higher, and schedules and prices can change. For passengers with Russian, Ukrainian or Belarusian passports the main question is not the flight but a Spanish visa and transit: a direct flight is convenient if you hold a Schengen visa or a European residence permit. Entry conditions for El Salvador are covered in a separate guide.",
+"## What it means for people living in El Salvador",
+"- For those with a Schengen visa or a European residence permit there is now a direct way to Europe without a stop in the US or Central America.",
+"- If you travel with a pet, remember that importing into El Salvador needs a permit from the agriculture ministry MAG for USD 9.04, and check EU rules separately with the carrier and a vet.",
+"- Book early for the Christmas holidays: demand on a new route may be high.",
+"- If you plan to travel to Europe on residence business, check the day count: since 31 March 2026 a temporary resident must spend at least 90 days a year in El Salvador.",
+]}},
+{
 "slug": "el-salvador-economy-growth-imf-4-5-percent",
+"related": ['el-salvador-cost-of-living-2026', 'el-salvador-bitcoin-legal-status-2026', 'el-salvador-buying-property-foreigners-2026', 'el-salvador-construction-boom-cranes-opamss-8000-million-december-2026'],
 "country": "el-salvador", "type": "news", "date": "2026-12-05",
 "sources": [("Associated Press via Los Angeles Times", "https://www.latimes.com/world-nation/story/2026-12-04/el-salvadors-economy-takes-off-after-bukeles-war-on-gangs-but-many-are-left-behind")],
 "ru": {
@@ -14,7 +129,7 @@ ARTICLES = [
 "Туризм сейчас, по данным AP, даёт около десятой части ВВП страны. Экономику поддерживают и растущие денежные переводы от эмигрантов. Сальвадорская палата строительной индустрии прогнозирует рост отрасли в 2026 году на 15–18% и инвестиции более 3 млрд долларов. Особенно активно строятся высотки; палата упомянула недавний анонс курортного и жилого проекта у границы с Гондурасом от компании, связанной с певцом Марком Энтони.",
 "## Обратная сторона",
 "Рост ощущают не все. Почти каждый четвёртый житель Сальвадора живёт за чертой бедности, по данным центрального банка за 2025 год. Цены на продукты и топливо выросли, а зарплаты почти не изменились: большинство работающих получают минимальную зарплату около 1,68 доллара в час или даже меньше. AP также пишет о районах без водопровода и уличных торговцах, которых вытесняют в ходе благоустройства Сан-Сальвадора.",
-"## Что это значит для иностранцев",
+"## Что это значит для живущих в Сальвадоре",
 "Для тех, кто думает о переезде, это сигнал о росте цен на аренду и недвижимость в популярных районах, особенно в столице и на побережье, куда, по словам AP, массово едут сёрферы. Официальная валюта страны — доллар США, так что курсовых рисков для тех, кто получает доход в долларах, нет. Тем, кто планирует оформить резиденцию, стоит учесть правило о минимальном пребывании 90 дней в году, которое действует с 2026 года; подробнее — в нашем гиде о резиденции рентиста."
 ]},
 "en": {
@@ -28,11 +143,12 @@ ARTICLES = [
 "Tourism now accounts for about a tenth of GDP, AP reports, and rising remittances from emigrants are also lifting the economy. The Salvadoran Chamber of the Construction Industry projects the sector will grow 15% to 18% in 2026, generating more than $3 billion in investment. High-rise construction is especially strong; the chamber cited a recent announcement by a company linked to singer Marc Anthony of a resort and residential development near the Honduran border.",
 "## The other side",
 "Not everyone feels the boom. Nearly one in four Salvadorans lives below the poverty line, according to 2025 central bank figures. Food and fuel prices have risen while wages have barely moved: most of the workforce lives on a minimum wage of around $1.68 an hour or less. AP also describes communities without running water and street vendors displaced by efforts to beautify San Salvador.",
-"## What it means for foreigners",
+"## What it means for people living in El Salvador",
 "For anyone considering a move, the boom points to rising rents and property prices in popular areas, especially the capital and the coast, where AP says surfers are flocking. The country uses the US dollar, so there is no currency risk for people earning in dollars. If you plan to apply for residency, remember the minimum stay of 90 days a year that has applied since 2026; see our guide to rentista residency."
 ]}},
 {
 "slug": "el-salvador-mass-trial-barrio-18",
+"related": ['el-salvador-safety-state-of-exception-emergency-2026', 'el-salvador-zero-homicides-289-days-december-2026', 'el-salvador-san-salvador-living-guide-2026', 'el-salvador-healthcare-private-insurance-2026'],
 "country": "el-salvador", "type": "news", "date": "2026-12-03",
 "sources": [("BBC News", "https://www.bbc.co.uk/news/articles/cmn50lx161g2o"),
             ("Reuters", "https://www.reuters.com/legal/litigation/el-salvador-launches-mass-trial-against-500-alleged-barrio-18-gang-leaders-2026-12-01/")],
@@ -48,7 +164,7 @@ ARTICLES = [
 "## Критика",
 "Эксперты ООН критикуют массовые процессы, заявляя, что они «подрывают право на защиту и презумпцию невиновности». По данным BBC, многие обвиняемые годами находились в тюрьме без предъявления обвинений и доказательств. Режим чрезвычайного положения, расширивший полномочия по арестам и приостановивший часть конституционных прав, действует с марта 2022 года. С тех пор арестованы десятки тысяч подозреваемых, и правозащитники говорят о произвольных задержаниях.",
 "Сторонники Букеле считают, что жёсткий курс сделал страну безопаснее, а правительство заявляет о резком снижении числа убийств. MS-13 и Barrio 18 возникли в Лос-Анджелесе, а в прошлом году Вашингтон признал обе группировки иностранными террористическими организациями.",
-"## Что важно знать живущим в Сальвадоре",
+"## Что это значит для живущих в Сальвадоре",
 "Режим чрезвычайного положения продолжает действовать, и он даёт полиции широкие полномочия. Иностранцам стоит всегда иметь при себе документ, удостоверяющий личность, и копию документа о статусе (резиденции или въезда), а при любых контактах с полицией сохранять спокойствие и при необходимости обращаться в консульство своей страны. Мы продолжим следить за ходом процесса и сообщим о приговоре, когда он будет вынесен."
 ]},
 "en": {
@@ -63,11 +179,12 @@ ARTICLES = [
 "## Criticism",
 "UN experts have criticised mass trials, saying they “undermine the exercise of the right to defence and the presumption of innocence of detainees”. The BBC notes that many defendants have been held for years without charge and without evidence being presented. A state of emergency that expanded arrest powers and suspended some constitutional rights has been in place since March 2022. Tens of thousands of suspects have been arrested since then, and rights groups say it has led to arbitrary detentions.",
 "Supporters of Bukele's approach say it has made the country safer, and the government says the murder rate has dropped sharply. MS-13 and Barrio 18 both originated in Los Angeles, and Washington designated both as foreign terrorist organisations last year.",
-"## What residents should know",
+"## What it means for people living in El Salvador",
 "The state of emergency remains in force and gives police broad powers. Foreigners should always carry ID and a copy of their status document (residency or entry), stay calm in any dealings with police and contact their consulate if needed."
 ]}},
 {
 "slug": "el-salvador-elections-2027-diaspora-six-seats",
+"related": ['el-salvador-safety-state-of-exception-emergency-2026', 'el-salvador-permanent-residence-citizenship-2026', 'el-salvador-residence-categories-fees-2026', 'el-salvador-first-trip-what-to-see-2026'],
 "country": "el-salvador", "type": "news", "date": "2026-12-04",
 "sources": [("The Rio Times", "https://www.riotimesonline.com/salvadorans-abroad-elect-six-lawmakers/"),
             ("The Rio Times, El Salvador", "https://www.riotimesonline.com/latin-america/el-salvador/")],
@@ -82,7 +199,7 @@ ARTICLES = [
 "По данным TSE на 15 сентября, за рубежом голосовать могут 982 682 человека, внутри страны 5 551 707. Для зарубежных избирателей откроют 92 участка в 29 странах, 53 из них в США. Интернет-голосование за рубежом пройдёт с 30 января по 28 февраля 2027 года, очное электронное голосование — только 28 февраля. Реестр избирателей открыт для проверки до 26 декабря 2026 года.",
 "## Расклад сил",
 "По опросу LPG Datos, проведённому в ноябре, партию президента Найиба Букеле Nuevas Ideas поддерживают 55,1%, а 41,2% взрослых не назвали ни одной партии, сообщает The Rio Times. Сам Букеле добивается третьего срока. Оппозиционная партия ARENA критиковала перераспределение мест; эксперт организации Acción Ciudadana Малькольм Картахена заявил, что критерий распределения «не пропорциональный, а политический».",
-"## Что это значит для иностранцев",
+"## Что это значит для живущих в Сальвадоре",
 "Иностранцы, в том числе с резиденцией, в общенациональных выборах не голосуют. Но выборы определят, кто будет руководить страной следующие годы, а значит и курс в отношении инвесторов, миграционных правил и программ для иностранцев, которые активно продвигало нынешнее правительство. В период кампании и в день голосования возможны ограничения и массовые мероприятия, поэтому следите за сообщениями властей. Если у вас есть знакомые сальвадорцы за рубежом, напомните им: проверить свои данные в реестре избирателей можно до 26 декабря 2026 года, а ошибки можно оспорить до 29 декабря. Мы будем рассказывать о ходе кампании."
 ]},
 "en": {
@@ -96,14 +213,15 @@ ARTICLES = [
 "According to the TSE, 982,682 Salvadorans abroad and 5,551,707 at home were eligible as of 15 September. There will be 92 voting centres abroad in 29 countries, 53 of them in the United States. Internet voting abroad runs from 30 January to 28 February 2027, while in-person electronic voting takes place only on 28 February. The voter roll is open for inspection until 26 December 2026.",
 "## The political landscape",
 "A November LPG Datos poll puts President Nayib Bukele's Nuevas Ideas party at 55.1%, while 41.2% of adults named no party at all, The Rio Times reports. Bukele himself is seeking a third term. The opposition ARENA party criticised the redistribution of seats, and Malcolm Cartagena, an election expert at the watchdog Acción Ciudadana, said the criterion was “not a proportional distribution but a political one”.",
-"## What it means for foreigners",
+"## What it means for people living in El Salvador",
 "Foreign residents do not vote in national elections. But the vote will decide who runs the country for the coming years, and with it the direction of policy on investors, immigration rules and the programmes for foreigners the current government has promoted. Expect restrictions and large gatherings during the campaign and on election day, and follow official announcements. We will cover the campaign as it develops."
 ]}},
 {
 "slug": "el-salvador-rentista-residency-90-day-rule-guide",
+"related": ['el-salvador-residence-categories-fees-2026', 'el-salvador-independent-worker-remote-work-2026', 'el-salvador-tax-foreign-income-200-days-2026', 'el-salvador-tourist-to-resident-90-days-extension-2026', 'el-salvador-documents-apostille-translation-2026'],
 "country": "el-salvador", "type": "guide", "date": "2026-12-05",
-"sources": [("Intersection Legal: residency guide", "https://www.intersectionlegal.com/guides/el-salvador-residency"),
-            ("Intersection Legal: immigration changes 2025-2026", "https://www.intersectionlegal.com/guides/immigration-changes-2026"),
+"sources": [("Intersection Legal: residencia en El Salvador", "https://www.intersectionlegal.com/guias/residencia-en-el-salvador"),
+            ("Intersection Legal: cambios migratorios 2025-2026", "https://www.intersectionlegal.com/guias/cambios-migratorios-2026"),
             ("IMI Daily", "https://www.imidaily.com/latin-america/el-salvador-slashes-residency-presence-requirement-from-nine-months-to-90-days/")],
 "ru": {
 "title": "Резиденция рентиста в Сальвадоре и правило 90 дней в году (2026)",
@@ -158,3 +276,6 @@ ARTICLES = [
         ("How much does temporary residency cost in El Salvador?", "US$140 for one year or US$260 for two years for non-Central Americans, excluding apostilles, translations and lawyer's fees."),
         ("When can a rentista get permanent residency?", "After one year of temporary residency.")]}},
 ]
+
+from content import _svimg
+IMG = _svimg.wire(ARTICLES)
