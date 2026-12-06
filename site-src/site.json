@@ -118,6 +118,14 @@
       "intro_en": "Paraguay for people moving there or already living there: entry rules for citizens of Russia, Ukraine and Belarus, temporary and permanent residence, citizenship after 3 years, documents and the cédula, banks and the guaraní, renting in Asunción, healthcare, safety, transport and travel. Verified sources only."
     },
     {
+      "slug": "belize",
+      "ru": "Белиз",
+      "en": "Belize",
+      "flag": "🇧🇿",
+      "intro_ru": "Всё для тех, кто едет в Белиз, переезжает или уже живёт там: въезд для граждан России, Украины и Беларуси, постоянная резиденция через год, гражданство через пять лет, документы, белизский доллар и банки, жильё на островах и на материке, медицина, безопасность, транспорт и путешествия. Только проверенные источники.",
+      "intro_en": "Belize for people moving there or already living there: entry rules for citizens of Russia, Ukraine and Belarus, permanent residence after one year, citizenship after five, documents, the Belize dollar and banks, housing on the cayes and the mainland, healthcare, safety, transport and travel. Verified sources only."
+    },
+    {
       "slug": "georgia",
       "ru": "Грузия",
       "en": "Georgia",
