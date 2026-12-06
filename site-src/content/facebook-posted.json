@@ -212,6 +212,12 @@
       "post_id": "122095410795579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
+      "at": "2026-12-06T08:14:01Z",
+      "bucket": "backlog",
+      "post_id": "122095443081579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-storm-alerts-southeast-south-weekend-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -389,7 +395,7 @@
   },
   "usage": {
     "2026-12-06": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 4,
       "news": 35
     }
