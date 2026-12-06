@@ -332,6 +332,12 @@
       "post_id": "122095428261579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-presidential-election-27-december-2026/": {
+      "at": "2026-12-06T11:38:54Z",
+      "bucket": "backlog",
+      "post_id": "122095571625579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -401,7 +407,7 @@
   },
   "usage": {
     "2026-12-06": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 4,
       "news": 35
     }
