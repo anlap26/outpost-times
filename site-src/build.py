@@ -17,7 +17,7 @@ import importlib
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
 SECTION_SPEC = {
     "brazil": (None, []),
-    "georgia": ("georgia", ["guides_ge_a", "guides_ge_b", "guides_ge_c"]),
+    "georgia": ("georgia", ["guides_ge_a", "guides_ge_b", "guides_ge_c", "guides_ge_d"]),
     "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c"]),
     "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"]),
     "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c", "guides_rs_d"]),
