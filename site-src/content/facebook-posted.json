@@ -224,6 +224,12 @@
       "post_id": "122095419225579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095420257579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -277,7 +283,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 16
+      "news": 17
     }
   }
 }
