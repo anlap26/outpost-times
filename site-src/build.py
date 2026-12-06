@@ -72,12 +72,12 @@ T = {
         "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
         "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
         "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
-        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "tg_box": "Telegram: новости и чат", "tg_channel": "Канал", "tg_chat": "Чат", "featured": "Главная тема", "related": "Читайте также"},
+        "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "tg_box": "Telegram: новости и чат", "tg_channel": "Канал", "tg_chat": "Чат", "tg_subscribe": "Подписаться", "tg_cta": "Новости каждый день — в нашем Telegram. Подпишитесь.", "featured": "Главная тема", "related": "Читайте также"},
  "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
         "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
         "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
         "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
-        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "tg_box": "Telegram: news and chat", "tg_channel": "Channel", "tg_chat": "Chat", "featured": "Featured", "related": "Related guides"},
+        "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "tg_box": "Telegram: news and chat", "tg_channel": "Channel", "tg_chat": "Chat", "tg_subscribe": "Subscribe", "tg_cta": "News every day — in our Telegram. Subscribe.", "featured": "Featured", "related": "Related guides"},
 }
 
 def url(path):  # absolute
@@ -149,32 +149,24 @@ def tg_btns(chat, l, kind="btn"):
     return buttons
 
 def chat_block(slug, l):
+    """Prominent subscribe box after the article, before Related. Skip if this country has no Telegram channel."""
     t = T[l]
     chat = chat_cfg(slug)
-    promo = (chat.get("promo_"+l) or chat.get("promo_ru") or "").strip()
-    buttons = tg_btns(chat, l, kind="btn")
-    if buttons and promo:
-        btns = "<div class=\"btns\">" + "".join(buttons) + "</div>"
-        return (f'<aside class="chatbox chatbox-tg" aria-label="Telegram">'
-                f'{TG_ICON}<div class="tg-copy"><p>{E(promo)}</p>{btns}</div></aside>')
-    if buttons:
-        name = chat.get("name_"+l) or chat.get("name_ru") or ""
-        ch_name = chat.get("channel_name_"+l) or chat.get("channel_name_ru") or ""
-        labeled = []
-        channel = (chat.get("channel_url") or "").strip()
-        url_tg = (chat.get("url") or "").strip()
-        if channel:
-            label = t["tg_channel"] + (f' — {E(ch_name)}' if ch_name else "")
-            labeled.append(f'<a class="btn" href="{E(channel)}" rel="noopener" target="_blank">{label}</a>')
-        if url_tg:
-            label = t["chat_go"] + (f' — {E(name)}' if name else "")
-            labeled.append(f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{label}</a>')
-        inner = "<div class=\"btns\">" + "".join(labeled) + "</div>"
-        title = t.get("tg_box") or t["chat_title"]
-        return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
-    inner = f'<p>{t["chat_soon"]}</p>'
-    title = t.get("tg_box") or t["chat_title"]
-    return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
+    if not chat_ready(chat):
+        return ""
+    promo = (chat.get("promo_"+l) or chat.get("promo_ru") or "").strip() or t["tg_cta"]
+    channel = (chat.get("channel_url") or "").strip()
+    url_tg = (chat.get("url") or "").strip()
+    buttons = []
+    if channel:
+        buttons.append(f'<a class="btn" href="{E(channel)}" rel="noopener" target="_blank">{t["tg_subscribe"]}</a>')
+    if url_tg:
+        buttons.append(f'<a class="btn btn-chat" href="{E(url_tg)}" rel="noopener" target="_blank">{t["tg_chat"]}</a>')
+    if not buttons:
+        return ""
+    btns = "<div class=\"btns\">" + "".join(buttons) + "</div>"
+    return (f'<aside class="chatbox chatbox-tg" aria-label="Telegram">'
+            f'{TG_ICON}<div class="tg-copy"><p>{E(promo)}</p>{btns}</div></aside>')
 
 def tg_nav(l, path):
     """Compact channel + chat links in the header and footer of sections with a Telegram channel."""
@@ -231,7 +223,7 @@ CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-s
 
 CSS += directory.DIRCSS + theme.CSS
 CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
-CSS += (".tg-strip{background:#FFF3E0;border-bottom:1px solid #eadcc6;color:#4a2c17}.tg-strip .w{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:10px;padding-bottom:10px}.tg-strip .tg-ico{flex:none;width:32px;height:32px;display:block}.tg-strip p{margin:0;flex:1 1 220px;font-size:15px;line-height:1.45}.tg-strip-btns{display:flex;flex-wrap:wrap;gap:8px}.tg-strip a.btn{display:inline-block;background:#C8702A;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}.tg-strip a.btn:hover{text-decoration:none;filter:brightness(1.07)}.tg-strip a.btn-chat{background:#2e2218}@media(max-width:600px){.tg-strip .w{align-items:flex-start}.tg-strip p{font-size:14px;flex:1 1 160px}.tg-strip-btns{width:100%}.tg-strip a.btn{flex:1;text-align:center}}.chatbox.chatbox-tg{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 14px;margin:22px 0 10px}.chatbox.chatbox-tg .tg-ico{flex:none;width:28px;height:28px;margin-top:2px}.chatbox.chatbox-tg .tg-copy{flex:1 1 220px}.chatbox.chatbox-tg p{margin:0 0 8px;color:#4a2c17}")
+CSS += (".tg-strip{background:#FFF3E0;border-bottom:1px solid #eadcc6;color:#4a2c17}.tg-strip .w{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:10px;padding-bottom:10px}.tg-strip .tg-ico{flex:none;width:32px;height:32px;display:block}.tg-strip p{margin:0;flex:1 1 220px;font-size:15px;line-height:1.45}.tg-strip-btns{display:flex;flex-wrap:wrap;gap:8px}.tg-strip a.btn{display:inline-block;background:#C8702A;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}.tg-strip a.btn:hover{text-decoration:none;filter:brightness(1.07)}.tg-strip a.btn-chat{background:#2e2218}@media(max-width:600px){.tg-strip .w{align-items:flex-start}.tg-strip p{font-size:14px;flex:1 1 160px}.tg-strip-btns{width:100%}.tg-strip a.btn{flex:1;text-align:center}}.chatbox.chatbox-tg{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 14px;margin:22px 0 10px}.chatbox.chatbox-tg .tg-ico{flex:none;width:28px;height:28px;margin-top:2px}.chatbox.chatbox-tg .tg-copy{flex:1 1 220px}.chatbox.chatbox-tg p{margin:0 0 8px;color:#4a2c17}.chatbox.chatbox-tg{background:#FFF3E0;border:1px solid #eadcc6;border-top:4px solid #C8702A;padding:18px 18px 16px;margin:28px 0 16px}.chatbox.chatbox-tg p{font-size:17px;line-height:1.45;font-weight:700;margin:0 0 12px}.chatbox.chatbox-tg a.btn{padding:12px 20px;font-size:16px;font-weight:800;background:#C8702A;border-radius:8px}.chatbox.chatbox-tg a.btn:hover{text-decoration:none;filter:brightness(1.07)}.chatbox.chatbox-tg a.btn-chat{background:#2e2218}@media(max-width:600px){.chatbox.chatbox-tg .btns{width:100%}.chatbox.chatbox-tg a.btn{flex:1;text-align:center}}")
 
 CONSENT_KEY = "outposttimes-consent"
 CONSENT_TEXT = {
