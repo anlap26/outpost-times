@@ -109,51 +109,98 @@ def is_african(slug):
     c = COUNTRIES.get(slug) or {}
     return c.get("theme") == "warm-africa" or c.get("region") == "africa"
 
+def path_section(path):
+    m = re.match(r"/(?:ru|en)/([a-z-]+)/", path or "")
+    return m.group(1) if m else ""
+
 def chat_cfg(slug):
+    """Return telegram config for a section. African pages inherit the shared Africa entry."""
     chats = CFG.get("telegram_chats") or {}
-    chat = chats.get(slug) or {}
-    if (chat.get("url") or chat.get("channel_url")):
-        return chat
+    chat = dict(chats.get(slug) or {})
     if is_african(slug):
-        return chats.get("south-africa") or chats.get("africa") or {}
+        base = chats.get("africa") or chats.get("south-africa") or {}
+        for k, v in base.items():
+            if not chat.get(k):
+                chat[k] = v
     return chat
+
+def chat_ready(chat):
+    return bool((chat.get("url") or "").strip() or (chat.get("channel_url") or "").strip())
+
+TG_ICON = (
+    '<svg class="tg-ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">'
+    '<circle cx="12" cy="12" r="12" fill="#229ED9"/>'
+    '<path fill="#fff" d="M5.4 11.7 16.9 7.3c.55-.2 1.05.13.86.96l-1.96 9.23c-.14.66-.54.82-1.1.51l-3.05-2.25-1.47 1.42c-.16.16-.3.3-.61.3l.22-3.12 5.67-5.12c.25-.22-.05-.34-.38-.13L7.7 13.15l-3.05-.95c-.66-.2-.67-.66.75-.5z"/>'
+    '</svg>'
+)
+
+def tg_btns(chat, l, kind="btn"):
+    t = T[l]
+    channel = (chat.get("channel_url") or "").strip()
+    url_tg = (chat.get("url") or "").strip()
+    buttons = []
+    def link(href, label, extra=""):
+        cls = f' class="{kind}{extra}"' if kind else ""
+        return f'<a{cls} href="{E(href)}" rel="noopener" target="_blank">{label}</a>'
+    if channel:
+        buttons.append(link(channel, t["tg_channel"]))
+    if url_tg:
+        buttons.append(link(url_tg, t["tg_chat"], " btn-chat" if kind == "btn" else ""))
+    return buttons
 
 def chat_block(slug, l):
     t = T[l]
     chat = chat_cfg(slug)
-    name = chat.get("name_"+l) or chat.get("name_ru") or ""
-    ch_name = chat.get("channel_name_"+l) or chat.get("channel_name_ru") or ""
-    url_tg = (chat.get("url") or "").strip()
-    channel = (chat.get("channel_url") or "").strip()
-    buttons = []
-    if channel:
-        label = t["tg_channel"] + (f' — {E(ch_name)}' if ch_name else "")
-        buttons.append(f'<a class="btn" href="{E(channel)}" rel="noopener" target="_blank">{label}</a>')
-    if url_tg:
-        label = t["chat_go"] + (f' — {E(name)}' if name else "")
-        buttons.append(f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{label}</a>')
-    inner = ("<div class=\"btns\">" + "".join(buttons) + "</div>") if buttons else f'<p>{t["chat_soon"]}</p>'
+    promo = (chat.get("promo_"+l) or chat.get("promo_ru") or "").strip()
+    buttons = tg_btns(chat, l, kind="btn")
+    if buttons and promo:
+        btns = "<div class=\"btns\">" + "".join(buttons) + "</div>"
+        return (f'<aside class="chatbox chatbox-tg" aria-label="Telegram">'
+                f'{TG_ICON}<div class="tg-copy"><p>{E(promo)}</p>{btns}</div></aside>')
+    if buttons:
+        name = chat.get("name_"+l) or chat.get("name_ru") or ""
+        ch_name = chat.get("channel_name_"+l) or chat.get("channel_name_ru") or ""
+        labeled = []
+        channel = (chat.get("channel_url") or "").strip()
+        url_tg = (chat.get("url") or "").strip()
+        if channel:
+            label = t["tg_channel"] + (f' — {E(ch_name)}' if ch_name else "")
+            labeled.append(f'<a class="btn" href="{E(channel)}" rel="noopener" target="_blank">{label}</a>')
+        if url_tg:
+            label = t["chat_go"] + (f' — {E(name)}' if name else "")
+            labeled.append(f'<a class="btn" href="{E(url_tg)}" rel="noopener" target="_blank">{label}</a>')
+        inner = "<div class=\"btns\">" + "".join(labeled) + "</div>"
+        title = t.get("tg_box") or t["chat_title"]
+        return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
+    inner = f'<p>{t["chat_soon"]}</p>'
     title = t.get("tg_box") or t["chat_title"]
     return f'<aside class="chatbox"><h2>{title}</h2>{inner}</aside>'
 
 def tg_nav(l, path):
     """Compact channel + chat links for the Africa section header and footer."""
-    m = re.match(r"/(?:ru|en)/([a-z-]+)/", path or "")
-    if not (m and is_african(m.group(1))):
+    slug = path_section(path)
+    if not is_african(slug):
         return ""
     t = T[l]
-    chat = chat_cfg(m.group(1))
-    channel = (chat.get("channel_url") or "").strip()
-    url_tg = (chat.get("url") or "").strip()
-    if not channel and not url_tg:
+    chat = chat_cfg(slug)
+    if not chat_ready(chat):
         return ""
-    links = []
-    if channel:
-        links.append(f'<a href="{E(channel)}" rel="noopener" target="_blank">{t["tg_channel"]}</a>')
-    if url_tg:
-        links.append(f'<a href="{E(url_tg)}" rel="noopener" target="_blank">{t["tg_chat"]}</a>')
-    return '<span class="tg-links">' + "".join(links) + "</span>"
+    return '<span class="tg-links">' + "".join(tg_btns(chat, l, kind="")) + "</span>"
 
+def tg_strip(l, path):
+    """Visible subscribe strip under the header on Africa pages only."""
+    slug = path_section(path)
+    if not is_african(slug):
+        return ""
+    chat = chat_cfg(slug)
+    if not chat_ready(chat):
+        return ""
+    promo = (chat.get("promo_"+l) or chat.get("promo_ru") or "").strip()
+    if not promo:
+        return ""
+    btns = "<div class=\"tg-strip-btns\">" + "".join(tg_btns(chat, l, kind="btn")) + "</div>"
+    return (f'<aside class="tg-strip" aria-label="Telegram">'
+            f'<div class="w">{TG_ICON}<p>{E(promo)}</p>{btns}</div></aside>')
 
 def art_path(a, l): return f"/{l}/{a['country']}/{a['slug']}/"
 
@@ -188,6 +235,7 @@ CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-s
 
 CSS += directory.DIRCSS + theme.CSS
 CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
+CSS += (".tg-strip{background:#FFF3E0;border-bottom:1px solid #eadcc6;color:#4a2c17}.tg-strip .w{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:10px;padding-bottom:10px}.tg-strip .tg-ico{flex:none;width:32px;height:32px;display:block}.tg-strip p{margin:0;flex:1 1 220px;font-size:15px;line-height:1.45}.tg-strip-btns{display:flex;flex-wrap:wrap;gap:8px}.tg-strip a.btn{display:inline-block;background:#C8702A;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;white-space:nowrap}.tg-strip a.btn:hover{text-decoration:none;filter:brightness(1.07)}.tg-strip a.btn-chat{background:#2e2218}@media(max-width:600px){.tg-strip .w{align-items:flex-start}.tg-strip p{font-size:14px;flex:1 1 160px}.tg-strip-btns{width:100%}.tg-strip a.btn{flex:1;text-align:center}}.chatbox.chatbox-tg{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 14px;margin:22px 0 10px}.chatbox.chatbox-tg .tg-ico{flex:none;width:28px;height:28px;margin-top:2px}.chatbox.chatbox-tg .tg-copy{flex:1 1 220px}.chatbox.chatbox-tg p{margin:0 0 8px;color:#4a2c17}")
 
 CONSENT_KEY = "outposttimes-consent"
 CONSENT_TEXT = {
@@ -289,8 +337,10 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
     nav += f' <a href="{href(f"/{l}/about/")}">{t["about"]}</a>'
     graph = {"@context": "https://schema.org", "@graph": ld}
     ogimg = url(f'/assets/img/{img}-og.jpg') if img else url('/assets/og.png')
-    m = re.match(r'/(?:ru|en)/([a-z-]+)/', path)
-    th = (COUNTRIES.get(m.group(1), {}).get('theme') if m else None)
+    slug = path_section(path)
+    th = (COUNTRIES.get(slug) or {}).get('theme')
+    if not th and is_african(slug):
+        th = 'warm-africa'
     bodycls = f'theme-{th}' if th else 'theme-base'
     full_title = title if title == brand(l) else f"{title} | {brand(l)}"
     alt_locale = T[alt_l]["locale"]
@@ -304,7 +354,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 {icon_links()}<style>{CSS}{CONSENT_CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
-<main class="w">{body}</main>
+{tg_strip(l, path)}<main class="w">{body}</main>
 <footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><a href="{href(f'/{l}/privacy/')}" data-cookie-settings>{CONSENT_TEXT[l][4]}</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer>{consent_banner(l)}</body></html>"""
 
 def fmt_date(d, l):

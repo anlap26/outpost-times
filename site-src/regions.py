@@ -60,6 +60,9 @@ def build(B, r, l):
     body = (f'<div class="crumbs"><a href="{B.href(f"/{l}/")}">{T["home"]}</a> › {E(NAME[r][0 if l == "ru" else 1])}</div><h1>{E(title)}</h1>'
             + "".join(f"<p>{E(p)}</p>" for p in intro)
             + f'<h2>{"Страны" if l == "ru" else "Countries"}</h2><div class="grid">{"".join(cards)}</div>')
+    chat = B.chat_cfg(r)
+    if B.chat_ready(chat):
+        body += B.chat_block(r, l)
     crumbs = [(B.brand(l), f"/{l}/"), (NAME[r][0 if l == "ru" else 1], path)]
     ld = [B.org_ld(l), B.crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": B.url(path), "inLanguage": l,
           "isPartOf": {"@id": B.url(f"/{l}/#website")},

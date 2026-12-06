@@ -46,7 +46,9 @@
       "name_en": "Outpost Times Africa chat",
       "channel_url": "https://t.me/outposttimes_africa",
       "channel_name_ru": "Outpost Times Africa",
-      "channel_name_en": "Outpost Times Africa"
+      "channel_name_en": "Outpost Times Africa",
+      "promo_ru": "Новости и полезное по Африке — в нашем Telegram-канале. Есть и чат: Кейптаун, Йоханнесбург, Египет, Кения, визы, жильё, работа.",
+      "promo_en": "News and practical tips on Africa — in our Telegram channel. There's a chat too: Cape Town, Johannesburg, Egypt, Kenya, visas, housing, work."
     },
     "georgia": {
       "url": "",
@@ -57,6 +59,36 @@
       "url": "",
       "name_ru": "Армения | Outpost Times",
       "name_en": "Armenia community | Outpost Times"
+    },
+    "latin-america": {
+      "url": "",
+      "name_ru": "Латинская Америка | Outpost Times",
+      "name_en": "Latin America | Outpost Times"
+    },
+    "argentina": {
+      "url": "",
+      "name_ru": "Аргентина | Outpost Times",
+      "name_en": "Argentina | Outpost Times"
+    },
+    "uruguay": {
+      "url": "",
+      "name_ru": "Уругвай | Outpost Times",
+      "name_en": "Uruguay | Outpost Times"
+    },
+    "paraguay": {
+      "url": "",
+      "name_ru": "Парагвай | Outpost Times",
+      "name_en": "Paraguay | Outpost Times"
+    },
+    "belize": {
+      "url": "",
+      "name_ru": "Белиз | Outpost Times",
+      "name_en": "Belize | Outpost Times"
+    },
+    "new-zealand": {
+      "url": "",
+      "name_ru": "Новая Зеландия | Outpost Times",
+      "name_en": "New Zealand | Outpost Times"
     }
   },
   "countries": [
