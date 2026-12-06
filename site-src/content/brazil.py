@@ -1,6 +1,133 @@
 ARTICLES = [
 {
+"slug": "brazil-pf-sismigra-gov-br-login-migration-appointments",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("Polícia Federal (gov.br): nota à imprensa, 1 dez 2026", "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-aprimora-seguranca-e-acesso-aos-servicos-de-registro-migratorio"),
+            ("MigraMundo: falha no Sismigra completa três semanas", "https://migramundo.com/irritacao-e-incerteza-falha-em-sistema-migratorio-da-policia-federal-completa-tres-semanas/"),
+            ("Imigrar Brasil: SISMIGRA volta a funcionar", "https://imigrarbrasil.com/sismigra-volta-a-funcionar-policia-federal-retoma-servicos/")],
+"ru": {
+"title": "Федеральная полиция Бразилии ввела вход в SISMIGRA через gov.br: что меняется для записи на приём",
+"desc": "С 30 ноября формы заявлений и запись в Федеральную полицию по миграционным вопросам доступны только после входа. Есть два способа: аккаунт gov.br с CPF или отдельная регистрация без CPF.",
+"keywords": "SISMIGRA, Федеральная полиция Бразилии, запись в Policia Federal, CRNM, регистрация мигранта Бразилия, ВНЖ Бразилия, gov.br вход, новости Бразилии",
+"body": [
+"Федеральная полиция Бразилии (PF) изменила порядок доступа к системе SISMIGRA, через которую иностранцы подают заявления по миграционным вопросам и записываются на приём. Как сообщила PF в официальной заметке от 1 декабря, новая схема заработала в понедельник, 30 ноября: формы заявлений и записи теперь открываются только в авторизованной среде.",
+"## Как теперь войти",
+"PF предусмотрела два варианта:",
+"- если у вас есть CPF, вход идёт через аккаунт gov.br;",
+"- если CPF ещё нет, можно создать индивидуальную учётную запись прямо в SISMIGRA.",
+"Второй вариант важен для тех, кто только приехал и делает первый шаг: регистрацию по визе или заявление на ВНЖ. Полиция подготовила для мигрантов, партнёрских организаций и своих отделений иллюстрированную инструкцию. Изменение касается только заявлений в SISMIGRA. Формы на признание статуса беженца в системе SISCONARE работают как раньше.",
+"## Зачем это сделали",
+"По словам PF, новая схема должна привязать заявление к конкретному человеку, не дать одному заявителю одновременно заполнять несколько форм одного типа и помешать перехвату и передаче талонов на приём. Отдельно названа цель ограничить действия посредников, которые занимали талоны. Полиция рассчитывает на более честное распределение мест.",
+"## Что было до этого",
+"Портал MigraMundo ещё 25 ноября писал, что сбой в SISMIGRA тянется с 4 ноября, а заявителей раздражала неопределённость. Юридический портал Imigrar Brasil ссылается на сообщение полиции, обновлённое 17 ноября: приёмы, сорванные из-за недоступности системы, переназначат, а сама по себе неработающая система не должна приводить к штрафу, если человек может доказать, что пытался подать документы в срок. Это пересказ вторичного источника, поэтому точную формулировку лучше проверить на сайте PF.",
+"## Что это значит для живущих в Бразилии",
+"Если вы ждёте регистрации в полиции или продления ВНЖ, сначала проверьте, что вы можете войти в gov.br: нужны CPF и подтверждённый аккаунт. Тем, у кого CPF ещё нет, придётся создать учётную запись в самой системе. Не пользуйтесь платными услугами «поймать талон»: система задумана как раз против них. Сроки для регистрации по визе (90 дней с въезда) и для заявлений, поданных внутри страны, остаются прежними, поэтому делайте скриншоты попыток входа и записи на случай просрочки по независящим от вас причинам. Как проходит регистрация и какие сборы, мы описали в отдельных гайдах."
+]},
+"en": {
+"title": "Brazil's Federal Police move SISMIGRA behind a gov.br login: what changes for migration appointments",
+"desc": "Since 30 November, migration forms and appointment booking with the Federal Police open only after signing in: through a gov.br account with a CPF, or a separate registration for people without one.",
+"keywords": "SISMIGRA, Brazil Federal Police, Policia Federal appointment, CRNM, migrant registration Brazil, Brazil residence permit, gov.br login, Brazil news for expats",
+"body": [
+"Brazil's Federal Police (PF) have changed how people access SISMIGRA, the system foreigners use to file migration requests and book appointments. In an official note dated 1 December, the PF said the new scheme went live on Monday, 30 November: request forms and appointment booking now open only in an authenticated environment.",
+"## How to sign in now",
+"The PF set up two routes:",
+"- if you have a CPF, you sign in with your gov.br account;",
+"- if you do not have a CPF yet, you can create an individual account inside SISMIGRA itself.",
+"The second route matters for people who have just arrived and are taking their first step: registering a visa or applying for residence. The police prepared an illustrated tutorial for migrants, partner organisations and their own offices. The change covers only SISMIGRA requests. Refugee status forms in the separate SISCONARE system work as before.",
+"## Why it was done",
+"According to the PF, the new scheme ties each request to a specific person, stops one applicant from filling in several forms of the same type at once and prevents appointment slots from being grabbed or passed on. It also names curbing the abusive practices of intermediaries who reserved slots. The police expect a fairer distribution of places.",
+"## What came before",
+"MigraMundo reported on 25 November that the SISMIGRA failure had dragged on since 4 November and that applicants were frustrated by the uncertainty. The legal portal Imigrar Brasil cites a police notice updated on 17 November saying appointments disrupted by the outage would be rescheduled and that a system outage alone should not lead to a penalty if a person can show they tried to file within the deadline. That is a secondary source, so check the exact wording on the PF website.",
+"## What it means for people living in Brazil",
+"If you are waiting to register with the police or renew a residence permit, first check that you can sign in to gov.br: you need a CPF and a verified account. People without a CPF will have to create an account in the system itself. Do not pay for \"slot hunting\" services: the system is designed against them. The deadlines for registering a visa (90 days from entry) and for requests filed inside Brazil have not changed, so take screenshots of your sign-in and booking attempts in case you miss a deadline for reasons outside your control. We cover how registration works and what the fees are in separate guides."
+]},
+"related": ["brazil-federal-police-registration-crnm-2026", "brazil-cpf-how-to-get-abroad-2026", "brazil-permanent-residence-indefinite-term-2026", "brazil-entry-rules-visa-free-by-citizenship-2026", "brazil-ctps-sus-card-documents-2026", "brazil-digital-nomad-visa-guide-2026"]
+},
+{
+"slug": "brazil-mp-1404-airlines-credit-fuel-fares",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("Casa Civil (gov.br): MP 1.404 publicada no DOU, 4 dez 2026", "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/dezembro/governo-federal-publica-medidas-provisorias-de-apoio-ao-setor-aereo"),
+            ("Agência Brasil: governo anuncia auxílio ao setor aéreo", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes"),
+            ("CNN Brasil: governo ajuda aéreas", "https://www.cnnbrasil.com.br/infra/governo-ajuda-aereas-com-desconto-em-ir-e-novo-credito-de-r-3-bilhoes/"),
+            ("O Globo: MP com crédito de R$ 3 bi para aéreas", "https://oglobo.globo.com/economia/noticia/2026/12/03/alckmin-se-reune-com-representantes-do-setor-aereo-para-anunciar-medidas-de-apoio-as-companhias.ghtml")],
+"ru": {
+"title": "Бразилия поддержала авиакомпании кредитом до 3 млрд реалов: вырастут ли цены на билеты",
+"desc": "Правительство опубликовало временную меру № 1.404: кредит на оборотный капитал через Banco do Brasil, отсрочка аэронавигационных сборов и прежние 3% налога на лизинг самолётов. Цель — удержать стоимость билетов.",
+"keywords": "авиабилеты Бразилия, цены на билеты Бразилия 2026, авиакомпании Бразилии, керосин цена, LATAM GOL Azul, MP 1.404, перелёты по Бразилии, новости Бразилии",
+"body": [
+"Правительство Бразилии 3 декабря объявило пакет помощи авиакомпаниям, а 4 декабря опубликовало в официальном вестнике (DOU) временную меру (Medida Provisória) № 1.404. Цель, как объяснили в администрации президента и в Agência Brasil, смягчить рост цен на авиационный керосин, чтобы он не отразился на стоимости билетов и числе рейсов.",
+"## Что именно решили",
+"Мера состоит из трёх частей:",
+"- **Кредит.** В 2027 году федеральное правительство может выдать авиакомпаниям регулярных рейсов финансирование оборотного капитала на общую сумму до 3 млрд реалов. Операции проведёт Banco do Brasil, весь риск берёт на себя государство. Ставки, сроки и лимиты на одну компанию определит Национальный валютный совет (CMN). Получить деньги смогут компании, которые докажут ущерб от подорожания топлива и полностью погасили предыдущий кредит по мере № 1.349 от 7 апреля 2026 года.",
+"- **Отсрочка сборов.** Аэронавигационные сборы со сроком в сентябре, октябре и ноябре 2026 года (за полёты в июле, августе и сентябре) можно заплатить до 28 декабря 2026 года. Платежи за январь–март 2027 года, относящиеся к полётам с ноября 2026 по январь 2027, можно внести до 4 декабря 2027 года при выполнении условий меры.",
+"- **Налог на лизинг.** Налог у источника на платежи за границу по лизингу самолётов и двигателей остаётся на уровне 3% и в 2027 году. Без меры он поднялся бы до 15%. По данным CNN Brasil, налоговая уступка оценивается почти в 750 млн реалов и будет компенсирована налогом на экспорт сырой нефти.",
+"## Почему топливо стало проблемой",
+"По словам министра портов и аэропортов, цены на керосин выросли из-за геополитики, в частности из-за войны США и Ирана. Ассоциация Abear говорит, что доля топлива в расходах авиакомпаний выросла с 30% до 46%. По данным CNN Brasil, цена топлива, которое Petrobras продаёт дистрибьюторам, к сентябрю выросла на 53,3% с начала года, затем ещё на 11,76% в октябре, 7,2% в ноябре и 0,8% в декабре. O Globo напоминает, что две прошлые меры, принятые в апреле и мае, потеряли силу, так как Конгресс их не утвердил.",
+"## Что это значит для живущих в Бразилии",
+"Мера не снижает цены на билеты сама по себе: она лишь уменьшает давление на расходы авиакомпаний, и власти прямо говорят о цели удержать цены. Прямой выгоды пассажиру ждать не стоит. На практике для тех, кто планирует перелёты на Рождество, в январе и на карнавал (в 2026 году он выпал на 16–17 февраля, даты 2027 года официально ещё не опубликованы), разумнее покупать заранее и сравнивать LATAM, GOL и Azul. Кроме того, временная мера должна быть утверждена Конгрессом, поэтому её судьба не окончательна. О внутренних перелётах и других способах передвижения мы пишем в гайде о транспорте."
+]},
+"en": {
+"title": "Brazil backs airlines with up to R$3 billion in credit: will fares rise?",
+"desc": "The government published provisional measure 1.404: working-capital credit through Banco do Brasil, deferred air navigation fees and an unchanged 3% tax on aircraft leasing. The aim is to hold down ticket prices.",
+"keywords": "flights Brazil, airfares Brazil 2026, Brazilian airlines, jet fuel price, LATAM GOL Azul, MP 1.404, domestic flights Brazil, Brazil news for expats",
+"body": [
+"Brazil's government announced a support package for airlines on 3 December and published provisional measure (Medida Provisória) No. 1.404 in the official gazette (DOU) on 4 December. As the presidency and Agência Brasil report, the aim is to soften the effect of rising jet fuel prices so they do not feed through into ticket prices and the number of flights.",
+"## What was decided",
+"The measure has three parts:",
+"- **Credit.** In 2027 the federal government may grant scheduled airlines working-capital financing of up to R$3 billion in total. Banco do Brasil will carry out the operations and the state bears all the risk. Interest rates, terms and per-company limits will be set by the National Monetary Council (CMN). Companies get money only if they show damage from higher fuel prices and have fully repaid the earlier loan under measure 1.349 of 7 April 2026.",
+"- **Fee deferral.** Air navigation fees due in September, October and November 2026 (for flights in July, August and September) can be paid until 28 December 2026. Payments due January to March 2027, for flights from November 2026 to January 2027, can be made until 4 December 2027 if the measure's conditions are met.",
+"- **Leasing tax.** The withholding tax on payments abroad for leasing aircraft and engines stays at 3% in 2027. Without the measure it would have risen to 15%. CNN Brasil puts the tax concession at almost R$750 million, to be offset by a tax on crude oil exports.",
+"## Why fuel became a problem",
+"The ports and airports minister said jet fuel prices rose for geopolitical reasons, in particular the war between the United States and Iran. The airline association Abear says fuel's share of airline costs rose from 30% to 46%. According to CNN Brasil, the price of fuel Petrobras sells to distributors was up 53.3% for the year by September, then rose a further 11.76% in October, 7.2% in November and 0.8% in December. O Globo notes that two earlier measures, issued in April and May, lapsed because Congress did not approve them.",
+"## What it means for people living in Brazil",
+"The measure does not cut fares by itself: it only eases pressure on airlines' costs, and officials openly describe the goal as holding prices down. Passengers should not expect a direct saving. In practice, for anyone planning flights around Christmas, in January and for Carnival (16–17 February in 2026; the official 2027 dates have not been published yet), it makes sense to buy early and compare LATAM, GOL and Azul. The measure still has to pass through Congress, so its fate is not final. We cover domestic flights and other ways of getting around in our transport guide."
+]},
+"related": ["brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026", "brazil-public-holidays-carnival-2026-2027", "brazil-cost-of-living-rent-by-city-2026", "brazil-money-transfers-cards-cash-iof-2026"]
+},
+{
+"slug": "brazil-storm-alerts-southeast-south-weekend-december-2026",
+"country": "brazil", "type": "news", "date": "2026-12-06",
+"sources": [("g1: chuva forte deve atingir SP e MG; Sul terá temporais no domingo", "https://g1.globo.com/meio-ambiente/noticia/2026/12/05/chuva-forte-deve-atingir-sp-e-mg-neste-fim-de-semana-sul-tera-temporais.ghtml"),
+            ("UOL: Inmet alerta para temporais em várias regiões", "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/05/inmet-alerta-para-temporais-em-areas-do-brasil-neste-fim-de-semana.ghtm"),
+            ("InfoMoney: Defesa Civil de SP prevê tempo instável no fim de semana", "https://www.infomoney.com.br/brasil/defesa-civil-de-sp-preve-tempo-instavel-e-temperaturas-amenas-no-final-de-semana/"),
+            ("O Globo: alerta de tempestade para as cinco regiões", "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/fim-de-semana-sera-de-chuva-com-alerta-de-tempestade-para-as-cinco-regioes-do-pais.ghtml")],
+"ru": {
+"title": "Ливни и оранжевые предупреждения в Сан-Паулу, Минасе и на юге Бразилии: прогноз до понедельника 7 декабря",
+"desc": "Метеоинститут Inmet выпустил оранжевые предупреждения об опасных грозах на выходные 5–6 декабря. В Сан-Паулу и Минас-Жерайс осадки могут превысить 140 мм до понедельника.",
+"keywords": "погода Бразилия, ливни Сан-Паулу, Inmet предупреждение, наводнения Бразилия, Defesa Civil, погода в декабре Бразилия, дожди Минас-Жерайс, новости Бразилии",
+"body": [
+"Первые выходные декабря в Бразилии проходят под дождём. Национальный метеоинститут Inmet выпустил оранжевые предупреждения (уровень «опасность») для части Юго-Востока, Юга и Центрально-Западного региона. По данным g1, в отдельных точках штатов Сан-Паулу и Минас-Жерайс с субботы 5 декабря по понедельник 7 декабря может выпасть больше 140 мм осадков.",
+"## Где ожидается самое сильное",
+"- **Суббота, 5 декабря:** оранжевые предупреждения действуют для востока Мату-Гросу, юга Гояса, региона Триангулу-Минейру, юга и юго-востока Минас-Жерайса, северо-запада, севера и северного побережья Сан-Паулу, а также юго-запада, запада и горного района Рио-де-Жанейро.",
+"- **Воскресенье, 6 декабря:** предупреждение охватывает запад Санта-Катарины, большую часть Параны и Сан-Паулу, юго-восток Мату-Гросу-ду-Сул, юг и юго-восток Минас-Жерайса и юго-запад штата Рио.",
+"- **Понедельник, 7 декабря:** дожди продолжатся, особое внимание метеорологи просят уделить агломерации Сан-Паулу, региону Зона-да-Мата в Минасе и горному району Рио, где называют Петрополис и Терезополис. Климатемпо оценивает, что в самом городе Сан-Паулу в воскресенье может выпасть до 70 мм за сутки.",
+"На юге в воскресенье ожидаются грозы, град и сильный ветер. Гражданская оборона штата Риу-Гранди-ду-Сул прогнозирует порывы выше 70 км/ч.",
+"## Что говорят службы",
+"Гражданская оборона штата Сан-Паулу пишет, что оснований для массовых сильных гроз нет, но дождь будет затяжным и может идти в любое время суток, даже ночью. Весь штат находится в режиме оповещения с вторника, 1 декабря. За последние дни ливни уже вызвали подтопления, подъём воды в реках, падение деревьев, оползни и повреждения домов. Слабый, но непрерывный дождь насыщает почву влагой и повышает риск происшествий.",
+"## Что это значит для живущих в Бразилии",
+"Если вы живёте или находитесь в регионах из списка, не переходите затопленные улицы пешком или на машине, держитесь подальше от рек и ручьёв, обращайте внимание на трещины в стенах и земле, наклонённые деревья и мутную воду из склона: это признаки возможного оползня. Для экстренных случаев запомните 199 (Гражданская оборона), 193 (пожарные) и 192 (скорая). Перед поездкой в дождь проверьте рейс у авиакомпании и закладывайте время на дорогу, а на ночь в районах с оползнями лучше выбирать жильё не на склоне. Подробнее о безопасности и номерах служб читайте в нашем гайде."
+]},
+"en": {
+"title": "Storms and orange alerts across São Paulo, Minas Gerais and southern Brazil: forecast through Monday 7 December",
+"desc": "Brazil's weather institute Inmet issued orange alerts for dangerous storms over the weekend of 5–6 December. In São Paulo and Minas Gerais, rainfall could top 140 mm by Monday.",
+"keywords": "Brazil weather, São Paulo storms, Inmet alert, floods Brazil, Defesa Civil, December weather Brazil, Minas Gerais rain, Brazil news for expats",
+"body": [
+"The first weekend of December is a wet one in Brazil. The national weather institute Inmet issued orange alerts (the \"danger\" level) for parts of the Southeast, the South and the Centre-West. According to g1, some spots in São Paulo and Minas Gerais states could see more than 140 mm of rain from Saturday 5 December to Monday 7 December.",
+"## Where the heaviest rain is expected",
+"- **Saturday 5 December:** orange alerts cover eastern Mato Grosso, southern Goiás, the Triângulo Mineiro region, southern and south-eastern Minas Gerais, north-western, northern and north-coast São Paulo, and south-western, western and mountain-region Rio de Janeiro.",
+"- **Sunday 6 December:** the alert covers western Santa Catarina, most of Paraná and São Paulo, south-eastern Mato Grosso do Sul, southern and south-eastern Minas Gerais and south-western Rio state.",
+"- **Monday 7 December:** rain continues, and forecasters ask for special attention in the São Paulo metropolitan area, the Zona da Mata of Minas and Rio's mountain region, where Petrópolis and Teresópolis are named. Climatempo estimates that São Paulo city itself could get up to 70 mm in a day on Sunday.",
+"In the south, Sunday brings thunderstorms, hail and strong wind. The Rio Grande do Sul civil defence forecasts gusts above 70 km/h.",
+"## What the authorities say",
+"São Paulo's state civil defence says there are no signs of widespread severe storms, but the rain will be persistent and can fall at any hour, even at night. The whole state has been on alert since Tuesday 1 December. Storms in recent days have already caused flooding, rising rivers, fallen trees, landslides and damage to homes. Light but continuous rain saturates the soil and raises the risk of incidents.",
+"## What it means for people living in Brazil",
+"If you live or are travelling in the regions listed, do not cross flooded streets on foot or by car, keep away from rivers and streams, and watch for cracks in walls and ground, leaning trees and muddy water running from a slope: these are signs of a possible landslide. For emergencies remember 199 (civil defence), 193 (fire brigade) and 192 (ambulance). Before a rainy journey, check your flight with the airline and allow extra time on the road; for a night in landslide-prone areas, avoid lodging on a slope. Our safety guide has more on emergency numbers."
+]},
+"related": ["brazil-safety-scams-emergency-numbers-2026", "sao-paulo-living-guide-neighbourhoods-2026", "rio-de-janeiro-living-guide-neighbourhoods-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026"]
+},
+{
 "slug": "brazil-real-falls-dollar-5-68-fiscal-tension",
+    "related": ['brazil-money-transfers-cards-cash-iof-2026', 'brazil-cost-of-living-rent-by-city-2026', 'brazil-pix-how-it-works-2026', 'brazil-supermarkets-feiras-food-prices-2026', 'brazil-banks-for-foreigners-nubank-inter-c6-2026'],
 "country": "brazil", "type": "news", "date": "2026-12-04",
 "sources": [("Agência Brasil", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal"),
             ("CNN Brasil", "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-3-dezembro-2026/"),
@@ -16,7 +143,7 @@ ARTICLES = [
 "Позже пресс-служба президента (Secom) заявила, что никакого отступления не было и что президент никогда не рассматривал подчинение расходов на здравоохранение и образование потолку бюджетных правил. В тот же день Лула встретился с председателями Палаты депутатов и Сената Уго Моттой и Дави Алколумбре, чтобы обсудить бюджетный пакет, однако никаких мер пока не объявлено.",
 "## Новый министр финансов",
 "По данным CNN Brasil, рынок также ждёт имён в команде будущего министра финансов Луиса Карлоса Трабуко и деталей его плана бюджетной корректировки. Переход полномочий начался 2 декабря после встречи нынешнего министра Дарио Дуригана с Трабуко. После объявления о назначении Трабуко доллар в пятницу подешевел более чем на 4%, но с тех пор рынок снова нервничает.",
-"## Что это значит для релокантов",
+"## Что это значит для живущих в Бразилии",
 "Для тех, кто получает доход в долларах или евро и тратит в реалах, ослабление реала делает жизнь в Бразилии дешевле. Для тех, кто зарабатывает в реалах и платит за что-то в валюте, наоборот, дороже. Курс в последние недели сильно колеблется, поэтому крупные конвертации лучше не откладывать на один день и сравнивать курсы разных сервисов. Мы продолжим следить за бюджетным пакетом и курсом."
 ]},
 "en": {
@@ -30,11 +157,12 @@ ARTICLES = [
 "The presidency's communications office (Secom) later said there had been no retreat and that the president had never considered putting health and education spending under the fiscal framework's cap. Lula met the heads of the Chamber of Deputies and the Senate, Hugo Motta and Davi Alcolumbre, the same day to discuss the package, but no measures have been announced yet.",
 "## A new finance minister",
 "CNN Brasil reports that markets are also waiting for the names on incoming finance minister Luiz Carlos Trabuco's team and for details of his fiscal adjustment plan. The handover began on 2 December after outgoing minister Dario Durigan met Trabuco. The dollar fell more than 4% the Friday Trabuco's appointment was announced, but nerves have returned since then.",
-"## What it means for expats",
+"## What it means for people living in Brazil",
 "If you earn in dollars or euros and spend in reais, a weaker real makes life in Brazil cheaper. If you earn in reais and pay for things in foreign currency, it makes them more expensive. The exchange rate has been volatile in recent weeks, so it is wise not to make large conversions on a single day and to compare rates across providers. We will keep following the fiscal package and the currency."
 ]}},
 {
 "slug": "brazil-digital-nomad-residency-stricter-documents",
+    "related": ['brazil-digital-nomad-visa-guide-2026', 'brazil-federal-police-registration-crnm-2026', 'brazil-cpf-how-to-get-abroad-2026', 'brazil-work-visa-vitem-v-2026', 'brazil-permanent-residence-indefinite-term-2026'],
 "country": "brazil", "type": "news", "date": "2026-12-03",
 "sources": [("Oliveira Lawyers", "https://oliveiralawyers.com/news/immigration/brazil-digital-nomad-residency-stricter-requirements/")],
 "ru": {
@@ -53,7 +181,7 @@ ARTICLES = [
 "## Кого это касается сильнее всего",
 "Удалённым сотрудникам с трудовым договором, скорее всего, достаточно предоставить договор и письмо, но придётся заложить время и деньги на апостиль и перевод. Фрилансеры могут подтвердить работу договором оказания услуг. Сложнее всего тем, у кого есть только регистрация собственной компании без текущих клиентов и договоров: регистрация доказывает, что бизнес существует, но не то, что человек сейчас работает на иностранного заказчика.",
 "Юристы подчёркивают, что это не формальное изменение закона, а, похоже, более строгая оценка доказательств в части заявок. Требования могут отличаться в зависимости от заявки и места подачи.",
-"## Если документы оформлены в России",
+"## Что это значит для живущих в Бразилии",
 "Апостиль ставят в стране, выдавшей документ, поэтому справку о несудимости из России нужно апостилировать в России, а перевод сделать у присяжного переводчика уже в Бразилии. Если вы планируете подаваться, подготовьте договор с заказчиком заранее и заложите дополнительное время на сбор документов. Стоит также сохранить выписки, подтверждающие регулярное поступление дохода из-за рубежа, если вы подаётесь по критерию 1 500 долларов в месяц."
 ]},
 "en": {
@@ -72,11 +200,12 @@ ARTICLES = [
 "## Who is most affected",
 "Remote employees with a contract can probably supply it along with the employer's letter, but they need to allow time and money for apostilles and translations. Freelancers can prove their work with a service agreement. The hardest cases are applicants who have only a company registration with no current clients or contracts: a registration shows a business exists, but not that the person is currently working for a foreign client.",
 "The lawyers stress that this is not a formal change in the law but appears to reflect a stricter assessment of evidence in some applications. Requirements may vary depending on the application and where it is filed.",
-"## Practical tip",
+"## What it means for people living in Brazil",
 "An apostille is issued by the country that issued the document, so a criminal record certificate must be apostilled at home, and the translation done by a sworn translator in Brazil. If you plan to apply, prepare your client or employment contract in advance and allow extra time to gather documents."
 ]}},
 {
 "slug": "brazil-stj-guarulhos-airport-refugee-requests",
+    "related": ['brazil-entry-rules-visa-free-by-citizenship-2026', 'brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026', 'brazil-federal-police-registration-crnm-2026', 'brazil-safety-scams-emergency-numbers-2026', 'brazil-transport-metro-uber-flights-driving-licence-2026'],
 "country": "brazil", "type": "news", "date": "2026-12-05",
 "sources": [("Conjur", "https://conjur.com.br/2026-dez-04/stj-avalia-hc-coletivo-para-garantir-a-imigrantes-pedido-de-refugio/"),
             ("Migalhas", "https://www.migalhas.com.br/quentes/469633/stj-julga-situacao-de-migrantes-retidos-no-aeroporto-de-guarulhos")],
@@ -92,8 +221,8 @@ ARTICLES = [
 "Речь идёт о людях, которые покупают билеты с конечным пунктом не в Бразилии, но прерывают поездку во время пересадки в Гуарульюсе. По данным Conjur, власти подозревают, что их затем направляют по нелегальным сухопутным маршрутам в США. Таких пассажиров задерживают в международной зоне аэропорта, после чего возвращают в страну происхождения или вынуждают продолжить поездку, ссылаясь на «злоупотребление институтом беженства».",
 "## Как идёт рассмотрение",
 "Докладчик по делу министр Афранио Вилела взял паузу, чтобы подробнее изучить материалы после выступления защиты. Другие судьи выразили сомнение, что коллективный хабеас корпус — подходящий инструмент: министр Марку Аурелиу Беллицце заметил, что речь идёт о государственной политике исполнительной власти, а министр Мария Тереза де Асис Моура заявила, что хабеас корпус нельзя превращать в документ для любого члена неопределённой группы. Ранее в одном из индивидуальных дел TRF-3 запретил такие депортации, но это решение в сентябре приостановил Специальный состав STJ.",
-"## Что это значит для путешественников",
-"Если вы летите через Сан-Паулу транзитом, имейте в виду, что Федеральная полиция внимательно проверяет пассажиров, которые прерывают поездку в Гуарульюсе. Путешествующим законно, с визой или безвизово и с обратным билетом, это, как правило, не мешает, но документы о цели поездки лучше держать под рукой. Мы сообщим о решении суда."
+"## Что это значит для живущих в Бразилии",
+"Если вы живёте в Бразилии и летаете через Сан-Паулу, учтите, что Федеральная полиция внимательно проверяет пассажиров, которые прерывают поездку в Гуарульюсе. Тем, кто путешествует законно, с визой или безвизово и с обратным билетом, это, как правило, не мешает, но документы о цели поездки и статус в стране лучше держать под рукой. Решение суда пока не вынесено."
 ]},
 "en": {
 "title": "Brazil's high court weighs migrants barred from seeking asylum at Guarulhos airport",
@@ -107,8 +236,8 @@ ARTICLES = [
 "The people involved buy tickets whose final destination is not Brazil but abandon their journey during a connection at Guarulhos. According to Conjur, authorities suspect they are being directed onto clandestine overland routes to the United States. They are held in the airport's international area and then sent back to their country of origin or made to continue their journey, on the grounds of “abuse of the refugee system”.",
 "## Where the case stands",
 "The rapporteur, Justice Afrânio Vilela, asked for more time to study the case after hearing oral arguments. Other justices questioned whether a collective habeas corpus is the right tool: Justice Marco Aurélio Bellizze noted that the case concerns a public policy set by the executive, and Justice Maria Thereza de Assis Moura said habeas corpus cannot become a ruling that any member of an undefined group can invoke. In one individual case, TRF-3 had earlier barred such deportations, but the STJ's Special Court suspended that decision in September.",
-"## What it means for travellers",
-"If you transit through São Paulo, be aware that the Federal Police closely check passengers who break their journey at Guarulhos. Travellers with the right visa or visa-free status and an onward or return ticket are generally not affected, but it is wise to keep documents showing the purpose of your trip at hand. We will report the court's decision."
+"## What it means for people living in Brazil",
+"If you live in Brazil and fly through São Paulo, be aware that the Federal Police closely check passengers who break their journey at Guarulhos. Travellers with the right visa or visa-free status and an onward or return ticket are generally not affected, but it is wise to keep documents showing the purpose of your trip and your status in the country at hand. The court has not yet ruled."
 ]}},
 {
 "slug": "brazil-digital-nomad-visa-guide-2026",

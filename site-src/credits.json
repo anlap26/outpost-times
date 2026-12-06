@@ -286,5 +286,29 @@
   "artist": "Ridiculopathy",
   "page": "https://commons.wikimedia.org/wiki/File:Apr2024._View_of_Largo_do_Pelourinho%2C_Salvador%2C_Bahia%2C_Brazil_06.jpg",
   "query": "Pelourinho Salvador"
+ },
+ "br-airport-guarulhos": {
+  "file": "Departure lounge of Terminal 3 of Sao Paulo Guarulhos International Airport in 2025.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "TomasVial",
+  "page": "https://commons.wikimedia.org/wiki/File:Departure_lounge_of_Terminal_3_of_Sao_Paulo_Guarulhos_International_Airport_in_2025.jpg",
+  "query": "Guarulhos Terminal 3"
+ },
+ "br-congonhas": {
+  "file": "Aeroporto de Congonhas - Aeronaves.jpg",
+  "lic": "CC BY 3.0 br",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+  "artist": "Valter Campanato/ABr",
+  "page": "https://commons.wikimedia.org/wiki/File:Aeroporto_de_Congonhas_-_Aeronaves.jpg",
+  "query": "Congonhas aeronaves"
+ },
+ "br-rain-sp": {
+  "file": "Chuva em São Paulo.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jonathan dos Santos",
+  "page": "https://commons.wikimedia.org/wiki/File:Chuva_em_São_Paulo.jpg",
+  "query": "Chuva em São Paulo"
  }
 }

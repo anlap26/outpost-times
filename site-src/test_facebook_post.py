@@ -85,12 +85,15 @@ class CollectAndSeedTests(unittest.TestCase):
         self.assertIn("/ru/world/world-in-2027-expat-forecast/", self.keys)
 
     def test_committed_backlog_lists_every_current_page(self):
-        self.assertEqual(set(self.state["backlog"]), set(self.keys))
-        self.assertEqual(self.state["posted"], {})
+        # The backlog is the snapshot taken when posting was switched on. Pages
+        # published later are "new" and are not added to it.
+        self.assertTrue(set(self.state["backlog"]) <= set(self.keys))
+        self.assertTrue(set(self.state["posted"]) <= set(self.keys))
         self.assertGreaterEqual(len(self.state["backlog"]), 90)
 
     def test_backlog_priority_order(self):
-        ordered = [it.key for it in sorted(self.items, key=fb.backlog_sort_key)]
+        in_backlog = set(self.state["backlog"])
+        ordered = [it.key for it in sorted(self.items, key=fb.backlog_sort_key) if it.key in in_backlog]
         self.assertEqual(ordered, self.state["backlog"])
         self.assertEqual(
             ordered[0],

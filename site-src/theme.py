@@ -22,6 +22,9 @@ ALT = {
  "br-saopaulo": ("Парк Ибирапуэра и Авенида Паулиста в Сан-Паулу", "Ibirapuera Park and Avenida Paulista, São Paulo"),
  "br-floripa": ("Мост Эрсилиу Луз во Флорианополисе", "Hercílio Luz Bridge, Florianópolis"),
  "br-iguacu": ("Водопады Игуасу с бразильской стороны", "Iguaçu Falls from the Brazilian side"),
+ "br-airport-guarulhos": ("Зал вылета терминала 3 аэропорта Гуарульюс в Сан-Паулу", "Departure lounge of Terminal 3, Guarulhos Airport, São Paulo"),
+ "br-congonhas": ("Самолёты у терминала аэропорта Конгоньяс в Сан-Паулу (архивное фото)", "Aircraft at Congonhas Airport, São Paulo (archive photo)"),
+ "br-rain-sp": ("Автобусная остановка под дождём в Сан-Паулу", "A bus stop in the rain, São Paulo"),
  "br-salvador": ("Площадь Ларгу-ду-Пелуриньу в Салвадоре", "Largo do Pelourinho, Salvador"),
 }
 ART_IMG = {
@@ -41,6 +44,8 @@ ART_IMG = {
  "kak-vehat-v-yuar-grazhdaninu-rossii-2026": "airport", "bezopasen-li-keptaun-v-kakikh-rajonakh-zhit": "lionshead",
  "skolko-stoit-zhizn-v-keptaune-v-randakh": "rand", "dengi-karty-i-banki-v-yuar": "rand", "sim-internet-transport-i-load-shedding-v-keptaune": "bus",
  "brazil-digital-nomad-visa-guide-2026": "br-floripa",
+ "brazil-real-falls-dollar-5-68-fiscal-tension": "br-saopaulo", "brazil-digital-nomad-residency-stricter-documents": "br-floripa", "brazil-stj-guarulhos-airport-refugee-requests": "br-airport-guarulhos",
+ "brazil-pf-sismigra-gov-br-login-migration-appointments": "br-airport-guarulhos", "brazil-mp-1404-airlines-credit-fuel-fares": "br-congonhas", "brazil-storm-alerts-southeast-south-weekend-december-2026": "br-rain-sp",
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
