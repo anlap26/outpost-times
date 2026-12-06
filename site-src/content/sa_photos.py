@@ -43,6 +43,14 @@ PLAN = {
  "cape-town-load-shedding-water-electricity-guide-2026": (None, ["ct-koeberg", "za-solar"]),
  "cape-town-healthcare-medical-aid-private-hospitals-2026": (None, ["ct-mediclinic", "ct-clicks"]),
  "south-africa-remote-work-visa-digital-nomad-2026": (None, ["ct-woodstock", "bokaap"]),
+ # Johannesburg and Pretoria
+ "johannesburg-where-to-live-safe-districts-2026": (None, ["jhb-melville", "jhb-maboneng", "jhb-bryanston"]),
+ "johannesburg-rent-cost-of-living-2026": (None, ["za-rent-downtown", "jhb-hero"]),
+ "johannesburg-transport-gautrain-safety-2026": (None, ["jhb-taxi", "jhb-rv", "jhb-park"]),
+ "johannesburg-healthcare-hospitals-medical-aid-2026": (None, ["jhb-hero", "jhb-park"]),
+ "pretoria-where-to-live-districts-embassy-belt-2026": (None, ["pta-hero", "pta-menlyn"]),
+ "pretoria-rent-cost-of-living-2026": (None, ["pta-hatfield", "pta-church"]),
+ "pretoria-embassies-home-affairs-vfs-visa-offices-2026": (None, ["pta-hero", "pta-church"]),
 }
 EXTRA_HERO = {"eskom-567-days-without-load-shedding-december-2026": "ct-koeberg"}
 
