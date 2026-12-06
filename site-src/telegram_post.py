@@ -4,6 +4,7 @@
 Russian pages under /ru/south-africa/ and future /ru/<african-country>/,
 plus Africa-related items in /ru/world/, go to @outposttimes_africa.
 Russian pages under /ru/serbia/ go to @outposttimes_serbia.
+Russian pages under /ru/brazil/ go to @outposttimes_brazil.
 Directory category pages are posted as guides. Country hubs, the
 directory hub, language homes and other index/rubric pages are skipped.
 
@@ -57,6 +58,9 @@ CHAT_INVITE = "https://t.me/+MFThVBZKJWNlY2Fk"
 SERBIA_CHANNEL = "@outposttimes_serbia"
 SERBIA_CHANNEL_ID = -1005722895591
 SERBIA_CHAT_ID = -1005849595139  # forum chat, not linked to the channel (Telegram forbids topics in linked groups)
+BRAZIL_CHANNEL = "@outposttimes_brazil"
+BRAZIL_CHANNEL_ID = -1005873864164
+BRAZIL_CHAT_ID = -1005651318228  # forum chat @chat_outposttimes_brazil, not linked to the channel
 BTN_READ = "Читать на сайте"
 BTN_CHAT = "💬 Обсудить в чате"
 CAPTION_LIMIT = 1024
@@ -66,7 +70,7 @@ PAUSE_SECONDS = 4  # 3–5 s between posts, within Telegram limits
 
 NOTE = (
     "Paths already handled for the regional Telegram channels "
-    "@outposttimes_africa and @outposttimes_serbia (Russian pages only). "
+    "@outposttimes_africa, @outposttimes_serbia and @outposttimes_brazil (Russian pages only). "
     "An entry means do not post again."
 )
 
@@ -179,11 +183,17 @@ def site_base(cfg: dict | None = None) -> str:
     return str(data.get("base_url") or "https://outposttimes.com").rstrip("/")
 
 
+REGIONAL = {
+    "serbia": (SERBIA_CHANNEL, SERBIA_CHAT_ID),
+    "brazil": (BRAZIL_CHANNEL, BRAZIL_CHAT_ID),
+}
+
+
 def chat_invite(cfg: dict | None = None, slug: str = "africa") -> str:
     data = cfg if cfg is not None else load_site()
     chats = data.get("telegram_chats") or {}
-    if slug in {"serbia"}:
-        chat = chats.get("serbia") or {}
+    if slug in {"serbia", "brazil"}:
+        chat = chats.get(slug) or {}
         return (chat.get("url") or "").strip()
     africa = chats.get("south-africa") or chats.get("africa") or {}
     return (africa.get("url") or CHAT_INVITE).strip() or CHAT_INVITE
@@ -194,24 +204,25 @@ def destination_for(item: "Item", cfg: dict | None = None) -> dict:
     data = cfg if cfg is not None else load_site()
     chats = data.get("telegram_chats") or {}
     dest = getattr(item, "destination", "") or (
-        "serbia" if item.country == "serbia" else "africa"
+        item.country if item.country in REGIONAL else "africa"
     )
-    if dest == "serbia":
-        chat = chats.get("serbia") or {}
+    if dest in REGIONAL:
+        default_channel, default_chat = REGIONAL[dest]
+        chat = chats.get(dest) or {}
         topics = chat.get("topics") or {}
         news_topic = topics.get("news")
         try:
             news_topic = int(news_topic) if news_topic not in (None, "") else None
         except (TypeError, ValueError):
             news_topic = None
-        forum_id = chat.get("chat_id") or SERBIA_CHAT_ID
+        forum_id = chat.get("chat_id") or default_chat
         try:
-            forum_id = int(forum_id) if forum_id not in (None, "") else SERBIA_CHAT_ID
+            forum_id = int(forum_id) if forum_id not in (None, "") else default_chat
         except (TypeError, ValueError):
-            forum_id = SERBIA_CHAT_ID
+            forum_id = default_chat
         return {
-            "name": "serbia",
-            "channel": (chat.get("channel_username") or SERBIA_CHANNEL).strip() or SERBIA_CHANNEL,
+            "name": dest,
+            "channel": (chat.get("channel_username") or default_channel).strip() or default_channel,
             "invite": (chat.get("url") or "").strip(),
             "forum_chat_id": forum_id,
             "news_topic_id": news_topic,
@@ -274,6 +285,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     from content import sa_guides_c, sa_guides_d, serbia, south_africa, world
     from content import cape_town, egypt, johannesburg, kenya, morocco, pretoria, tanzania
     from content import guides_rs_a, guides_rs_b, guides_rs_c
+    from content import guides_br_a, guides_br_b, guides_br_c
 
     cfg = cfg if cfg is not None else load_site()
     extras = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
@@ -283,6 +295,9 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + guides_rs_b.ARTICLES
         + guides_rs_c.ARTICLES
         + brazil.ARTICLES
+        + guides_br_a.ARTICLES
+        + guides_br_b.ARTICLES
+        + guides_br_c.ARTICLES
         + el_salvador.ARTICLES
         + south_africa.ARTICLES
         + extras
@@ -318,8 +333,8 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
             dest = "africa"
         elif is_african_slug(country, cfg):
             dest = "africa"
-        elif country == "serbia":
-            dest = "serbia"
+        elif country in REGIONAL:
+            dest = country
         else:
             continue
         slug = art["slug"]
@@ -383,8 +398,8 @@ _JNB_HEAD_RE = re.compile(r"йоханнесбург|претори|johannesburg
 def topic_for(item: Item, cfg: dict | None = None) -> int | None:
     """Forum topic id for a short cross-post, or None when no rule fits.
 
-    Serbia items go to the «Новости» topic once its id is stored in
-    site.json telegram_chats.serbia.topics.news. Until then nothing is
+    Serbia and Brazil items go to the «Новости» topic once its id is stored in
+    site.json telegram_chats.<country>.topics.news. Until then nothing is
     cross-posted (the discussion group may not have topics yet).
 
     For Africa, new country sections go to their own topic (Kenya 6, Egypt 7,
@@ -394,7 +409,7 @@ def topic_for(item: Item, cfg: dict | None = None) -> int | None:
     thematic topics. Body text is not used for these two checks.
     """
     dest = destination_for(item, cfg)
-    if dest["name"] == "serbia":
+    if dest["name"] in REGIONAL:
         return dest.get("news_topic_id")
     if item.country in COUNTRY_TOPICS:
         return COUNTRY_TOPICS[item.country]

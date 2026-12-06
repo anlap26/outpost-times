@@ -1,6 +1,185 @@
 {
   "note": "Paths already handled for the regional Telegram channels @outposttimes_africa and @outposttimes_serbia (Russian pages only). An entry means do not post again.",
   "posted": {
+    "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-childbirth-child-born-citizenship-family-residence-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-citizenship-naturalization-celpe-bras-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-cost-of-living-rent-by-city-2026/": {
+      "at": "2026-12-06T10:41:32Z",
+      "message_id": "4",
+      "status": "sent"
+    },
+    "/ru/brazil/brazil-cpf-how-to-get-abroad-2026/": {
+      "at": "2026-12-06T10:41:32Z",
+      "message_id": "5",
+      "status": "sent"
+    },
+    "/ru/brazil/brazil-ctps-sus-card-documents-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-digital-nomad-residency-stricter-documents/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-digital-nomad-visa-guide-2026/": {
+      "at": "2026-12-06T10:41:32Z",
+      "message_id": "6",
+      "status": "sent"
+    },
+    "/ru/brazil/brazil-dollar-above-5-70-fiscal-package-monday/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-e-visa-usa-canada-australia-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-entry-rules-visa-free-by-citizenship-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-federal-police-registration-crnm-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-healthcare-sus-private-health-plans-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-investor-visa-property-business-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-money-transfers-cards-cash-iof-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-moving-with-pets-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-mp-1404-airlines-credit-fuel-fares/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-online-shopping-customs-remessa-conforme-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-other-cities-salvador-curitiba-fortaleza-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-permanent-residence-indefinite-term-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-pf-sismigra-gov-br-login-migration-appointments/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-pf-teresina-fake-documents-passport-arrests/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-pharmacies-prescriptions-farmacia-popular-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-pix-how-it-works-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-public-holidays-carnival-2026-2027/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-real-falls-dollar-5-68-fiscal-tension/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-renting-apartment-fiador-seguro-fianca-caucao-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-retirement-visa-pension-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-safety-scams-emergency-numbers-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-sim-card-esim-vivo-claro-tim-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-storm-alerts-southeast-south-weekend-december-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-student-visa-vitem-iv-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-supermarkets-feiras-food-prices-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-tax-residency-irpf-carne-leao-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-transport-metro-uber-flights-driving-licence-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/brazil-work-visa-vitem-v-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/florianopolis-living-guide-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/rio-de-janeiro-living-guide-neighbourhoods-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
+    "/ru/brazil/sao-paulo-living-guide-neighbourhoods-2026/": {
+      "at": "2026-12-06T10:41:21Z",
+      "status": "skipped-old"
+    },
     "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
       "at": "2026-12-05T17:00:00Z",
       "status": "deferred"

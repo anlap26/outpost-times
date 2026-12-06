@@ -42,9 +42,26 @@
       }
     },
     "brazil": {
-      "url": "",
-      "name_ru": "Бразилия | Outpost Times",
-      "name_en": "Brazil community | Outpost Times"
+      "url": "https://t.me/chat_outposttimes_brazil",
+      "name_ru": "Чат Outpost Times · Бразилия",
+      "name_en": "Outpost Times · Brazil chat",
+      "channel_url": "https://t.me/outposttimes_brazil",
+      "channel_name_ru": "Outpost Times · Бразилия",
+      "channel_name_en": "Outpost Times · Brazil",
+      "channel_username": "@outposttimes_brazil",
+      "channel_id": -1005873864164,
+      "chat_id": -1005651318228,
+      "chat_username": "@chat_outposttimes_brazil",
+      "promo_ru": "Новости Бразилии для тех, кто живёт здесь или собирается переехать — в нашем Telegram-канале: визы и ВНЖ, CPF, банки и Pix, налоги, аренда и главное за день.",
+      "promo_en": "Brazil news for people who live here or are planning a move — in our Telegram channel: visas and residence, CPF, banks and Pix, taxes, rent and the day's main stories.",
+      "topics": {
+        "news": 6,
+        "residence": 8,
+        "housing": 10,
+        "work": 12,
+        "market": 14,
+        "chat": 16
+      }
     },
     "el-salvador": {
       "url": "",
