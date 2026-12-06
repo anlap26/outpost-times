@@ -2,7 +2,14 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
- "jhb-hero": ("Панорама центра Йоханнесбурга", "Aerial view of central Johannesburg"), "jhb-rosebank": ("Улица Тирвитт в Роузбанке, Йоханнесбург", "Tyrwhitt Street in Rosebank, Johannesburg"),
+ "ge-tbilisi": ("Тбилиси: вид в сторону монумента «Мать Грузии»", "Tbilisi, looking towards the Mother of Georgia statue"),
+ "ge-batumi": ("Аллея Батумского бульвара", "An alley on Batumi Boulevard"),
+ "ge-kutaisi": ("Собор Баграти в Кутаиси", "Bagrati Cathedral in Kutaisi"),
+ "ge-kazbegi": ("Церковь Гергети и гора Казбек", "Gergeti Trinity Church and Mount Kazbek"),
+ "ge-tklapi": ("Ткемали-пастила тклапи на рынке Дезертирка в Тбилиси", "Tklapi fruit leather at Dezerter Bazaar in Tbilisi"),
+ "ge-metro": ("Вход на станцию метро «Делиси» в Тбилиси", "Entrance to Delisi metro station in Tbilisi"),
+ "ge-rustaveli": ("Проспект Руставели в Тбилиси", "Rustaveli Avenue in Tbilisi"),
+  "jhb-hero": ("Панорама центра Йоханнесбурга", "Aerial view of central Johannesburg"), "jhb-rosebank": ("Улица Тирвитт в Роузбанке, Йоханнесбург", "Tyrwhitt Street in Rosebank, Johannesburg"),
  "jhb-sandton": ("Площадь Нельсона Манделы в Сандтон-сити, Йоханнесбург", "Nelson Mandela Square, Sandton City, Johannesburg"), "jhb-gautrain": ("Станция Gautrain в Сандтоне", "Sandton Gautrain station"),
  "jhb-hospital": ("Больница Charlotte Maxeke в Йоханнесбурге", "Charlotte Maxeke Johannesburg Academic Hospital"), "pta-hero": ("Здание Union Buildings в Претории", "The Union Buildings, Pretoria"),
  "pta-jacaranda": ("Цветущие джакаранды на улице в Претории", "Jacaranda trees in bloom on a Pretoria street"), "pta-menlyn": ("Район Менлин-Мейн в Претории", "Menlyn Maine, Pretoria"),
@@ -49,7 +56,7 @@ ART_IMG = {
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"brazil": "br-rio", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+COUNTRY_IMG = {"brazil": "br-rio", "georgia": "ge-tbilisi", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
 CAPE_TOWN_IMG = "hero-capetown"
 JOHANNESBURG_IMG = "jhb-hero"
 PRETORIA_IMG = "pta-hero"

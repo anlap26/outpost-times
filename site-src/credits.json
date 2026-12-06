@@ -310,5 +310,61 @@
   "artist": "Jonathan dos Santos",
   "page": "https://commons.wikimedia.org/wiki/File:Chuva_em_São_Paulo.jpg",
   "query": "Chuva em São Paulo"
+ },
+ "ge-tbilisi": {
+  "file": "Looking out towards the Mother of Georgia statue (29707092441).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "shankar s. from Dubai, united arab emirates",
+  "page": "https://commons.wikimedia.org/wiki/File:Looking_out_towards_the_Mother_of_Georgia_statue_(29707092441).jpg",
+  "query": "Tbilisi old town"
+ },
+ "ge-batumi": {
+  "file": "Batumi Boulevard Alley.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sosotedrd",
+  "page": "https://commons.wikimedia.org/wiki/File:Batumi_Boulevard_Alley.jpg",
+  "query": "Batumi boulevard"
+ },
+ "ge-kutaisi": {
+  "file": "Bagrati Cathedral (Kutaisi) 02.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Bernard Gagnon",
+  "page": "https://commons.wikimedia.org/wiki/File:Bagrati_Cathedral_(Kutaisi)_02.jpg",
+  "query": "Kutaisi Bagrati"
+ },
+ "ge-kazbegi": {
+  "file": "Kazbegi, Gergeti Trinity Church and Mt Kazbek (35959311351).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Arian Zwegers from Brussels, Belgium",
+  "page": "https://commons.wikimedia.org/wiki/File:Kazbegi,_Gergeti_Trinity_Church_and_Mt_Kazbek_(35959311351).jpg",
+  "query": "Gergeti Kazbek"
+ },
+ "ge-tklapi": {
+  "file": "Various flavors of Tklapi from Dezerter Bazaar (Tbilisi, Georgia).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Xuthoria",
+  "page": "https://commons.wikimedia.org/wiki/File:Various_flavors_of_Tklapi_from_Dezerter_Bazaar_(Tbilisi,_Georgia).jpg",
+  "query": "Dezerter bazaar"
+ },
+ "ge-metro": {
+  "file": "Delisi Metro Entrance.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "BillRodgers99 (talk) (Uploads)",
+  "page": "https://commons.wikimedia.org/wiki/File:Delisi_Metro_Entrance.jpg",
+  "query": "Tbilisi metro"
+ },
+ "ge-rustaveli": {
+  "file": "Tbilisi, Rustaveli Avenue, Georgia.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tbilisi,_Rustaveli_Avenue,_Georgia.jpg",
+  "query": "Rustaveli Avenue Tbilisi"
  }
 }

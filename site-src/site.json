@@ -47,6 +47,11 @@
       "channel_url": "https://t.me/outposttimes_africa",
       "channel_name_ru": "Outpost Times Africa",
       "channel_name_en": "Outpost Times Africa"
+    },
+    "georgia": {
+      "url": "",
+      "name_ru": "Грузия | Outpost Times",
+      "name_en": "Georgia community | Outpost Times"
     }
   },
   "countries": [
@@ -82,6 +87,14 @@
       "flag": "🇧🇷",
       "intro_ru": "Всё для тех, кто едет в Бразилию, переезжает или уже живёт там: визы и ВНЖ, CPF, банки и Pix, налоги, медицина, аренда, города, праздники и безопасность. Только проверенные источники.",
       "intro_en": "Brazil news for expats: visas and residency, the real exchange rate, life in Rio, São Paulo and Florianópolis."
+    },
+    {
+      "slug": "georgia",
+      "ru": "Грузия",
+      "en": "Georgia",
+      "flag": "🇬🇪",
+      "intro_ru": "Всё для тех, кто едет в Грузию, переезжает или уже живёт там: въезд и страховка, ВНЖ и право на работу, ИП с налогом 1%, банки, медицина, аренда, цены, Тбилиси, Батуми и Кутаиси. Только проверенные источники.",
+      "intro_en": "Georgia for people moving there or already living there: entry and insurance, residence permits and the right to work, the 1% small business regime, banks, healthcare, renting, prices, Tbilisi, Batumi and Kutaisi."
     },
     {
       "slug": "el-salvador",
