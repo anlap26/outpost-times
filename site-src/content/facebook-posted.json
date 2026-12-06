@@ -325,13 +325,19 @@
       "bucket": "news",
       "post_id": "122095431939579274",
       "status": "sent"
+    },
+    "/ru/uruguay/uruguay-suburban-bus-fares-december-2026-cash-surcharge-2027/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095432935579274",
+      "status": "sent"
     }
   },
   "usage": {
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 25
+      "news": 26
     }
   }
 }
