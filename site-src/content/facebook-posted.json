@@ -146,6 +146,12 @@
       "post_id": "122095433019579274",
       "status": "sent"
     },
+    "/ru/belize/belize-investor-residence-permit-bill-500000-what-is-proposed/": {
+      "at": "2026-12-06T07:52:46Z",
+      "bucket": "news",
+      "post_id": "122095435353579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -349,7 +355,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 28
+      "news": 29
     }
   }
 }
