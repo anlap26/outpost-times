@@ -212,6 +212,12 @@
       "post_id": "122095416147579274",
       "status": "sent"
     },
+    "/ru/georgia/tbilisi-rustaveli-avenue-reopened-defects-december-2026/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095417425579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -265,7 +271,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 14
+      "news": 15
     }
   }
 }
