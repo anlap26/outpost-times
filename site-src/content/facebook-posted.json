@@ -104,6 +104,12 @@
   ],
   "note": "Russian article URLs already handled for the Outpost Times Facebook Page, plus the ordered backlog of pages that existed when posting was switched on. An entry in posted means do not post again. Backlog items drip on the scheduled runs.",
   "posted": {
+    "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
+      "at": "2026-12-06T04:54:23Z",
+      "bucket": "new",
+      "post_id": "122095338765579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -153,5 +159,10 @@
       "status": "sent"
     }
   },
-  "usage": {}
+  "usage": {
+    "2026-12-06": {
+      "backlog": 0,
+      "new": 1
+    }
+  }
 }
