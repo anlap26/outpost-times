@@ -2,7 +2,7 @@
 
   python3 check_news.py [COUNTRY] [YYYY-MM-DD]
 
-COUNTRY is brazil (default), georgia, armenia, serbia or el-salvador; the date defaults to all dates.
+COUNTRY is brazil (default), georgia, armenia, new-zealand, serbia or el-salvador; the date defaults to all dates.
 Checks every news item of that country and date: 250+ words per language, the "what it means"
 section, wording rules, 4-6 related links that exist (mostly guides of the same country),
 sources, keywords and a credited photo. Exit code 1 on any problem."""
@@ -18,6 +18,8 @@ COUNTRIES = {
                 ("georgia-", "tbilisi-", "batumi-", "kutaisi-")),
     "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c"], ("Армении", "Armenia"),
                 ("armenia-", "yerevan-", "gyumri-")),
+    "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"], ("Новой Зеландии", "New Zealand"),
+                    ("new-zealand-", "auckland-", "wellington-", "christchurch-", "queenstown-")),
     "serbia": ("serbia", ["guides_rs_a", "guides_rs_b", "guides_rs_c"], ("Сербии", "Serbia"),
                ("serbia-", "belgrade-", "novi-sad-", "nis-")),
     "el-salvador": ("el_salvador", ["guides_sv_a", "guides_sv_b", "guides_sv_c"], ("Сальвадоре", "El Salvador"),
@@ -40,7 +42,7 @@ def main(country="brazil", day=None):
     head = {"ru": "Что это значит для живущих в " + place_ru, "en": "What it means for people living in " + place_en}
     news_mod = load(news_name)
     mods = [m for m in [news_mod] + [load(n) for n in guide_names] if m]
-    for m in mods: theme.ART_IMG.update(getattr(m, "IMG", {}))
+    for m in mods: theme.ART_IMG.update(getattr(m, "IMG", {})); theme.ALT.update(getattr(m, "ALT", {}))
     allslugs = {x["slug"] for m in mods for x in m.ARTICLES}
     credits = json.load(open(os.path.join(HERE, "credits.json"), encoding="utf-8"))
     news = [a for a in (news_mod.ARTICLES if news_mod else []) if a["type"] == "news" and a.get("country") == country

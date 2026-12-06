@@ -110,6 +110,14 @@
       "intro_en": "Armenia for people moving there or already living there: entry and the 180-day rule, residence under the 2026 rules, sole proprietors and taxes, banks and transfers, healthcare, renting, prices, Yerevan and Gyumri."
     },
     {
+      "slug": "new-zealand",
+      "ru": "Новая Зеландия",
+      "en": "New Zealand",
+      "flag": "🇳🇿",
+      "intro_ru": "Новая Зеландия для туристов, тех, кто переезжает, и тех, кто уже живёт здесь: визы для граждан России, Украины, Беларуси и других стран, рабочие визы и Skilled Migrant, налоги и банки, аренда, медицина, школы, права и транспорт, а также маршруты, кемперы, Милфорд-Саунд, Хоббитон и Куинстаун. И свежие новости.",
+      "intro_en": "New Zealand for tourists, people moving there and people already living there: visas by citizenship, work visas and the Skilled Migrant Category, tax and banking, renting, healthcare, schools, driving and transport, plus itineraries, campervans, Milford Sound, Hobbiton and Queenstown. And the latest news."
+    },
+    {
       "slug": "el-salvador",
       "ru": "Сальвадор",
       "en": "El Salvador",

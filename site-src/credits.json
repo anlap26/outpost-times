@@ -990,5 +990,325 @@
   "artist": "Dor Shabashewitz",
   "page": "https://commons.wikimedia.org/wiki/File:Armenia-Georgia_border_signs_in_Bagratashen.jpg",
   "query": "Bagratashen border"
+ },
+ "nz-auckland": {
+  "file": "Auckland skyline from harbour.png",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "WBPchur",
+  "page": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_from_harbour.png",
+  "query": "Auckland skyline from harbour Sky Tower"
+ },
+ "nz-auckland-bridge": {
+  "file": "Auckland Harbour Bridge Watchman.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Ingolfson at English Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Auckland_Harbour_Bridge_Watchman.jpg",
+  "query": "Auckland Harbour Bridge"
+ },
+ "nz-auckland-houses": {
+  "file": "Return veranda villa. c.1920 - panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "DB Thats-Me",
+  "page": "https://commons.wikimedia.org/wiki/File:Return_veranda_villa._c.1920_-_panoramio.jpg",
+  "query": "Ponsonby villa houses Auckland street"
+ },
+ "nz-wellington": {
+  "file": "Oriental Bay - Wellington.JPG",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Octagon",
+  "page": "https://commons.wikimedia.org/wiki/File:Oriental_Bay_-_Wellington.JPG",
+  "query": "Oriental Bay - Wellington.JPG"
+ },
+ "nz-wellington-cablecar": {
+  "file": "Wellington Cable Car Cityscape.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Panamitsu",
+  "page": "https://commons.wikimedia.org/wiki/File:Wellington_Cable_Car_Cityscape.jpg",
+  "query": "Wellington Cable Car"
+ },
+ "nz-beehive": {
+  "file": "Beehive Building Wellington New Zealand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Mcbreenwiki2",
+  "page": "https://commons.wikimedia.org/wiki/File:Beehive_Building_Wellington_New_Zealand.jpg",
+  "query": "Beehive Parliament Wellington"
+ },
+ "nz-christchurch": {
+  "file": "Christchurch Tram at Worcester Street.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Christchurch_Tram_at_Worcester_Street.jpg",
+  "query": "Christchurch Tram Worcester Street"
+ },
+ "nz-christchurch-avon": {
+  "file": "Avon River - Christchurch Botanic Gardens - Christchurch, NZ - DSC00948.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Daderot",
+  "page": "https://commons.wikimedia.org/wiki/File:Avon_River_-_Christchurch_Botanic_Gardens_-_Christchurch,_NZ_-_DSC00948.jpg",
+  "query": "Avon River Christchurch punting"
+ },
+ "nz-queenstown": {
+  "file": "Queenstown Bay Lake Wakatipu 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Queenstown_Bay_Lake_Wakatipu_01.jpg",
+  "query": "Queenstown Bay Lake Wakatipu"
+ },
+ "nz-hamilton": {
+  "file": "Building façade in the Mansfield Garden at Hamilton Gardens, New Zealand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "David Thomsen",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_fa%C3%A7ade_in_the_Mansfield_Garden_at_Hamilton_Gardens,_New_Zealand.jpg",
+  "query": "Hamilton Gardens New Zealand"
+ },
+ "nz-tauranga": {
+  "file": "Mount Maunganui Main Beach, 2013 (02).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bahnfrend",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Maunganui_Main_Beach,_2013_(02).jpg",
+  "query": "Mount Maunganui Main Beach"
+ },
+ "nz-milford": {
+  "file": "Milford Sound Mitre Peak Cabbage tree Toetoe.JPG",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MurielBendel",
+  "page": "https://commons.wikimedia.org/wiki/File:Milford_Sound_Mitre_Peak_Cabbage_tree_Toetoe.JPG",
+  "query": "Milford Sound Mitre Peak"
+ },
+ "nz-hobbiton": {
+  "file": "2022-06-10 Hobbiton - The Shire location 4.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksym Kozlenko",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-06-10_Hobbiton_-_The_Shire_location_4.jpg",
+  "query": "Hobbiton The Shire location"
+ },
+ "nz-rotorua": {
+  "file": "ChampagnePool-Wai-O-Tapu rotated MC.jpg",
+  "lic": "CC BY 2.5",
+  "lic_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "Christian Mehlführer, User:Chmehl",
+  "page": "https://commons.wikimedia.org/wiki/File:ChampagnePool-Wai-O-Tapu_rotated_MC.jpg",
+  "query": "Champagne Pool Wai-O-Tapu"
+ },
+ "nz-tongariro": {
+  "file": "Tongariro Alpine Crossing.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Jeffrey Pang from Madison, NJ, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Tongariro_Alpine_Crossing.jpg",
+  "query": "Emerald Lakes Tongariro Alpine Crossing"
+ },
+ "nz-cook": {
+  "file": "Valley of Hooker River 02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Valley_of_Hooker_River_02.jpg",
+  "query": "Aoraki Mount Cook Hooker Valley"
+ },
+ "nz-tekapo": {
+  "file": "Church of the Good Shepherd, Lake Tekapo, New Zealand 03.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Michal Klajban",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Good_Shepherd,_Lake_Tekapo,_New_Zealand_03.jpg",
+  "query": "Lake Tekapo Church of the Good Shepherd"
+ },
+ "nz-campervan": {
+  "file": "010 Freedom camping in New Zealand - parked campervan RVs in West Coast NZ.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Marek Ślusarczyk (Tupungato)",
+  "page": "https://commons.wikimedia.org/wiki/File:010_Freedom_camping_in_New_Zealand_-_parked_campervan_RVs_in_West_Coast_NZ.jpg",
+  "query": "campervan New Zealand road"
+ },
+ "nz-cathedral-cove": {
+  "file": "Cathedral Cove 06.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_Cove_06.jpg",
+  "query": "Cathedral Cove Coromandel"
+ },
+ "nz-abel-tasman": {
+  "file": "Abel Tasman National Park beach plant.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Hector Garcia from Barcelona, Catalonia, Spain",
+  "page": "https://commons.wikimedia.org/wiki/File:Abel_Tasman_National_Park_beach_plant.jpg",
+  "query": "Abel Tasman National Park beach"
+ },
+ "nz-airport": {
+  "file": "Auckland Airport International Section.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Ingolfson",
+  "page": "https://commons.wikimedia.org/wiki/File:Auckland_Airport_International_Section.jpg",
+  "query": "Auckland Airport international terminal"
+ },
+ "nz-ferry": {
+  "file": "Kaitaki Interislander Wellington Returning from Picton (26736278076).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Michael Coghlan from Adelaide, Australia",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaitaki_Interislander_Wellington_Returning_from_Picton_(26736278076).jpg",
+  "query": "Interislander ferry Wellington"
+ },
+ "nz-train": {
+  "file": "AM Class train at Britomart Station.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "SageWikiPro",
+  "page": "https://commons.wikimedia.org/wiki/File:AM_Class_train_at_Britomart_Station.jpg",
+  "query": "Auckland electric train AM class"
+ },
+ "nz-bus": {
+  "file": "Metlink bus closeup.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lynxano",
+  "page": "https://commons.wikimedia.org/wiki/File:Metlink_bus_closeup.jpg",
+  "query": "Metlink bus Wellington"
+ },
+ "nz-hospital": {
+  "file": "Wellington Hospital buildings, Wellington, New Zealand.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Gertrude206",
+  "page": "https://commons.wikimedia.org/wiki/File:Wellington_Hospital_buildings,_Wellington,_New_Zealand.jpg",
+  "query": "Wellington Hospital buildings, Wellington, New Zealand.jpg"
+ },
+ "nz-supermarket": {
+  "file": "2022-06-07 Countdown supermarket in Marton, New Zealand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Maksym Kozlenko",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-06-07_Countdown_supermarket_in_Marton,_New_Zealand.jpg",
+  "query": "2022-06-07 Countdown supermarket in Marton, New Zealand.jpg"
+ },
+ "nz-sheep": {
+  "file": "Sheep in Port Hills, Canterbury, New Zealand 06.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Michal Klajban",
+  "page": "https://commons.wikimedia.org/wiki/File:Sheep_in_Port_Hills,_Canterbury,_New_Zealand_06.jpg",
+  "query": "Sheep in Port Hills, Canterbury, New Zealand 06.jpg"
+ },
+ "nz-road": {
+  "file": "Snow-covered Southern Alps, Mount Cook and Mount Tasman in the morning from the main street in Hokitika.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Pseudopanax at English Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-covered_Southern_Alps,_Mount_Cook_and_Mount_Tasman_in_the_morning_from_the_main_street_in_Hokitika.jpg",
+  "query": "State Highway 6 New Zealand road mountains"
+ },
+ "nz-cathedral-ruin": {
+  "file": "Christ Church Cathedral 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Krzysztof Golik",
+  "page": "https://commons.wikimedia.org/wiki/File:Christ_Church_Cathedral_01.jpg",
+  "query": "ChristChurch Cathedral earthquake damage"
+ },
+ "nz-waitomo": {
+  "file": "Green Glow Caves in New Zealand (6563152219).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Donnie Ray Jones",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Glow_Caves_in_New_Zealand_(6563152219).jpg",
+  "query": "Waitomo Caves glowworm"
+ },
+ "nz-bungy": {
+  "file": "Kawarau Bridge 43m Bungy Jumping.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "sussexbirder",
+  "page": "https://commons.wikimedia.org/wiki/File:Kawarau_Bridge_43m_Bungy_Jumping.jpg",
+  "query": "Kawarau Bridge bungy"
+ },
+ "nz-uni": {
+  "file": "University of Otago.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ulrich Lange, Dunedin, New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:University_of_Otago.jpg",
+  "query": "University of Otago clocktower"
+ },
+ "nz-auckland-uni": {
+  "file": "Clock Tower, University of Auckland.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uhooep",
+  "page": "https://commons.wikimedia.org/wiki/File:Clock_Tower,_University_of_Auckland.jpg",
+  "query": "University of Auckland Clock Tower"
+ },
+ "nz-wanaka": {
+  "file": "Wanaka tree.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jordentan",
+  "page": "https://commons.wikimedia.org/wiki/File:Wanaka_tree.jpg",
+  "query": "That Wanaka Tree Lake Wanaka"
+ },
+ "nz-punakaiki": {
+  "file": "PancakeRocks MC.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Christian Mehlführer",
+  "page": "https://commons.wikimedia.org/wiki/File:PancakeRocks_MC.jpg",
+  "query": "Pancake Rocks Punakaiki"
+ },
+ "nz-kaikoura": {
+  "file": "Kaikoura seascape. FZ200 (14509793784).jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaikoura_seascape._FZ200_(14509793784).jpg",
+  "query": "Kaikoura coast mountains"
+ },
+ "nz-dunedin": {
+  "file": "00 1513 Dunedin (New Zealand) - Railway Station.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "W. Bulach",
+  "page": "https://commons.wikimedia.org/wiki/File:00_1513_Dunedin_(New_Zealand)_-_Railway_Station.jpg",
+  "query": "Dunedin Railway Station"
+ },
+ "nz-ponsonby": {
+  "file": "Intersection of Karangahape and Ponsonby Roads, Auckland PA01.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Paora",
+  "page": "https://commons.wikimedia.org/wiki/File:Intersection_of_Karangahape_and_Ponsonby_Roads,_Auckland_PA01.jpg",
+  "query": "Intersection of Karangahape and Ponsonby Roads, Auckland PA01.jpg"
+ },
+ "nz-tepapa": {
+  "file": "Exterior view of Te Papa from the Wellington Waterfront.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Museum of New Zealand Te Papa Tongarewa",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Te_Papa_from_the_Wellington_Waterfront.jpg",
+  "query": "Exterior view of Te Papa from the Wellington Waterfront.jpg"
+ },
+ "nz-school": {
+  "file": "Auckland Girls' Grammar School, Auckland PA01.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Paora",
+  "page": "https://commons.wikimedia.org/wiki/File:Auckland_Girls%27_Grammar_School,_Auckland_PA01.jpg",
+  "query": "Auckland Girls' Grammar School, Auckland PA01.jpg"
  }
 }

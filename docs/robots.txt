@@ -8,5 +8,6 @@ Sitemap: https://outposttimes.com/sitemap-africa.xml
 Sitemap: https://outposttimes.com/sitemap-brazil.xml
 Sitemap: https://outposttimes.com/sitemap-georgia.xml
 Sitemap: https://outposttimes.com/sitemap-armenia.xml
+Sitemap: https://outposttimes.com/sitemap-new-zealand.xml
 Sitemap: https://outposttimes.com/sitemap-serbia.xml
 Sitemap: https://outposttimes.com/sitemap-el-salvador.xml

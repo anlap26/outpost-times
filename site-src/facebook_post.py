@@ -80,6 +80,7 @@ COUNTRY_TAGS = {
     "brazil": "#Бразилия",
     "georgia": "#Грузия",
     "armenia": "#Армения",
+    "new-zealand": "#НоваяЗеландия",
     "el-salvador": "#Сальвадор",
 }
 CITY_PREFIX_TAGS = (

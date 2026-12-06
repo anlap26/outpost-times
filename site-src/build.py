@@ -17,6 +17,7 @@ SECTION_SPEC = {
     "brazil": (None, []),
     "georgia": ("georgia", ["guides_ge_a", "guides_ge_b", "guides_ge_c"]),
     "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c"]),
+    "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"]),
     "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c"]),
     "el-salvador": (None, ["guides_sv_a", "guides_sv_b", "guides_sv_c"]),
 }
@@ -49,7 +50,7 @@ ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
 import pillars, regions
-PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania"]
+PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania", "new-zealand"]
 pillars.TRAVEL_SLUGS.update(x["slug"] for m in (travel_b1, travel_b2) for x in m.ARTICLES)
 SECTION_GROUPS["brazil"] = [(("С чего начать", "Getting started"), ["moving-to-brazil-step-by-step-plan", "living-in-brazil-pros-and-cons"])] + [
     (g, sl + (["rio-new-year-reveillon-2027-copacabana", "rio-carnival-2027-dates-sambadrome-tickets"] if g[1] == "Travel" else [])) for g, sl in SECTION_GROUPS["brazil"]]
@@ -641,6 +642,8 @@ def build_country(slug, l):
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
     titles = {"ru": {"armenia": "Армения: въезд, ВНЖ, ИП, налоги, жильё и жизнь — гайды и новости", "georgia": "Грузия: визы, ВНЖ, работа, налоги, жильё и жизнь — гайды и новости", "serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды о переезде, жизни и путешествиях, фокус на Кейптауне", "kenya": "Кения: переезд, жизнь и сафари — гайды по визе, деньгам и безопасности", "egypt": "Египет: переезд, жизнь и отдых — виза, Хургада и Шарм, деньги", "morocco": "Марокко: переезд, жизнь и путешествия — виза, деньги, безопасность", "tanzania": "Танзания и Занзибар: переезд, жизнь и отдых — визы, деньги, безопасность"},
               "en": {"georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news for people living abroad", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
+    titles["ru"]["new-zealand"] = "Новая Зеландия: визы, работа, резидентство, жизнь и путешествия — гайды и новости"
+    titles["en"]["new-zealand"] = "New Zealand: visas, work, residence, daily life and travel — guides and news"
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]

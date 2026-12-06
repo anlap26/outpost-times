@@ -22,11 +22,12 @@ def html_for(slug, l, guides, card, groups=None):
     blocks = {k: [] for k, _, _ in P}
     used = set()
     if groups:
-        for (gru, gen), sl in groups:
+        for g in groups:
+            (gru, gen), sl = g[0], g[1]
             items = [gmap[x] for x in sl if x in gmap and x not in used]
             if not items: continue
             used.update(a["slug"] for a in items)
-            pk = BR_PILLAR.get(gru) or "life"
+            pk = (g[2] if len(g) > 2 else None) or BR_PILLAR.get(gru) or "life"
             blocks[pk].append(f"<h3>{E(gru if l == 'ru' else gen)}</h3><div class=\"grid\">{''.join(card(a, l) for a in items)}</div>")
     rest = {k: [] for k, _, _ in P}
     for a in guides:
