@@ -1,11 +1,14 @@
 # Posts Russian Outpost Times articles and guides to the Facebook Page once
-# each page is live. New pages have their own quota (at most one per run and
-# four per day). Pages that already existed when posting was switched on sit
-# in a priority backlog and drip at the same pace, but only on the scheduled
-# runs, so a weekday never exceeds eight posts and never goes out in a burst.
+# each page is live. New country news has no daily cap: every new news item
+# is posted the same day, with about 2.5 minutes between posts, up to
+# MAX_NEWS_PER_RUN per job. New guides keep their own quota (at most one per
+# run and four per day). Pages that already existed when posting was switched
+# on sit in a priority backlog and drip at the same pace, but only on the
+# scheduled runs. News is always posted before guides.
 #
-# Scheduled times are 09:00, 13:00, 18:00 and 21:00 Asia/Nicosia in winter
-# (EET, UTC+2). GitHub cron is UTC, so the clocks shift one hour during EEST.
+# Scheduled times are 09:00, 11:00, 13:00, 16:00, 18:00 and 21:00
+# Asia/Nicosia in winter (EET, UTC+2). GitHub cron is UTC, so the clocks
+# shift one hour during EEST.
 #
 # Dedup and backlog state lives in site-src/content/facebook-posted.json.
 # This workflow commits that file with GITHUB_TOKEN, which does not start
@@ -27,9 +30,11 @@ on:
       - "site-src/content/facebook-posted.json"
       - "site-src/content/telegram-posted.json"
   schedule:
-    # 09:00, 13:00, 18:00, 21:00 Asia/Nicosia (EET, UTC+2)
+    # 09:00, 11:00, 13:00, 16:00, 18:00, 21:00 Asia/Nicosia (EET, UTC+2)
     - cron: "0 7 * * *"
+    - cron: "0 9 * * *"
     - cron: "0 11 * * *"
+    - cron: "0 14 * * *"
     - cron: "0 16 * * *"
     - cron: "0 19 * * *"
   workflow_dispatch:
@@ -53,7 +58,7 @@ jobs:
       github.event_name != 'push' ||
       !contains(github.event.head_commit.message, '[skip-social]')
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:

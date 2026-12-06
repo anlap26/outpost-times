@@ -122,6 +122,16 @@ class CollectAndSeedTests(unittest.TestCase):
             ordered.index("/ru/world/world-in-2027-expat-forecast/"),
         )
 
+    def test_news_is_typed_across_countries(self):
+        news = [it for it in self.items if fb.is_news(it)]
+        other = [it for it in self.items if not fb.is_news(it)]
+        self.assertTrue(news)
+        self.assertTrue(all(it.kind == "news" for it in news))
+        self.assertTrue(all(it.kind != "news" for it in other))
+        countries = {it.country for it in news}
+        for country in ("brazil", "new-zealand", "south-africa", "georgia", "armenia"):
+            self.assertIn(country, countries, country)
+
 
 class MessageTests(unittest.TestCase):
     def test_title_lead_hashtags_and_link(self):
@@ -241,6 +251,78 @@ class PlanAndQuotaTests(unittest.TestCase):
         actions = fb.plan(self.items, self.state, self.today, "schedule")
         self.assertTrue(all(a.kind == "deferred" for a in actions))
 
+    def _news(self, *slugs):
+        items = []
+        for slug in slugs:
+            items.append(item(
+                key=f"/ru/brazil/{slug}/",
+                slug=slug,
+                country="brazil",
+                title="Новость",
+                lede="Коротко о событии. Вторая фраза.",
+                kind="news",
+                date=datetime.date(2026, 12, 6),
+            ))
+        return items
+
+    def test_push_sends_all_new_news_before_one_guide_and_no_backlog(self):
+        news = self._news("brazil-news-one-2026", "brazil-news-two-2026", "brazil-news-three-2026")
+        actions = fb.plan(self.items + news, self.state, self.today, "push")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("news", "/ru/brazil/brazil-news-one-2026/"),
+            ("news", "/ru/brazil/brazil-news-three-2026/"),
+            ("news", "/ru/brazil/brazil-news-two-2026/"),
+            ("new", "/ru/kenya/kenya-new-guide-2026/"),
+        ])
+        self.assertTrue(all(a.kind == "deferred" for a in actions if a.bucket == "backlog"))
+
+    def test_daily_caps_do_not_block_news(self):
+        self.state["usage"] = {"2026-12-06": {"new": 4, "backlog": 4}}
+        news = self._news("brazil-news-one-2026", "brazil-news-two-2026")
+        actions = fb.plan(self.items + news, self.state, self.today, "schedule")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("news", "/ru/brazil/brazil-news-one-2026/"),
+            ("news", "/ru/brazil/brazil-news-two-2026/"),
+        ])
+        self.assertTrue(all(a.kind == "deferred" for a in actions if a.bucket in {"new", "backlog"}))
+
+    def test_news_above_per_run_limit_is_deferred(self):
+        total = 5
+        news = self._news(*[f"brazil-news-{i:02d}-2026" for i in range(total)])
+        with mock.patch.object(fb, "MAX_NEWS_PER_RUN", 2):
+            actions = fb.plan(self.items + news, self.state, self.today, "push")
+        sent_news = [a for a in actions if a.kind == "send" and a.bucket == "news"]
+        deferred_news = [a for a in actions if a.kind == "deferred" and a.bucket == "news"]
+        self.assertEqual(len(sent_news), 2)
+        self.assertEqual(len(deferred_news), total - 2)
+
+    def test_backlog_sends_news_before_guides(self):
+        news_old = item(
+            key="/ru/serbia/serbia-old-news-2026/",
+            slug="serbia-old-news-2026",
+            country="serbia",
+            title="Старая новость",
+            lede="Коротко. Вторая фраза.",
+            kind="news",
+            date=datetime.date(2026, 12, 5),
+        )
+        # Backlog lists the guide first, as in the committed snapshot.
+        state = {
+            "note": "test",
+            "posted": {},
+            "backlog": [self.existing[0].key, news_old.key],
+            "usage": {},
+        }
+        actions = fb.plan(self.existing[:1] + [news_old], state, self.today, "schedule")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("backlog", "/ru/serbia/serbia-old-news-2026/"),
+        ])
+        deferred = [a for a in actions if a.kind == "deferred" and a.bucket == "backlog"]
+        self.assertEqual([a.item.key for a in deferred], [self.existing[0].key])
+
     def test_execute_push_on_seeded_state_posts_nothing(self):
         logs: list[str] = []
         sent = []
@@ -272,7 +354,7 @@ class PlanAndQuotaTests(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(sent, [])
         self.assertEqual(self.state["posted"], {})
-        self.assertTrue(any("sent 0 new, 0 backlog" in line for line in logs))
+        self.assertTrue(any("sent 0 news, 0 new, 0 backlog" in line for line in logs))
         self.assertTrue(any("Outpost Times" in line for line in logs))
         self.assertTrue(all("EAA-secret-token" not in line for line in logs))
         self.assertTrue(all("1571415209377819" not in line for line in logs))

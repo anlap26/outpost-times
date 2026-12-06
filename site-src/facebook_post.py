@@ -7,14 +7,21 @@ builds the link preview from the article's og:title, og:description and
 og:image. The post never mentions language, and it never uses the words
 «русский», «русские», «на русском» or «русскоязычный».
 
-New pages (published after this poster was switched on) have their own
-quota: at most one per run and four per day. Existing pages sit in a
-priority backlog and drip at the same pace, one per run and four per
-day, only on the scheduled jobs (09:00, 13:00, 18:00 and 21:00
-Asia/Nicosia). A push job may send a single new article so a fresh
-page can go out after deploy, and it never sends the backlog. The
-combined cap is eight posts a day. Hub and index pages are skipped.
-Queued items stay unmarked for the next run.
+New country news articles (type "news") have no daily cap: every new
+news item is posted the same day. Posts are spread across the push
+job and the scheduled runs, with a pause of about two and a half
+minutes between them so the Page is not flagged. A single run sends
+at most MAX_NEWS_PER_RUN news items; anything left over waits for
+the next run that same day. New guides, Q&A and directory pages keep
+the existing quota: at most one per run and four per day. Existing
+pages sit in a priority backlog and drip at the same pace, one per
+run and four per day, only on the scheduled jobs (09:00, 11:00,
+13:00, 16:00, 18:00 and 21:00 Asia/Nicosia). A push job may send all
+new news from that deploy plus a single new guide, and it never
+sends the backlog. News is always planned before guides, including
+inside the backlog drip, so a news item is never deferred behind a
+guide. Hub and index pages are skipped. Queued items stay unmarked
+for the next run.
 
 Dedup state lives in site-src/content/facebook-posted.json. Editing a
 page does not post it again.
@@ -139,7 +146,10 @@ MAX_NEW_PER_DAY = 4
 MAX_BACKLOG_PER_DAY = 4
 MAX_NEW_PER_RUN = 1
 MAX_BACKLOG_PER_RUN = 1
+# No daily cap for news; this only keeps one run inside the workflow timeout.
+MAX_NEWS_PER_RUN = 30
 POST_DELAY = 3.0
+NEWS_POST_DELAY = 150.0
 LEAD_SENTENCES = 2
 LEAD_LIMIT = 500
 _SENTENCE = re.compile(r"(?<=[.!?…])\s+")
@@ -325,8 +335,13 @@ class Item:
 @dataclass(frozen=True)
 class Action:
     kind: str  # send, deferred
-    bucket: str  # new, backlog
+    bucket: str  # news, new, backlog
     item: Item
+
+
+def is_news(item: Item) -> bool:
+    """Country news articles, not evergreen guides, Q&A or directory pages."""
+    return item.kind == "news"
 
 
 def is_hub(path: str) -> bool:
@@ -623,15 +638,23 @@ def normalize_mode(mode: str) -> str:
 
 def plan(items: list[Item], state: dict, today: datetime.date, mode: str) -> list[Action]:
     mode = normalize_mode(mode)
-    fresh = new_items(items, state)
+    fresh_news = [item for item in new_items(items, state) if is_news(item)]
+    fresh_guides = [item for item in new_items(items, state) if not is_news(item)]
     pending = backlog_items(items, state)
+    pending = [item for item in pending if is_news(item)] + [
+        item for item in pending if not is_news(item)
+    ]
     used_new, used_backlog = usage_counts(state, today)
+    room_news = max(0, MAX_NEWS_PER_RUN)
     room_new = min(MAX_NEW_PER_RUN, max(0, MAX_NEW_PER_DAY - used_new))
     room_back = min(MAX_BACKLOG_PER_RUN, max(0, MAX_BACKLOG_PER_DAY - used_backlog))
     if mode == "push":
         room_back = 0
     actions: list[Action] = []
-    for index, item in enumerate(fresh):
+    for index, item in enumerate(fresh_news):
+        kind = "send" if index < room_news else "deferred"
+        actions.append(Action(kind, "news", item))
+    for index, item in enumerate(fresh_guides):
         kind = "send" if index < room_new else "deferred"
         actions.append(Action(kind, "new", item))
     for index, item in enumerate(pending):
@@ -934,7 +957,12 @@ def execute(
     to_send = [action for action in actions if action.kind == "send"]
     deferred = [action for action in actions if action.kind == "deferred"]
     _log_secrets(log, token, page_id)
-    log(f"mode={mode}; backlog pending {len(backlog_items(items, state))}; new pending {len(new_items(items, state))}")
+    pending_news = [item for item in new_items(items, state) if is_news(item)]
+    pending_guides = [item for item in new_items(items, state) if not is_news(item)]
+    log(
+        f"mode={mode}; backlog pending {len(backlog_items(items, state))}; "
+        f"news pending {len(pending_news)}; new pending {len(pending_guides)}"
+    )
 
     def report_probe() -> bool:
         if not token or not page_id:
@@ -957,6 +985,7 @@ def execute(
             log(_dry_line(action, base, http_get))
         log(
             "DRY RUN summary: "
+            f"would send {sum(a.kind == 'send' and a.bucket == 'news' for a in actions)} news, "
             f"would send {sum(a.kind == 'send' and a.bucket == 'new' for a in actions)} new, "
             f"would send {sum(a.kind == 'send' and a.bucket == 'backlog' for a in actions)} backlog, "
             f"deferred {len(deferred)}, page_reachable={'yes' if reachable else 'no'}. "
@@ -974,7 +1003,7 @@ def execute(
     reachable = report_probe()
     if not to_send:
         log(
-            f"Facebook: sent 0 new, 0 backlog, deferred {len(deferred)}, failed 0"
+            f"Facebook: sent 0 news, 0 new, 0 backlog, deferred {len(deferred)}, failed 0"
         )
         return 0
 
@@ -984,7 +1013,7 @@ def execute(
 
     deadline = monotonic() + max_wait
     failures: list[str] = []
-    sent_new = sent_backlog = 0
+    sent_news = sent_new = sent_backlog = 0
     dirty = False
 
     def flush() -> bool:
@@ -1024,7 +1053,9 @@ def execute(
         mark(state, item.key, "sent", now, bucket=action.bucket, post_id=info)
         record_usage(state, today, action.bucket)
         dirty = True
-        if action.bucket == "new":
+        if action.bucket == "news":
+            sent_news += 1
+        elif action.bucket == "new":
             sent_new += 1
         else:
             sent_backlog += 1
@@ -1038,7 +1069,7 @@ def execute(
     if not flush():
         return 1
     log(
-        f"Facebook: sent {sent_new} new, {sent_backlog} backlog, "
+        f"Facebook: sent {sent_news} news, {sent_new} new, {sent_backlog} backlog, "
         f"deferred {len(deferred)}, failed {len(failures)}"
     )
     # Graph / live failures stay unmarked for the next run and do not fail the job.
@@ -1054,7 +1085,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--state", default=DEFAULT_STATE)
     parser.add_argument("--base", default=os.environ.get("BASE") or "")
     parser.add_argument("--today", default=os.environ.get("TODAY") or "")
-    parser.add_argument("--delay", type=float, default=env_float("FB_POST_DELAY", POST_DELAY))
+    parser.add_argument("--delay", type=float, default=env_float("FB_POST_DELAY", NEWS_POST_DELAY))
     parser.add_argument("--max-wait", type=float, default=env_float("FB_MAX_WAIT", 360))
     args = parser.parse_args(argv)
     dry_run = args.dry_run or env_flag("DRY_RUN")
