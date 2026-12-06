@@ -319,13 +319,19 @@
       "bucket": "news",
       "post_id": "122095430343579274",
       "status": "sent"
+    },
+    "/ru/uruguay/uruguay-dollar-annual-record-41-pesos-december-2026/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095431939579274",
+      "status": "sent"
     }
   },
   "usage": {
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 24
+      "news": 25
     }
   }
 }
