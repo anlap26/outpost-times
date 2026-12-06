@@ -122,6 +122,12 @@
       "post_id": "122095362123579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-cost-of-living-rent-by-city-2026/": {
+      "at": "2026-12-06T05:46:31Z",
+      "bucket": "new",
+      "post_id": "122095364733579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -174,7 +180,7 @@
   "usage": {
     "2026-12-06": {
       "backlog": 0,
-      "new": 3
+      "new": 4
     }
   }
 }
