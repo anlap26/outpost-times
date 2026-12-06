@@ -3,9 +3,9 @@ import html
 E = html.escape
 P = [("move", "Переезд", "Moving"), ("life", "Жизнь", "Living"), ("travel", "Путешествие", "Travel")]
 MOVE_KW = ("visa", "eta", "residen", "permit", "citizenship", "embass", "entry", "consulate", "moving-to", "kak-vehat", "vfs",
-           "remote-work", "digital-nomad", "permanent", "naturali", "crnm", "cpf", "ctps", "police-registration", "childbirth", "pros-and-cons")
+           "remote-work", "digital-nomad", "permanent", "naturali", "crnm", "cpf", "ctps", "police-registration", "childbirth", "pros-and-cons", "documents", "apostille")
 TRAVEL_KW = ("weather", "safari", "kruger", "route", "itinerary", "excursion", "tipping", "when-to-go", "where-to-stay", "how-to-get",
-             "new-year", "tourists", "in-january", "in-february", "-vs-", "hurghada-or-sharm", "carnival", "reveillon", "first-trip", "trip")
+             "new-year", "tourists", "in-january", "in-february", "-vs-", "hurghada-or-sharm", "carnival", "reveillon", "first-trip", "trip", "holidays", "travel-route")
 TRAVEL_SLUGS = set()
 
 def pillar(a):

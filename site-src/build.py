@@ -8,8 +8,8 @@ from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
-from content import travel_b1, travel_b2
-GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2]
+from content import travel_b1, travel_b2, travel_b4
+GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2, travel_b4]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -20,6 +20,10 @@ SECTION_SPEC = {
     "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"]),
     "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c"]),
     "el-salvador": (None, ["guides_sv_a", "guides_sv_b", "guides_sv_c"]),
+    "argentina": ("argentina", []),
+    "uruguay": ("uruguay", []),
+    "paraguay": ("paraguay", []),
+    "belize": ("belize", []),
 }
 SECTION_NEWS, SECTION_GROUPS = [], {"brazil": guides_br_c.BR_GROUPS}
 for _c, (_news, _gm) in SECTION_SPEC.items():
@@ -50,7 +54,8 @@ ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
 import pillars, regions
-PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania", "new-zealand"]
+PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania", "new-zealand", "argentina", "uruguay", "paraguay", "belize"]
+theme.COUNTRY_IMG.update(travel_b4.COUNTRY_IMG)
 pillars.TRAVEL_SLUGS.update(x["slug"] for m in (travel_b1, travel_b2) for x in m.ARTICLES)
 SECTION_GROUPS["brazil"] = [(("С чего начать", "Getting started"), ["moving-to-brazil-step-by-step-plan", "living-in-brazil-pros-and-cons"])] + [
     (g, sl + (["rio-new-year-reveillon-2027-copacabana", "rio-carnival-2027-dates-sambadrome-tickets"] if g[1] == "Travel" else [])) for g, sl in SECTION_GROUPS["brazil"]]
@@ -640,8 +645,8 @@ def build_country(slug, l):
     news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     if slug in SECTIONS: news.sort(key=lambda a: a["date"], reverse=True)  # newest first on the daily-news hub
     title = (f"Новости {c['ru'] if slug!='serbia' else 'Сербии'} для живущих за границей" if False else None)
-    titles = {"ru": {"armenia": "Армения: въезд, ВНЖ, ИП, налоги, жильё и жизнь — гайды и новости", "georgia": "Грузия: визы, ВНЖ, работа, налоги, жильё и жизнь — гайды и новости", "serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды о переезде, жизни и путешествиях, фокус на Кейптауне", "kenya": "Кения: переезд, жизнь и сафари — гайды по визе, деньгам и безопасности", "egypt": "Египет: переезд, жизнь и отдых — виза, Хургада и Шарм, деньги", "morocco": "Марокко: переезд, жизнь и путешествия — виза, деньги, безопасность", "tanzania": "Танзания и Занзибар: переезд, жизнь и отдых — визы, деньги, безопасность"},
-              "en": {"georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news for people living abroad", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
+    titles = {"ru": {"argentina": "Аргентина: переезд, ВНЖ, деньги, жильё и путешествия — гайды и новости", "uruguay": "Уругвай: переезд, ВНЖ, деньги, жильё и путешествия — гайды и новости", "paraguay": "Парагвай: переезд, ВНЖ, деньги, жильё и путешествия — гайды и новости", "belize": "Белиз: переезд, ВНЖ, деньги, жильё и путешествия — гайды и новости", "armenia": "Армения: въезд, ВНЖ, ИП, налоги, жильё и жизнь — гайды и новости", "georgia": "Грузия: визы, ВНЖ, работа, налоги, жильё и жизнь — гайды и новости", "serbia": "Новости Сербии на русском для живущих за границей", "brazil": "Бразилия: визы, ВНЖ, деньги, жильё и жизнь — гайды и новости", "el-salvador": "Новости Сальвадора на русском для живущих за границей", "world": "Мир: главные новости для живущих за границей", "south-africa": "ЮАР и Африка: новости и гайды о переезде, жизни и путешествиях, фокус на Кейптауне", "kenya": "Кения: переезд, жизнь и сафари — гайды по визе, деньгам и безопасности", "egypt": "Египет: переезд, жизнь и отдых — виза, Хургада и Шарм, деньги", "morocco": "Марокко: переезд, жизнь и путешествия — виза, деньги, безопасность", "tanzania": "Танзания и Занзибар: переезд, жизнь и отдых — визы, деньги, безопасность"},
+              "en": {"argentina": "Argentina: moving, residence, money, housing and travel — guides and news", "uruguay": "Uruguay: moving, residence, money, housing and travel — guides and news", "paraguay": "Paraguay: moving, residence, money, housing and travel — guides and news", "belize": "Belize: moving, residence, money, housing and travel — guides and news", "armenia": "Armenia: entry, residence, sole proprietors, taxes, housing and daily life — guides and news", "georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia news for expats", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador news for expats", "world": "World news for people living abroad", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
     titles["ru"]["new-zealand"] = "Новая Зеландия: визы, работа, резидентство, жизнь и путешествия — гайды и новости"
     titles["en"]["new-zealand"] = "New Zealand: visas, work, residence, daily life and travel — guides and news"
     title = titles[l].get(slug, c[l])

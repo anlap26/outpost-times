@@ -1310,5 +1310,69 @@
   "artist": "Paora",
   "page": "https://commons.wikimedia.org/wiki/File:Auckland_Girls%27_Grammar_School,_Auckland_PA01.jpg",
   "query": "Auckland Girls' Grammar School, Auckland PA01.jpg"
+ },
+ "ar-obelisco": {
+  "file": "Obelisco de Buenos Aires at sunset.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dpalma01",
+  "page": "https://commons.wikimedia.org/wiki/File:Obelisco_de_Buenos_Aires_at_sunset.jpg",
+  "query": "Obelisco"
+ },
+ "ar-perito": {
+  "file": "Glaciar Perito Moreno14 - Argentina.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Diego Delso",
+  "page": "https://commons.wikimedia.org/wiki/File:Glaciar_Perito_Moreno14_-_Argentina.JPG",
+  "query": "Perito Moreno"
+ },
+ "ar-caminito": {
+  "file": "Buenos Aires - La Boca - Caminito - 200807i.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Luis Argerich from Buenos Aires, Argentina",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_La_Boca_-_Caminito_-_200807i.jpg",
+  "query": "Caminito"
+ },
+ "ar-iguazu": {
+  "file": "J37 873 Garganta del Diablo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Falk2",
+  "page": "https://commons.wikimedia.org/wiki/File:J37_873_Garganta_del_Diablo.jpg",
+  "query": "Iguazu"
+ },
+ "ar-subte": {
+  "file": "Buenos Aires-Florida y Diagonal Norte-Subte Catedral.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "ryanluikens",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires-Florida_y_Diagonal_Norte-Subte_Catedral.jpg",
+  "query": "Subte"
+ },
+ "ar-bariloche": {
+  "file": "Lago Nahuel Huapi, Bariloche, Río Negro, Argentina. 19.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Elpiave",
+  "page": "https://commons.wikimedia.org/wiki/File:Lago_Nahuel_Huapi,_Bariloche,_Río_Negro,_Argentina._19.jpg",
+  "query": "Bariloche"
+ },
+ "ar-mendoza": {
+  "file": "Vineyards below the Andes.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Beatrice Murch",
+  "page": "https://commons.wikimedia.org/wiki/File:Vineyards_below_the_Andes.jpg",
+  "query": "Mendoza"
+ },
+ "ar-rosada": {
+  "file": "Casa Rosada (3), AA 2014.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Green Mostaza",
+  "page": "https://commons.wikimedia.org/wiki/File:Casa_Rosada_(3),_AA_2014.jpg",
+  "query": "Casa Rosada"
  }
 }

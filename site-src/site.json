@@ -74,7 +74,7 @@
       "en": "South Africa & Africa",
       "flag": "🇿🇦",
       "intro_ru": "Новости ЮАР и Африки с фокусом на Кейптауне: безопасность, цены и ранд, визы, перелёты, жильё и жизнь для туристов и тех, кто думает о переезде.",
-      "intro_en": "South Africa and Africa news in Russian and English, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move.",
+      "intro_en": "South Africa and Africa news, with a Cape Town focus: safety, prices and the rand, visas, flights, housing and everyday life for tourists and people considering a move.",
       "theme": "warm-africa"
     },
     {
@@ -92,6 +92,14 @@
       "flag": "🇧🇷",
       "intro_ru": "Всё для тех, кто едет в Бразилию, переезжает или уже живёт там: визы и ВНЖ, CPF, банки и Pix, налоги, медицина, аренда, города, праздники и безопасность. Только проверенные источники.",
       "intro_en": "Brazil news for expats: visas and residency, the real exchange rate, life in Rio, São Paulo and Florianópolis."
+    },
+    {
+      "slug": "argentina",
+      "ru": "Аргентина",
+      "en": "Argentina",
+      "flag": "🇦🇷",
+      "intro_ru": "Всё для тех, кто едет в Аргентину, переезжает или уже живёт там: въезд без визы, резиденция и гражданство после реформы 2025 года, документы, банки и курс доллара, аренда, медицина, безопасность, города, транспорт и путешествия. Только проверенные источники.",
+      "intro_en": "Argentina for people moving there or already living there: visa-free entry, residence and citizenship after the 2025 reform, documents, banks and the dollar, renting, healthcare, safety, cities, transport and travel. Verified sources only."
     },
     {
       "slug": "georgia",
@@ -130,7 +138,7 @@
       "ru": "Кения",
       "en": "Kenya",
       "flag": "🇰🇪",
-      "intro_ru": "Кения для русскоговорящих: ETA и разрешение для цифровых кочевников, жизнь в Найроби, деньги, медицина и безопасность.",
+      "intro_ru": "Кения: ETA и разрешение для цифровых кочевников, жизнь в Найроби, деньги, медицина и безопасность.",
       "intro_en": "Kenya for expats: ETA and the digital nomad permit, living in Nairobi, money, healthcare and safety.",
       "theme": "warm-africa"
     },
@@ -139,7 +147,7 @@
       "ru": "Египет",
       "en": "Egypt",
       "flag": "🇪🇬",
-      "intro_ru": "Египет для русскоговорящих: визы и печать Синая, жизнь в Хургаде, Шарме и Каире, карты Мир и UnionPay, медицина и безопасность.",
+      "intro_ru": "Египет: визы и печать Синая, жизнь в Хургаде, Шарме и Каире, карты Мир и UnionPay, медицина и безопасность.",
       "intro_en": "Egypt for expats: visas and the Sinai stamp, living in Hurghada, Sharm and Cairo, cards, healthcare and safety.",
       "theme": "warm-africa"
     },
@@ -148,7 +156,7 @@
       "ru": "Марокко",
       "en": "Morocco",
       "flag": "🇲🇦",
-      "intro_ru": "Марокко для русскоговорящих: безвиз на 90 дней и карта резидента, жизнь в Касабланке и Марракеше, деньги, медицина и безопасность.",
+      "intro_ru": "Марокко: безвиз на 90 дней и карта резидента, жизнь в Касабланке и Марракеше, деньги, медицина и безопасность.",
       "intro_en": "Morocco for expats: 90-day visa-free entry and the residence card, living in Casablanca and Marrakech, money, healthcare and safety.",
       "theme": "warm-africa"
     },
@@ -157,7 +165,7 @@
       "ru": "Танзания и Занзибар",
       "en": "Tanzania & Zanzibar",
       "flag": "🇹🇿",
-      "intro_ru": "Танзания и Занзибар для русскоговорящих: визы и страховка, жизнь в Паже, Нунгви и Стоун-Тауне, деньги, медицина и безопасность.",
+      "intro_ru": "Танзания и Занзибар: визы и страховка, жизнь в Паже, Нунгви и Стоун-Тауне, деньги, медицина и безопасность.",
       "intro_en": "Tanzania and Zanzibar for expats: visas and insurance, living in Paje, Nungwi and Stone Town, money, healthcare and safety.",
       "theme": "warm-africa"
     }
