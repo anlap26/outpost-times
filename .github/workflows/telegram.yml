@@ -4,6 +4,9 @@
 # Africa: /ru/south-africa/..., future /ru/<african-country>/..., and
 # Africa-related items under /ru/world/ go to @outposttimes_africa.
 # Serbia: /ru/serbia/... goes to @outposttimes_serbia.
+# Brazil: /ru/brazil/... goes to @outposttimes_brazil.
+# New Zealand: /ru/new-zealand/... goes to @outposttimes_nz.
+# Paraguay: /ru/paraguay/... goes to the Paraguay channel (invite until the public username is set).
 # Directory category pages are posted as guides. Country hubs, the
 # directory hub and other index pages are skipped.
 #

@@ -1,5 +1,5 @@
 {
-  "note": "Paths already handled for the regional Telegram channels @outposttimes_africa and @outposttimes_serbia (Russian pages only). An entry means do not post again.",
+  "note": "Paths already handled for the regional Telegram channels @outposttimes_africa, @outposttimes_serbia, @outposttimes_brazil, @outposttimes_nz and the Paraguay channel (Russian pages only). An entry means do not post again.",
   "posted": {
     "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
       "at": "2026-12-06T10:41:21Z",
@@ -242,6 +242,256 @@
       "at": "2026-12-05T16:17:30Z",
       "message_id": "42",
       "status": "sent"
+    },
+    "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-bank-account-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-buying-a-car-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-campervan-freedom-camping-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-cities-compared-auckland-wellington-christchurch-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-climate-weather-by-region-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-community-diaspora-groups-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-cost-of-living-by-city-2026/": {
+      "at": "2026-12-06T13:44:41Z",
+      "message_id": "5",
+      "status": "sent"
+    },
+    "/ru/new-zealand/new-zealand-driving-licence-conversion-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-earthquakes-natural-hazards-safety-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-first-weeks-checklist-2026/": {
+      "at": "2026-12-06T13:44:41Z",
+      "message_id": "6",
+      "status": "sent"
+    },
+    "/ru/new-zealand/new-zealand-flights-from-europe-cyprus-arrival-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-green-list-in-demand-jobs-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-healthcare-gp-enrolment-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-hobbiton-rotorua-waitomo-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-itinerary-2-3-weeks-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-job-search-cv-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-milford-sound-guide-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-moving-with-pets-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-north-vs-south-island-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-nzeta-who-can-use-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-partner-parent-family-visas-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-permanent-resident-visa-investment-business-routes-suspended-2027/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-public-transport-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-qualification-recognition-nzqa-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-queenstown-activities-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-renting-tenancy-rules-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-residence-permanent-resident-citizenship-2026/": {
+      "at": "2026-12-06T13:44:41Z",
+      "message_id": "7",
+      "status": "sent"
+    },
+    "/ru/new-zealand/new-zealand-salaries-minimum-wage-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-schools-kindergartens-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-sim-card-mobile-internet-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-skilled-migrant-category-points-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-skilled-migrant-prioritisation-change-30-november-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-student-visa-study-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-tax-ird-number-kiwisaver-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-tourism-record-visitor-spend-14-4-billion-summer-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-travel-budget-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-ukraine-visa-options-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-visa-requirements-russia-ukraine-belarus-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-visitor-visa-how-to-apply-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-when-to-go-seasons-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/new-zealand/new-zealand-work-visa-aewv-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/moving-to-paraguay-step-by-step-plan/": {
+      "at": "2026-12-06T13:45:33Z",
+      "message_id": "6",
+      "status": "sent"
+    },
+    "/ru/paraguay/paraguay-2027-public-holidays-calendar-long-weekends/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-banks-money-guarani-dollars-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-citizenship-naturalization-3-years-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-cost-of-living-asuncion-2026/": {
+      "at": "2026-12-06T13:45:36Z",
+      "message_id": "7",
+      "status": "sent"
+    },
+    "/ru/paraguay/paraguay-documents-apostille-cedula-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-entry-visa-russia-ukraine-belarus-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-healthcare-ips-private-insurance-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-inflation-november-2026-dollar-6250-guaranies/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-public-holidays-2027/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-renting-apartment-asuncion-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-residence-permit-temporary-permanent-2026/": {
+      "at": "2026-12-06T13:45:36Z",
+      "message_id": "8",
+      "status": "sent"
+    },
+    "/ru/paraguay/paraguay-safety-crime-emergency-numbers-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-sim-card-esim-mobile-internet-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-transport-buses-bolt-intercity-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-travel-route-asuncion-missions-iguazu-2027/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-ueno-bank-depositors-transfer-other-banks-december-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
+    },
+    "/ru/paraguay/paraguay-where-to-live-asuncion-cities-2026/": {
+      "at": "2026-12-06T13:44:37Z",
+      "status": "skipped-old"
     },
     "/ru/serbia/serbia-arrests-russians-crypto-laundering-seva/": {
       "at": "2026-12-06T09:00:00Z",

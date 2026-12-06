@@ -109,9 +109,24 @@
       "name_en": "Uruguay | Outpost Times"
     },
     "paraguay": {
-      "url": "",
-      "name_ru": "Парагвай | Outpost Times",
-      "name_en": "Paraguay | Outpost Times"
+      "url": "https://t.me/+jp9NdQOldjJjNTRk",
+      "name_ru": "Чат Outpost Times — Парагвай",
+      "name_en": "Outpost Times — Paraguay chat",
+      "channel_url": "https://t.me/+pHolhD7U3MplZDc0",
+      "channel_name_ru": "Outpost Times — Парагвай",
+      "channel_name_en": "Outpost Times — Paraguay",
+      "channel_id": -1006058791275,
+      "chat_id": -1005875098033,
+      "promo_ru": "Новости Парагвая для тех, кто живёт здесь или собирается переехать — в нашем Telegram-канале: ВНЖ и документы, банки, цены, безопасность и главное за день.",
+      "promo_en": "Paraguay news for people who live here or are planning a move — in our Telegram channel: residence and documents, banks, prices, safety and the day's main stories.",
+      "topics": {
+        "news": 6,
+        "residence": 8,
+        "housing": 10,
+        "work": 12,
+        "market": 14,
+        "chat": 16
+      }
     },
     "belize": {
       "url": "",
@@ -119,9 +134,25 @@
       "name_en": "Belize | Outpost Times"
     },
     "new-zealand": {
-      "url": "",
-      "name_ru": "Новая Зеландия | Outpost Times",
-      "name_en": "New Zealand | Outpost Times"
+      "url": "https://t.me/+Ho9WNiEG4WMzODNk",
+      "name_ru": "Чат Outpost Times — Новая Зеландия",
+      "name_en": "Outpost Times — New Zealand chat",
+      "channel_url": "https://t.me/outposttimes_nz",
+      "channel_name_ru": "Outpost Times — Новая Зеландия",
+      "channel_name_en": "Outpost Times — New Zealand",
+      "channel_username": "@outposttimes_nz",
+      "channel_id": -1005967854263,
+      "chat_id": -1005602737754,
+      "promo_ru": "Новости Новой Зеландии для тех, кто живёт здесь или собирается переехать — в нашем Telegram-канале: визы и ВНЖ, работа, налоги, аренда и главное за день.",
+      "promo_en": "New Zealand news for people who live here or are planning a move — in our Telegram channel: visas and residence, work, taxes, rent and the day's main stories.",
+      "topics": {
+        "news": 5,
+        "residence": 7,
+        "housing": 9,
+        "work": 11,
+        "market": 13,
+        "chat": 15
+      }
     }
   },
   "countries": [

@@ -61,6 +61,15 @@ class CollectTests(unittest.TestCase):
         africa = [i for i in self.items if i.destination == "africa"]
         self.assertTrue(africa)
         self.assertFalse(any(i.country == "serbia" for i in africa))
+        nz = [i for i in self.items if i.destination == "new-zealand"]
+        self.assertTrue(nz)
+        self.assertTrue(all(i.key.startswith("/ru/new-zealand/") for i in nz))
+        self.assertFalse(any(i.destination != "new-zealand" and i.country == "new-zealand" for i in self.items))
+        py = [i for i in self.items if i.destination == "paraguay"]
+        self.assertTrue(py)
+        self.assertTrue(all(i.key.startswith("/ru/paraguay/") for i in py))
+        self.assertFalse(any(i.destination != "paraguay" and i.country == "paraguay" for i in self.items))
+        self.assertFalse(any(i.country in {"new-zealand", "paraguay"} for i in africa))
 
     def test_oldest_to_newest(self):
         dates = [i.date for i in self.items]
@@ -71,10 +80,14 @@ class CollectTests(unittest.TestCase):
         # Africa: 8 news + 8 guides + 5 Q&A + 7 directory categories = 59
         # Serbia: 9 items in serbia.py + 8 + 11 + 10 guides = 38
         # Brazil: 10 items in brazil.py + 12 + 9 + 13 guides = 44
-        self.assertEqual(len(self.items), 141)
+        # New Zealand: 5 news + 10 + 5 + 14 + 9 guides = 43
+        # Paraguay: 3 news + 5 + 5 + 5 guides = 18
+        self.assertEqual(len(self.items), 202)
         self.assertEqual(sum(i.destination == "serbia" for i in self.items), 38)
         self.assertEqual(sum(i.destination == "brazil" for i in self.items), 44)
         self.assertEqual(sum(i.destination == "africa" for i in self.items), 59)
+        self.assertEqual(sum(i.destination == "new-zealand" for i in self.items), 43)
+        self.assertEqual(sum(i.destination == "paraguay" for i in self.items), 18)
 
 
 class CaptionAndTopicsTests(unittest.TestCase):
@@ -258,6 +271,48 @@ class BrazilTests(unittest.TestCase):
         row = post["reply_markup"]["inline_keyboard"][0]
         self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
         self.assertEqual(row[1]["url"], "https://t.me/chat_outposttimes_brazil")
+
+
+class NewZealandParaguayTests(unittest.TestCase):
+    def test_nz_site_json_chat_and_channel(self):
+        cfg = tg.load_site()
+        it = item(country="new-zealand", destination="new-zealand", key="/ru/new-zealand/example/")
+        dest = tg.destination_for(it, cfg)
+        self.assertEqual(dest["name"], "new-zealand")
+        self.assertEqual(dest["channel"], "@outposttimes_nz")
+        self.assertEqual(dest["invite"], "https://t.me/+Ho9WNiEG4WMzODNk")
+        self.assertEqual(dest["forum_chat_id"], -1005602737754)
+        self.assertEqual(tg.topic_for(it, cfg), 5)
+        self.assertEqual(tg.chat_invite(cfg, "new-zealand"), dest["invite"])
+
+    def test_nz_chat_button(self):
+        it = item(country="new-zealand", destination="new-zealand", key="/ru/new-zealand/example/")
+        dest = tg.destination_for(it, tg.load_site())
+        post = tg.build_post(it, "https://outposttimes.com", dest["invite"], channel=dest["channel"])
+        self.assertEqual(post["chat_id"], "@outposttimes_nz")
+        row = post["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
+        self.assertEqual(row[1]["url"], "https://t.me/+Ho9WNiEG4WMzODNk")
+
+    def test_paraguay_site_json_uses_invite_and_channel_id(self):
+        cfg = tg.load_site()
+        it = item(country="paraguay", destination="paraguay", key="/ru/paraguay/example/")
+        dest = tg.destination_for(it, cfg)
+        self.assertEqual(dest["name"], "paraguay")
+        self.assertEqual(int(dest["channel"]), -1006058791275)
+        self.assertEqual(dest["invite"], "https://t.me/+jp9NdQOldjJjNTRk")
+        self.assertEqual(dest["forum_chat_id"], -1005875098033)
+        self.assertEqual(tg.topic_for(it, cfg), 6)
+        self.assertEqual(tg.chat_invite(cfg, "paraguay"), dest["invite"])
+
+    def test_paraguay_chat_button(self):
+        it = item(country="paraguay", destination="paraguay", key="/ru/paraguay/example/")
+        dest = tg.destination_for(it, tg.load_site())
+        post = tg.build_post(it, "https://outposttimes.com", dest["invite"], channel=dest["channel"])
+        self.assertEqual(int(post["chat_id"]), -1006058791275)
+        row = post["reply_markup"]["inline_keyboard"][0]
+        self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
+        self.assertEqual(row[1]["url"], "https://t.me/+jp9NdQOldjJjNTRk")
 
 
 if __name__ == "__main__":
