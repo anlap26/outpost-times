@@ -8,8 +8,8 @@ from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
-from content import travel_b1
-GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1]
+from content import travel_b1, travel_b2
+GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -46,6 +46,7 @@ ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.A
 for _m in GUIDE_MODS + SECTION_NEWS:
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
+import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 TZ = "+02:00"
 E = html.escape

@@ -614,5 +614,125 @@
   "artist": "Matt Kieffer from London, United Kingdom",
   "page": "https://commons.wikimedia.org/wiki/File:Paje_beach_at_low_tide.jpg",
   "query": "Paje low tide"
+ },
+ "br-reveillon": {
+  "file": "Fireworks (8333336004).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Leandro Neumann Ciuffo",
+  "page": "https://commons.wikimedia.org/wiki/File:Fireworks_(8333336004).jpg",
+  "query": "Reveillon Copacabana"
+ },
+ "br-reveillon-2": {
+  "file": "Rèveillon 2013 (8333332944).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Leandro Neumann Ciuffo",
+  "page": "https://commons.wikimedia.org/wiki/File:Rèveillon_2013_(8333332944).jpg",
+  "query": "Reveillon Copacabana"
+ },
+ "br-sambadrome": {
+  "file": "Carnival Parade in Rio - Sambadrome Monday Night 13.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Stacey, Brian",
+  "page": "https://commons.wikimedia.org/wiki/File:Carnival_Parade_in_Rio_-_Sambadrome_Monday_Night_13.jpg",
+  "query": "Sambadrome"
+ },
+ "br-sugarloaf": {
+  "file": "Sugarloaf Mountain, Rio de Janeiro, Brazil.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sugarloaf_Mountain,_Rio_de_Janeiro,_Brazil.jpg",
+  "query": "Sugarloaf"
+ },
+ "br-ipanema": {
+  "file": "Ipanema Beach Rio.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Cesvieira",
+  "page": "https://commons.wikimedia.org/wiki/File:Ipanema_Beach_Rio.jpg",
+  "query": "Ipanema"
+ },
+ "ke-mara": {
+  "file": "Wildebeest Jumping Into the Mara River.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Danijel Mihajlovic",
+  "page": "https://commons.wikimedia.org/wiki/File:Wildebeest_Jumping_Into_the_Mara_River.jpg",
+  "query": "Mara River crossing"
+ },
+ "ke-amboseli": {
+  "file": "Amboseli National Park and Mt. Kilimanjaro.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Ninaras",
+  "page": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg",
+  "query": "Amboseli Kilimanjaro"
+ },
+ "ke-giraffe": {
+  "file": "Giraffe, Nairobi National Park.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Michelle Juma",
+  "page": "https://commons.wikimedia.org/wiki/File:Giraffe,_Nairobi_National_Park.jpg",
+  "query": "Nairobi National Park giraffe"
+ },
+ "ke-diani": {
+  "file": "Diani Beach Sunrise Kenya.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Łukasz Ciesielski - kontakt: Facebook",
+  "page": "https://commons.wikimedia.org/wiki/File:Diani_Beach_Sunrise_Kenya.jpg",
+  "query": "Diani Beach"
+ },
+ "ma-chefchaouen": {
+  "file": "2018 01 (Blue) - Chaouen.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fbrandao.1963",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_01_(Blue)_-_Chaouen.jpg",
+  "query": "Chefchaouen"
+ },
+ "ma-fes": {
+  "file": "Chouara Tannery, Fes (8947682350).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "just_a_cheeseburger",
+  "page": "https://commons.wikimedia.org/wiki/File:Chouara_Tannery,_Fes_(8947682350).jpg",
+  "query": "Fes tannery"
+ },
+ "ma-merzouga": {
+  "file": "Dunes de Merzouga 006.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dieglop",
+  "page": "https://commons.wikimedia.org/wiki/File:Dunes_de_Merzouga_006.jpg",
+  "query": "Merzouga dunes"
+ },
+ "ma-aitbenhaddou": {
+  "file": "Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Petar Milošević",
+  "page": "https://commons.wikimedia.org/wiki/File:Ksar_Aït_Benhaddou,_Marocco_(أيت_بن_حدو،_المغرب,_ⴰⵢⵜ_ⵃⴰⴷⴷⵓ).jpg",
+  "query": "Ait Benhaddou"
+ },
+ "ma-essaouira": {
+  "file": "Port of Essaouira 02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Adam Harangozó",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_of_Essaouira_02.jpg",
+  "query": "Essaouira port"
+ },
+ "ma-jemaa": {
+  "file": "Jemaa el-Fnaa Marrakech at sunset.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Herokk",
+  "page": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+  "query": "Jemaa el-Fnaa"
  }
 }

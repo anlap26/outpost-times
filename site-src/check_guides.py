@@ -9,7 +9,8 @@ for name in ("travel_b2", "travel_b4"):
     try: MODS.append(importlib.import_module("content." + name))
     except ModuleNotFoundError: pass
 from content import visa_ext
-EXTRA = [visa_ext.EG_VISA, visa_ext.TZ_VISA]
+from content import guides_br_a
+EXTRA = [visa_ext.EG_VISA, visa_ext.TZ_VISA, guides_br_a.ENTRY]
 BANNED = re.compile(r"русск|русскоязыч|Russian[- ]speak|in Russian\b|Russian language|на русском", re.I)
 CREDITS = json.load(open("credits.json"))
 import build  # noqa: E402  (gives the full slug list)
