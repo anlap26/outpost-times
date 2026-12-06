@@ -224,6 +224,12 @@
       "post_id": "122095438611579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-construction-boom-cranes-opamss-8000-million-december-2026/": {
+      "at": "2026-12-06T07:52:46Z",
+      "bucket": "news",
+      "post_id": "122095440051579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-fuel-prices-fall-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -373,7 +379,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 32
+      "news": 33
     }
   }
 }
