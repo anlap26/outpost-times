@@ -14,3 +14,4 @@ Sitemap: https://outposttimes.com/sitemap-el-salvador.xml
 Sitemap: https://outposttimes.com/sitemap-argentina.xml
 Sitemap: https://outposttimes.com/sitemap-uruguay.xml
 Sitemap: https://outposttimes.com/sitemap-paraguay.xml
+Sitemap: https://outposttimes.com/sitemap-belize.xml

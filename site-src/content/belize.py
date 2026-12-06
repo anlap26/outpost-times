@@ -85,7 +85,7 @@ ARTICLES = [
 "Nothing has changed yet: current rules apply, including permanent residence after a year of residence for 6,000 Belize dollars for citizens of Russia, Ukraine and Belarus. Do not pay intermediaries for a supposedly guaranteed investor status before the law is passed and official rules are published. Follow the immigration service and parliament websites, and base your plans on the conditions in force. Details of today's routes to residence are in our guide.",
 ],
 },
-"related": ["belize-residence-permanent-qrp-work-permit-2026", "belize-citizenship-naturalization-5-years-2026", "belize-documents-police-record-apostille-2026", "digital-nomad-visas-income-thresholds-2027-compared", "moving-to-belize-step-by-step-plan"]
+"related": ["belize-residence-permanent-qrp-work-permit-2026", "belize-citizenship-naturalization-5-years-2026", "belize-documents-police-record-apostille-2026", "moving-to-belize-step-by-step-plan"]
 },
 {
 "slug": "belize-2027-public-holidays-calendar-long-weekends",
@@ -104,7 +104,7 @@ ARTICLES = [
 "## Как считают выходные",
 "По подсчёту Greater Belize Media, у работающих белизцев будет девять трёхдневных выходных и четырёхдневный пасхальный отдых. Два праздника выпадают на субботу — Страстная суббота и Рождество 25 декабря, — и дополнительных выходных они не дают.",
 "## Что это значит для живущих в Белизе",
-"Для тех, кто живёт в стране, главное — вовремя учесть, что банки, государственные учреждения и иммиграционная служба в эти дни закрыты, а потому сроки продлений и подачи документов лучше планировать с запасом, особенно вокруг Пасхи и конца декабря. Если собираетесь на острова, бронируйте водные такси, самолёты и жильё заранее: в длинные выходные спрос растёт. Родителям стоит сверить школьный календарь с государственным списком. Полный календарь с днями недели и советами — в нашем руководстве по праздникам Белиза на 2027 год, а для планирования поездок пригодятся гайды по транспорту и маршрутам.",
+"Для тех, кто живёт в стране, главное — вовремя учесть, что банки, государственные учреждения и иммиграционная служба в эти дни закрыты, а потому сроки продлений и подачи документов лучше планировать с запасом, особенно вокруг Пасхи и конца декабря. Если собираетесь на острова, бронируйте водные такси, самолёты и жильё заранее: в длинные выходные спрос растёт. Родителям стоит сверить школьный календарь с государственным списком, а тем, кто работает по найму, — уточнить у работодателя, как оплачиваются праздничные дни и перенесённые даты. Полный календарь с днями недели и советами — в нашем руководстве по праздникам Белиза на 2027 год, а для планирования поездок пригодятся гайды по транспорту и маршрутам.",
 ],
 },
 "en": {
@@ -120,7 +120,7 @@ ARTICLES = [
 "## How the weekends add up",
 "By Greater Belize Media's count, working Belizeans get nine three-day weekends and a four-day Easter break. Two holidays land on Saturdays, Holy Saturday and Christmas Day on 25 December, and they do not add extra days off.",
 "## What it means for people living in Belize",
-"For residents the main point is to remember that banks, government offices and the immigration service are closed on these days, so plan deadlines for extensions and document filings with a margin, especially around Easter and the end of December. If you are heading to the islands, book water taxis, flights and accommodation early: demand rises on long weekends. Parents should compare the school calendar with the government list. The full calendar with weekdays and tips is in our guide to Belize's 2027 holidays, and our transport and route guides help with trip planning.",
+"For residents the main point is to remember that banks, government offices and the immigration service are closed on these days, so plan deadlines for extensions and document filings with a margin, especially around Easter and the end of December. If you are heading to the islands, book water taxis, flights and accommodation early: demand rises on long weekends. Parents should compare the school calendar with the government list, and employees should ask their employer how holidays and shifted dates are paid. The full calendar with weekdays and tips is in our guide to Belize's 2027 holidays, and our transport and route guides help with trip planning.",
 ],
 },
 "related": ["belize-public-holidays-2027", "belize-transport-water-taxi-flights-buses-2026", "belize-travel-route-caye-caulker-cayo-blue-hole-2027", "belize-sim-card-esim-mobile-internet-2026", "moving-to-belize-step-by-step-plan"]
