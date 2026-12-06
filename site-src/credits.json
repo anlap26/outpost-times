@@ -734,5 +734,69 @@
   "artist": "Herokk",
   "page": "https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
   "query": "Jemaa el-Fnaa"
+ },
+ "am-yerevan": {
+  "file": "Mount Ararat and the Yerevan skyline in spring from the Cascade.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_from_the_Cascade.jpg",
+  "query": "x"
+ },
+ "am-gyumri": {
+  "file": "Gyumri - Vardanants Square 2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Tiia Monto",
+  "page": "https://commons.wikimedia.org/wiki/File:Gyumri_-_Vardanants_Square_2.jpg",
+  "query": "x"
+ },
+ "am-tatev": {
+  "file": "Monasterio de Tatev, Armenia, 2016-10-01, DD 83-85 HDR.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Diego Delso",
+  "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_Tatev,_Armenia,_2016-10-01,_DD_83-85_HDR.jpg",
+  "query": "x"
+ },
+ "am-sevan": {
+  "file": "Armenia. Lake Sevan. Sevanavank P8230612 2350.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexxx1979",
+  "page": "https://commons.wikimedia.org/wiki/File:Armenia._Lake_Sevan._Sevanavank_P8230612_2350.jpg",
+  "query": "x"
+ },
+ "am-metro": {
+  "file": "Marshal Baghramyan Metro Station (1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Armineaghayan",
+  "page": "https://commons.wikimedia.org/wiki/File:Marshal_Baghramyan_Metro_Station_(1).jpg",
+  "query": "x"
+ },
+ "am-gum": {
+  "file": "Dried fruits in Gum Market, Yerevan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Armineaghayan",
+  "page": "https://commons.wikimedia.org/wiki/File:Dried_fruits_in_Gum_Market,_Yerevan.jpg",
+  "query": "x"
+ },
+ "am-republic": {
+  "file": "Yerevan, Republic Square, Armenia.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yerevan,_Republic_Square,_Armenia.jpg",
+  "query": "x"
+ },
+ "am-garni": {
+  "file": "Garni Armenien msu-2018-3149.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "User:Matthias Süßen",
+  "page": "https://commons.wikimedia.org/wiki/File:Garni_Armenien_msu-2018-3149.jpg",
+  "query": "x"
  }
 }

@@ -2,6 +2,14 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "am-yerevan": ("Ереван и гора Арарат, вид с Каскада", "Yerevan skyline and Mount Ararat seen from the Cascade"),
+ "am-gyumri": ("Гюмри, площадь Вардананц", "Vardanants Square in Gyumri"),
+ "am-tatev": ("Монастырь Татев на юге Армении", "Tatev Monastery in southern Armenia"),
+ "am-sevan": ("Озеро Севан и монастырь Севанаванк", "Lake Sevan and Sevanavank Monastery"),
+ "am-metro": ("Станция метро «Маршал Баграмян» в Ереване", "Marshal Baghramyan metro station in Yerevan"),
+ "am-gum": ("Сухофрукты на рынке ГУМ в Ереване", "Dried fruit at the GUM market in Yerevan"),
+ "am-republic": ("Площадь Республики в Ереване", "Republic Square in Yerevan"),
+ "am-garni": ("Храм Гарни", "Garni Temple"),
  "ge-tbilisi": ("Тбилиси: вид в сторону монумента «Мать Грузии»", "Tbilisi, looking towards the Mother of Georgia statue"),
  "ge-batumi": ("Аллея Батумского бульвара", "An alley on Batumi Boulevard"),
  "ge-kutaisi": ("Собор Баграти в Кутаиси", "Bagrati Cathedral in Kutaisi"),
@@ -60,7 +68,7 @@ ART_IMG = {
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"brazil": "br-rio", "georgia": "ge-tbilisi", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+COUNTRY_IMG = {"brazil": "br-rio", "georgia": "ge-tbilisi", "armenia": "am-yerevan", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
 CAPE_TOWN_IMG = "hero-capetown"
 JOHANNESBURG_IMG = "jhb-hero"
 PRETORIA_IMG = "pta-hero"

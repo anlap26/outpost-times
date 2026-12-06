@@ -52,6 +52,11 @@
       "url": "",
       "name_ru": "Грузия | Outpost Times",
       "name_en": "Georgia community | Outpost Times"
+    },
+    "armenia": {
+      "url": "",
+      "name_ru": "Армения | Outpost Times",
+      "name_en": "Armenia community | Outpost Times"
     }
   },
   "countries": [
@@ -95,6 +100,14 @@
       "flag": "🇬🇪",
       "intro_ru": "Всё для тех, кто едет в Грузию, переезжает или уже живёт там: въезд и страховка, ВНЖ и право на работу, ИП с налогом 1%, банки, медицина, аренда, цены, Тбилиси, Батуми и Кутаиси. Только проверенные источники.",
       "intro_en": "Georgia for people moving there or already living there: entry and insurance, residence permits and the right to work, the 1% small business regime, banks, healthcare, renting, prices, Tbilisi, Batumi and Kutaisi."
+    },
+    {
+      "slug": "armenia",
+      "ru": "Армения",
+      "en": "Armenia",
+      "flag": "🇦🇲",
+      "intro_ru": "Всё для тех, кто едет в Армению, переезжает или уже живёт там: въезд и 180 дней, ВНЖ по новым правилам 2026 года, ИП и налоги, банки и переводы, медицина, аренда, цены, Ереван и Гюмри. Только проверенные источники.",
+      "intro_en": "Armenia for people moving there or already living there: entry and the 180-day rule, residence under the 2026 rules, sole proprietors and taxes, banks and transfers, healthcare, renting, prices, Yerevan and Gyumri."
     },
     {
       "slug": "el-salvador",
