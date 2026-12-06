@@ -296,6 +296,12 @@
       "post_id": "122095436811579274",
       "status": "sent"
     },
+    "/ru/paraguay/paraguay-ueno-bank-depositors-transfer-other-banks-december-2026/": {
+      "at": "2026-12-06T07:52:46Z",
+      "bucket": "news",
+      "post_id": "122095442787579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -385,7 +391,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 34
+      "news": 35
     }
   }
 }
