@@ -140,6 +140,12 @@
       "post_id": "122095404327579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
+      "at": "2026-12-06T06:47:18Z",
+      "bucket": "news",
+      "post_id": "122095404885579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -217,7 +223,7 @@
     "2026-12-06": {
       "backlog": 0,
       "new": 4,
-      "news": 6
+      "news": 7
     }
   }
 }
