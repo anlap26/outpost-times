@@ -9,7 +9,9 @@ from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
 from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
 from content import travel_b1, travel_b2, travel_b4
+from content import sa_guides_e, world_guides_2027, popular_links
 GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2, travel_b4]
+GUIDE_MODS += [sa_guides_e, world_guides_2027]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -51,6 +53,7 @@ ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.A
 for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador]:
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
+popular_links.apply(ARTS)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
 import pillars, regions
@@ -185,10 +188,54 @@ CSS = """:root{--c:#0b5cad;--t:#1b1f24;--m:#5b6470;--b:#e6e8eb;--bg:#fff}*{box-s
 CSS += directory.DIRCSS + theme.CSS
 CSS += (".tg-links{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700}.tg-links a{border:1px solid var(--b);padding:2px 10px;border-radius:14px;white-space:nowrap;color:var(--t);text-decoration:none}.tg-links a:hover{text-decoration:none;background:#fff}header .tg-links{margin-left:4px}footer .tg-links{display:flex;margin:0 0 10px}body.theme-warm-africa .tg-links a{border-color:#eadcc6;background:#FFF3E0;color:#8a4b12}body.theme-warm-africa .tg-links a:hover{background:#ffe4c4}.chatbox .btns{display:flex;flex-wrap:wrap;gap:8px}.chatbox a.btn{margin-top:4px}")
 
+CONSENT_KEY = "outposttimes-consent"
+CONSENT_TEXT = {
+    "ru": ("Cookie выключены, пока вы не согласитесь. До этого Google может анонимно считать визиты без cookie.", "Принять", "Отклонить", "Политика конфиденциальности", "Настройки cookie", "Cookie"),
+    "en": ("Cookies stay off until you accept. Before that, Google may count visits anonymously, without cookies.", "Accept", "Reject", "Privacy policy", "Cookie settings", "Cookies"),
+}
+
 def ga_snippet():
+    """Consent Mode v2 (advanced): defaults denied, then gtag.js loads at once so GA gets cookieless pings;
+    Accept in the banner updates consent to granted."""
     g = CFG.get("ga4_id")
     if not g: return "<!-- GA4: set ga4_id in site.json -->"
-    return f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{g}");</script>'
+    boot = ('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
+            "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});"
+            "gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',false);"
+            f"try{{if(localStorage.getItem('{CONSENT_KEY}')==='accepted'){{gtag('consent','update',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}});}}}}catch(e){{}}</script>")
+    return (boot + f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>'
+            f'<script>gtag("js",new Date());gtag("config","{g}");</script>')
+
+def consent_banner(l):
+    """Small bottom strip with Accept and Reject. The choice is kept in localStorage and updates Consent Mode."""
+    langs = ("ru", "en") if l == "both" else (l,)
+    txt = " ".join(CONSENT_TEXT[x][0] for x in langs) if l != "both" else CONSENT_TEXT["ru"][0] + " / " + CONSENT_TEXT["en"][0]
+    c = CONSENT_TEXT["ru" if l == "ru" else "en"] if l != "both" else CONSENT_TEXT["en"]
+    pol = href(f"/{'en' if l == 'both' else l}/privacy/")
+    acc = c[1] if l != "both" else "Принять / Accept"
+    rej = c[2] if l != "both" else "Отклонить / Reject"
+    if l == "both":
+        txt = "Cookies stay off until you accept. Cookie выключены, пока вы не согласитесь."
+    return (f'<div id="cookie-banner" class="cookiebar" hidden role="region" aria-label="{E(c[5])}"><p>{E(txt)} <a href="{pol}">{E(c[3])}</a></p>'
+            f'<div class="cookiebar-actions"><button type="button" data-consent="rejected">{E(rej)}</button>'
+            f'<button type="button" data-consent="accepted">{E(acc)}</button></div></div>'
+            '<script>(function(){var K="' + CONSENT_KEY + '",b=document.getElementById("cookie-banner");if(!b||typeof gtag!=="function")return;'
+            'function pad(){document.body.style.paddingBottom=b.hidden?"":b.offsetHeight+"px"}'
+            'function show(f){b.hidden=false;pad();if(f){var x=b.querySelector("[data-consent]");if(x)x.focus()}}'
+            'function apply(v){var s=v==="accepted"?"granted":"denied";gtag("consent","update",{ad_storage:s,ad_user_data:s,ad_personalization:s,analytics_storage:s});'
+            'try{localStorage.setItem(K,v)}catch(e){}b.hidden=true;pad()}'
+            'var sv="";try{sv=localStorage.getItem(K)||""}catch(e){}if(sv!=="accepted"&&sv!=="rejected")show(false);'
+            'window.addEventListener("resize",pad);'
+            'b.addEventListener("click",function(e){var t=e.target.closest("[data-consent]");if(t)apply(t.getAttribute("data-consent"))});'
+            'document.querySelectorAll("[data-cookie-settings]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();show(true)})});'
+            '})();</script>')
+
+CONSENT_CSS = (".cookiebar{position:fixed;z-index:50;left:0;right:0;bottom:0;background:#1b1f24;color:#fff;padding:6px 14px;font-size:12.5px;line-height:1.35;"
+               "display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;box-shadow:0 -2px 8px rgba(0,0,0,.25)}"
+               ".cookiebar[hidden]{display:none}.cookiebar p{margin:0}.cookiebar a{color:#fff;text-decoration:underline}"
+               ".cookiebar-actions{display:flex;gap:6px}.cookiebar button{font:inherit;font-weight:700;padding:3px 12px;border-radius:4px;cursor:pointer;border:1px solid #fff;background:transparent;color:#fff}"
+               '.cookiebar button[data-consent="accepted"]{background:#fff;color:#1b1f24}'
+               "@media print{.cookiebar{display:none}}")
 
 def adsense_snippet():
     c = (CFG.get("adsense_client") or "").strip()
@@ -253,11 +300,11 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
-{icon_links()}<style>{CSS}</style>{extra_head}
+{icon_links()}<style>{CSS}{CONSENT_CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
 <main class="w">{body}</main>
-<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer></body></html>"""
+<footer><div class="w">{tg_nav(l, path)}<a href="{href(f'/{l}/about/')}">{t['about']}</a><a href="{href(f'/{l}/contacts/')}">{t['contacts']}</a>{foot_mail}<a href="{href(f'/{l}/privacy/')}">{t['privacy']}</a><a href="{href(f'/{l}/rss.xml')}">RSS</a><a href="{href(f'/{l}/privacy/')}" data-cookie-settings>{CONSENT_TEXT[l][4]}</a><p>© 2026 {E(brand(l))}. {E(CFG['tagline'][l])}</p></div></footer>{consent_banner(l)}</body></html>"""
 
 def fmt_date(d, l):
     dt = datetime.date.fromisoformat(d)
@@ -720,12 +767,12 @@ STATIC = {
     "We do not provide legal or immigration services and cannot advise on personal cases. For residence and visa matters, please contact licensed lawyers or the official authorities."])},
  "privacy": {
   "ru": ("Политика конфиденциальности", "", [
-    "Последнее обновление: 5 декабря 2026 года.",
+    "Последнее обновление: 6 декабря 2026 года.",
     "Эта политика объясняет, какие данные может собирать сайт {b} и как они используются.",
     "## Какие данные мы собираем",
     "Мы не требуем регистрации и не собираем персональные данные напрямую. Если вы пишете нам по электронной почте, мы получаем ваш адрес и содержание письма и используем их только для ответа.",
     "## Файлы cookie и аналитика",
-    "Мы можем использовать Google Analytics для анонимной статистики посещаемости (страницы, устройство, страна). Google может использовать cookie. Вы можете отключить cookie в настройках браузера или установить дополнение для отказа от Google Analytics.",
+    "Мы можем использовать Google Analytics для анонимной статистики посещаемости (страницы, устройство, страна). Пока вы не нажмёте «Принять» в строке внизу страницы, cookie Google выключены, но Google может получать анонимные сигналы без cookie (адрес страницы, время, тип устройства и браузера, примерное местоположение) для статистического моделирования. Вы можете отключить cookie в настройках браузера или установить дополнение для отказа от Google Analytics.",
     "## Реклама",
     "В будущем на сайте может показываться реклама, в том числе через Google AdSense. Сторонние поставщики, включая Google, используют cookie для показа объявлений на основе предыдущих посещений этого и других сайтов. Использование рекламных cookie позволяет Google и его партнёрам показывать объявления на основе посещений наших и других сайтов. Вы можете отказаться от персонализированной рекламы в настройках объявлений Google (adssettings.google.com) или на сайте www.aboutads.info.",
     "## Сторонние ссылки",
@@ -735,12 +782,12 @@ STATIC = {
     "## Изменения",
     "Мы можем обновлять эту политику. Дата последнего обновления указана вверху страницы."]),
   "en": ("Privacy policy", "", [
-    "Last updated: 5 December 2026.",
+    "Last updated: 6 December 2026.",
     "This policy explains what data {b} may collect and how it is used.",
     "## Data we collect",
     "We do not require registration and do not collect personal data directly. If you email us, we receive your address and message and use them only to reply.",
     "## Cookies and analytics",
-    "We may use Google Analytics for anonymous traffic statistics (pages, device, country). Google may use cookies. You can disable cookies in your browser settings or install the Google Analytics opt-out add-on.",
+    "We may use Google Analytics for anonymous traffic statistics (pages, device, country). Until you press Accept in the strip at the bottom of the page, Google cookies stay off, but Google may receive anonymous pings without cookies (page address, time, device and browser type, approximate location) for statistical modelling. You can disable cookies in your browser settings or install the Google Analytics opt-out add-on.",
     "## Advertising",
     "The site may show ads in the future, including through Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on visits to our site and other sites. You can opt out of personalised advertising in Google Ads Settings (adssettings.google.com) or at www.aboutads.info.",
     "## Third-party links",
@@ -920,7 +967,7 @@ def root_pages():
 h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;margin:0}}
 .headlines li{{border-top:1px solid #e6e8eb;padding:10px 0}}.headlines small{{display:block;color:#5b6470;font-size:13px;margin-top:2px}}
 .sep{{color:#9aa3ad}}.ctry{{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0 0;font-size:15px}}
-</style>
+{CONSENT_CSS}</style>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body><div class="w">
 <h1>{E(b)}</h1>
@@ -930,8 +977,17 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 {news_html}
 <h2>Разделы / Sections</h2>
 <div class="ctry">{countries}</div>
-</div></body></html>""")
-    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title>{ga_snippet()}{adsense_snippet()}</head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
+</div>{consent_banner("both")}</body></html>""")
+    # Old project-site paths (/outpost-times/...) from the github.io era: real redirect pages + a 404 catch-all.
+    for _old, _new, _lbl in (("/outpost-times/", "/", "Outpost Times"), ("/outpost-times/en/", "/en/", "Outpost Times (English)"), ("/outpost-times/ru/", "/ru/", "Outpost Times (Русский)")):
+        _dest = url(_new)
+        write(_old, f'<!doctype html><html lang="{"ru" if _new == "/ru/" else "en"}"><head><meta charset="utf-8"><title>{_lbl}</title>'
+                    f'<meta name="robots" content="noindex,follow"><link rel="canonical" href="{_dest}">'
+                    f'<meta http-equiv="refresh" content="0; url={_dest}"><meta name="viewport" content="width=device-width,initial-scale=1"></head>'
+                    f'<body><p><a href="{_dest}">{_lbl}</a></p></body></html>')
+    _catch = ("<script>(function(){var p=location.pathname;if(p==='/outpost-times'||p.indexOf('/outpost-times/')===0){"
+              "location.replace(p.replace(/^\\/outpost-times\\/?/,'/')+location.search+location.hash);}})();</script>")
+    write("/404.html", f'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex">{_catch}<title>404</title>{ga_snippet()}{adsense_snippet()}</head><body style="font:18px Arial;text-align:center;padding:60px"><h1>404</h1><p><a href="{href("/ru/")}">{E(brand("ru"))}</a> · <a href="{href("/en/")}">{E(brand("en"))}</a></p></body></html>')
     gf = CFG.get("google_verification_file")
     if gf: open(os.path.join(OUT, gf), "w").write(f"google-site-verification: {gf}\n")
     ik = CFG.get("indexnow_key")
