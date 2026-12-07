@@ -2398,5 +2398,37 @@
   "artist": "Nikola Smolenski",
   "page": "https://commons.wikimedia.org/wiki/File:University_library_Svetozar_Marković_under_snow.jpg",
   "query": "Belgrade winter snow"
+ },
+ "sv-hospital": {
+  "file": "AMISTAD 2025- U S Air Force medical personnel provide care at San Bartolo National Hospital, El Salvador (9125132).jpg",
+  "lic": "Public domain",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "U.S. Air Force photo by Staff Sgt. Joshua Hastings",
+  "page": "https://commons.wikimedia.org/wiki/File:AMISTAD_2025-_U_S_Air_Force_medical_personnel_provide_care_at_San_Bartolo_National_Hospital,_El_Salvador_(9125132).jpg",
+  "query": "hospital El Salvador"
+ },
+ "sv-rosales": {
+  "file": "HOSPITAL ROSALES.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Koky2013",
+  "page": "https://commons.wikimedia.org/wiki/File:HOSPITAL_ROSALES.JPG",
+  "query": "Hospital Rosales San Salvador"
+ },
+ "sv-plaza-libertad": {
+  "file": "Centro Histórico de San Salvador, Plaza Libertad.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Lexdjelectronic2013",
+  "page": "https://commons.wikimedia.org/wiki/File:Centro_Histórico_de_San_Salvador,_Plaza_Libertad.jpg",
+  "query": "Plaza Libertad San Salvador"
+ },
+ "sv-gerardo-barrios": {
+  "file": "Plaza Gerardo Barrios Remodelada.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "ClauH0288",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaza_Gerardo_Barrios_Remodelada.JPG",
+  "query": "Plaza Gerardo Barrios San Salvador"
  }
 }

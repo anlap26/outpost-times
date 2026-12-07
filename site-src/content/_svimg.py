@@ -1,5 +1,9 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-hospital": ("Улица и машина скорой помощи у Национальной больницы Сан-Бартоло, Сальвадор", "Street with an ambulance outside San Bartolo National Hospital, El Salvador"),
+ "sv-rosales": ("Фасад больницы Росалес в Сан-Сальвадоре", "The facade of Hospital Rosales in San Salvador"),
+ "sv-plaza-libertad": ("Площадь Свободы в историческом центре Сан-Сальвадора", "Plaza Libertad in the historic centre of San Salvador"),
+ "sv-gerardo-barrios": ("Площадь Херардо Барриоса в Сан-Сальвадоре", "Plaza Gerardo Barrios in San Salvador"),
  "sv-cathedral": ("Кафедральный собор Сан-Сальвадора", "The Metropolitan Cathedral of San Salvador"),
  "sv-palacio": ("Национальный дворец в Сан-Сальвадоре", "The National Palace in San Salvador"),
  "sv-santaana": ("Собор в Санта-Ане", "The cathedral in Santa Ana"),
@@ -33,6 +37,8 @@ _M = {
  "investor-residence-freedom-visa-2026": ("sv-btc", "sv-libertad", "sv-antiguo"),
  "permanent-residence-citizenship-2026": ("sv-cathedral", "sv-palacio", "sv-santaana"),
  "documents-apostille-translation-2026": ("sv-teatro", "sv-binaes", "sv-palacio"),
+ "idb-100-million-loan-new-300-bed-adult-hospital-december-2026": ("sv-rosales", "sv-hospital", "sv-palacio"),
+ "villa-navidena-historic-centre-road-closures-parking-december-2026": ("sv-plaza-libertad", "sv-gerardo-barrios", "sv-cathedral"),
  "zero-homicides-289-days-december-2026": ("sv-palacio", "sv-cathedral", "sv-teatro"),
  "construction-boom-cranes-opamss-8000-million-december-2026": ("sv-escalon", "sv-antiguo", "sv-tecla"),
  "air-europa-madrid-direct-flights-december-2026": ("sv-airport", "sv-teatro", "sv-binaes"),
