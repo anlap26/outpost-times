@@ -128,6 +128,12 @@
       "post_id": "122096115849579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-eu-or-eaeu-choice-2027-referendum-peskov-pashinyan/": {
+      "at": "2026-12-07T06:49:35Z",
+      "bucket": "news",
+      "post_id": "122096117445579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-inflation-november-2026-food-prices/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -510,7 +516,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 3,
-      "news": 12
+      "news": 13
     }
   }
 }
