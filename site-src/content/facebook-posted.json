@@ -242,6 +242,12 @@
       "post_id": "122095412319579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-womens-world-cup-2027-mascot-draw-tickets/": {
+      "at": "2026-12-07T05:40:46Z",
+      "bucket": "news",
+      "post_id": "122096092257579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-air-europa-madrid-direct-flights-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -438,7 +444,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
