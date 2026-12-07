@@ -164,6 +164,12 @@
       "post_id": "122095404885579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-amazon-fires-smoke-santarem-emergency-december-2026/": {
+      "at": "2026-12-07T05:40:46Z",
+      "bucket": "news",
+      "post_id": "122096088735579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -416,6 +422,11 @@
       "backlog": 4,
       "new": 4,
       "news": 35
+    },
+    "2026-12-07": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
