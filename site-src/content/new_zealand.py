@@ -12,7 +12,185 @@ B2B_ASB = ("B2B News: ASB tips 4.3% inflation and three OCR hikes to 3.5% (2 Dec
 IVS = ("MBIE: International Visitor Survey, year ending September 2026, key highlights (1 December 2026)", "https://teic.mbie.govt.nz/assets/ivs/2026Q3%20IVS%20Top-line%20results.pdf")
 MBIE_IVS = ("MBIE: International Visitor Survey (IVS)", "https://www.mbie.govt.nz/immigration-and-tourism/tourism-research-and-data/tourism-data-releases/international-visitor-survey-ivs")
 
+D2 = "2026-12-07"
+RNZ_AIP = ("RNZ: Immigration NZ reduces 'unacceptable risk' to integrity of golden visa rules (6 December 2026)", "https://www.rnz.co.nz/news/political/3038753/immigration-nz-reduces-unacceptable-risk-to-integrity-of-golden-visa-rules")
+AC40 = ("Immigration New Zealand: Amendment Circular 2026-40 (Active Investor Plus: unacceptable risk, borrowed funds; effective 24 November 2026)", "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-40.pdf")
+AC42 = ("Immigration New Zealand: Amendment Circular 2026-42 (Active Investor Plus: build-to-rent via managed funds; effective 7 December 2026)", "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-42.pdf")
+QV_NOV = ("QV House Price Index, November 2026: housing market on track for fourth annual decline in five years (7 December 2026)", "https://www.qv.co.nz/news/qv-house-price-index-november-2026-housing-market-on-track-for-fourth-annual-decline-in-five-years/")
+RNZ_QV = ("RNZ: House prices on track for fourth annual fall in five years (7 December 2026)", "https://www.rnz.co.nz/news/business/3061259/house-prices-on-track-for-fourth-annual-fall-in-five-years")
+RNZ_WRIT = ("RNZ: Return of the writ: Electoral Commission signs off on final election result (7 December 2026)", "https://www.rnz.co.nz/news/political/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-election-result")
+ONE_WRIT = ("1News: Clock starts on new term with Parliament required to sit by January 14 (7 December 2026)", "https://www.1news.co.nz/2026/12/07/clock-starts-on-new-term-with-parliament-required-to-sit-by-january-18/")
+RNZ_ACTING = ("RNZ: Christopher Luxon becomes acting Finance Minister (6 December 2026)", "https://www.rnz.co.nz/news/political/3039813/christopher-luxon-becomes-acting-finance-minister")
+EMP_PH = ("Employment New Zealand: public holidays and anniversary dates 2026–2027", "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates")
+RNZ_PH = ("RNZ: When are the public holidays in 2027 and how can I make the most of my annual leave? (7 December 2026)", "https://www.rnz.co.nz/news/business/3060220/when-are-the-public-holidays-in-2027-and-how-can-i-make-the-most-of-my-annual-leave")
+
 ARTICLES = [
+{
+"slug": "new-zealand-election-writ-returned-caretaker-government-december-2026",
+"country": "new-zealand", "type": "news", "date": D2,
+"sources": [RNZ_WRIT, ONE_WRIT, RNZ_ACTING],
+"ru": {
+"title": "Выборы в Новой Зеландии официально завершены: парламент соберётся до 14 января, правительства пока нет",
+"desc": "7 декабря 2026 года Избирательная комиссия вернула предвыборный указ, утвердив состав парламента из 130 депутатов. Коалиционные переговоры продолжаются, страной руководит временное правительство, с 9 декабря у части министерств новые министры.",
+"keywords": "выборы Новая Зеландия 2026, return of the writ, коалиционные переговоры, временное правительство Новой Зеландии, caretaker government, Кристофер Луксон, парламент Новой Зеландии, новости Новой Зеландии",
+"body": [
+"Избирательная комиссия Новой Зеландии 7 декабря вернула секретарю парламента (Clerk of the House) предвыборный указ — так называемый return of the writ. Это формальная, но важная процедура: она окончательно закрепляет, кто из кандидатов прошёл в парламент, и запускает отсчёт до первого заседания. Об этом сообщили RNZ и 1News.",
+"## Почему так поздно",
+"Указ должны были вернуть ещё 3 декабря, но Национальная партия запросила судебные пересчёты голосов в округах Уаирарапа и Гамильтон-Восток. Пересчёты результат не изменили: оба округа остались за лейбористами.",
+"## Расклад сил",
+"В 55-м парламенте 130 депутатов. Национальная партия получила 40 мест, лейбористы — 36, «Зелёные» — 17, ACT — 13, NZ First — 12, Opportunity — 7, Те Пати Маори — 5. Бывшая коалиция (National, ACT и NZ First) набрала 65 мест, на одно меньше нужного большинства в 66. Поэтому в переговорах участвует и Opportunity, которая прошла в парламент впервые. Лейбористы, «Зелёные» и Те Пати Маори вместе имеют 58 мест.",
+"## Что дальше",
+"По Конституционному акту парламент должен собраться не позже 14 января 2027 года. Дату официального открытия комиссия объявит позже. Если к этому сроку коалиция не будет сформирована, временное (caretaker) правительство просто продолжит работу.",
+"Пять министров, не прошедших в парламент или ушедших из него, покидают посты в конце 8 декабря. С 9 декабря их 22 портфеля переходят к исполняющим обязанности министрам. Премьер-министр Кристофер Луксон временно сам возглавит министерство финансов вместо Николы Уиллис, жилищную политику возьмёт Тама Потака, транспорт — Джеймс Мигер, трудовые отношения — лидер ACT Дэвид Сеймур.",
+"## Что это значит для живущих в Новой Зеландии",
+"Временное правительство по сложившимся правилам не принимает крупных решений и не вводит новую политику. Поэтому в ближайшие недели не стоит ждать новых налоговых, визовых или жилищных реформ: действуют правила, которые уже объявлены. Иммиграционная служба INZ продолжает работать в обычном режиме, а изменения, опубликованные ранее с конкретной датой вступления в силу, остаются в силе. Граждане России, Украины и Беларуси, которые ждут решения по визе или резидентству, ничего дополнительно делать не должны. Предвыборные обещания партий — например, по налогам или иммиграции — станут реальностью только после того, как появится коалиционное соглашение, а затем законопроект или новые правила INZ.",
+]},
+"en": {
+"title": "New Zealand's election is officially over: Parliament must meet by 14 January, but there is no government yet",
+"desc": "On 7 December 2026 the Electoral Commission returned the writ, confirming a 130-seat Parliament. Coalition talks continue, a caretaker government stays in charge, and acting ministers take over 22 portfolios from 9 December.",
+"keywords": "New Zealand election 2026, return of the writ, coalition talks, caretaker government New Zealand, Christopher Luxon acting Finance Minister, New Zealand Parliament, New Zealand news",
+"body": [
+"New Zealand's Electoral Commission returned the writ for the 2026 general election to the Clerk of the House of Representatives on 7 December. The step is formal but it matters: it locks in who has won a seat and starts the clock on the new Parliament, RNZ and 1News reported.",
+"## Why it took longer",
+"The writ was originally due back on 3 December, but National asked for judicial recounts in Wairarapa and Hamilton East. The recounts changed nothing: Labour kept both electorates.",
+"## The numbers",
+"The 55th Parliament has 130 MPs. National has 40, Labour 36, the Greens 17, ACT 13, New Zealand First 12, Opportunity seven and Te Pāti Māori five. The former coalition of National, ACT and NZ First holds 65 seats, one short of the 66 needed for a majority, so Opportunity, which has entered Parliament for the first time, is part of the talks. Labour, the Greens and Te Pāti Māori hold 58 seats together.",
+"## What happens next",
+"Under the Constitution Act, Parliament must meet no later than 14 January 2027. The Electoral Commission will announce the opening dates when they are known. If no deal is reached by then, the caretaker government simply carries on.",
+"Five ministers who are leaving Parliament leave office at the end of 8 December, and their 22 portfolios pass to acting ministers from 9 December. Prime Minister Christopher Luxon takes Finance from Nicola Willis for now, Tama Potaka becomes Housing Minister, James Meager takes Transport and ACT leader David Seymour takes Workplace Relations and Safety.",
+"## What it means for people living in New Zealand",
+"By convention a caretaker government does not make significant decisions or bring in new policy. So don't expect new tax, visa or housing reforms in the coming weeks: the rules already announced still apply. Immigration New Zealand keeps working as usual, and changes that were published earlier with a set start date still take effect. Citizens of Russia, Ukraine and Belarus waiting on a visa or residence decision don't need to do anything differently. Campaign promises on tax or immigration only become real once there is a coalition agreement, followed by a bill or new INZ instructions.",
+]},
+"related": ["new-zealand-residence-permanent-resident-citizenship-2026", "new-zealand-skilled-migrant-category-points-2026", "new-zealand-work-visa-aewv-2026", "new-zealand-tax-ird-number-kiwisaver-2026", "new-zealand-cities-compared-auckland-wellington-christchurch-2026"]
+},
+{
+"slug": "new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent",
+"country": "new-zealand", "type": "news", "date": D2,
+"sources": [RNZ_AIP, AC40, AC42],
+"ru": {
+"title": "«Золотая виза» Новой Зеландии: новый тест на риск, санкции и ограничения на заёмные деньги",
+"desc": "Immigration New Zealand может отклонить заявку на инвесторскую визу Active Investor Plus, если деньги связаны с санкциями, мошенничеством или серьёзными преступлениями. Заёмные средства разрешены только в исключительных случаях, а с 7 декабря 2026 года можно инвестировать в build-to-rent.",
+"keywords": "Active Investor Plus, золотая виза Новая Зеландия, инвесторская виза Новая Зеландия, санкции, Amendment Circular 2026-40, build-to-rent, резидентство через инвестиции, Immigration New Zealand",
+"body": [
+"Immigration New Zealand (INZ) ужесточила правила инвесторской визы Active Investor Plus, которую часто называют «золотой». Изменения закреплены в циркуляре Amendment Circular 2026-40 и действуют для заявлений с 24 ноября 2026 года. 6 декабря подробности рассказало RNZ.",
+"## Новый тест на «неприемлемый риск»",
+"Теперь специалист INZ обязан отклонить заявку, если считает, что выдача визы создаст неприемлемый риск для целостности иммиграционной системы. Проверка обязательна, если заявитель:",
+"- получал доход или капитал от бизнеса в сфере индустрии развлечений для взрослых;",
+"- владеет долей или получил капитал от лица, компании или актива под международными санкциями;",
+"- был участником гражданских или уголовных дел о мошенничестве либо его ждёт экстрадиция;",
+"- прямо или косвенно связан с правительством, режимом или группой, которые поддерживали или совершали серьёзные преступления, включая отмывание денег, военные преступления и грубые нарушения прав человека.",
+"При этом INZ оценивает всю картину: как давно это было, насколько человек был вовлечён и что он сделал, чтобы риск устранить. Министерство бизнеса MBIE объяснило RNZ, что годовой обзор программы выявил «узкий пробел»: заявитель мог пройти проверку на благонадёжность, но всё равно вызывать опасения. Такие случаи, по словам ведомства, редки; ранее одобренные заявки задним числом не пересматривали.",
+"## Заёмные деньги — только в исключительных случаях",
+"Инвестор должен действительно продать заявленные активы, перевести деньги в страну и вложить их. Кредит допустим, только если обстоятельства вне его контроля сделали продажу активов невыгодной или невозможной, а займ взят в той же стране, где находятся активы. По данным RNZ, с апреля 2025 года подано 1021 заявление, больше всего из США, Китая и Гонконга.",
+"## Build-to-rent с 7 декабря",
+"По циркуляру 2026-42 с 7 декабря в категории Growth можно вкладывать через одобренные управляемые фонды в проекты строительства жилья под аренду (build-to-rent). Минимальная сумма в этой категории — 5 млн NZD.",
+"## Что это значит для живущих в Новой Зеландии",
+"Для большинства людей на рабочих или студенческих визах ничего не меняется: правила касаются только инвесторов. Тем, кто думает об Active Investor Plus, стоит заранее собрать доказательства законного происхождения денег. Гражданам России и Беларуси нужно учитывать отдельно: если капитал прямо или через компании связан с лицами или активами под санкциями, заявку могут отклонить, даже если формальная проверка на благонадёжность пройдена. Новая Зеландия ведёт собственный санкционный список по закону Russia Sanctions Act 2022. Перед подачей лучше проверить структуру активов с лицензированным иммиграционным консультантом.",
+]},
+"en": {
+"title": "New Zealand's 'golden visa': a new risk test, sanctions checks and limits on borrowed money",
+"desc": "Immigration New Zealand can now decline an Active Investor Plus application if the money is linked to sanctions, fraud or serious offences. Borrowed funds are allowed only in exceptional cases, and build-to-rent investments are accepted from 7 December 2026.",
+"keywords": "Active Investor Plus visa, New Zealand golden visa, investor visa New Zealand, sanctions, Amendment Circular 2026-40, build-to-rent, residence by investment, Immigration New Zealand",
+"body": [
+"Immigration New Zealand (INZ) has tightened the rules for the Active Investor Plus visa, often called the golden visa. The changes are set out in Amendment Circular 2026-40 and apply from 24 November 2026. RNZ reported the details on 6 December.",
+"## A new 'unacceptable risk' test",
+"A business immigration specialist must now decline an application if granting it would create an unacceptable risk to the integrity of New Zealand's immigration laws or policies. The test must be applied when the applicant:",
+"- has had an interest in, or money from, a business in the adult entertainment industry;",
+"- holds an interest in, or has capital from, a person, entity or asset under international sanctions;",
+"- has faced civil or criminal proceedings over fraud or impropriety, or faces pending extradition;",
+"- has a direct or indirect link to a government, regime or group that has advocated for or committed serious offences, such as money laundering, war crimes or gross human rights abuses.",
+"INZ looks at the whole picture: how long ago it happened, how involved the person was and what they have done since to deal with it. MBIE told RNZ that a 12-month review of the visa found a 'narrow gap': an applicant could pass the character checks and still raise wider concerns. Such cases are rare, it said, and approved applications have not been reassessed.",
+"## Borrowed money only in genuine cases",
+"Investors must genuinely intend to sell the nominated assets, transfer the money to New Zealand and invest it. Borrowing is acceptable only where circumstances outside their control make selling the assets no longer viable or practical, and the loan must come from the same country as the assets. RNZ says 1021 applications have been lodged since April 2025, most from the United States, China and Hong Kong.",
+"## Build-to-rent from 7 December",
+"Under Amendment Circular 2026-42, from 7 December Growth Category investors can put money into eligible build-to-rent housing developments through approved managed funds. The minimum in this category is NZD 5 million.",
+"## What it means for people living in New Zealand",
+"For most people on work or student visas nothing changes: the rules only affect investors. Anyone considering Active Investor Plus should gather evidence of the lawful source of their money early. Citizens of Russia and Belarus should take particular care: if capital is linked, directly or through companies, to sanctioned people or assets, the application can be declined even when the standard character checks are passed. New Zealand keeps its own sanctions list under the Russia Sanctions Act 2022. It is worth having a licensed immigration adviser review how your assets are held before you apply.",
+]},
+"related": ["new-zealand-residence-permanent-resident-citizenship-2026", "new-zealand-visa-requirements-russia-ukraine-belarus-2026", "new-zealand-skilled-migrant-category-points-2026", "new-zealand-bank-account-2026", "new-zealand-tax-ird-number-kiwisaver-2026"]
+},
+{
+"slug": "new-zealand-house-prices-qv-november-2026-fourth-annual-fall",
+"country": "new-zealand", "type": "news", "date": D2,
+"sources": [QV_NOV, RNZ_QV],
+"ru": {
+"title": "Жильё в Новой Зеландии дешевеет четвёртый год из пяти: средний дом стоит 889 796 NZD",
+"desc": "По индексу QV за ноябрь 2026 года средняя стоимость дома в Новой Зеландии упала на 2,2% с начала года. Сильнее всего подешевели Веллингтон и Окленд, а Инверкаргилл, Квинстаун, Данидин и Крайстчёрч подорожали.",
+"keywords": "цены на жильё Новая Зеландия, QV House Price Index, недвижимость Новая Зеландия 2026, купить дом в Новой Зеландии, Окленд цены на дома, Веллингтон недвижимость, Крайстчёрч, ипотека Новая Зеландия",
+"body": [
+"Оценочная компания QV 7 декабря опубликовала индекс цен на жильё за ноябрь. За три месяца до конца ноября стоимость домов по стране снизилась в среднем на 0,6%. Средний дом в Новой Зеландии сейчас оценивается в 889 796 NZD — на 2,2%, или почти на 20 500 NZD, дешевле, чем в начале 2026 года. Если в декабре не случится резкого разворота, год станет четвёртым годом снижения за последние пять.",
+"## Север и юг",
+"Сильнее всего с начала года подешевело жильё в Веллингтоне — на 5,3%, в том числе на 1,3% за последний квартал. В Окленде цены на 4,3% ниже январских, средний дом стоит 1 151 954 NZD. В Гамильтоне — 773 927 NZD, минус 2,7% за год. Исключение на Северном острове — Тауранга, где цены всё ещё на 0,6% выше, чем в январе.",
+"На Южном острове картина другая. В Инверкаргилле цены выросли на 4,5% с января, в Квинстауне — на 4%, в Данидине — на 3,2%, в Крайстчёрче — на 2,2%. Средний дом в Крайстчёрче стоит 808 705 NZD.",
+"## Почему рынок стоит",
+"Представитель QV Саймон Петерсен называет год «вялым»: покупатели не спешат, выбирают и торгуются. На рынок давят безработица, стоимость кредитов, изменения миграции и политическая неопределённость после выборов. Оценщик QV в Окленде Хью Робсон говорит, что там сейчас явный рынок покупателя, а дом продаётся в среднем около 44 дней. Петерсен добавил, что банки и страховщики всё внимательнее смотрят на риски природных катастроф, и покупателям приходится проверять, можно ли дом застраховать и взять под него ипотеку.",
+"## Что это значит для живущих в Новой Зеландии",
+"Тем, кто копит на первый дом, такой рынок выгоден: можно торговаться и не спешить. Но учитывайте ставки: 9 декабря Резервный банк объявит решение по OCR, и многие экономисты ждут повышения, что сделает ипотеку дороже. Покупать жильё в Новой Зеландии иностранцам в целом нельзя: право на это есть у граждан и у резидентов, которые живут в стране. Граждане России, Украины и Беларуси на рабочей визе чаще арендуют, и падение цен на покупку не означает автоматического снижения аренды. Перед покупкой закажите отчёт LIM в местном совете и проверьте страховку на землетрясения и наводнения.",
+]},
+"en": {
+"title": "New Zealand house prices fall for the fourth year in five: the average home is worth NZD 889,796",
+"desc": "QV's November 2026 index shows the average New Zealand home value down 2.2% since January. Wellington and Auckland fell furthest, while Invercargill, Queenstown, Dunedin and Christchurch gained.",
+"keywords": "New Zealand house prices, QV House Price Index November 2026, New Zealand property market 2026, buying a house in New Zealand, Auckland house prices, Wellington property, Christchurch house prices, New Zealand mortgage",
+"body": [
+"Property valuer QV published its November house price index on 7 December. Values fell by an average of 0.6% nationally in the three months to the end of November. The average New Zealand home is now worth NZD 889,796, which is 2.2%, or almost NZD 20,500, less than at the start of 2026. Unless December brings a sharp turnaround, it will be the fourth year of falling values in the past five.",
+"## North and south",
+"Wellington has fallen furthest among the main centres this year, down 5.3%, including 1.3% this quarter. Auckland values are 4.3% lower than in January, with the average home at NZD 1,151,954. Hamilton sits at NZD 773,927, down 2.7% for the year. Tauranga is the North Island exception, still 0.6% higher than at the start of the year.",
+"The South Island looks different. Invercargill is up 4.5% since January, Queenstown 4%, Dunedin 3.2% and Christchurch 2.2%. The average Christchurch home is worth NZD 808,705.",
+"## Why the market is flat",
+"QV spokesperson Simon Petersen called it a 'languid' year: buyers have taken their time, shopped around and negotiated. Higher unemployment, borrowing costs, changing migration and post-election political uncertainty all weigh on the market. Auckland valuer Hugh Robson said it is clearly a buyers' market there, with homes taking about 44 days to sell. Petersen added that lenders and insurers are paying closer attention to natural hazard risk, so buyers have to check whether a home can be insured and financed at all.",
+"## What it means for people living in New Zealand",
+"If you are saving for a first home, this market works in your favour: you can negotiate and take your time. Keep an eye on rates, though: the Reserve Bank announces its OCR decision on 9 December and many economists expect a rise, which would make mortgages dearer. Most overseas buyers cannot buy homes in New Zealand; citizens and residents who live here can. Citizens of Russia, Ukraine and Belarus on work visas usually rent, and falling sale prices do not automatically mean lower rents. Before buying, order a LIM report from the local council and check earthquake and flood insurance.",
+]},
+"related": ["new-zealand-renting-tenancy-rules-2026", "new-zealand-cost-of-living-by-city-2026", "new-zealand-cities-compared-auckland-wellington-christchurch-2026", "new-zealand-earthquakes-natural-hazards-safety-2026", "new-zealand-bank-account-2026"]
+},
+{
+"slug": "new-zealand-public-holidays-2027-dates-annual-leave",
+"country": "new-zealand", "type": "news", "date": D2,
+"sources": [EMP_PH, RNZ_PH],
+"ru": {
+"title": "Праздники в Новой Зеландии в 2027 году: даты и как отдыхать 13 дней, потратив 5 дней отпуска",
+"desc": "Полный список государственных праздников и региональных дней годовщин в Новой Зеландии на 2027 год, переносы выходных на Рождество и Новый год 2026–2027 и советы, как продлить отдых.",
+"keywords": "праздники Новая Зеландия 2027, public holidays 2027 New Zealand, выходные Рождество Новая Зеландия, Anniversary Day, Matariki 2027, отпуск Новая Зеландия, школьные каникулы 2027, работа в Новой Зеландии",
+"body": [
+"Employment New Zealand опубликовала даты государственных праздников на 2027 год, а RNZ 7 декабря подсказало, как их совместить с отпуском. Ближайшие праздники — рождественские, и в этом году они выпадают на пятницу и субботу.",
+"## Рождество и Новый год",
+"Рождество, 25 декабря 2026 года, — пятница. День подарков (Boxing Day) 26 декабря приходится на субботу, поэтому тем, кто по субботам не работает, выходной переносится на понедельник, 28 декабря. Так же с Новым годом: 1 января 2027 года — пятница, а 2 января — суббота, и его выходной переносится на понедельник, 4 января. Если взять пять дней отпуска — 23, 24, 29, 30 и 31 декабря, — получится 13 дней отдыха подряд, с 23 декабря по 4 января, и выход на работу во вторник, 5 января.",
+"## Основные даты 2027 года",
+"- Новый год: 1 января (пт), 2 января — выходной 4 января (пн);",
+"- День Вайтанги: 6 февраля (сб), выходной 8 февраля (пн);",
+"- Страстная пятница и Пасхальный понедельник: 26 и 29 марта;",
+"- День АНЗАК: 25 апреля (вс), выходной 26 апреля (пн);",
+"- День рождения короля: 7 июня; Матарики: 25 июня; День труда: 25 октября;",
+"- Рождество: 25 декабря (сб), выходной 27 декабря; День подарков: 26 декабря (вс), выходной 28 декабря.",
+"На Пасху можно взять четыре дня отпуска — 30 и 31 марта, 1 и 2 апреля — и отдыхать 10 дней.",
+"## Региональные дни годовщин",
+"У каждого региона свой праздник (Anniversary Day): в Веллингтоне — 25 января, в Окленде, Нортленде и Нельсоне — 1 февраля, в Таранаки — 8 марта, в Отаго — 22 марта, в Саутленде — 30 марта, в Кентербери — 12 ноября. Выходной зависит от того, где вы работаете.",
+"## Что это значит для живущих в Новой Зеландии",
+"Если вы работаете в праздник, который для вас обычный рабочий день, закон требует оплаты минимум в полуторном размере и дополнительный выходной (alternative holiday). Новичкам на работе стоит знать, что отпуск — четыре недели в год — полагается после 12 месяцев у одного работодателя, поэтому длинные выходные лучше согласовать заранее. Граждане России, Украины и Беларуси на рабочей визе имеют те же трудовые права, что и местные работники. Летние школьные каникулы начинаются не позже 18 декабря, а первый семестр 2027 года стартует между 28 января и 3 февраля.",
+]},
+"en": {
+"title": "New Zealand public holidays 2027: the dates, and how to get 13 days off for five days of leave",
+"desc": "The full list of New Zealand public holidays and regional anniversary days for 2027, how Christmas and New Year 2026–27 are observed, and tips for stretching your annual leave.",
+"keywords": "New Zealand public holidays 2027, anniversary days 2027, Christmas public holidays New Zealand, Matariki 2027, annual leave New Zealand, school holidays 2027, working in New Zealand",
+"body": [
+"Employment New Zealand has published the public holiday dates for 2027, and on 7 December RNZ set out how to combine them with annual leave. The first ones up are the Christmas holidays, which fall on a Friday and Saturday this year.",
+"## Christmas and New Year",
+"Christmas Day, 25 December 2026, is a Friday. Boxing Day on 26 December is a Saturday, so for people who don't normally work Saturdays it is observed on Monday 28 December. The same happens at New Year: 1 January 2027 is a Friday and 2 January a Saturday, observed on Monday 4 January. Take five days of annual leave, on 23 and 24 December and 29, 30 and 31 December, and you get 13 days off in a row, from 23 December to 4 January, back at work on Tuesday 5 January.",
+"## The main dates in 2027",
+"- New Year: 1 January (Fri), 2 January observed on 4 January (Mon);",
+"- Waitangi Day: 6 February (Sat), observed on 8 February (Mon);",
+"- Good Friday and Easter Monday: 26 and 29 March;",
+"- Anzac Day: 25 April (Sun), observed on 26 April (Mon);",
+"- King's Birthday: 7 June; Matariki: 25 June; Labour Day: 25 October;",
+"- Christmas Day: 25 December (Sat), observed 27 December; Boxing Day: 26 December (Sun), observed 28 December.",
+"At Easter, four days of leave on 30 and 31 March and 1 and 2 April give you 10 days off.",
+"## Regional anniversary days",
+"Each region has its own anniversary day: Wellington on 25 January; Auckland, Northland and Nelson on 1 February; Taranaki on 8 March; Otago on 22 March; Southland on 30 March; Canterbury on 12 November. Which one you get depends on where you work.",
+"## What it means for people living in New Zealand",
+"If you work on a public holiday that would otherwise be a working day for you, the law requires at least time and a half plus an alternative holiday (a day in lieu). If you are new in a job, note that the four weeks of annual leave become due after 12 months with the same employer, so agree long breaks with your manager early. Citizens of Russia, Ukraine and Belarus on work visas have the same employment rights as local workers. Summer school holidays start no later than 18 December, and Term 1 of 2027 begins between 28 January and 3 February.",
+]},
+"related": ["new-zealand-salaries-minimum-wage-2026", "new-zealand-job-search-cv-2026", "new-zealand-schools-kindergartens-2026", "new-zealand-when-to-go-seasons-2026", "new-zealand-campervan-freedom-camping-2026", "new-zealand-work-visa-aewv-2026"]
+},
 {
 "slug": "new-zealand-skilled-migrant-prioritisation-change-30-november-2026",
 "country": "new-zealand", "type": "news", "date": D,
@@ -197,6 +375,10 @@ ARTICLES = [
 },
 ]
 IMG = {
+ "new-zealand-election-writ-returned-caretaker-government-december-2026": "nz-beehive",
+ "new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent": "nz-auckland",
+ "new-zealand-house-prices-qv-november-2026-fourth-annual-fall": "nz-auckland-houses",
+ "new-zealand-public-holidays-2027-dates-annual-leave": "nz-cathedral-cove",
  "new-zealand-skilled-migrant-prioritisation-change-30-november-2026": "nz-beehive",
  "new-zealand-permanent-resident-visa-investment-business-routes-suspended-2027": "nz-wellington",
  "new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026": "nz-supermarket",
