@@ -212,6 +212,12 @@
       "post_id": "122095407591579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-online-betting-ban-lula-survey-mp-1394/": {
+      "at": "2026-12-07T05:40:46Z",
+      "bucket": "news",
+      "post_id": "122096090883579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pf-sismigra-gov-br-login-migration-appointments/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -432,7 +438,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
