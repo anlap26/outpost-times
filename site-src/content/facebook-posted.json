@@ -230,6 +230,12 @@
       "post_id": "122096115585579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-entry-rules-visa-free-by-citizenship-2026/": {
+      "at": "2026-12-07T06:49:35Z",
+      "bucket": "new",
+      "post_id": "122096120103579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -527,7 +533,7 @@
     },
     "2026-12-07": {
       "backlog": 0,
-      "new": 3,
+      "new": 4,
       "news": 15
     }
   }
