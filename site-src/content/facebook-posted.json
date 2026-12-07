@@ -428,6 +428,12 @@
       "post_id": "122095426335579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026/": {
+      "at": "2026-12-07T06:49:35Z",
+      "bucket": "news",
+      "post_id": "122096119263579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-presidential-candidates-deadline-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -522,7 +528,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 3,
-      "news": 14
+      "news": 15
     }
   }
 }
