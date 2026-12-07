@@ -284,6 +284,12 @@
       "post_id": "122095441047579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-average-salary-business-sector-q3-2026-geostat/": {
+      "at": "2026-12-07T06:40:41Z",
+      "bucket": "news",
+      "post_id": "122096113917579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-fuel-prices-fall-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -480,7 +486,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 2,
-      "news": 8
+      "news": 9
     }
   }
 }
