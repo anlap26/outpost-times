@@ -78,12 +78,12 @@ class CollectTests(unittest.TestCase):
 
     def test_expected_count(self):
         # Africa: 8 news + 8 guides + 5 Q&A + 7 directory categories = 59
-        # Serbia: 9 items in serbia.py + 8 + 11 + 10 guides = 38
+        # Serbia: 11 items in serbia.py + 8 + 11 + 10 guides = 40
         # Brazil: 14 items in brazil.py + 12 + 9 + 13 guides = 48
         # New Zealand: 9 news + 10 + 5 + 14 + 9 guides = 47
         # Paraguay: 3 news + 5 + 5 + 5 guides = 18
-        self.assertEqual(len(self.items), 210)
-        self.assertEqual(sum(i.destination == "serbia" for i in self.items), 38)
+        self.assertEqual(len(self.items), 212)
+        self.assertEqual(sum(i.destination == "serbia" for i in self.items), 40)
         self.assertEqual(sum(i.destination == "brazil" for i in self.items), 48)
         self.assertEqual(sum(i.destination == "africa" for i in self.items), 59)
         self.assertEqual(sum(i.destination == "new-zealand" for i in self.items), 47)
