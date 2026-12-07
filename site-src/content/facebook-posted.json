@@ -410,6 +410,12 @@
       "post_id": "122095442787579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026/": {
+      "at": "2026-12-07T06:49:35Z",
+      "bucket": "news",
+      "post_id": "122096118663579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -516,7 +522,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 3,
-      "news": 13
+      "news": 14
     }
   }
 }
