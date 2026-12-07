@@ -302,6 +302,12 @@
       "post_id": "122095498365579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-idb-100-million-loan-new-300-bed-adult-hospital-december-2026/": {
+      "at": "2026-12-07T07:00:23Z",
+      "bucket": "news",
+      "post_id": "122096120319579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-zero-homicides-289-days-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -534,7 +540,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 4,
-      "news": 15
+      "news": 16
     }
   }
 }
