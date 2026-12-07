@@ -314,6 +314,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-house-prices-qv-november-2026-fourth-annual-fall/": {
+      "at": "2026-12-07T06:27:09Z",
+      "bucket": "news",
+      "post_id": "122096110197579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -462,7 +468,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 1,
-      "news": 6
+      "news": 7
     }
   }
 }
