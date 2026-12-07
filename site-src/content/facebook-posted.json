@@ -200,6 +200,12 @@
       "post_id": "122095406235579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
+      "at": "2026-12-07T05:40:46Z",
+      "bucket": "news",
+      "post_id": "122096089551579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-mp-1404-airlines-credit-fuel-fares/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -426,7 +432,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
