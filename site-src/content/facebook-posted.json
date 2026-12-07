@@ -296,6 +296,12 @@
       "post_id": "122095414065579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-health-insurance-boom-expats-mandatory-tourist-insurance-2026/": {
+      "at": "2026-12-07T06:40:41Z",
+      "bucket": "news",
+      "post_id": "122096114403579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-inflation-november-2026-transport-rent-prices/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -486,7 +492,7 @@
     "2026-12-07": {
       "backlog": 0,
       "new": 2,
-      "news": 9
+      "news": 10
     }
   }
 }
