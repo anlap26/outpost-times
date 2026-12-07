@@ -3,6 +3,73 @@ MIA_PLATFORM = ("Migration and Citizenship Service of Armenia: how the mcs-permi
 
 ARTICLES = [
 {
+"slug": "armenia-eu-or-eaeu-choice-2027-referendum-peskov-pashinyan",
+"country": "armenia", "type": "news", "date": "2026-12-07",
+"sources": [("Armenpress: Pashinyan says EU-EAEU vote could be held alongside Constitution referendum, 3 Dec 2026", "https://armenpress.am/en/article/1267296"),
+            ("Novosti-Armenia: Peskov says Russia is ready to wait until Armenia chooses between the EU and the EAEU in 2027, 6 Dec 2026", "https://newsarmenia.am/news/politics/peskov-rossiya-gotova-podozhdat-poka-armeniya-sdelaet-vybor-v-2027-godu-mezhdu-es-i-eaes/"),
+            ("NEWS.am: Kremlin spokesman says Russia is ready to wait until Armenia makes its choice between the EU and the EAEU in 2027, 6 Dec 2026", "https://news.am/en/news/1079395")],
+"ru": {
+"title": "ЕС или ЕАЭС: Армения определится в 2027 году, возможно на референдуме. Что это значит для граждан России и Беларуси",
+"desc": "Пашинян допустил, что вопрос о выборе между ЕС и ЕАЭС вынесут на референдум вместе с новой Конституцией. В Кремле 6 декабря сказали, что готовы ждать решения Армении до 2027 года. Пока правила для граждан стран ЕАЭС не меняются.",
+"keywords": "Армения ЕАЭС ЕС референдум, Армения выход из ЕАЭС, Пашинян референдум 2027, Песков Армения, работа в Армении граждане России, ЕАЭС права работников, новая Конституция Армении, новости Армении",
+"body": [
+"Армения сделает выбор между Евросоюзом и Евразийским экономическим союзом в 2027 году. 6 декабря пресс-секретарь президента России Дмитрий Песков ответил «да» на вопрос, готова ли Москва ждать этого решения, сообщают «Новости-Армения» и NEWS.am. Ранее, на переговорах в Москве 2 декабря, Владимир Путин сказал Николу Пашиняну, что одновременно состоять в ЕАЭС и в ЕС нельзя.",
+"## Что предложил Пашинян",
+"На пресс-конференции 3 декабря, как передаёт Арменпресс, премьер-министр сказал, что считает возможным провести голосование по вопросу ЕС или ЕАЭС одновременно с референдумом о новой Конституции: «так или иначе нам придётся решать этот вопрос через референдум». Он напомнил о майском заявлении лидеров четырёх других стран ЕАЭС, которые призвали Армению как можно скорее провести такой референдум, и сказал, что относится к нему «с пониманием и уважением».",
+"Пока это только возможность. Проект новой Конституции Минюст опубликовал, но, по данным Арменпресс, правящей партии «Гражданский договор» не хватает шести голосов в парламенте, чтобы вынести его на референдум, а оппозиция заявила, что поддерживать процесс не будет. Пашинян назвал совмещённое голосование дополнительным стимулом для оппозиции. Он также сказал, что кризис внутри ЕАЭС вокруг Армении на этом этапе можно считать преодолённым и что на итоговом заседании союза в конце года вопрос Армении, скорее всего, обсуждать не будут.",
+"## Что это значит для живущих в Армении",
+"Сейчас ничего не меняется. Армения остаётся членом ЕАЭС, и граждане России, Беларуси, Казахстана и Кыргызстана по-прежнему работают здесь по правилам Договора о ЕАЭС: без отдельного разрешения на работу, со справкой о законном пребывании при наличии трудового договора. Безвизовый въезд граждан России и Беларуси на срок до 180 дней в году и въезд россиян по внутреннему паспорту основаны на двусторонних соглашениях, а не на членстве в ЕАЭС. Если когда-нибудь будет принято решение о выходе, оно потребует референдума и процедуры выхода, которая займёт время. Тем, кто планирует долгую жизнь в Армении, разумно уже сейчас оформить статус, который не зависит от ЕАЭС: вид на жительство через бизнес, семью или работу. Следите за официальными решениями, а не за заявлениями политиков.",
+]},
+"en": {
+"title": "EU or EAEU: Armenia will decide in 2027, possibly by referendum. What it means for Russian and Belarusian citizens",
+"desc": "Pashinyan said a vote on choosing between the EU and the Eurasian Economic Union could be held alongside a referendum on a new Constitution. On 6 December the Kremlin said it was ready to wait for Armenia's decision until 2027. Nothing changes yet for EAEU citizens.",
+"keywords": "Armenia EAEU EU referendum, Armenia leaving EAEU, Pashinyan referendum 2027, Peskov Armenia, working in Armenia Russian citizens, EAEU workers' rights, Armenia new Constitution, Armenia news",
+"body": [
+"Armenia will choose between the European Union and the Eurasian Economic Union (EAEU) in 2027. On 6 December Kremlin spokesman Dmitry Peskov answered \"yes\" when asked whether Moscow was prepared to wait for that decision, Novosti-Armenia and NEWS.am reported. At talks in Moscow on 2 December, Vladimir Putin had told Nikol Pashinyan that Armenia cannot be a member of both the EAEU and the EU.",
+"## What Pashinyan proposed",
+"At a press conference on 3 December, Armenpress reported, the prime minister said he considered it possible to hold a vote on the EU-or-EAEU question on the same day as the referendum on a new Constitution, because \"one way or another, we will have to address this issue through a referendum at some point\". He referred to the statement adopted in May by the leaders of the four other EAEU states, who called on Armenia to hold such a referendum as soon as possible, and said Yerevan views it \"with understanding and respect\".",
+"For now this is only an option. The Justice Ministry has published the draft Constitution, but according to Armenpress the ruling Civil Contract party is six votes short in parliament of being able to put it to a referendum, and the opposition says it will not support the process. Pashinyan described a combined vote as an extra incentive for the opposition. He also said the crisis within the EAEU over Armenia could be considered overcome for now, and that the Armenian question was unlikely to be discussed at the union's year-end meeting.",
+"## What it means for people living in Armenia",
+"Nothing changes at the moment. Armenia remains an EAEU member, and citizens of Russia, Belarus, Kazakhstan and Kyrgyzstan still work here under the EAEU Treaty: no separate work permit, and a certificate of lawful residence if you have an employment contract. Visa-free stays of up to 180 days a year for Russian and Belarusian citizens, and entry on a Russian internal passport, rest on bilateral agreements rather than EAEU membership. If a decision to leave were ever taken, it would need a referendum and an exit procedure that would take time. If you plan to live in Armenia for the long term, it makes sense to get a status that does not depend on the EAEU now, such as a residence permit through a business, family or employment. Watch for official decisions rather than politicians' statements.",
+]},
+"related": ["armenia-work-eaeu-certificate-work-visa-2026", "armenia-entry-rules-russians-internal-passport-180-days-2026", "armenia-residence-permit-new-rules-november-2026", "armenia-residence-permit-sole-proprietor-business-2026", "armenia-citizenship-naturalization-dual-2026", "armenia-cards-mir-money-transfers-2026"]
+},
+{
+"slug": "armenia-arzni-crash-18-injured-frost-minus-11-yerevan-december-2026",
+"country": "armenia", "type": "news", "date": "2026-12-07",
+"sources": [("Armenpress: 9 of 18 hospitalised after the crash in Kotayk province are minors, 6 Dec 2026", "https://armenpress.am/ru/article/1267532"),
+            ("NEWS.am: Interior Ministry on the crash near Arzni involving a minibus carrying a dance group, 6 Dec 2026", "https://news.am/ru/news/1079379"),
+            ("Armenpress: temperatures to fall gradually from 8 to 10 December, snow and sleet expected (Hydromet Center), 6 Dec 2026", "https://armenpress.am/ru/article/1267536"),
+            ("Novosti-Armenia: snow, fog and frosts down to minus 11 in Yerevan, 6 Dec 2026", "https://newsarmenia.am/news/armenia/sneg-tuman-i-morozy-do-11-gradusov-sinoptiki-rasskazali-o-pogode-v-erevane/")],
+"ru": {
+"title": "Авария у Арзни: 18 пострадавших, половина — дети. В Ереване к концу недели ожидаются морозы до −11",
+"desc": "6 декабря на трассе Дилижан — Ереван у села Арзни столкнулись микроавтобус с танцевальным коллективом и грузовик ЗИЛ. Синоптики обещают снег до ночи на 9 декабря, затем ясно, ветер и резкое похолодание.",
+"keywords": "ДТП Арзни, авария Котайк, трасса Ереван Севан, погода Ереван декабрь 2026, морозы Ереван, гололёд Армения, зимние дороги Армения, новости Армении",
+"body": [
+"Утром 6 декабря на 135-м километре автодороги Дилижан — Ереван, у села Арзни в Котайкской области, столкнулись микроавтобус Mercedes-Benz и грузовик ЗИЛ. Сигнал в центр «112» поступил около половины десятого утра. Спасатели МВД обесточили грузовик, перекрыли вентиль газового баллона, извлекли пострадавших из микроавтобуса и передали их скорой помощи.",
+"## Пострадавшие",
+"По данным Министерства здравоохранения, которые приводит Арменпресс, госпитализированы 18 человек, девять из них несовершеннолетние. Состояние одного ребёнка тяжёлое, четверых — средней тяжести, остальных — удовлетворительное. Пострадавшие лечатся в медицинских центрах Еревана и областей. Как пишет NEWS.am, в микроавтобусе ехал танцевальный коллектив из Гегаркуника в Ереван. Обстоятельства аварии выясняются.",
+"## Какая погода ждёт на неделе",
+"Центр гидрометеорологии и мониторинга, по данным Арменпресс, ожидает снег и дождь со снегом в большинстве регионов 7–8 декабря и местами в ночь на 9 декабря, по утрам туман. Днём 9 декабря и 10–11 декабря осадков не будет, но ветер местами усилится до 14–18 м/с. С 8 по 10 декабря температура постепенно снизится: ночью на 9–11 градусов, днём на 6–8. По прогнозу, который приводят «Новости-Армения», в Ереване в четверг и пятницу днём будет 1–3 градуса мороза, а ночью 9–11 градусов мороза.",
+"## Что это значит для живущих в Армении",
+"Самое опасное время на дорогах — ясные морозные ночи и утро после снегопада, когда мокрый снег превращается в лёд. Трасса Ереван — Севан — Дилижан загружена грузовиками, идущими к грузинской границе, поэтому в такие дни держите дистанцию больше обычной и не обгоняйте на подъёмах. Если везёте детей на маршрутке или заказном микроавтобусе, проверьте, что в салоне есть ремни, и попросите детей пристегнуться. Утром перед поездкой смотрите сводку о дорогах: Спасательная служба и Дорожный департамент публикуют её несколько раз в день. Дома приготовьтесь к ночам ниже −10: проверьте отопление, при газовом обогревателе проветривайте помещение и не оставляйте его включённым на ночь в закрытой комнате. Единый номер экстренных служб — 911, скорая — 103.",
+]},
+"en": {
+"title": "Crash near Arzni leaves 18 injured, half of them children, as Yerevan braces for frosts down to −11 °C",
+"desc": "On 6 December a minibus carrying a dance group collided with a ZIL truck on the Dilijan–Yerevan road near Arzni. Forecasters expect snow until the night of 9 December, then clear skies, wind and a sharp drop in temperature.",
+"keywords": "Arzni crash, Kotayk accident, Yerevan Sevan road, Yerevan weather December 2026, Yerevan frost, black ice Armenia, winter roads Armenia, Armenia news",
+"body": [
+"On the morning of 6 December a Mercedes-Benz minibus and a ZIL truck collided at kilometre 135 of the Dilijan–Yerevan road near the village of Arzni in Kotayk province. The call reached the 112 centre at around half past nine. Interior Ministry rescuers cut the power to the truck, closed the valve on its gas cylinder, freed the injured from the minibus and handed them over to ambulance crews.",
+"## The injured",
+"According to the Health Ministry, quoted by Armenpress, 18 people were taken to hospital, nine of them minors. One child is in a serious condition, four are in a moderate condition and the rest are stable. They are being treated in hospitals in Yerevan and the provinces. NEWS.am reported that the minibus was carrying a dance group from Gegharkunik to Yerevan. The cause of the crash is being investigated.",
+"## The week's weather",
+"The Hydrometeorology and Monitoring Center, quoted by Armenpress, expects snow and sleet in most regions on 7–8 December and in places on the night of 9 December, with morning fog. It should be dry on the afternoon of 9 December and on 10–11 December, but the wind will pick up to 14–18 m/s in places. Between 8 and 10 December temperatures will fall gradually, by 9–11 degrees at night and 6–8 degrees by day. According to the forecast reported by Novosti-Armenia, Yerevan will see daytime highs of minus 1 to minus 3 on Thursday and Friday and night-time lows of minus 9 to minus 11.",
+"## What it means for people living in Armenia",
+"The most dangerous time on the roads is clear, frosty nights and the morning after snow, when slush turns to ice. The Yerevan–Sevan–Dilijan road carries heavy lorry traffic to the Georgian border, so on days like this leave a longer gap than usual and don't overtake on climbs. If your children travel by marshrutka or a hired minibus, check there are seat belts and ask them to buckle up. Before setting off in the morning, look at the road bulletin, which the rescue service and the Roads Department publish several times a day. At home, get ready for nights below −10: check your heating, ventilate rooms if you use a gas heater and don't leave it running overnight in a closed bedroom. The single emergency number is 911; for an ambulance call 103.",
+]},
+"related": ["armenia-transport-yerevan-metro-taxi-driving-licence-2026", "armenia-safety-border-emergency-numbers-2026", "armenia-healthcare-universal-insurance-polyclinic-2026", "armenia-renting-apartment-yerevan-2026", "yerevan-living-guide-districts-2026"]
+},
+{
 "slug": "armenia-snow-roads-cold-snap-december-2026",
 "country": "armenia", "type": "news", "date": "2026-12-06",
 "sources": [("Armenpress: precipitation expected in Armenia, snow in mountain and foothill areas, 5 Dec 2026", "https://armenpress.am/ru/article/1267505"),
@@ -150,6 +217,8 @@ ARTICLES = [
 },
 ]
 
-IMG = {"armenia-snow-roads-cold-snap-december-2026": "am-yerevan",
+IMG = {"armenia-eu-or-eaeu-choice-2027-referendum-peskov-pashinyan": "am-parliament",
+       "armenia-arzni-crash-18-injured-frost-minus-11-yerevan-december-2026": "am-winter-road",
+       "armenia-snow-roads-cold-snap-december-2026": "am-yerevan",
        "armenia-inflation-november-2026-food-prices": "am-gum",
        "armenia-residence-permit-renewal-mcs-permits-new-application-2026": "am-republic"}

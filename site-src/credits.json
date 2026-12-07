@@ -2366,5 +2366,21 @@
   "artist": "AIHA, USAID",
   "page": "https://commons.wikimedia.org/wiki/File:Pediatric_emergency_room_at_Iashvili_Children's_Hospital_in_Tbilisi,_Georgia.jpg",
   "query": "hospital Tbilisi"
+ },
+ "am-parliament": {
+  "file": "2014 Erywań, Budynek Zgromadzenia Narodowego Republiki Armenii.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marcin Konsek",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_Erywań,_Budynek_Zgromadzenia_Narodowego_Republiki_Armenii.jpg",
+  "query": "National Assembly of Armenia"
+ },
+ "am-winter-road": {
+  "file": "Snowy mountain panorama on the way to Geghard Armenia 2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Furkan Akkurt",
+  "page": "https://commons.wikimedia.org/wiki/File:Snowy_mountain_panorama_on_the_way_to_Geghard_Armenia_2026.jpg",
+  "query": "Kotayk winter road"
  }
 }

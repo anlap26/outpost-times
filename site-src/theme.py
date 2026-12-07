@@ -3,6 +3,8 @@ import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
  "am-yerevan": ("Ереван и гора Арарат, вид с Каскада", "Yerevan skyline and Mount Ararat seen from the Cascade"),
+ "am-parliament": ("Здание Национального собрания Армении в Ереване", "The National Assembly building in Yerevan"),
+ "am-winter-road": ("Заснеженные холмы Котайкской области по дороге в Гегард", "Snow-covered hills in Kotayk province on the road to Geghard"),
  "am-gyumri": ("Гюмри, площадь Вардананц", "Vardanants Square in Gyumri"),
  "am-tatev": ("Монастырь Татев на юге Армении", "Tatev Monastery in southern Armenia"),
  "am-sevan": ("Озеро Севан и монастырь Севанаванк", "Lake Sevan and Sevanavank Monastery"),
