@@ -1,6 +1,8 @@
 """Hero and in-body photos for the Serbia section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
  "rs-belgrade": ("Крепость Калемегдан в Белграде", "Kalemegdan fortress in Belgrade"),
+ "rs-bank-building": ("Здание бывшего Смедеревского банка в Белграде", "The former Smederevo Bank building in Belgrade"),
+ "rs-snow-library": ("Университетская библиотека имени Светозара Марковича в Белграде под снегом", "The Svetozar Marković University Library in Belgrade under snow"),
  "rs-petrovaradin": ("Петроварадинская крепость в Нови-Саде", "Petrovaradin fortress in Novi Sad"),
  "rs-nis": ("Ворота Нишской крепости", "The gate of Niš fortress"),
  "rs-tram": ("Трамвай второй линии в Белграде", "A line 2 tram in Belgrade"),

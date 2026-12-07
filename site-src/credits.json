@@ -2382,5 +2382,21 @@
   "artist": "Furkan Akkurt",
   "page": "https://commons.wikimedia.org/wiki/File:Snowy_mountain_panorama_on_the_way_to_Geghard_Armenia_2026.jpg",
   "query": "Kotayk winter road"
+ },
+ "rs-bank-building": {
+  "file": "Beograd - Smederevske banke (44881236652).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Fred Romero from Paris, France",
+  "page": "https://commons.wikimedia.org/wiki/File:Beograd_-_Smederevske_banke_(44881236652).jpg",
+  "query": "bank building Belgrade"
+ },
+ "rs-snow-library": {
+  "file": "University library Svetozar Marković under snow.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nikola Smolenski",
+  "page": "https://commons.wikimedia.org/wiki/File:University_library_Svetozar_Marković_under_snow.jpg",
+  "query": "Belgrade winter snow"
  }
 }

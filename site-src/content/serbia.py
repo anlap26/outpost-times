@@ -1,5 +1,75 @@
 ARTICLES = [
 {
+"slug": "serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026",
+"related": ["serbia-bank-account-foreigners-2026", "serbia-cards-money-transfers-from-russia-2026", "serbia-pausal-flat-rate-entrepreneur-tax-2026", "serbia-company-doo-registration-taxes-2026", "serbia-cost-of-living-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-07",
+"sources": [("Euronews Srbija: Poštanska štedionica has paid out more than 80% of Alta banka's insured deposits, 6 Dec 2026", "https://www.euronews.rs/biznis/biznis-vesti/255304/alta-banka-u-stecaju-isplaceno-80-odsto-depozita/vest"),
+            ("Dnevnik / Tanjug: Alta banka clients paid more than EUR 272 million, 6 Dec 2026", "https://www.dnevnik.rs/biznis/novcanik/klijentima-alta-banke-postanska-stedionica-isplatila-vise-od-272-miliona-evra-ostalo-da-pokrije-manje-od-20-odsto-novca-2026-12-06"),
+            ("N1 / Beta: Alta banka Bitola on auction for the sixth time on the Macedonian Stock Exchange, 7 Dec 2026", "https://n1info.rs/region/alta-banka-bitolj-sesti-put-na-aukciji-na-makedonskoj-berzi/"),
+            ("National Bank of Serbia: NBS delicenses ALTA banka a.d. Beograd", "https://nbs.rs/sr_RS/scripts/showcontent/index.html?id=21850"),
+            ("Nedeljnik: guide for Alta banka clients based on Deposit Insurance Agency information, 6 Nov 2026", "https://www.nedeljnik.rs/vodic-za-klijente-alta-banke-kako-do-novca-da-li-imam-pravo-na-ceo-iznos-kako-da-prijavim-potrazivanje/")],
+"ru": {
+"title": "Вкладчикам Alta banka вернули больше 80% застрахованных денег: как получить остаток, если вы ещё не успели",
+"desc": "Banka Poštanska štedionica выплатила клиентам обанкротившейся Alta banka 272,77 млн евро. Застрахованы вклады до 50 000 евро, в том числе нерезидентов. 7 декабря проходит последний аукцион по продаже её дочернего банка в Битоле.",
+"keywords": "Alta banka, Alta banka стечај, выплата вкладов Сербия, Poštanska štedionica, Агентство по страхованию вкладов Сербия, страхование вкладов 50000 евро, банки Сербии для иностранцев, новости Сербии",
+"body": [
+"Выплаты застрахованных вкладов клиентам Alta banka, которая находится в процедуре банкротства, перевалили за 80%. По данным Banka Poštanska štedionica на 17:00 5 декабря, которые приводят Euronews Srbija и Tanjug, клиенты получили 1 469 876 065 динаров, или 83,48% суммы, предназначенной для выплат в динарах, и 175 275 700 евро, или 78,51% валютной части. Всего это 272,77 млн евро.",
+"## Как мы к этому пришли",
+"В конце октября Народный банк Сербии отозвал у Alta banka лицензию: по его оценке, финансовое положение банка резко ухудшилось и угрожало интересам вкладчиков. 3 ноября Хозяйственный суд в Белграде открыл процедуру банкротства, управляющим стало Агентство по страхованию вкладов. Выплаты через Poštanska štedionica начались 13 ноября.",
+"7 декабря на Македонской бирже проходит шестой и последний запланированный аукцион по продаже 95,3% акций дочерней Alta banka AD Bitola. Национальный банк Северной Македонии продаёт пакет по принципу «всё или ничего», стартовая цена снижена примерно до 13,4 млн евро. О намерении участвовать публично объявил только Komercijalna banka Skopje.",
+"## Что это значит для живущих в Сербии",
+"Если у вас был счёт или вклад в Alta banka и вы ещё не забрали деньги, сделайте это: застрахованы суммы до 50 000 евро на одного вкладчика по всем счетам вместе, и, по информации Агентства, правило одинаково действует для резидентов и нерезидентов. Деньги выдают в 57 отделениях Poštanska štedionica по всей стране, из них 31 в Белграде; есть отдельный офис на улице Kraljice Marije, 3, и онлайн-запись на конкретное время. С собой нужны паспорт или ID-карта и подтверждение счёта: договор, сберкнижка или карта банка. Можно получить наличные или перевод на счёт в другом банке. Предприниматели (в том числе на паушале) получают деньги только переводом, и их бизнес-счёт застрахован отдельно от личного. Суммы сверх 50 000 евро нужно заявить в Хозяйственный суд в течение 120 дней после публикации объявления о банкротстве. Кредиты Alta banka платить нужно и дальше. Если вы выбираете банк в Сербии, держите на одном банке не больше застрахованного лимита.",
+]},
+"en": {
+"title": "Alta banka depositors have had more than 80% of insured money back: how to claim the rest if you haven't yet",
+"desc": "Banka Poštanska štedionica has paid EUR 272.77 million to clients of the failed Alta banka. Deposits up to EUR 50,000 are insured, including those of non-residents. The final auction of its subsidiary bank in Bitola is held on 7 December.",
+"keywords": "Alta banka, Alta banka bankruptcy, Serbia deposit payout, Poštanska štedionica, Serbia Deposit Insurance Agency, deposit insurance EUR 50,000, banks in Serbia for foreigners, Serbia news",
+"body": [
+"Payouts of insured deposits to clients of Alta banka, which is in bankruptcy, have passed 80%. According to Banka Poštanska štedionica figures as of 17:00 on 5 December, reported by Euronews Srbija and Tanjug, clients have received RSD 1,469,876,065, or 83.48% of the money set aside for dinar payouts, and EUR 175,275,700, or 78.51% of the foreign-currency part. In total that is EUR 272.77 million.",
+"## How we got here",
+"At the end of October the National Bank of Serbia revoked Alta banka's licence, saying its financial condition had deteriorated significantly and threatened depositors' interests. On 3 November the Commercial Court in Belgrade opened bankruptcy proceedings, with the Deposit Insurance Agency as administrator. Payouts through Poštanska štedionica began on 13 November.",
+"On 7 December the Macedonian Stock Exchange holds the sixth and last scheduled auction for 95.3% of the shares in its subsidiary, Alta banka AD Bitola. The National Bank of North Macedonia is selling the stake on an all-or-nothing basis, with the starting price cut to about EUR 13.4 million. Only Komercijalna banka Skopje has publicly announced it will take part.",
+"## What it means for people living in Serbia",
+"If you had an account or deposit with Alta banka and haven't collected your money yet, do it now. Deposits are insured up to EUR 50,000 per depositor across all accounts combined, and according to the Deposit Insurance Agency the rule applies equally to residents and non-residents. Payouts are made at 57 Poštanska štedionica branches nationwide, 31 of them in Belgrade, including a dedicated office at Kraljice Marije 3, and you can book a time slot online. Bring your passport or ID card and proof of the account, such as the contract, a savings book or your bank card. You can take cash or have the money transferred to an account at another bank. Sole traders, including those on the flat-rate pausal regime, are paid by transfer only, and their business account is insured separately from their personal one. Amounts above EUR 50,000 must be claimed at the Commercial Court within 120 days of the bankruptcy notice being published. Alta banka loans still have to be repaid. When choosing a bank in Serbia, keep no more than the insured limit with any one bank.",
+]}},
+{
+"slug": "serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026",
+"related": ["serbia-schools-kindergartens-foreigners-2026", "serbia-safety-emergency-numbers-2026", "serbia-health-insurance-rfzo-2026", "serbia-public-transport-taxi-driving-licence-2026", "serbia-ebs-pib-e-signature-documents-foreigners-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-07",
+"sources": [("Euronews Srbija: schools in several towns suspend classes or move online because of ice; esDnevnik back from 7 December, 6 Dec 2026", "https://www.euronews.rs/srbija/drustvo/255352/zbog-poledice-obustavljena-nastava-u-vise-gradova/vest"),
+            ("N1: no classes in Smederevska Palanka schools on Monday because of ice, 6 Dec 2026", "https://n1info.rs/vesti/zbog-poledice-u-ponedeljak-bez-nastave-u-skolama-u-smederevskoj-palanci/"),
+            ("Euronews Srbija / Tanjug: Belgrade ambulance service had 121 calls overnight, 20 for falls, 7 Dec 2026", "https://www.euronews.rs/srbija/drustvo/255377/beogradski-fakulteti-otkazali-nastavu-zbog-vremena/vest"),
+            ("N1 / Beta: AMSS warns of slippery roads, delays for lorries at borders, 7 Dec 2026", "https://n1info.rs/vesti/amss-klizavi-kolovozi-zbog-mraza-zadrzavanja-na-granici-za-teretna-vozila/"),
+            ("Euronews Srbija: freezing rain today, thaw from tomorrow, 7 Dec 2026", "https://www.euronews.rs/srbija/drustvo/255376/vremenska-prognoza-danas-ledena-kisa-od-sutra-otopljenje/vest")],
+"ru": {
+"title": "Гололёд в Сербии: часть школ и факультетов закрыта, esDnevnik вернулся только через eID, со вторника потепление",
+"desc": "7 декабря часть школ в Белграде и все школы Смедеревска-Паланки не работают из-за льда, несколько факультетов отменили занятия. Электронный дневник снова доступен, но только через национальную eID. Синоптики обещают плюсовую температуру со вторника.",
+"keywords": "гололёд Сербия, школы закрыты Белград, esDnevnik eID, ConsentID, погода Сербия декабрь 2026, ледяной дождь Белград, скорая помощь Белград падения, новости Сербии",
+"body": [
+"Ледяной дождь и гололёд, из-за которых 5 декабря в Сербии объявляли красный метеоалерт, продолжают влиять на жизнь в понедельник. Республиканский гидрометеоцентр (RHMZ) вечером 6 декабря предупредил о слабых осадках, мороси и снеге, которые будут замерзать на земле ночью и утром, сообщает Euronews Srbija.",
+"## Школы и университеты",
+"Штаб по чрезвычайным ситуациям Смедеревска-Паланки рекомендовал не проводить 7 декабря занятия во всех начальных и средних школах общины: ледяная корка образуется снова, несмотря на уборку. В Белграде без обычных уроков остались, в частности, школа «Павле Савич» в Миреве и «Никола Тесла» в Винче, а ученики школы «Иво Андрич» учатся онлайн. Географический, философский и филологический факультеты Белградского университета отменили занятия в зданиях. Министерство просвещения напомнило, что прервать учебный процесс из-за угрозы безопасности может местная власть, а если она не решит, то министр.",
+"С 7 декабря снова работает esDnevnik, но поэтапно: сначала для учителей, потом для родителей. Войти по логину и паролю больше нельзя, только через национальную электронную идентификацию eID с приложением ConsentID или по квалифицированному электронному сертификату.",
+"## Улицы и прогноз",
+"Белградская скорая помощь, по данным Tanjug, за ночь приняла 121 вызов, 20 выездов были на улицу, чаще всего из-за падений на льду, а в воскресенье — 195 выездов, из них 54 на улице. AMSS предупреждает о скользких дорогах и задержках для грузовиков на границах. Синоптик Любица Гойкович сказала Euronews Srbija, что 7 декабря ещё ожидается ледяной дождь в центральных и южных районах, со вторника начнётся потепление, а с середины недели ночью снова возможны смешанные осадки.",
+"## Что это значит для живущих в Сербии",
+"Родителям: следите за сообщениями школы в Viber-группах и Google Classroom, решение о занятиях принимают день в день. Для входа в esDnevnik теперь нужна eID с приложением ConsentID или квалифицированный электронный сертификат. Иностранец с личным номером (ЕБС) может получить такой сертификат, например в Pošta Srbije, лучше сделать это заранее. На улице выбирайте обувь с нескользящей подошвой и обходите ступени и спуски Врачара и Дорчола. При падении и травме звоните в скорую по номеру 194. Если едете за границу на машине, учитывайте очереди на пунктах пропуска.",
+]},
+"en": {
+"title": "Ice in Serbia: some schools and faculties shut, esDnevnik back but eID-only, thaw from Tuesday",
+"desc": "On 7 December some Belgrade schools and every school in Smederevska Palanka are closed because of ice, and several faculties have cancelled classes. The esDnevnik e-register is back, but only through the national eID. Forecasters expect temperatures above zero from Tuesday.",
+"keywords": "black ice Serbia, schools closed Belgrade, esDnevnik eID, ConsentID, Serbia weather December 2026, freezing rain Belgrade, Belgrade ambulance falls, Serbia news",
+"body": [
+"The freezing rain and black ice that brought a red weather alert to Serbia on 5 December are still disrupting life on Monday. On the evening of 6 December the national weather service RHMZ warned of light precipitation, drizzle and snow freezing on the ground overnight and in the morning, Euronews Srbija reported.",
+"## Schools and universities",
+"The emergency headquarters in Smederevska Palanka recommended suspending classes in all primary and secondary schools in the municipality on 7 December, because the ice keeps re-forming despite clearing work. In Belgrade, the Pavle Savić school in Mirijevo and the Nikola Tesla school in Vinča cancelled regular lessons, and pupils at the Ivo Andrić school are learning online. The Faculties of Geography, Philosophy and Philology at the University of Belgrade cancelled classes in their buildings. The Education Ministry pointed out that local authorities can suspend teaching when safety is at risk, and the minister can decide if they do not.",
+"The esDnevnik electronic school register is back from 7 December, in stages: first for teachers, then for parents. You can no longer log in with a username and password, only through the national eID system with the ConsentID app or with a qualified electronic certificate.",
+"## Streets and forecast",
+"Belgrade's ambulance service told Tanjug it had 121 calls overnight, 20 of them to public places, mostly for falls on ice, after 195 call-outs on Sunday, 54 of them in public places. The motoring association AMSS warns of slippery roads and delays for lorries at border crossings. Meteorologist Ljubica Gojković told Euronews Srbija that freezing rain is still expected in central and southern areas on 7 December, that a thaw begins on Tuesday, and that mixed precipitation is likely again at night from midweek.",
+"## What it means for people living in Serbia",
+"Parents: watch your school's Viber groups and Google Classroom, as decisions about classes are being made on the day. Logging in to esDnevnik now requires eID with ConsentID or a qualified electronic certificate. A foreigner with a personal number (EBS) can get such a certificate, for example from Pošta Srbije, so sort it out before you need it. Outside, wear shoes with non-slip soles and take care on the steps and slopes of Vračar and Dorćol. If you fall and are hurt, call the ambulance on 194. If you are driving abroad, allow for queues at border crossings.",
+]}},
+{
 "slug": "serbia-black-ice-red-alert-302-accidents-december-2026",
 "related": ["serbia-public-transport-taxi-driving-licence-2026", "serbia-safety-emergency-numbers-2026", "serbia-health-insurance-rfzo-2026", "serbia-belgrade-neighbourhoods-guide-2026"],
 "country": "serbia", "type": "news", "date": "2026-12-06",
@@ -359,7 +429,8 @@ ARTICLES = [
 ]
 
 IMG = {a["slug"]: "rs-belgrade" for a in ARTICLES}
-IMG.update({"serbia-black-ice-red-alert-302-accidents-december-2026": "rs-tram", "serbia-presidential-candidates-deadline-december-2026": "rs-assembly",
+IMG.update({"serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026": "rs-bank-building", "serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026": "rs-snow-library",
+ "serbia-black-ice-red-alert-302-accidents-december-2026": "rs-tram", "serbia-presidential-candidates-deadline-december-2026": "rs-assembly",
  "serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026": "rs-horgos", "serbia-presidential-election-27-december-2026": "rs-assembly",
  "serbia-arrests-russians-crypto-laundering-seva": "rs-usce", "serbia-no-sanctions-on-russia-cupic-gas": "rs-assembly",
  "serbia-survey-russian-community-attitudes": "rs-sava"})
