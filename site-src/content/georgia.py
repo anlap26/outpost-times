@@ -3,6 +3,110 @@ GEOSTAT_NOV = ("Geostat: Inflation Rate in Georgia, November 2026 (3 Dec 2026, P
 
 ARTICLES = [
 {
+"slug": "georgia-ukrainian-protesters-migration-detention-deportation-december-2026",
+"country": "georgia", "type": "news", "date": "2026-12-07",
+"sources": [("Civil Georgia: Two Ukrainians sent to Georgia's migration custody after serving their protest sentences, 6 Dec 2026", "https://civil.ge/archives/763117"),
+            ("OC Media: Some pro-European protesters leave prison while Ukrainians sent to detention facility, 4 Dec 2026", "https://oc-media.org/some-pro-european-protesters-leave-prison-while-ukrainians-sent-to-detention-facility/")],
+"ru": {
+"title": "Двух граждан Украины после двух лет тюрьмы в Грузии отправили в миграционный центр: им грозит выдворение",
+"desc": "Руслан Сиваков и Сергей Кухарчук отбыли сроки по делу о протестах 2024 года, но на свободу не вышли: Тбилисский городской суд разрешил держать их в центре временного размещения МВД три месяца, пока решается вопрос о депортации.",
+"keywords": "граждане Украины в Грузии, депортация из Грузии, миграционный департамент МВД Грузии, центр временного размещения, дело одиннадцати, протесты Тбилиси 2024, просроченный паспорт Грузия, новости Грузии",
+"body": [
+"Утром 4 декабря из Глданской тюрьмы № 8 в Тбилиси вышли девять человек, осуждённых по так называемому «делу одиннадцати» — одному из процессов над участниками проевропейских протестов ноября–декабря 2024 года. Среди них актёр Андро Чичинадзе и комик Онисе Цхададзе. Ещё двое фигурантов, 27-летние граждане Украины Руслан Сиваков и Сергей Кухарчук, тоже отбыли полный двухлетний срок, но домой не пошли: полиция передала их Миграционному департаменту МВД. Об этом пишут Civil Georgia и OC Media.",
+"## Что решил суд",
+"На заседаниях 5 и 6 декабря Тбилисский городской суд удовлетворил ходатайство Миграционного департамента и поместил обоих на три месяца в центр временного размещения МВД, пока решается вопрос об их выдворении. Представитель департамента, по словам адвоката Дарьи Самодуровой, ссылался на риск побега: у Сивакова судимость, нет постоянного места жительства, семьи в Грузии и паспорта. Защита предлагала более мягкую меру — регулярно отмечаться в полиции и жить по указанному адресу, но не успела получить письменное согласие собственника жилья. Решение собираются обжаловать в апелляционном суде.",
+"## Почему они не могут просто уехать",
+"По данным СМИ, действующих проездных документов нет ни у одного из них. Адвокат Самодурова рассказала TV Pirveli, что это граждане Украины, депортированные из России; Кухарчук, по её словам, попал в Грузию через российскую территорию после того, как его вывезли из Украины. Другой адвокат, Марина Месхи, заявила тому же каналу, что их украинские паспорта просрочены, а новые заграничные паспорта мужчинам за границей в условиях военного положения не выдают. По её оценке, в центре они могут провести до девяти месяцев, после чего, как она утверждает, их должны отпустить. МВД на запрос OC Media на момент публикации не ответило.",
+"Суд первой инстанции в сентябре 2025 года переквалифицировал обвинение с группового насилия на организацию групповых действий, нарушающих общественный порядок, или активное участие в них, и дал всем одиннадцати по два года. В апреле 2026 года апелляция оставила приговор в силе. Подсудимые вину не признали.",
+"## Что это значит для живущих в Грузии",
+"Для иностранца уголовный приговор в Грузии не заканчивается вместе со сроком: Миграционный департамент может сразу после освобождения добиваться выдворения и через суд держать человека в закрытом центре, пока это решается. Главное, что учёл суд, — отсутствие паспорта, адреса и семьи в стране. Поэтому гражданам Украины, России и Беларуси, которые живут в Грузии, стоит заранее следить за сроком действия загранпаспорта и не ждать, пока он истечёт: продление за рубежом занимает время, а у мужчин призывного возраста из Украины есть дополнительные ограничения. Держите под рукой договор аренды или другое подтверждение адреса. Если вас задержали, требуйте адвоката и сообщите в консульство своей страны.",
+]},
+"en": {
+"title": "Two Ukrainians held in Georgian migration detention after serving two years over the 2024 protests",
+"desc": "Ruslan Sivakov and Sergey Kukharchuk finished their sentences in the 2024 protest case but were not freed: Tbilisi City Court allowed the Interior Ministry to hold them for three months while their deportation is decided.",
+"keywords": "Ukrainian citizens in Georgia, deportation from Georgia, Georgia Migration Department, temporary accommodation centre, case of eleven, Tbilisi protests 2024, expired passport Georgia, Georgia news",
+"body": [
+"On the morning of 4 December nine people convicted in the so-called \"case of eleven\", one of the trials of participants in the pro-European protests of November and December 2024, walked out of Gldani Prison No 8 in Tbilisi. They included the actor Andro Chichinadze and the comedian Onise Tskhadadze. Two other defendants, Ukrainian citizens Ruslan Sivakov and Sergey Kukharchuk, both 27, had also served their full two-year sentences, but they did not go home: police handed them to the Interior Ministry's Migration Department, Civil Georgia and OC Media reported.",
+"## What the court decided",
+"At hearings on 5 and 6 December, Tbilisi City Court granted the Migration Department's request and placed both men in the ministry's temporary accommodation centre for three months while their expulsion is decided. According to lawyer Daria Samodurova, the department argued there was a flight risk because Sivakov has a criminal record, no permanent home, no family in Georgia and no passport. The defence offered a lighter measure, regular reporting to police and living at a stated address, but did not have time to get the property owner's written consent. They plan to appeal.",
+"## Why they cannot simply leave",
+"According to media reports, neither man holds a valid travel document. Samodurova told TV Pirveli the two are Ukrainian citizens who had been deported from Russia, and that Kukharchuk reached Georgia through Russian territory after being taken out of Ukraine. Another lawyer, Marina Meskhi, told the same channel that their Ukrainian passports have expired and that, under martial law, Ukraine does not issue new international passports to men abroad. She expects they could be held for up to nine months, after which, she says, they must be released. The Interior Ministry had not answered OC Media's questions at the time of publication.",
+"In September 2025 the trial court downgraded the charge from group violence to organising or actively taking part in group actions that disrupt public order and sentenced all eleven to two years. The appeals court upheld the verdict in April 2026. The defendants pleaded not guilty.",
+"## What it means for people living in Georgia",
+"For a foreign national, a criminal sentence in Georgia does not necessarily end at the prison gate: the Migration Department can seek expulsion as soon as the term is served and ask a court to hold the person in a closed centre in the meantime. What weighed with the court here was the lack of a passport, an address and family in the country. If you are a Ukrainian, Russian or Belarusian citizen living in Georgia, keep an eye on your passport's expiry date and start renewing it well before it runs out, because renewals abroad take time and Ukrainian men of conscription age face extra restrictions. Keep a lease or other proof of address to hand. If you are detained, ask for a lawyer and contact your country's consulate.",
+]},
+"related": ["georgia-residence-permit-types-2026", "georgia-entry-rules-visa-free-year-insurance-2026", "georgia-documents-tax-id-personal-number-apostille-2026", "georgia-safety-scams-emergency-112-2026", "georgia-renting-apartment-tbilisi-batumi-2026", "tbilisi-living-guide-neighbourhoods-2026"]
+},
+{
+"slug": "georgia-average-salary-business-sector-q3-2026-geostat",
+"country": "georgia", "type": "news", "date": "2026-12-07",
+"sources": [("Geostat: Activities of Enterprises (III Quarter, 2026), 4 Dec 2026, PDF", "https://geostat.ge/media/84635/Activities-of-Enterprises---%28III-Quarter%2C-2026%29.pdf"),
+            ("BM.ge: Employment and wages in Georgia's business sector increased in 3Q26, 4 Dec 2026", "https://bm.ge/en/news/employment-and-wages-in-georgias-business-sector-increased-in-3q26-geostat"),
+            GEOSTAT_NOV],
+"ru": {
+"title": "Средняя зарплата в бизнес-секторе Грузии выросла до 2 612 лари: данные Geostat за третий квартал",
+"desc": "В июле–сентябре 2026 года работники частных компаний в Грузии получали в среднем 2 611,8 лари в месяц, на 190,9 лари больше, чем годом раньше. В средних компаниях платят больше всего, две трети занятых работают в Тбилиси.",
+"keywords": "средняя зарплата Грузия 2026, зарплата в Тбилиси, Geostat зарплаты, бизнес-сектор Грузии, работа в Грузии, сколько платят в Грузии, лари, новости Грузии",
+"body": [
+"Национальная служба статистики Грузии (Geostat) 4 декабря опубликовала данные о работе предприятий за третий квартал 2026 года. Средняя ежемесячная зарплата наёмного работника в бизнес-секторе составила 2 611,8 лари. Это на 190,9 лари, или примерно на 7,9%, больше, чем в июле–сентябре 2025 года. Для сравнения: во втором квартале этого года, по данным той же службы, было 2 471,5 лари.",
+"## Кто сколько получает",
+"Женщины в бизнес-секторе получали в среднем 2 051,6 лари, на 204,8 лари больше, чем годом раньше. Разрыв с общей средней всё ещё заметный, хотя зарплаты женщин растут быстрее. По размеру компаний картина такая: в крупном бизнесе в среднем 2 622,6 лари, в среднем — 3 036,6 лари, в малом — 2 354,3 лари.",
+"## Где работают",
+"В среднем в бизнес-секторе было занято 845 тысяч человек, на 3,7% больше, чем год назад; из них 787,5 тысячи — наёмные работники. 43,8% занятых — женщины. Больше всего людей работает в торговле (29,7%), промышленности (11%) и здравоохранении и социальной помощи (8,9%), дальше идут строительство, транспорт, IT и связь, гостиницы и рестораны. На Тбилиси приходится 65,4% всех занятых, на Аджарию — 10%, на Имерети — 6,2%. Расходы компаний на персонал выросли на 12% и достигли 6,3 млрд лари, оборот бизнес-сектора — 74,1 млрд лари (+14,6%).",
+"## Что это значит для живущих в Грузии",
+"Номинальный рост зарплат около 8% в год опережает общую инфляцию: в ноябре она, по данным Geostat, составила 5,9%. Но аренда за год подорожала на 12,1%, так что тем, кто снимает жильё, прибавка почти не заметна. Если вы ищете работу у грузинского работодателя или договариваетесь о зарплате, ориентир для частного сектора — около 2 600 лари в месяц до вычета 20% подоходного налога; в IT и финансах обычно платят больше. Помните, что с 1 марта 2026 года иностранцам для работы в Грузии нужно отдельное право на трудовую деятельность, а работодатель должен его проверить. Тем, кто работает удалённо на зарубежного заказчика, эти цифры полезны для сравнения местного рынка и стоимости жизни.",
+]},
+"en": {
+"title": "Average pay in Georgia's business sector rises to GEL 2,612: Geostat's third-quarter figures",
+"desc": "In July–September 2026 employees of private companies in Georgia earned GEL 2,611.8 a month on average, GEL 190.9 more than a year earlier. Medium-sized firms pay the most, and two thirds of jobs are in Tbilisi.",
+"keywords": "average salary Georgia 2026, salary in Tbilisi, Geostat wages, Georgia business sector, working in Georgia, how much people earn in Georgia, lari, Georgia news",
+"body": [
+"Georgia's National Statistics Office (Geostat) published its third-quarter 2026 business activity data on 4 December. The average monthly pay of an employee in the business sector was GEL 2,611.8, up GEL 190.9, or about 7.9%, on July–September 2025. In the second quarter of this year, the same office put the figure at GEL 2,471.5.",
+"## Who earns what",
+"Women in the business sector earned GEL 2,051.6 a month on average, GEL 204.8 more than a year earlier. The gap with the overall average is still wide, although women's pay is rising faster. By company size, large businesses paid GEL 2,622.6 on average, medium-sized ones GEL 3,036.6 and small ones GEL 2,354.3.",
+"## Where people work",
+"The business sector employed 845,000 people on average, 3.7% more than a year ago, of whom 787,500 were hired employees. Women made up 43.8% of the workforce. Trade accounted for the largest share of jobs (29.7%), followed by manufacturing (11%) and health and social work (8.9%), then construction, transport, IT and communications, and hotels and restaurants. Tbilisi has 65.4% of all business-sector jobs, Adjara 10% and Imereti 6.2%. Companies' spending on staff rose 12% to GEL 6.3 billion, and business-sector turnover reached GEL 74.1 billion (+14.6%).",
+"## What it means for people living in Georgia",
+"Nominal pay growth of around 8% a year is ahead of overall inflation, which Geostat put at 5.9% in November. Rents, however, rose 12.1% over the year, so tenants will barely feel the increase. If you are looking for a job with a Georgian employer or negotiating a salary, the private-sector benchmark is about GEL 2,600 a month before the 20% income tax, and IT and finance usually pay more. Remember that since 1 March 2026 foreigners need a separate right to work to be employed in Georgia, and employers have to check it. If you work remotely for a client abroad, the figures are a useful yardstick for the local job market and the cost of living.",
+]},
+"related": ["georgia-work-permit-right-to-work-2026", "georgia-cost-of-living-2026", "georgia-tax-residency-183-days-income-tax-2026", "georgia-remote-work-digital-nomads-it-2026", "georgia-renting-apartment-tbilisi-batumi-2026", "tbilisi-living-guide-neighbourhoods-2026"]
+},
+{
+"slug": "georgia-health-insurance-boom-expats-mandatory-tourist-insurance-2026",
+"country": "georgia", "type": "news", "date": "2026-12-07",
+"sources": [("Commersant.ge: health insurance premiums up 21% in nine months, Insurance State Supervision Service data, Dec 2026", "https://commersant.ge/news/society/janmrtelobis-dazghvevis-sakheobashi-moziduli-premia-21-it-gaizarda-bazris-nakhevari-2-kompanias-uchiravs"),
+            ("BM.ge: Expats in Georgia drive growth in health insurance market, 4 Dec 2026", "https://bm.ge/en/news/expats-in-georgia-drive-growth-in-health-insurance-market"),
+            ("BM.ge: Health insurance premiums rise by 14.7% in H1 2026, 31 Aug 2026", "https://bm.ge/en/news/health-insurance-premiums-rise-by-147-in-h1-2026"),
+            ("Bizzone: expats' contribution to the growth of Georgia's insurance sector, 3 Dec 2026", "https://www.bizzone.info/uncategorized/%d0%ba%d0%b0%d0%ba%d0%be%d0%b2-%d0%b2%d0%ba%d0%bb%d0%b0%d0%b4-%d1%8d%d0%ba%d1%81%d0%bf%d0%b0%d1%82%d0%be%d0%b2-%d0%b2-%d1%80%d0%be%d1%81%d1%82-%d1%81%d1%82%d1%80%d0%b0%d1%85%d0%be%d0%b2%d0%be%d0%b3/")],
+"ru": {
+"title": "Иностранцы в Грузии массово покупают медицинскую страховку: рынок вырос на 21% после введения обязательного полиса на въезде",
+"desc": "За девять месяцев 2026 года страховщики собрали 578 млн лари по медицинскому страхованию, на 21% больше, чем годом раньше. Компании объясняют рост спросом экспатов, которые вместо туристического полиса берут полноценную медстраховку.",
+"keywords": "медицинская страховка Грузия, страховка для иностранцев в Грузии, обязательная страховка на въезде в Грузию, Imedi L, GPI, Ardi, медицинское страхование экспатов, новости Грузии",
+"body": [
+"Медицинское страхование в Грузии в 2026 году растёт быстрее остального страхового рынка, и заметную часть этого роста дают иностранцы, которые живут в стране. По данным Службы государственного надзора за страхованием, которые приводит Commersant.ge, за девять месяцев года компании собрали по медицинскому страхованию 578 млн лари премий, примерно на 21% больше, чем за тот же период 2025 года. На 30 сентября действовало 834 707 полисов против 782 035 годом раньше.",
+"## Что говорят страховщики",
+"Медицинский директор GPI Holding Бесик Пественидзе рассказал BMG и Bizzone, что розничные премии компании выросли примерно на 40%. Одну из причин он видит в обязательном туристическом страховании, которое Грузия ввела с 1 января 2026 года: долгосрочно живущие в стране иностранцы стали покупать не минимальный туристический полис, а полноценную медстраховку с высокими лимитами. Глава «Арди» Михаил Джапаридзе говорит, что за девять месяцев выдано на 50 тысяч медицинских полисов больше, чем годом раньше, и большая часть — розничные: иностранцы выбирают продукты с плановой помощью, а не только с неотложной.",
+"## Кто лидирует",
+"Крупнейший игрок на рынке медстрахования — «Имеди Эль» (158,8 млн лари, 28%), за ним GPI (104 млн, 18%), «Арди» (94,3 млн, 16%), «ТиБиСи Страхование» (53 млн, 9%) и «Бенефит» (45 млн, 8%). Весь страховой рынок за девять месяцев собрал около 1,3 млрд лари, на 15% больше, чем годом ранее, чистая прибыль отрасли — 130 млн лари.",
+"## Что это значит для живущих в Грузии",
+"На границе пограничная полиция может проверить туристическую страховку со страховой суммой не меньше 30 000 лари на весь срок пребывания. Но такой полис покрывает только экстренную помощь: плановые визиты к врачу, анализы, лечение хронических болезней и роды в него обычно не входят. Если вы живёте в Грузии постоянно, сравните годовые розничные программы нескольких компаний: смотрите на лимит, долю оплаты за амбулаторную помощь, список клиник и лекарств, период ожидания и исключения для уже имеющихся болезней. Цены растут: в первом полугодии средняя премия в месяц на один действующий полис, по данным надзора, выросла на 14,7%. Возите подтверждение страховки с собой при каждом въезде: без полиса могут отказать во въезде.",
+]},
+"en": {
+"title": "Foreigners in Georgia are buying health insurance in record numbers: the market is up 21% since mandatory entry cover",
+"desc": "Insurers collected GEL 578 million in health insurance premiums in the first nine months of 2026, 21% more than a year earlier. They credit long-term expats who buy full health cover instead of a basic travel policy.",
+"keywords": "health insurance Georgia, insurance for foreigners in Georgia, mandatory travel insurance Georgia entry, Imedi L, GPI, Ardi, expat health insurance Georgia, Georgia news",
+"body": [
+"Health insurance is growing faster than the rest of Georgia's insurance market in 2026, and foreigners living in the country account for a noticeable part of the increase. According to Insurance State Supervision Service data reported by Commersant.ge, insurers collected GEL 578 million in health premiums in the first nine months of the year, about 21% more than in the same period of 2025. On 30 September there were 834,707 active health policies, against 782,035 a year earlier.",
+"## What the insurers say",
+"GPI Holding's medical director Besik Pestvenidze told BMG and Bizzone that the company's retail premiums rose by about 40%. He links part of this to the mandatory travel insurance Georgia introduced on 1 January 2026: long-term foreign residents started buying full health cover with high limits instead of a minimal travel policy. Ardi's chief executive Mikheil Japaridze said insurers issued 50,000 more health policies in nine months than a year earlier, most of them retail, as foreigners chose products that include planned care rather than emergencies only.",
+"## Who leads the market",
+"The largest health insurer is Imedi L (GEL 158.8 million, 28%), followed by GPI (GEL 104 million, 18%), Ardi (GEL 94.3 million, 16%), TBC Insurance (GEL 53 million, 9%) and Benefit (GEL 45 million, 8%). The insurance market as a whole collected about GEL 1.3 billion in nine months, 15% more than a year earlier, and the industry's net profit was GEL 130 million.",
+"## What it means for people living in Georgia",
+"Border police can check for travel insurance with cover of at least GEL 30,000 for the whole stay. But such a policy only pays for emergencies: routine doctor visits, tests, treatment of chronic conditions and childbirth are usually excluded. If you live in Georgia long term, compare annual retail plans from several insurers and look at the limit, the share of outpatient costs covered, the list of clinics and medicines, waiting periods and exclusions for existing conditions. Prices are rising: in the first half of the year the average monthly premium per active policy rose 14.7%, according to the supervisor's data. Carry proof of your cover every time you enter: without a policy you can be refused entry.",
+]},
+"related": ["georgia-healthcare-insurance-clinics-2026", "georgia-entry-rules-visa-free-year-insurance-2026", "georgia-pharmacies-prescriptions-2026", "georgia-cost-of-living-2026", "tbilisi-living-guide-neighbourhoods-2026", "batumi-living-guide-2026"]
+},
+{
 "slug": "tbilisi-rustaveli-avenue-reopened-defects-december-2026",
 "country": "georgia", "type": "news", "date": "2026-12-06",
 "sources": [("Civil Georgia: Mayor Kaladze seen grabbing activist during argument over Rustaveli Avenue renovation, 3 Dec 2026", "https://civil.ge/archives/762839"),
@@ -136,6 +240,9 @@ ARTICLES = [
 },
 ]
 
-IMG = {"tbilisi-rustaveli-avenue-reopened-defects-december-2026": "ge-rustaveli",
+IMG = {"georgia-ukrainian-protesters-migration-detention-deportation-december-2026": "ge-mia",
+       "georgia-average-salary-business-sector-q3-2026-geostat": "ge-saburtalo",
+       "georgia-health-insurance-boom-expats-mandatory-tourist-insurance-2026": "ge-hospital",
+       "tbilisi-rustaveli-avenue-reopened-defects-december-2026": "ge-rustaveli",
        "georgia-fuel-prices-fall-december-2026": "ge-tbilisi",
        "georgia-inflation-november-2026-transport-rent-prices": "ge-tklapi"}
