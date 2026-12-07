@@ -44,8 +44,14 @@ ALT = {
  "br-esplanada": ("Эспланада министерств в Бразилиа", "Esplanada dos Ministérios, Brasília"),
  "br-metro-rush": ("Пассажиры в час пик на станции Пиньейрус в Сан-Паулу", "Evening rush hour at Pinheiros station, São Paulo"),
  "br-passport": ("Бразильский паспорт (архивное фото)", "A Brazilian passport (archive photo)"),
+ "br-amazon-fire": ("Бригада Prevfogo осматривает выгоревший участок леса в Амазонии (архивное фото)", "Prevfogo firefighters inspect a burnt patch of Amazon forest (archive photo)"),
+ "br-smartphone": ("Смартфон в руке (иллюстрация)", "A smartphone in hand (illustration)"),
+ "br-storm-parana": ("Грозовые тучи над полями в штате Парана (архивное фото)", "Storm clouds over farmland in Paraná (archive photo)"),
+ "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-inmet-storm-alert-monday-two-cyclones-december-2026": "br-storm-parana", "brazil-amazon-fires-smoke-santarem-emergency-december-2026": "br-amazon-fire",
+ "brazil-online-betting-ban-lula-survey-mp-1394": "br-smartphone", "brazil-womens-world-cup-2027-mascot-draw-tickets": "br-maracana",
  "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",
  "pretoria-where-to-live-districts-embassy-belt-2026": "pta-jacaranda", "pretoria-rent-cost-of-living-2026": "pta-menlyn", "pretoria-embassies-home-affairs-vfs-visa-offices-2026": "pta-brooklyn",
  "kenya-eta-class-n-digital-nomad-permit-russians-2026": "kenya", "nairobi-cost-of-living-rent-2026": "kenya", "kenya-money-cards-transfers-russians-2026": "kenya", "kenya-healthcare-insurance-nairobi-hospitals-2026": "kenya", "kenya-safety-best-areas-nairobi-mombasa-diani-2026": "kenya",

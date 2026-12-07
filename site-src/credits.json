@@ -2310,5 +2310,37 @@
     "artist": "Olga Ernst",
     "page": "https://commons.wikimedia.org/wiki/File:Cedar_Coffee_Roasters,_Woodstock_(Cape_Town).jpg",
     "query": "Cedar Coffee Roasters, Woodstock (Cape Town).jpg"
+  },
+  "br-amazon-fire": {
+    "file": "Desmatamento e Queimdas 2020 (50223723413).jpg",
+    "lic": "CC BY 2.0",
+    "lic_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Bruno Kelly / Amazônia Real",
+    "page": "https://commons.wikimedia.org/wiki/File:Desmatamento_e_Queimdas_2020_(50223723413).jpg",
+    "query": "Desmatamento e Queimdas 2020 (5022372341"
+  },
+  "br-smartphone": {
+    "file": "Smartphone-mobile-hand-technology-internet-finger.jpg",
+    "lic": "CC0",
+    "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Unknown author",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone-mobile-hand-technology-internet-finger.jpg",
+    "query": "Smartphone-mobile-hand-technology-intern"
+  },
+  "br-storm-parana": {
+    "file": "Tempestade sobre o Assentamento Contestado.JPG",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Rgwuestefeld",
+    "page": "https://commons.wikimedia.org/wiki/File:Tempestade_sobre_o_Assentamento_Contestado.JPG",
+    "query": "Tempestade sobre o Assentamento Contesta"
+  },
+  "br-maracana": {
+    "file": "Estádio Maracanã 2.jpg",
+    "lic": "CC BY-SA 4.0",
+    "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Diego Baravelli",
+    "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Maracan%C3%A3_2.jpg",
+    "query": "Estádio Maracanã 2"
   }
 }
