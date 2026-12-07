@@ -194,6 +194,12 @@
       "post_id": "122095364733579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-cpf-how-to-get-abroad-2026/": {
+      "at": "2026-12-07T05:40:46Z",
+      "bucket": "new",
+      "post_id": "122096094051579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-dollar-above-5-70-fiscal-package-monday/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -443,7 +449,7 @@
     },
     "2026-12-07": {
       "backlog": 0,
-      "new": 0,
+      "new": 1,
       "news": 4
     }
   }
