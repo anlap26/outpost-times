@@ -260,6 +260,12 @@
       "post_id": "122096089551579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-investor-visa-property-business-2026/": {
+      "at": "2026-12-08T11:48:06Z",
+      "bucket": "new",
+      "post_id": "122097080169579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-mp-1404-airlines-credit-fuel-fares/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -616,7 +622,7 @@
     },
     "2026-12-08": {
       "backlog": 2,
-      "new": 3,
+      "new": 4,
       "news": 2
     }
   }
