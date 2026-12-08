@@ -554,6 +554,12 @@
       "post_id": "122095432935579274",
       "status": "sent"
     },
+    "/ru/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
+      "at": "2026-12-08T05:40:17Z",
+      "bucket": "news",
+      "post_id": "122096904117579274",
+      "status": "sent"
+    },
     "/ru/world/world-in-2027-expat-forecast/": {
       "at": "2026-12-06T14:39:15Z",
       "bucket": "backlog",
@@ -571,6 +577,11 @@
       "backlog": 4,
       "new": 4,
       "news": 17
+    },
+    "2026-12-08": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
