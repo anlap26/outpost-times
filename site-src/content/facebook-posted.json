@@ -566,6 +566,12 @@
       "post_id": "122095432935579274",
       "status": "sent"
     },
+    "/ru/world/el-nino-strongest-since-1950-wmo-december-2026/": {
+      "at": "2026-12-08T08:26:49Z",
+      "bucket": "backlog",
+      "post_id": "122096969901579274",
+      "status": "sent"
+    },
     "/ru/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
       "at": "2026-12-08T05:40:17Z",
       "bucket": "news",
@@ -597,7 +603,7 @@
       "news": 17
     },
     "2026-12-08": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 2,
       "news": 2
     }
