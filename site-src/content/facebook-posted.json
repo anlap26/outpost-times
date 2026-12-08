@@ -578,6 +578,12 @@
       "post_id": "122096969901579274",
       "status": "sent"
     },
+    "/ru/world/gaza-stabilization-force-500-troops-within-60-days-december-2026/": {
+      "at": "2026-12-08T10:04:28Z",
+      "bucket": "backlog",
+      "post_id": "122097027537579274",
+      "status": "sent"
+    },
     "/ru/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
       "at": "2026-12-08T05:40:17Z",
       "bucket": "news",
@@ -609,7 +615,7 @@
       "news": 17
     },
     "2026-12-08": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 3,
       "news": 2
     }
