@@ -242,6 +242,12 @@
       "post_id": "122096905857579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026/": {
+      "at": "2026-12-08T08:26:49Z",
+      "bucket": "new",
+      "post_id": "122096967843579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -592,7 +598,7 @@
     },
     "2026-12-08": {
       "backlog": 0,
-      "new": 1,
+      "new": 2,
       "news": 2
     }
   }
