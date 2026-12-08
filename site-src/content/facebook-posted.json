@@ -248,6 +248,12 @@
       "post_id": "122096967843579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-healthcare-sus-private-health-plans-2026/": {
+      "at": "2026-12-08T10:04:28Z",
+      "bucket": "new",
+      "post_id": "122097024801579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -604,7 +610,7 @@
     },
     "2026-12-08": {
       "backlog": 1,
-      "new": 2,
+      "new": 3,
       "news": 2
     }
   }
