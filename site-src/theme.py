@@ -2,6 +2,8 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "world-hormuz": ("Суда у побережья Бендер-Аббаса в Персидском заливе", "Ships off the coast of Bandar Abbas in the Persian Gulf"),
+ "world-uk-teens-phone": ("Ребёнок смотрит в смартфон", "A child looking at a smartphone"),
  "am-yerevan": ("Ереван и гора Арарат, вид с Каскада", "Yerevan skyline and Mount Ararat seen from the Cascade"),
  "am-parliament": ("Здание Национального собрания Армении в Ереване", "The National Assembly building in Yerevan"),
  "am-winter-road": ("Заснеженные холмы Котайкской области по дороге в Гегард", "Snow-covered hills in Kotayk province on the road to Geghard"),
@@ -55,6 +57,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026": "world-hormuz", "uk-social-media-ban-under-16s-26-may-2027": "world-uk-teens-phone",
  "brazil-inmet-storm-alert-monday-two-cyclones-december-2026": "br-storm-parana", "brazil-amazon-fires-smoke-santarem-emergency-december-2026": "br-amazon-fire",
  "brazil-online-betting-ban-lula-survey-mp-1394": "br-smartphone", "brazil-womens-world-cup-2027-mascot-draw-tickets": "br-maracana",
  "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",

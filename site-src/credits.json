@@ -2430,5 +2430,21 @@
   "artist": "ClauH0288",
   "page": "https://commons.wikimedia.org/wiki/File:Plaza_Gerardo_Barrios_Remodelada.JPG",
   "query": "Plaza Gerardo Barrios San Salvador"
+ },
+ "world-uk-teens-phone": {
+  "file": "Boysmartphone.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Andi Graf",
+  "page": "https://commons.wikimedia.org/wiki/File:Boysmartphone.jpg",
+  "query": "child using smartphone"
+ },
+ "world-hormuz": {
+  "file": "Bandar-e-Abbas coast.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ivan Mlinaric from Slovenia",
+  "page": "https://commons.wikimedia.org/wiki/File:Bandar-e-Abbas_coast.jpg",
+  "query": "Bandar Abbas coast ships Strait of Hormuz"
  }
 }
