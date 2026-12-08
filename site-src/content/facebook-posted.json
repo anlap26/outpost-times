@@ -608,6 +608,12 @@
       "post_id": "122096904705579274",
       "status": "sent"
     },
+    "/ru/world/venezuela-earthquake-recovery-22-billion-december-2026/": {
+      "at": "2026-12-08T14:54:33Z",
+      "bucket": "backlog",
+      "post_id": "122097187923579274",
+      "status": "sent"
+    },
     "/ru/world/world-in-2027-expat-forecast/": {
       "at": "2026-12-06T14:39:15Z",
       "bucket": "backlog",
@@ -627,7 +633,7 @@
       "news": 17
     },
     "2026-12-08": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 4,
       "news": 2
     }
