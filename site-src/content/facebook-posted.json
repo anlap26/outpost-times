@@ -596,6 +596,12 @@
       "post_id": "122096904117579274",
       "status": "sent"
     },
+    "/ru/world/nepal-declares-3915-missing-dead-flood-toll-5366-december-2026/": {
+      "at": "2026-12-08T11:48:06Z",
+      "bucket": "backlog",
+      "post_id": "122097082245579274",
+      "status": "sent"
+    },
     "/ru/world/uk-social-media-ban-under-16s-26-may-2027/": {
       "at": "2026-12-08T05:40:17Z",
       "bucket": "news",
@@ -621,7 +627,7 @@
       "news": 17
     },
     "2026-12-08": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 4,
       "news": 2
     }
