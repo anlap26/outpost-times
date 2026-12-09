@@ -596,6 +596,12 @@
       "post_id": "122095571625579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-students-nominate-jugoslav-gasic-prime-minister-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098210653579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -730,7 +736,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 9
+      "news": 10
     }
   }
 }
