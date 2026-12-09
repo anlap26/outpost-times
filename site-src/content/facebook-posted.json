@@ -464,6 +464,12 @@
       "post_id": "122095417425579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098296903579274",
+      "status": "sent"
+    },
     "/ru/laos/laos-khammuan-revenue-growth-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -808,7 +814,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 20
+      "news": 21
     }
   }
 }
