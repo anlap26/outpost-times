@@ -488,6 +488,12 @@
       "post_id": "122098207905579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098286955579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -784,7 +790,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 16
+      "news": 17
     }
   }
 }
