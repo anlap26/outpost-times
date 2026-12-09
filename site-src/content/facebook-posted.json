@@ -698,6 +698,12 @@
       "post_id": "122097027537579274",
       "status": "sent"
     },
+    "/ru/world/houthi-strike-riyadh-kingdom-tower-13-injured-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098214229579274",
+      "status": "sent"
+    },
     "/ru/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
       "at": "2026-12-08T05:40:17Z",
       "bucket": "news",
@@ -748,7 +754,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 12
+      "news": 13
     }
   }
 }
