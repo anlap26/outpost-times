@@ -488,6 +488,12 @@
       "post_id": "122098207905579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-el-al-marrakech-flights-21-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098288209579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -790,7 +796,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 17
+      "news": 18
     }
   }
 }
