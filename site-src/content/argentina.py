@@ -139,3 +139,6 @@ ARTICLES = [
 },
 ]
 IMG = {"argentina-2027-public-holidays-calendar-published": "ar-rosada", "buenos-aires-rent-november-2026-smallest-rise-since-2013": "ar-caminito", "buenos-aires-bus-subte-fares-december-2026": "ar-subte"}
+from ._dec9 import ARGENTINA
+ARTICLES.insert(0, ARGENTINA)
+IMG[ARGENTINA["slug"]] = "ar-rosada"

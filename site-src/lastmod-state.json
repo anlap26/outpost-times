@@ -1,11 +1,11 @@
 {
 "/": {
-"d": "2026-12-08",
-"h": "57386a35fe0c1798"
+"d": "2026-12-09",
+"h": "03dd03fed4b03448"
 },
 "/en/": {
-"d": "2026-12-08",
-"h": "6799eb82bc630247"
+"d": "2026-12-09",
+"h": "e3c61769df7e64c0"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -20,8 +20,12 @@
 "h": "ffece380f0351d22"
 },
 "/en/argentina/": {
-"d": "2026-12-06",
-"h": "290db8a3cb03d51d"
+"d": "2026-12-09",
+"h": "488359c21c854484"
+},
+"/en/argentina/argentina-milei-mercosur-will-not-break-up-december-2026/": {
+"d": "2026-12-09",
+"h": "ccec011855babc86"
 },
 "/en/armenia/": {
 "d": "2026-12-07",
@@ -34,6 +38,22 @@
 "/en/brazil/": {
 "d": "2026-12-07",
 "h": "63e4b700722503a3"
+},
+"/en/cambodia/": {
+"d": "2026-12-09",
+"h": "84a2173f447f37a3"
+},
+"/en/cambodia/cambodia-air-cambodia-vladivostok-phnom-penh-december-2026/": {
+"d": "2026-12-09",
+"h": "45d122bfbc215836"
+},
+"/en/cambodia/cambodia-entry-visa-earrival-cities-2026/": {
+"d": "2026-12-09",
+"h": "9c91ab2d8b2995ff"
+},
+"/en/cambodia/cambodia-thailand-border-50km-warning-december-2026/": {
+"d": "2026-12-09",
+"h": "7f4701904362a988"
 },
 "/en/contacts/": {
 "d": "2026-12-06",
@@ -56,24 +76,56 @@
 "h": "afae9c9ed514b23e"
 },
 "/en/georgia/": {
-"d": "2026-12-07",
-"h": "3fba04d40fc80a47"
+"d": "2026-12-09",
+"h": "811bc024e84c5884"
+},
+"/en/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
+"d": "2026-12-09",
+"h": "3446062e8541ce4e"
 },
 "/en/kenya/": {
 "d": "2026-12-06",
 "h": "f656604a04042316"
 },
+"/en/laos/": {
+"d": "2026-12-09",
+"h": "e9f1469b1688d14c"
+},
+"/en/laos/laos-visa-free-30-days-90-in-180-2026/": {
+"d": "2026-12-09",
+"h": "14a56bd66304e8f7"
+},
 "/en/latin-america/": {
 "d": "2026-12-06",
 "h": "3cbe87b9701cfad2"
+},
+"/en/malaysia/": {
+"d": "2026-12-09",
+"h": "26a63680ec0d86fd"
+},
+"/en/malaysia/malaysia-de-rantau-48-months-three-renewals-december-2026/": {
+"d": "2026-12-09",
+"h": "e1ebca8ce0126c67"
+},
+"/en/malaysia/malaysia-entry-visa-mdac-de-rantau-cities-2026/": {
+"d": "2026-12-09",
+"h": "6ed921a70374b64f"
+},
+"/en/malaysia/malaysia-ringgit-4-162-december-2026/": {
+"d": "2026-12-09",
+"h": "a2a0c6a95a55ed15"
 },
 "/en/morocco/": {
 "d": "2026-12-06",
 "h": "0309c4d4e09aaa85"
 },
 "/en/new-zealand/": {
-"d": "2026-12-07",
-"h": "d876ee91dd3f344c"
+"d": "2026-12-09",
+"h": "79c4bb9e3aa7efdf"
+},
+"/en/new-zealand/new-zealand-ocr-raised-to-3-percent-december-2026/": {
+"d": "2026-12-09",
+"h": "0586274fe965420c"
 },
 "/en/paraguay/": {
 "d": "2026-12-06",
@@ -84,12 +136,16 @@
 "h": "8213a951f7bc68a5"
 },
 "/en/serbia/": {
-"d": "2026-12-07",
-"h": "2f2972fe494a6726"
+"d": "2026-12-09",
+"h": "9fe674b8ffa470e4"
+},
+"/en/serbia/serbia-students-nominate-jugoslav-gasic-prime-minister-december-2026/": {
+"d": "2026-12-09",
+"h": "2b881eeed8191f3d"
 },
 "/en/south-africa/": {
-"d": "2026-12-06",
-"h": "283f14737f7bfdeb"
+"d": "2026-12-09",
+"h": "04262243c51e6d60"
 },
 "/en/south-africa/cape-town/": {
 "d": "2026-12-06",
@@ -102,6 +158,14 @@
 "/en/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "b166c2f07369c624"
+},
+"/en/south-africa/south-africa-ramaphosa-will-not-resign-december-2026/": {
+"d": "2026-12-09",
+"h": "cdb5eb7da867104a"
+},
+"/en/southeast-asia/": {
+"d": "2026-12-09",
+"h": "bd9894e013ad73ed"
 },
 "/en/tanzania/": {
 "d": "2026-12-06",
@@ -116,20 +180,24 @@
 "h": "61325a2e954d0576"
 },
 "/en/world/": {
-"d": "2026-12-08",
-"h": "dc0699267785aeaf"
+"d": "2026-12-09",
+"h": "41c0121baae08fc4"
 },
-"/en/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
-"d": "2026-12-08",
-"h": "75bb64aa8de5fe2d"
+"/en/world/afd-saxony-anhalt-siegmund-five-extra-votes-december-2026/": {
+"d": "2026-12-09",
+"h": "491671be01af79fd"
 },
-"/en/world/uk-social-media-ban-under-16s-26-may-2027/": {
-"d": "2026-12-08",
-"h": "b35d135d914a59cd"
+"/en/world/houthi-strike-riyadh-kingdom-tower-13-injured-december-2026/": {
+"d": "2026-12-09",
+"h": "37e459a0f63c13a2"
+},
+"/en/world/uk-man-denies-spying-foreign-office-iran-december-2026/": {
+"d": "2026-12-09",
+"h": "a3d2672958d9f779"
 },
 "/ru/": {
-"d": "2026-12-08",
-"h": "13929112f7f35de3"
+"d": "2026-12-09",
+"h": "d49067c02f35dbb7"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -144,8 +212,12 @@
 "h": "fb85ef3aa8475f7f"
 },
 "/ru/argentina/": {
-"d": "2026-12-06",
-"h": "e6898993b6f092eb"
+"d": "2026-12-09",
+"h": "2c0137e4caa35c08"
+},
+"/ru/argentina/argentina-milei-mercosur-will-not-break-up-december-2026/": {
+"d": "2026-12-09",
+"h": "ed238e7d1e9c6667"
 },
 "/ru/armenia/": {
 "d": "2026-12-07",
@@ -158,6 +230,22 @@
 "/ru/brazil/": {
 "d": "2026-12-07",
 "h": "1d367a8e43266912"
+},
+"/ru/cambodia/": {
+"d": "2026-12-09",
+"h": "6f6b2dc6e491d872"
+},
+"/ru/cambodia/cambodia-air-cambodia-vladivostok-phnom-penh-december-2026/": {
+"d": "2026-12-09",
+"h": "116418d4ca56632b"
+},
+"/ru/cambodia/cambodia-entry-visa-earrival-cities-2026/": {
+"d": "2026-12-09",
+"h": "7cc9109090e87296"
+},
+"/ru/cambodia/cambodia-thailand-border-50km-warning-december-2026/": {
+"d": "2026-12-09",
+"h": "166bf4e173cc5224"
 },
 "/ru/contacts/": {
 "d": "2026-12-06",
@@ -180,24 +268,56 @@
 "h": "44a26c72d87a4365"
 },
 "/ru/georgia/": {
-"d": "2026-12-07",
-"h": "cbc8507dfa71013f"
+"d": "2026-12-09",
+"h": "56bb764b12f171cc"
+},
+"/ru/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
+"d": "2026-12-09",
+"h": "99572956b0b9997d"
 },
 "/ru/kenya/": {
 "d": "2026-12-06",
 "h": "af6108d07769d153"
 },
+"/ru/laos/": {
+"d": "2026-12-09",
+"h": "bdd4de7a6840af84"
+},
+"/ru/laos/laos-visa-free-30-days-90-in-180-2026/": {
+"d": "2026-12-09",
+"h": "6dba10b79b892bdd"
+},
 "/ru/latin-america/": {
 "d": "2026-12-06",
 "h": "16b607002d146476"
+},
+"/ru/malaysia/": {
+"d": "2026-12-09",
+"h": "077d75479589d14e"
+},
+"/ru/malaysia/malaysia-de-rantau-48-months-three-renewals-december-2026/": {
+"d": "2026-12-09",
+"h": "0a3b1d60b1532ca8"
+},
+"/ru/malaysia/malaysia-entry-visa-mdac-de-rantau-cities-2026/": {
+"d": "2026-12-09",
+"h": "808870b41fb52451"
+},
+"/ru/malaysia/malaysia-ringgit-4-162-december-2026/": {
+"d": "2026-12-09",
+"h": "fb1b478bbaf46e84"
 },
 "/ru/morocco/": {
 "d": "2026-12-06",
 "h": "affd602a24af843e"
 },
 "/ru/new-zealand/": {
-"d": "2026-12-07",
-"h": "43e1d25934badd49"
+"d": "2026-12-09",
+"h": "008cb5523f037b6f"
+},
+"/ru/new-zealand/new-zealand-ocr-raised-to-3-percent-december-2026/": {
+"d": "2026-12-09",
+"h": "317730bf9132e4ae"
 },
 "/ru/paraguay/": {
 "d": "2026-12-06",
@@ -208,12 +328,16 @@
 "h": "ca1b694e6872ae30"
 },
 "/ru/serbia/": {
-"d": "2026-12-07",
-"h": "f24df5c8250a0e51"
+"d": "2026-12-09",
+"h": "4252640e15bd4b8c"
+},
+"/ru/serbia/serbia-students-nominate-jugoslav-gasic-prime-minister-december-2026/": {
+"d": "2026-12-09",
+"h": "2ffebd538227243a"
 },
 "/ru/south-africa/": {
-"d": "2026-12-06",
-"h": "febaaba42ec0802d"
+"d": "2026-12-09",
+"h": "12df3bfaed798af1"
 },
 "/ru/south-africa/cape-town/": {
 "d": "2026-12-06",
@@ -226,6 +350,14 @@
 "/ru/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "e56bd56a50eeba37"
+},
+"/ru/south-africa/south-africa-ramaphosa-will-not-resign-december-2026/": {
+"d": "2026-12-09",
+"h": "f77184b6a09fd0c7"
+},
+"/ru/southeast-asia/": {
+"d": "2026-12-09",
+"h": "fabe47bee2ba1ea8"
 },
 "/ru/tanzania/": {
 "d": "2026-12-06",
@@ -240,15 +372,19 @@
 "h": "7c562ae7ba3d4f2a"
 },
 "/ru/world/": {
-"d": "2026-12-08",
-"h": "ea9bb84ad5c30e9e"
+"d": "2026-12-09",
+"h": "ba5e23bc6ec9bff4"
 },
-"/ru/world/iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026/": {
-"d": "2026-12-08",
-"h": "5330eda1abba67c8"
+"/ru/world/afd-saxony-anhalt-siegmund-five-extra-votes-december-2026/": {
+"d": "2026-12-09",
+"h": "8d56322af901700c"
 },
-"/ru/world/uk-social-media-ban-under-16s-26-may-2027/": {
-"d": "2026-12-08",
-"h": "44012a0a6e393161"
+"/ru/world/houthi-strike-riyadh-kingdom-tower-13-injured-december-2026/": {
+"d": "2026-12-09",
+"h": "f5021993abd3c194"
+},
+"/ru/world/uk-man-denies-spying-foreign-office-iran-december-2026/": {
+"d": "2026-12-09",
+"h": "397222f362a8f7d8"
 }
 }

@@ -409,3 +409,6 @@ for _a in ARTICLES:
         _r, _e = _EXTRA[_a["slug"]]
         _a["ru"]["body"].append(_r)
         _a["en"]["body"].append(_e)
+from ._dec9 import NZ
+ARTICLES.insert(0, NZ)
+IMG[NZ["slug"]] = "nz-wellington"

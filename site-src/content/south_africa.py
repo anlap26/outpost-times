@@ -712,3 +712,5 @@ ARTICLES = [
   },
 },
 ]
+from ._dec9 import SA
+ARTICLES.insert(0, SA)

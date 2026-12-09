@@ -28,11 +28,24 @@ REGIONS = {
        ["Our guides to Latin American countries are collected here. For each country they are split into Moving, Living and Travel.",
         "Citizens of Russia, Ukraine and Belarus can enter many countries in the region without a visa, but the length of stay and requirements differ; our entry guides treat each passport separately and link to official sources.",
         "For moving with residence and later citizenship, people most often compare Brazil, Argentina, Uruguay and Paraguay; Belize appeals because English is its official language and it sits on the Caribbean."])),
+ "southeast-asia": dict(countries=["cambodia", "malaysia", "laos"],
+   ru=("Юго-Восточная Азия: Камбоджа, Малайзия и Лаос — въезд, жизнь и новости",
+       "Гайды и новости по Камбодже, Малайзии и Лаосу: визы и безвиз, карты прибытия, города, деньги и то, что меняется на этой неделе.",
+       "Камбоджа виза, Малайзия DE Rantau, Лаос безвиз 30 дней, Юго-Восточная Азия переезд, Пномпень, Куала-Лумпур, Вьентьян",
+       ["Здесь собраны гайды и новости по трём странам Юго-Восточной Азии: Камбодже, Малайзии и Лаосу.",
+        "Правила въезда для граждан России мы сверяем с текстами соглашений и сайтами МИД. Где правила для Украины или Беларуси в том же источнике не названы, мы так и пишем.",
+        "Для короткой поездки чаще сравнивают безвиз Лаоса и 30 дней в Малайзии. Для более долгого удалённого пребывания в Малайзии смотрите DE Rantau: это отдельный пропуск, а не продление туристического штампа."]),
+   en=("Southeast Asia: Cambodia, Malaysia and Laos — entry, daily life and news",
+       "Guides and news for Cambodia, Malaysia and Laos: visas and visa-free stays, arrival cards, cities, money and what changed this week.",
+       "Cambodia visa, Malaysia DE Rantau, Laos visa-free 30 days, Southeast Asia move, Phnom Penh, Kuala Lumpur, Vientiane",
+       ["Guides and news for three Southeast Asian countries are collected here: Cambodia, Malaysia and Laos.",
+        "We check entry rules for citizens of Russia against treaty texts and foreign-ministry sites. Where the same source does not name the rules for Ukraine or Belarus, we say so.",
+        "For a short trip, people often compare Laos's visa-free stay with 30 days in Malaysia. For a longer remote stay in Malaysia, look at DE Rantau: it is a separate pass, not an extension of a tourist stamp."])),
 }
 ALT = {"sv-cathedral": ("Кафедральный собор в центре Сан-Сальвадора", "Metropolitan Cathedral in central San Salvador")}
-REGION_IMG = {"el-salvador": "sv-cathedral"}
+REGION_IMG = {"el-salvador": "sv-cathedral", "cambodia": "kh-angkor", "malaysia": "my-klcc", "laos": "la-mekong"}
 REGION_OF = {c: r for r, v in REGIONS.items() for c in v["countries"]}
-NAME = {"africa": ("Африка", "Africa"), "latin-america": ("Латинская Америка", "Latin America")}
+NAME = {"africa": ("Африка", "Africa"), "latin-america": ("Латинская Америка", "Latin America"), "southeast-asia": ("Юго-Восточная Азия", "Southeast Asia")}
 
 def region_link(B, slug, l):
     r = REGION_OF.get(slug)

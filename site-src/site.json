@@ -288,6 +288,30 @@
       "intro_ru": "Танзания и Занзибар: визы и страховка, жизнь в Паже, Нунгви и Стоун-Тауне, деньги, медицина и безопасность.",
       "intro_en": "Tanzania and Zanzibar for expats: visas and insurance, living in Paje, Nungwi and Stone Town, money, healthcare and safety.",
       "theme": "warm-africa"
+    },
+    {
+      "slug": "cambodia",
+      "ru": "Камбоджа",
+      "en": "Cambodia",
+      "flag": "🇰🇭",
+      "intro_ru": "Камбоджа для тех, кто едет или переезжает: виза на 30 дней и карта прибытия, Пномпень и Сиемреап, граница с Таиландом и свежие новости.",
+      "intro_en": "Cambodia for travellers and people moving there: the 30-day visa and arrival card, Phnom Penh and Siem Reap, the Thai border, and the latest news."
+    },
+    {
+      "slug": "malaysia",
+      "ru": "Малайзия",
+      "en": "Malaysia",
+      "flag": "🇲🇾",
+      "intro_ru": "Малайзия для поездок и удалённой работы: безвиз на 30 дней, карта MDAC, DE Rantau, Куала-Лумпур и Пенанг, и свежие новости.",
+      "intro_en": "Malaysia for trips and remote work: 30 days without a visa, the MDAC card, the DE Rantau pass, Kuala Lumpur and Penang, and the latest news."
+    },
+    {
+      "slug": "laos",
+      "ru": "Лаос",
+      "en": "Laos",
+      "flag": "🇱🇦",
+      "intro_ru": "Лаос для поездок и жизни: безвиз 30 дней и не больше 90 за 180, Вьентьян и Луангпхабанг, Меконг и свежие новости.",
+      "intro_en": "Laos for travel and daily life: 30 days visa-free and no more than 90 in 180, Vientiane and Luang Prabang, the Mekong, and the latest news."
     }
   ],
   "google_site_verification": "s-0iJOldUS8OhEjahKd_140IjmUAu3QdenCVsJIx-KI",
