@@ -698,6 +698,12 @@
       "post_id": "122095095219579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-smartraveller-advice-insurance-screening-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098291113579274",
+      "status": "sent"
+    },
     "/ru/uruguay/uruguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -796,7 +802,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 18
+      "news": 19
     }
   }
 }
