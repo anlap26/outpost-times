@@ -500,6 +500,12 @@
       "post_id": "122095420257579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-ocr-raised-to-3-percent-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098209381579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-permanent-resident-visa-investment-business-routes-suspended-2027/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -724,7 +730,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 8
+      "news": 9
     }
   }
 }
