@@ -362,6 +362,12 @@
       "post_id": "122096120319579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-mass-trial-barrio-18/": {
+      "at": "2026-12-09T10:43:22Z",
+      "bucket": "backlog",
+      "post_id": "122098008969579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-villa-navidena-historic-centre-road-closures-parking-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -656,7 +662,7 @@
       "news": 2
     },
     "2026-12-09": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 2
     }
   }
