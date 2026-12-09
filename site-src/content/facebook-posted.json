@@ -458,6 +458,12 @@
       "post_id": "122098196091579274",
       "status": "sent"
     },
+    "/ru/malaysia/malaysia-de-rantau-48-months-three-renewals-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098206453579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -712,7 +718,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 6
+      "news": 7
     }
   }
 }
