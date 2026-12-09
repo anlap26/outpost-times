@@ -215,3 +215,5 @@ for _a in (VISA, COST, BANK, HEALTH, SAFE):
     if _a["slug"] in _EXTRA:
         _a["ru"]["body"].append(_EXTRA[_a["slug"]][0]); _a["en"]["body"].append(_EXTRA[_a["slug"]][1])
 ARTICLES = [VISA, COST, BANK, HEALTH, SAFE]
+from ._africa_dec import MOROCCO_NEWS
+ARTICLES = MOROCCO_NEWS + ARTICLES

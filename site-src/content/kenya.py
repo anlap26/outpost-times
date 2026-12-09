@@ -235,3 +235,5 @@ SAFE = mk("kenya-safety-best-areas-nairobi-mombasa-diani-2026", C, "guide",
    ("Where should I live in Nairobi?", "Foreigners most often choose Kilimani, Kileleshwa, Westlands, Lavington and Karen, which have gated complexes.")]))
 
 ARTICLES = [VISA, COST, BANK, HEALTH, SAFE]
+from ._africa_dec import KENYA_NEWS
+ARTICLES = KENYA_NEWS + ARTICLES

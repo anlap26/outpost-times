@@ -70,8 +70,12 @@ def build(B, r, l):
         featured += picks
         lis = "".join(f'<li><a href="{B.href(B.art_path(a, l))}">{E(a[l]["title"])}</a></li>' for a in picks)
         cards.append(f'<div class="card">{th}<h3><a href="{B.href(f"/{l}/{c}/")}">{C["flag"]} {E(C[l])}</a></h3><p>{E(C["intro_" + l])}</p><ul>{lis}</ul></div>')
+    news = [a for a in B.ARTS if a.get("country") in cs and a.get("type") == "news"]
+    news.sort(key=lambda a: a.get("date", ""), reverse=True)
+    news_html = (f'<h2>{T["news"]}</h2><div class="grid">{"".join(B.card(a, l) for a in news[:12])}</div>' if news else "")
     body = (f'<div class="crumbs"><a href="{B.href(f"/{l}/")}">{T["home"]}</a> › {E(NAME[r][0 if l == "ru" else 1])}</div><h1>{E(title)}</h1>'
             + "".join(f"<p>{E(p)}</p>" for p in intro)
+            + news_html
             + f'<h2>{"Страны" if l == "ru" else "Countries"}</h2><div class="grid">{"".join(cards)}</div>')
     chat = B.chat_cfg(r)
     if B.chat_ready(chat):

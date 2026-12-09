@@ -221,3 +221,5 @@ for _a in (VISA, COST, BANK, HEALTH, SAFE):
         _a["ru"]["body"].append(_EXTRA[_a["slug"]][0]); _a["en"]["body"].append(_EXTRA[_a["slug"]][1])
 from .visa_ext import EG_VISA as VISA  # extended Dec 2026: query-phrased title, RU/UA/BY sections
 ARTICLES = [VISA, COST, BANK, HEALTH, SAFE]
+from ._africa_dec import EGYPT_NEWS
+ARTICLES = EGYPT_NEWS + ARTICLES
