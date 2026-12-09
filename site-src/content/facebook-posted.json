@@ -266,6 +266,12 @@
       "post_id": "122097080169579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-money-transfers-cards-cash-iof-2026/": {
+      "at": "2026-12-09T09:00:43Z",
+      "bucket": "new",
+      "post_id": "122097932853579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-mp-1404-airlines-credit-fuel-fares/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -636,6 +642,10 @@
       "backlog": 4,
       "new": 4,
       "news": 2
+    },
+    "2026-12-09": {
+      "backlog": 0,
+      "new": 1
     }
   }
 }
