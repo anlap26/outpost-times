@@ -436,3 +436,6 @@ IMG.update({"serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december
  "serbia-survey-russian-community-attitudes": "rs-sava"})
 from content import _rsimg
 IMG.update(_rsimg.wire([a for a in ARTICLES if a["type"] == "guide"]))
+from ._dec9 import SERBIA
+ARTICLES.insert(0, SERBIA)
+IMG[SERBIA["slug"]] = "rs-assembly"

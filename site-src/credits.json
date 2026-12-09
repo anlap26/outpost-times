@@ -2446,5 +2446,61 @@
   "artist": "Ivan Mlinaric from Slovenia",
   "page": "https://commons.wikimedia.org/wiki/File:Bandar-e-Abbas_coast.jpg",
   "query": "Bandar Abbas coast ships Strait of Hormuz"
+ },
+ "world-riyadh": {
+  "file": "Riyadh Skyline.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "B.alotaby",
+  "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+  "query": "Riyadh skyline Kingdom Centre"
+ },
+ "world-landtag": {
+  "file": "Landtag von Sachsen-Anhalt in Magdeburg.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Torsten Maue",
+  "page": "https://commons.wikimedia.org/wiki/File:Landtag_von_Sachsen-Anhalt_in_Magdeburg.jpg",
+  "query": "Landtag Sachsen-Anhalt Magdeburg"
+ },
+ "world-fcdo": {
+  "file": "London Whitehall - Foreign and Commonwealth Office - geograph.org.uk - 8323544.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Colin Smith",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Whitehall_-_Foreign_and_Commonwealth_Office_-_geograph.org.uk_-_8323544.jpg",
+  "query": "Foreign Commonwealth Office Whitehall London"
+ },
+ "sa-parliament": {
+  "file": "Parliament, Cape Town 2023.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Discott",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament,_Cape_Town_2023.jpg",
+  "query": "Parliament of South Africa Cape Town"
+ },
+ "kh-angkor": {
+  "file": "Angkor Wat with its reflection (cropped).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Satdeep Gill",
+  "page": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+  "query": "Angkor Wat reflection"
+ },
+ "my-klcc": {
+  "file": "The Twins SE Asia 2019 (49171985716).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "James Kerwin",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Twins_SE_Asia_2019_(49171985716).jpg",
+  "query": "Petronas Towers Kuala Lumpur"
+ },
+ "la-mekong": {
+  "file": "Boats on the Mekong with dark clouds and blue sky in the late afternoon in Luang Prabang Laos.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Basile Morin",
+  "page": "https://commons.wikimedia.org/wiki/File:Boats_on_the_Mekong_with_dark_clouds_and_blue_sky_in_the_late_afternoon_in_Luang_Prabang_Laos.jpg",
+  "query": "Mekong boats Luang Prabang"
  }
 }

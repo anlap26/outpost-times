@@ -246,3 +246,6 @@ IMG = {"georgia-ukrainian-protesters-migration-detention-deportation-december-20
        "tbilisi-rustaveli-avenue-reopened-defects-december-2026": "ge-rustaveli",
        "georgia-fuel-prices-fall-december-2026": "ge-tbilisi",
        "georgia-inflation-november-2026-transport-rent-prices": "ge-tklapi"}
+from ._dec9 import GEORGIA
+ARTICLES.insert(0, GEORGIA)
+IMG[GEORGIA["slug"]] = "ge-rustaveli"

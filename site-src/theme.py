@@ -4,6 +4,13 @@ CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__))
 ALT = {
  "world-hormuz": ("Суда у побережья Бендер-Аббаса в Персидском заливе", "Ships off the coast of Bandar Abbas in the Persian Gulf"),
  "world-uk-teens-phone": ("Ребёнок смотрит в смартфон", "A child looking at a smartphone"),
+ "world-riyadh": ("Вечерний Эр-Рияд: в центре башня Kingdom Centre с проёмом у вершины", "Riyadh at dusk, with the Kingdom Centre tower and its opening near the top"),
+ "world-landtag": ("Здание ландтага Саксонии-Анхальт на Домплац в Магдебурге", "The Saxony-Anhalt state parliament on Domplatz in Magdeburg"),
+ "world-fcdo": ("Здание Министерства иностранных дел Великобритании на Уайтхолле", "The Foreign, Commonwealth and Development Office building on Whitehall, London"),
+ "sa-parliament": ("Здание парламента ЮАР в Кейптауне", "The Houses of Parliament in Cape Town"),
+ "kh-angkor": ("Ангкор-Ват и его отражение в воде", "Angkor Wat reflected in the water"),
+ "my-klcc": ("Башни Петронас в Куала-Лумпуре на закате", "The Petronas Towers in Kuala Lumpur at sunset"),
+ "la-mekong": ("Лодки на Меконге у Луангпхабанга", "Boats on the Mekong at Luang Prabang"),
  "am-yerevan": ("Ереван и гора Арарат, вид с Каскада", "Yerevan skyline and Mount Ararat seen from the Cascade"),
  "am-parliament": ("Здание Национального собрания Армении в Ереване", "The National Assembly building in Yerevan"),
  "am-winter-road": ("Заснеженные холмы Котайкской области по дороге в Гегард", "Snow-covered hills in Kotayk province on the road to Geghard"),
@@ -58,6 +65,10 @@ ALT = {
 }
 ART_IMG = {
  "iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026": "world-hormuz", "uk-social-media-ban-under-16s-26-may-2027": "world-uk-teens-phone",
+ "houthi-strike-riyadh-kingdom-tower-13-injured-december-2026": "world-riyadh",
+ "afd-saxony-anhalt-siegmund-five-extra-votes-december-2026": "world-landtag",
+ "uk-man-denies-spying-foreign-office-iran-december-2026": "world-fcdo",
+ "south-africa-ramaphosa-will-not-resign-december-2026": "sa-parliament",
  "brazil-inmet-storm-alert-monday-two-cyclones-december-2026": "br-storm-parana", "brazil-amazon-fires-smoke-santarem-emergency-december-2026": "br-amazon-fire",
  "brazil-online-betting-ban-lula-survey-mp-1394": "br-smartphone", "brazil-womens-world-cup-2027-mascot-draw-tickets": "br-maracana",
  "johannesburg-where-to-live-safe-districts-2026": "jhb-rosebank", "johannesburg-rent-cost-of-living-2026": "jhb-sandton", "johannesburg-transport-gautrain-safety-2026": "jhb-gautrain", "johannesburg-healthcare-hospitals-medical-aid-2026": "jhb-hospital",
@@ -82,7 +93,7 @@ ART_IMG = {
  "cape-town-weather-by-month-2026": "hero-capetown", "south-africa-remote-work-visa-digital-nomad-2026": "waterfront", "kruger-park-fees-safari-planning-2026": "savanna",
 }
 DIR_IMG = {None: "hero-capetown", "vrachi-bolnitsy": "hospital", "banki": "rand", "magaziny": "canalwalk", "arenda": "seapoint", "uslugi-transport": "bus"}
-COUNTRY_IMG = {"new-zealand": "nz-milford", "brazil": "br-rio", "georgia": "ge-tbilisi", "armenia": "am-yerevan", "serbia": "rs-belgrade", "el-salvador": "sv-palacio", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar"}
+COUNTRY_IMG = {"new-zealand": "nz-milford", "brazil": "br-rio", "georgia": "ge-tbilisi", "armenia": "am-yerevan", "serbia": "rs-belgrade", "el-salvador": "sv-palacio", "south-africa": "hero-capetown", "kenya": "kenya", "egypt": "egypt", "morocco": "morocco", "tanzania": "zanzibar", "cambodia": "kh-angkor", "malaysia": "my-klcc", "laos": "la-mekong"}
 CAPE_TOWN_IMG = "hero-capetown"
 JOHANNESBURG_IMG = "jhb-hero"
 PRETORIA_IMG = "pta-hero"

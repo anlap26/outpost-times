@@ -174,3 +174,15 @@ ALT = {
  "world-hormuz": ("Суда у побережья Бендер-Аббаса в Персидском заливе", "Ships off the coast of Bandar Abbas on the northern side of the Strait of Hormuz"),
  "world-uk-teens-phone": ("Ребёнок смотрит в смартфон", "A child looking at a smartphone"),
 }
+from ._dec9 import WORLD
+ARTICLES += WORLD
+IMG.update({
+ "houthi-strike-riyadh-kingdom-tower-13-injured-december-2026": "world-riyadh",
+ "afd-saxony-anhalt-siegmund-five-extra-votes-december-2026": "world-landtag",
+ "uk-man-denies-spying-foreign-office-iran-december-2026": "world-fcdo",
+})
+ALT.update({
+ "world-riyadh": ("Вечерний Эр-Рияд: в центре башня Kingdom Centre с проёмом у вершины", "Riyadh at dusk, with the Kingdom Centre tower and its opening near the top"),
+ "world-landtag": ("Здание ландтага Саксонии-Анхальт на Домплац в Магдебурге", "The Saxony-Anhalt state parliament on Domplatz in Magdeburg"),
+ "world-fcdo": ("Здание Министерства иностранных дел Великобритании на Уайтхолле", "The Foreign, Commonwealth and Development Office building on Whitehall, London"),
+})

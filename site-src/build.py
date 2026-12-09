@@ -26,6 +26,9 @@ SECTION_SPEC = {
     "uruguay": ("uruguay", []),
     "paraguay": ("paraguay", []),
     "belize": ("belize", []),
+    "cambodia": ("cambodia", []),
+    "malaysia": ("malaysia", []),
+    "laos": ("laos", []),
 }
 SECTION_NEWS, SECTION_GROUPS = [], {"brazil": guides_br_c.BR_GROUPS}
 for _c, (_news, _gm) in SECTION_SPEC.items():
@@ -735,6 +738,12 @@ def build_country(slug, l):
               "en": {"argentina": "Argentina: moving, residence, money, housing and travel — guides and news", "uruguay": "Uruguay: moving, residence, money, housing and travel — guides and news", "paraguay": "Paraguay: moving, residence, money, housing and travel — guides and news", "belize": "Belize: moving, residence, money, housing and travel — guides and news", "armenia": "Armenia: entry, residence, sole proprietors, taxes, housing and daily life — guides and news", "georgia": "Georgia: visas, residence, work, taxes, housing and daily life — guides and news", "serbia": "Serbia: entry, residence, work, flat-rate tax, housing and daily life — guides and news", "brazil": "Brazil: visas, residence, money, housing and daily life — guides and news", "el-salvador": "El Salvador: entry, residence, work, taxes, housing and daily life — guides and news", "world": "World news for people living abroad", "south-africa": "South Africa & Africa news and guides, with a Cape Town focus", "kenya": "Kenya for expats: visa, living, money and safety guides", "egypt": "Egypt for expats: visa, living in Hurghada and Sharm, money guides", "morocco": "Morocco for expats: visa, living, money and safety guides", "tanzania": "Tanzania and Zanzibar for expats: visas, living, money, safety"}}
     titles["ru"]["new-zealand"] = "Новая Зеландия: визы, работа, резидентство, жизнь и путешествия — гайды и новости"
     titles["en"]["new-zealand"] = "New Zealand: visas, work, residence, daily life and travel — guides and news"
+    titles["ru"]["cambodia"] = "Камбоджа: виза, въезд, города и новости"
+    titles["en"]["cambodia"] = "Cambodia: visa, entry, cities and news"
+    titles["ru"]["malaysia"] = "Малайзия: въезд, DE Rantau, города и новости"
+    titles["en"]["malaysia"] = "Malaysia: entry, DE Rantau, cities and news"
+    titles["ru"]["laos"] = "Лаос: безвиз, въезд, города и новости"
+    titles["en"]["laos"] = "Laos: visa-free entry, cities and news"
     title = titles[l].get(slug, c[l])
     crumbs = [(brand(l), f"/{l}/"), (c[l], path)]
     qas = [a for a in arts if a["type"]=="qa"]
