@@ -296,6 +296,12 @@
       "post_id": "122096090883579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-online-shopping-customs-remessa-conforme-2026/": {
+      "at": "2026-12-09T12:21:44Z",
+      "bucket": "new",
+      "post_id": "122098074789579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pf-sismigra-gov-br-login-migration-appointments/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -663,7 +669,7 @@
     },
     "2026-12-09": {
       "backlog": 2,
-      "new": 2
+      "new": 3
     }
   }
 }
