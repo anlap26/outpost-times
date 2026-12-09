@@ -110,6 +110,12 @@
       "post_id": "122095395507579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-milei-mercosur-will-not-break-up-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098200321579274",
+      "status": "sent"
+    },
     "/ru/argentina/buenos-aires-bus-subte-fares-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -688,7 +694,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 2
+      "news": 3
     }
   }
 }
