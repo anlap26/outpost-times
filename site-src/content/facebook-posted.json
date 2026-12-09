@@ -716,6 +716,12 @@
       "post_id": "122095095219579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-british-airways-gatwick-kilimanjaro-zanzibar-2027/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098299939579274",
+      "status": "sent"
+    },
     "/ru/tanzania/tanzania-international-passengers-down-spring-2026-december-report/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -826,7 +832,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 23
+      "news": 24
     }
   }
 }
