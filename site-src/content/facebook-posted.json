@@ -278,6 +278,12 @@
       "post_id": "122097932853579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-moving-with-pets-2026/": {
+      "at": "2026-12-09T10:43:22Z",
+      "bucket": "new",
+      "post_id": "122098006635579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-mp-1404-airlines-credit-fuel-fares/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -651,7 +657,7 @@
     },
     "2026-12-09": {
       "backlog": 1,
-      "new": 1
+      "new": 2
     }
   }
 }
