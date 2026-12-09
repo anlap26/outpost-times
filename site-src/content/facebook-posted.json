@@ -368,6 +368,12 @@
       "post_id": "122098285113579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-visa-fee-33-dollars-digital-qr-airports-2027/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098285995579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-air-europa-madrid-direct-flights-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -778,7 +784,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 15
+      "news": 16
     }
   }
 }
