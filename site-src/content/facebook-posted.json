@@ -680,6 +680,12 @@
       "post_id": "122095432935579274",
       "status": "sent"
     },
+    "/ru/world/afd-saxony-anhalt-siegmund-five-extra-votes-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098213239579274",
+      "status": "sent"
+    },
     "/ru/world/el-nino-strongest-since-1950-wmo-december-2026/": {
       "at": "2026-12-08T08:26:49Z",
       "bucket": "backlog",
@@ -742,7 +748,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 11
+      "news": 12
     }
   }
 }
