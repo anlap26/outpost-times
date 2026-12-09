@@ -524,6 +524,12 @@
       "post_id": "122096119263579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-no-sanctions-on-russia-cupic-gas/": {
+      "at": "2026-12-09T12:21:44Z",
+      "bucket": "backlog",
+      "post_id": "122098077927579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-presidential-candidates-deadline-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -668,7 +674,7 @@
       "news": 2
     },
     "2026-12-09": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 3
     }
   }
