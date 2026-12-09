@@ -500,6 +500,12 @@
       "post_id": "122098207905579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-dirham-banknote-rates-9-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098298829579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-el-al-marrakech-flights-21-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -820,7 +826,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 22
+      "news": 23
     }
   }
 }
