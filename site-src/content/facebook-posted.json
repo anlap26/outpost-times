@@ -698,6 +698,12 @@
       "post_id": "122095095219579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-international-passengers-down-spring-2026-december-report/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098292847579274",
+      "status": "sent"
+    },
     "/ru/tanzania/tanzania-smartraveller-advice-insurance-screening-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -802,7 +808,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 19
+      "news": 20
     }
   }
 }
