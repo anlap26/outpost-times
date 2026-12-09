@@ -608,6 +608,12 @@
       "post_id": "122098210653579274",
       "status": "sent"
     },
+    "/ru/south-africa/bo-kaap-halts-external-tours-december-2026/": {
+      "at": "2026-12-09T15:39:56Z",
+      "bucket": "backlog",
+      "post_id": "122098219083579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -764,7 +770,7 @@
       "news": 2
     },
     "2026-12-09": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 4,
       "news": 14
     }
