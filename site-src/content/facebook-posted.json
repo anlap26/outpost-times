@@ -470,6 +470,12 @@
       "post_id": "122098296903579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
+      "at": "2026-12-09T17:12:43Z",
+      "bucket": "news",
+      "post_id": "122098298157579274",
+      "status": "sent"
+    },
     "/ru/laos/laos-khammuan-revenue-growth-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -814,7 +820,7 @@
     "2026-12-09": {
       "backlog": 4,
       "new": 4,
-      "news": 21
+      "news": 22
     }
   }
 }
