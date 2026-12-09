@@ -350,6 +350,12 @@
       "post_id": "122098202601579274",
       "status": "sent"
     },
+    "/ru/cambodia/cambodia-thailand-border-50km-warning-december-2026/": {
+      "at": "2026-12-09T15:00:17Z",
+      "bucket": "news",
+      "post_id": "122098204017579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-air-europa-madrid-direct-flights-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -700,7 +706,7 @@
     "2026-12-09": {
       "backlog": 3,
       "new": 3,
-      "news": 4
+      "news": 5
     }
   }
 }
