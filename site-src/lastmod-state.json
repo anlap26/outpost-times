@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2026-12-09",
-"h": "e3c61769df7e64c0"
+"h": "55b8def27ba4ec3d"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -16,8 +16,8 @@
 "h": "6cf0f759effa98dd"
 },
 "/en/africa/": {
-"d": "2026-12-06",
-"h": "ffece380f0351d22"
+"d": "2026-12-09",
+"h": "7150101c13ab3782"
 },
 "/en/argentina/": {
 "d": "2026-12-09",
@@ -68,8 +68,8 @@
 "h": "e677aaf61798a31f"
 },
 "/en/egypt/": {
-"d": "2026-12-06",
-"h": "88fb669e4c4ef0bc"
+"d": "2026-12-09",
+"h": "0e4fbcd924a88157"
 },
 "/en/el-salvador/": {
 "d": "2026-12-07",
@@ -84,8 +84,16 @@
 "h": "3446062e8541ce4e"
 },
 "/en/kenya/": {
-"d": "2026-12-06",
-"h": "f656604a04042316"
+"d": "2026-12-09",
+"h": "8c5685a5b02425f1"
+},
+"/en/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
+"d": "2026-12-09",
+"h": "2bf512f30e790649"
+},
+"/en/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
+"d": "2026-12-09",
+"h": "b19db847cd79102b"
 },
 "/en/laos/": {
 "d": "2026-12-09",
@@ -96,8 +104,8 @@
 "h": "14a56bd66304e8f7"
 },
 "/en/latin-america/": {
-"d": "2026-12-06",
-"h": "3cbe87b9701cfad2"
+"d": "2026-12-09",
+"h": "686be07fcc40aaef"
 },
 "/en/malaysia/": {
 "d": "2026-12-09",
@@ -116,8 +124,12 @@
 "h": "a2a0c6a95a55ed15"
 },
 "/en/morocco/": {
-"d": "2026-12-06",
-"h": "0309c4d4e09aaa85"
+"d": "2026-12-09",
+"h": "5735a65116c4e898"
+},
+"/en/morocco/morocco-dirham-banknote-rates-9-december-2026/": {
+"d": "2026-12-09",
+"h": "f28ce17baa609736"
 },
 "/en/new-zealand/": {
 "d": "2026-12-09",
@@ -165,11 +177,15 @@
 },
 "/en/southeast-asia/": {
 "d": "2026-12-09",
-"h": "bd9894e013ad73ed"
+"h": "4d5c1544625caca7"
 },
 "/en/tanzania/": {
-"d": "2026-12-06",
-"h": "c53fc62f2f2b696e"
+"d": "2026-12-09",
+"h": "b01bd21c99fc9d27"
+},
+"/en/tanzania/tanzania-british-airways-gatwick-kilimanjaro-zanzibar-2027/": {
+"d": "2026-12-09",
+"h": "7bd3a9196a8ba141"
 },
 "/en/terms/": {
 "d": "2026-12-06",
@@ -197,7 +213,7 @@
 },
 "/ru/": {
 "d": "2026-12-09",
-"h": "d49067c02f35dbb7"
+"h": "e309c2c6601abba3"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -208,8 +224,8 @@
 "h": "068a8acfcbb47f91"
 },
 "/ru/africa/": {
-"d": "2026-12-06",
-"h": "fb85ef3aa8475f7f"
+"d": "2026-12-09",
+"h": "86c5069b500b4343"
 },
 "/ru/argentina/": {
 "d": "2026-12-09",
@@ -260,8 +276,8 @@
 "h": "233bc48856f4be3a"
 },
 "/ru/egypt/": {
-"d": "2026-12-06",
-"h": "e6bf9038574e1e69"
+"d": "2026-12-09",
+"h": "2cc64d5e68b52d3d"
 },
 "/ru/el-salvador/": {
 "d": "2026-12-07",
@@ -276,8 +292,16 @@
 "h": "99572956b0b9997d"
 },
 "/ru/kenya/": {
-"d": "2026-12-06",
-"h": "af6108d07769d153"
+"d": "2026-12-09",
+"h": "abf70a0539a72bb2"
+},
+"/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
+"d": "2026-12-09",
+"h": "8e4d65630645e751"
+},
+"/ru/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
+"d": "2026-12-09",
+"h": "83d4004787b1662c"
 },
 "/ru/laos/": {
 "d": "2026-12-09",
@@ -288,8 +312,8 @@
 "h": "6dba10b79b892bdd"
 },
 "/ru/latin-america/": {
-"d": "2026-12-06",
-"h": "16b607002d146476"
+"d": "2026-12-09",
+"h": "70fff36664f352fa"
 },
 "/ru/malaysia/": {
 "d": "2026-12-09",
@@ -308,8 +332,12 @@
 "h": "fb1b478bbaf46e84"
 },
 "/ru/morocco/": {
-"d": "2026-12-06",
-"h": "affd602a24af843e"
+"d": "2026-12-09",
+"h": "77e4add7e0b924a5"
+},
+"/ru/morocco/morocco-dirham-banknote-rates-9-december-2026/": {
+"d": "2026-12-09",
+"h": "f258f24fb1bf06ff"
 },
 "/ru/new-zealand/": {
 "d": "2026-12-09",
@@ -357,11 +385,15 @@
 },
 "/ru/southeast-asia/": {
 "d": "2026-12-09",
-"h": "fabe47bee2ba1ea8"
+"h": "b7832ea7914a81ce"
 },
 "/ru/tanzania/": {
-"d": "2026-12-06",
-"h": "5e2fe9296c77efa9"
+"d": "2026-12-09",
+"h": "4cc171977d490370"
+},
+"/ru/tanzania/tanzania-british-airways-gatwick-kilimanjaro-zanzibar-2027/": {
+"d": "2026-12-09",
+"h": "6cf1bdb6b800f573"
 },
 "/ru/terms/": {
 "d": "2026-12-06",
