@@ -218,6 +218,12 @@
       "post_id": "122096112591579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-digital-nomad-residency-stricter-documents/": {
+      "at": "2026-12-09T09:00:43Z",
+      "bucket": "backlog",
+      "post_id": "122097934035579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-dollar-above-5-70-fiscal-package-monday/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -644,7 +650,7 @@
       "news": 2
     },
     "2026-12-09": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 1
     }
   }
