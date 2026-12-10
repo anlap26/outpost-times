@@ -842,6 +842,12 @@
       "post_id": "122097082245579274",
       "status": "sent"
     },
+    "/ru/world/taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026/": {
+      "at": "2026-12-10T17:42:59Z",
+      "bucket": "news",
+      "post_id": "122099032677579274",
+      "status": "sent"
+    },
     "/ru/world/uk-man-denies-spying-foreign-office-iran-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -891,7 +897,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 1
+      "news": 2
     }
   }
 }
