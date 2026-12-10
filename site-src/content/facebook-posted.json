@@ -680,6 +680,12 @@
       "post_id": "122098219083579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-level-1-water-restrictions-1-december-2026/": {
+      "at": "2026-12-10T12:25:09Z",
+      "bucket": "backlog",
+      "post_id": "122098866345579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -865,7 +871,7 @@
       "news": 24
     },
     "2026-12-10": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 3
     }
   }
