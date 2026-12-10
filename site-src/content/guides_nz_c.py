@@ -574,7 +574,7 @@ CAR = mk("new-zealand-buying-a-car-2026", C, "guide",
 CAR["related"] = ["new-zealand-driving-licence-conversion-2026", "new-zealand-cost-of-living-by-city-2026", "new-zealand-first-weeks-checklist-2026", "new-zealand-campervan-freedom-camping-2026", "new-zealand-public-transport-2026"]
 
 COMCOM_3G = ("Commerce Commission: 3G network shutdown, what you need to know", "https://www.comcom.govt.nz/")
-SPARK_3G = ("Spark: 3G network closure (completed 2026)", "https://www.spark.co.nz/online/3g")
+SPARK_3G = ("Spark: 3G network closure (completed 2026)", "https://www.spark.co.nz/online/shop/mobile-devices/3g-shutdown")
 ONENZ = ("One NZ: prepay plans", "https://one.nz/")
 TWODEG = ("2degrees: prepay plans", "https://www.2degrees.nz/")
 SPARK = ("Spark: prepaid plans", "https://www.spark.co.nz/")
