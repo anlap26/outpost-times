@@ -176,6 +176,12 @@
       "post_id": "122095404327579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-universal-health-insurance-expansion-family-2027/": {
+      "at": "2026-12-10T18:06:42Z",
+      "bucket": "news",
+      "post_id": "122099049015579274",
+      "status": "sent"
+    },
     "/ru/belize/belize-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -915,7 +921,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 5
+      "news": 6
     }
   }
 }
