@@ -656,6 +656,12 @@
       "post_id": "122098210653579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-survey-russian-community-attitudes/": {
+      "at": "2026-12-10T09:06:46Z",
+      "bucket": "backlog",
+      "post_id": "122098755117579274",
+      "status": "sent"
+    },
     "/ru/south-africa/bo-kaap-halts-external-tours-december-2026/": {
       "at": "2026-12-09T15:39:56Z",
       "bucket": "backlog",
@@ -841,7 +847,7 @@
       "news": 24
     },
     "2026-12-10": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 1
     }
   }
