@@ -152,6 +152,12 @@
       "post_id": "122095401903579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-microbusiness-threshold-50-million-tax-code-amendments-2026/": {
+      "at": "2026-12-10T18:06:42Z",
+      "bucket": "news",
+      "post_id": "122099046195579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-residence-permit-renewal-mcs-permits-new-application-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -903,7 +909,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 3
+      "news": 4
     }
   }
 }
