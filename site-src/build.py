@@ -74,12 +74,12 @@ T = {
  "ru": {"home": "Главная", "news": "Новости", "guides": "Гайды", "about": "О редакции", "contacts": "Контакты",
         "privacy": "Политика конфиденциальности", "sources": "Источники", "faq": "Частые вопросы", "latest": "Последние новости",
         "allc": "Страны", "more": "Все материалы", "team": "Редакция", "read": "Читать", "published": "Опубликовано",
-        "updated": "Обновлено", "other": "English", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
+        "updated": "Обновлено", "other": "EN", "sec_note": "Материал подготовлен редакцией на основе указанных источников и пересказан своими словами.",
         "lang_name": "Русский", "locale": "ru_RU", "qa": "Вопросы и ответы", "chat_title": "Задай вопрос в чате", "chat_soon": "Чат скоро откроется", "chat_go": "Перейти в чат", "tg_box": "Telegram: новости и чат", "tg_channel": "Канал", "tg_chat": "Чат", "tg_subscribe": "Подписаться", "tg_cta": "Новости каждый день — в нашем Telegram. Подпишитесь.", "featured": "Главная тема", "related": "Читайте также"},
  "en": {"home": "Home", "news": "News", "guides": "Guides", "about": "About us", "contacts": "Contact",
         "privacy": "Privacy policy", "sources": "Sources", "faq": "FAQ", "latest": "Latest news",
         "allc": "Countries", "more": "All stories", "team": "Editorial Team", "read": "Read", "published": "Published",
-        "updated": "Updated", "other": "Русский", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
+        "updated": "Updated", "other": "RU", "sec_note": "Written by our editorial team in its own words, based on the sources listed.",
         "lang_name": "English", "locale": "en_US", "qa": "Q&A", "chat_title": "Ask in the chat", "chat_soon": "Chat coming soon", "chat_go": "Open the chat", "tg_box": "Telegram: news and chat", "tg_channel": "Channel", "tg_chat": "Chat", "tg_subscribe": "Subscribe", "tg_cta": "News every day — in our Telegram. Subscribe.", "featured": "Featured", "related": "Related guides"},
 }
 
@@ -1213,8 +1213,8 @@ def root_pages():
         )
     news_html = "<ul class=\"headlines\">" + "".join(headlines) + "</ul>" if headlines else ""
     langs = (
-        f'<p class="langs"><a href="{href("/ru/")}">Русский</a>'
-        f'<a href="{href("/en/")}">English</a></p>'
+        f'<p class="langs"><a href="{href("/ru/")}" hreflang="ru" lang="ru">RU</a>'
+        f'<a href="{href("/en/")}" hreflang="en" lang="en">EN</a></p>'
     )
     countries = "".join(
         f'<span><a href="{href(f"/ru/{s}/")}">{c["flag"]} {E(c["ru"])}</a>'
@@ -1265,7 +1265,7 @@ h2{{font-size:20px;margin:28px 0 10px}}.headlines{{list-style:none;padding:0;mar
 <p class="ctry" style="font-size:14px">{"".join(f'<a href="{href(f"/ru/{k}/")}" lang="ru">{E(STATIC[k]["ru"][0])}</a>' for k in STATIC)}</p>
 </div>{consent_banner("both")}</body></html>""")
     # Old project-site paths (/outpost-times/...) from the github.io era: real redirect pages + a 404 catch-all.
-    for _old, _new, _lbl in (("/outpost-times/", "/", "Outpost Times"), ("/outpost-times/en/", "/en/", "Outpost Times (English)"), ("/outpost-times/ru/", "/ru/", "Outpost Times (Русский)")):
+    for _old, _new, _lbl in (("/outpost-times/", "/", "Outpost Times"), ("/outpost-times/en/", "/en/", "Outpost Times (EN)"), ("/outpost-times/ru/", "/ru/", "Outpost Times (RU)")):
         _dest = url(_new)
         write(_old, f'<!doctype html><html lang="{"ru" if _new == "/ru/" else "en"}"><head><meta charset="utf-8"><title>{_lbl}</title>'
                     f'<meta name="robots" content="noindex,follow"><link rel="canonical" href="{_dest}">'
