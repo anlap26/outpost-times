@@ -3,7 +3,7 @@
 RIYADH = dict(
  slug="houthi-strike-riyadh-kingdom-tower-13-injured-december-2026", country="world", type="news", date="2026-12-09",
  sources=[
-  ("Reuters, via Al-Monitor: Kingdom Tower damaged, 13 injured, 9 Dec 2026", "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark"),
+  ("Reuters, via Al-Monitor: Kingdom Tower damaged, 13 injured, 9 Dec 2026", "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-wounded-latest-houthi-attack-riyadh-landmark"),
   ("BBC: Houthi projectile hits Riyadh skyscraper, at least 13 injured, 9 Dec 2026", "https://www.bbc.com/news/articles/cr782q4gv2glo"),
   ("AP: Houthi rebels strike a Riyadh skyscraper, 9 Dec 2026", "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751")],
  related=["iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026", "gaza-stabilization-force-500-troops-within-60-days-december-2026", "uk-man-denies-spying-foreign-office-iran-december-2026", "afd-saxony-anhalt-siegmund-five-extra-votes-december-2026", "world-in-2027-expat-forecast"],
@@ -53,7 +53,7 @@ GERMANY = dict(
   ("Landtag of Saxony-Anhalt: Ulrich Siegmund (AfD) is minister-president, 8 Dec 2026", "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"),
   ("Tagesschau: debate over the votes for Siegmund from other parties, 9 Dec 2026", "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html"),
   ("Reuters: AfD leads a German state government for the first time since the Second World War, 8 Dec 2026", "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"),
-  ("DW: Merz faces questions after Siegmund's victory, 9 Dec 2026", "https://www.dw.com/en/germany-merz-faces-questions-after-ulrich-siegmunds-victory/live-80174550")],
+  ("DW: Merz faces questions after Siegmund's victory, 9 Dec 2026", "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550")],
  related=["uk-social-media-ban-under-16s-26-may-2027", "ees-etias-2027-what-changes-for-travellers", "uk-man-denies-spying-foreign-office-iran-december-2026", "world-in-2027-expat-forecast", "houthi-strike-riyadh-kingdom-tower-13-injured-december-2026"],
  ru=dict(
   title="Откуда у АдГ пять лишних голосов в Магдебурге",

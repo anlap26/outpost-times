@@ -3,7 +3,7 @@ from ._mk import mk
 from .guides_nz_a import INZ_IVL, INZ_NZETA, INZ_WAIVER, NZTD
 from .guides_nz_c import NIWA_CLIM, SUNSMART, METSERVICE, KR_GJ, INTERISLANDER, BLUEBRIDGE, INTERCITY, NZTA_OS
 C = "new-zealand"
-TNZ_SEASONS = ("Tourism New Zealand (100% Pure New Zealand): seasons and weather", "https://www.newzealand.com/int/feature/new-zealand-seasons/")
+TNZ_SEASONS = ("Tourism New Zealand (100% Pure New Zealand): seasons and weather", "https://www.newzealand.com/int/feature/new-zealand-climate-and-weather/")
 DOC_GW = ("Department of Conservation: Great Walks", "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/")
 DOC_BOOK = ("Department of Conservation: bookings (Great Walks 2026/27 season 1 November 2026 to 30 April 2027)", "https://bookings.doc.govt.nz/")
 DOC_MT = ("Department of Conservation: Milford Track", "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/")

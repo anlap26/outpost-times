@@ -13,16 +13,16 @@ IVS = ("MBIE: International Visitor Survey, year ending September 2026, key high
 MBIE_IVS = ("MBIE: International Visitor Survey (IVS)", "https://www.mbie.govt.nz/immigration-and-tourism/tourism-research-and-data/tourism-data-releases/international-visitor-survey-ivs")
 
 D2 = "2026-12-07"
-RNZ_AIP = ("RNZ: Immigration NZ reduces 'unacceptable risk' to integrity of golden visa rules (6 December 2026)", "https://www.rnz.co.nz/news/political/3038753/immigration-nz-reduces-unacceptable-risk-to-integrity-of-golden-visa-rules")
+RNZ_AIP = ("RNZ: Immigration NZ reduces 'unacceptable risk' to integrity of golden visa rules (6 December 2026)", "https://www.rnz.co.nz/news/politics/3038753/immigration-nz-reduces-unacceptable-risk-to-integrity-of-golden-visa-rules")
 AC40 = ("Immigration New Zealand: Amendment Circular 2026-40 (Active Investor Plus: unacceptable risk, borrowed funds; effective 24 November 2026)", "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-40.pdf")
 AC42 = ("Immigration New Zealand: Amendment Circular 2026-42 (Active Investor Plus: build-to-rent via managed funds; effective 7 December 2026)", "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-42.pdf")
 QV_NOV = ("QV House Price Index, November 2026: housing market on track for fourth annual decline in five years (7 December 2026)", "https://www.qv.co.nz/news/qv-house-price-index-november-2026-housing-market-on-track-for-fourth-annual-decline-in-five-years/")
 RNZ_QV = ("RNZ: House prices on track for fourth annual fall in five years (7 December 2026)", "https://www.rnz.co.nz/news/business/3061259/house-prices-on-track-for-fourth-annual-fall-in-five-years")
-RNZ_WRIT = ("RNZ: Return of the writ: Electoral Commission signs off on final election result (7 December 2026)", "https://www.rnz.co.nz/news/political/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-election-result")
+RNZ_WRIT = ("RNZ: Return of the writ: Electoral Commission signs off on final election result (7 December 2026)", "https://www.rnz.co.nz/news/politics/3071065/return-of-the-writ-electoral-commission-signs-off-on-final-election-result")
 ONE_WRIT = ("1News: Clock starts on new term with Parliament required to sit by January 14 (7 December 2026)", "https://www.1news.co.nz/2026/12/07/clock-starts-on-new-term-with-parliament-required-to-sit-by-january-18/")
-RNZ_ACTING = ("RNZ: Christopher Luxon becomes acting Finance Minister (6 December 2026)", "https://www.rnz.co.nz/news/political/3039813/christopher-luxon-becomes-acting-finance-minister")
+RNZ_ACTING = ("RNZ: Christopher Luxon becomes acting Finance Minister (6 December 2026)", "https://www.rnz.co.nz/news/politics/3039813/christopher-luxon-becomes-acting-finance-minister")
 EMP_PH = ("Employment New Zealand: public holidays and anniversary dates 2026–2027", "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates")
-RNZ_PH = ("RNZ: When are the public holidays in 2027 and how can I make the most of my annual leave? (7 December 2026)", "https://www.rnz.co.nz/news/business/3060220/when-are-the-public-holidays-in-2027-and-how-can-i-make-the-most-of-my-annual-leave")
+RNZ_PH = ("RNZ: When are the public holidays in 2027 and how can I make the most of my annual leave? (7 December 2026)", "https://www.rnz.co.nz/news/community/3060220/when-are-the-public-holidays-in-2027-and-how-can-i-make-the-most-of-my-annual-leave")
 
 ARTICLES = [
 {

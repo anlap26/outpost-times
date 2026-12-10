@@ -2,7 +2,7 @@
 from ._b4 import G
 from .b4_ar_a import C, DNU, INDEC, DESTAPE
 ZP = ("Bank Magazine: Zonaprop Index, rent in Buenos Aires in November 2026 (2 Dec 2026)", "https://bankmagazine.com.ar/el-alquiler-en-noviembre-en-caba/")
-CBT = ("C5N: INDEC basic basket, a family of four needed ARS 1,690,000 in October 2026", "https://www.c5n.com/economia/canasta-basica-una-familia-tipo-necesito-1690000-no-ser-pobre-octubre-n254158")
+CBT = ("C5N: INDEC basic basket, a family of four needed ARS 1,690,000 in October 2026", "https://www.c5n.com/economia/la-canasta-basica-salto-35-y-una-familia-tipo-necesito-1690000-no-ser-pobre-octubre-n254158")
 LN_BUS = ("La Nación: bus and subte fares in Buenos Aires from 1 Dec 2026", "https://www.lanacion.com.ar/sociedad/aumento-el-colectivo-y-el-subte-cuanto-cuesta-el-boleto-ahora-nid01122026/")
 PREPAGA = ("PrepagaYa: Swiss Medical vs OSDE 2026, list prices (Nov 2026)", "https://www.prepagaya.com.ar/comparativas/swiss-medical-vs-osde")
 MIOS = ("MiObraSocial: prepaid health plan prices and increases, November 2026", "https://www.miobrasocial.com.ar/blog/precios-prepagas-obras-sociales-aumentos/")

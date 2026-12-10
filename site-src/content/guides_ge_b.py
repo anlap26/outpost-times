@@ -17,7 +17,7 @@ RIG_HEALTH = ("ResidencyInGeorgia: healthcare in Georgia for foreigners", "https
 RL_HINS = ("Relocation.ge: health insurance in Georgia for foreigners", "https://relocation.ge/en/health-insurance-in-georgia-for-foreigners/")
 MADLOBA_RX = ("Madloba: prescription-only medicines in Georgia (groups and antibiotics)", "https://madloba.info/en/faq/healthcare-and-insurance/prescription-only-medicines-in-georgia/")
 DOBERI_MED = ("doberi.ge: bringing medicines into Georgia, 2026 rules", "https://doberi.ge/ru/move/medicines")
-BEBGUR = ("Bebgur: pharmacies in Georgia 2026 (24-hour PSP branches)", "https://bebgur.com/content/articles/georgia-pharmacies-medicines/")
+BEBGUR = ("Bebgur: pharmacies in Georgia 2026 (24-hour PSP branches)", "https://bebgur.com/georgia/medicine/pharmacies-medicines/")
 NUMBEO_TB = ("Numbeo: cost of living in Tbilisi (updated 5 December 2026)", "https://www.numbeo.com/cost-of-living/in/Tbilisi?displayCurrency=GEL")
 NUMBEO_BAT = ("Numbeo: cost of living in Batumi (updated 5 December 2026)", "https://www.numbeo.com/cost-of-living/in/Batumi?displayCurrency=GEL")
 GEOSTAT = ("Geostat: inflation rate in Georgia, November 2026", "https://www.geostat.ge/en/single-news/3918/inflation-rate-in-georgia-november-2026")

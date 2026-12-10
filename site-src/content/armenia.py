@@ -295,7 +295,7 @@ ARTICLES = [
 "slug": "armenia-inflation-november-2026-food-prices",
 "country": "armenia", "type": "news", "date": "2026-12-06",
 "sources": [("ARKA: Armenia's 12-month inflation 4.3% in November, prices up 0.6% for the month, 4 Dec 2026", "https://arka.am/news/economy/v-armenii-v-noyabre-12-mesyachnaya-inflyatsiya-sostavila-4-3-za-mesyats-tseny-vyrosli-na-0-6/"),
-            ("bne IntelliNews: Armenia's inflation holds at 4.3% in November, 4 Dec 2026", "https://www.intellinews.com/armenia-s-inflation-holds-at-4-3-in-november-491152/"),
+            ("bne IntelliNews: Armenia's inflation holds at 4.3% in November, 4 Dec 2026", "https://www.intellinews.com/armenias-inflation-holds-at-4-3-in-november-491152/"),
             ("Statistical Committee of the Republic of Armenia (Armstat)", "https://armstat.am/")],
 "ru": {
 "title": "Инфляция в Армении в ноябре 2026 года: 4,3% за год, продукты за месяц подорожали на 1,6%",

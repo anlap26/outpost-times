@@ -8,7 +8,7 @@ G = lambda l, c, s: f"/{l}/{c}/{s}/"
 FD = ("France Diplomatie: EES goes live on 10 April 2026 (ETIAS fee and validity)", "http://www.diplomatie.gouv.fr/en/services-to-foreigners/visiting-france/ees-the-new-european-border-entryexit-system-goes-live-on-10-april-2026")
 DBD = ("Digital Border Directory: EES and ETIAS timeline (Commission communication of 1 December 2026)", "https://digitalborderdirectory.com/ees-etias-timeline/")
 VE = ("VisaEnvoy: EES is now fully running (3 December 2026)", "https://schengen.visaenvoy.com/ees-entry-exit-system-schengen-borders/")
-ETIAS = ("European Union: ETIAS official portal", "https://travel-europe.europa.eu/etias_en")
+ETIAS = ("European Union: ETIAS official portal", "https://travel-europe.europa.eu/en/etias")
 ARMAX = ("Armax Group: ETIAS for travellers from Ukraine", "https://www.armaxgroup.com.ua/etias-travellers-from-ukraine-who-needs-it/")
 
 EES = mk("ees-etias-2027-what-changes-for-travellers", C, "guide", [FD, DBD, VE, ETIAS, ARMAX],

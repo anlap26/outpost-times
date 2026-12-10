@@ -569,7 +569,7 @@ def build_article(a, l):
     path = art_path(a, l)
     pub = f"{a['date']}T09:00:00{TZ}"
     crumbs = [(brand(l), f"/{l}/"), (c[l], f"/{l}/{a['country']}/"), (d["title"], path)]
-    srcs = "".join(f'<li><a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(n)}</a></li>' for n, u in a["sources"])
+    srcs = "".join((f'<li><a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(n)}</a></li>' if u else f'<li>{E(n)}</li>') for n, u in a["sources"])
     faq_html = ""
     ld = [org_ld(l), crumbs_ld(crumbs)]
     art_ld = {"@type": "NewsArticle" if a["type"] == "news" else "Article", "headline": d["title"][:110], "description": d["desc"],
@@ -578,7 +578,7 @@ def build_article(a, l):
               "author": guest_author_ld(a) or {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
               "publisher": {"@id": url("/#org")}, "articleSection": c[l],
               "contentLocation": {"@type": "Country", "name": c["en"]},
-              "isBasedOn": [u for _, u in a["sources"]], "citation": [u for _, u in a["sources"]]}
+              "isBasedOn": [u for _, u in a["sources"] if u], "citation": [u for _, u in a["sources"] if u]}
     ld.append(art_ld)
     if d.get("faq"):
         ld.append(faq_ld(d["faq"]))

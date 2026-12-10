@@ -6,7 +6,7 @@ from .guides_dec10_a import G, CHECK_RU, CHECK_EN
 MDEC_ANN = ("MDEC: Enhanced DE Rantau Nomad Pass Framework, announcement of 29 Oct 2026", "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions")
 MDEC_ENH = ("MDEC: Enhanced DE Rantau Nomad Pass Framework, FAQ", "https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf")
 MDEC_FAQ = ("MDEC: DE Rantau Nomad Pass FAQ, version 11 (29 Oct 2026): documents and fees", "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf")
-MDEC_HOME = ("MDEC: DE Rantau Nomad Pass programme page", "https://www.mdec.my/derantau")
+MDEC_HOME = ("MDEC: DE Rantau Nomad Pass programme page", "https://www.mdec.my/md-programmes/digital-nomad-pass")
 EY_DER = ("EY: Malaysia enhances the DE Rantau Nomad Pass framework", "https://www.ey.com/en_gl/technical/tax-alerts/malaysia-enhances-the-de-rantau-nomad-pass-framework")
 KL_DEMONTE = ("demonteMAG: Kuala Lumpur cost of living 2026, rent and food", "https://www.demontemag.com/blog/kuala-lumpur-guide-rent-food-nightlife")
 KL_EXPATLIFE = ("ExpatLife: cost of living in Kuala Lumpur, December 2026", "https://expatlife.ai/malaysia/cities/kuala-lumpur/cost-of-living")

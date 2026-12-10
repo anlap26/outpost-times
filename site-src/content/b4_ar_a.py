@@ -1,7 +1,7 @@
 """Batch 4 (Dec 2026): Argentina guides, part A: entry, residence, citizenship, documents, banks."""
 from ._b4 import G
 C = "argentina"
-DNM_VISA = ("Dirección Nacional de Migraciones: countries whose citizens do not need a tourist visa", "https://www.argentina.gob.ar/interior/migraciones/ingreso-al-pais")
+DNM_VISA = ("Dirección Nacional de Migraciones: countries whose citizens do not need a tourist visa", "https://www.migraciones.gob.ar/accesible/indexdnm.php?visas")
 VA = ("Visa Almanac: Argentina entry rules by nationality (source: DNM, checked 2026)", "https://visaalmanac.com/visa/argentina/")
 DNU = ("Quinterno & Fidanza: DNU 366/2025, what changed for foreigners (20 Feb 2026)", "https://quinternofidanza.com/blog/dnu-366-2025-extranjeros.html")
 INFOBAE_DNU = ("Infobae: changes for immigrants in health, education, residence and deportation (29 May 2025)", "https://www.infobae.com/politica/2025/05/29/cuales-son-los-cambios-para-los-inmigrantes-en-acceso-a-la-salud-educacion-permanencia-y-deportaciones/")
@@ -9,7 +9,7 @@ TASAS = ("Argentina.gob.ar: table of migration fees, Decree 584/2024", "https://
 LUCERO = ("Lucero Legal: Argentina residency costs 2026 (UMSM value, 4 Oct 2026)", "https://lucerolegal.org/guias/costos-honorarios-legales-residencia-argentina")
 RENT = ("Nace Argentina: rentista residency in 2026, 5 SMVM threshold", "https://naceargentina.com/en/blog/rentista-residency-argentina/")
 NOMAD = ("The Argentine Thread: Argentina's digital nomad visa (verified 27 Oct 2026)", "https://theargentinethread.com/guide/immigration/digital-nomad/q-what-is-argentinas-digital-nomad-visa-and-how-do-i-apply/")
-RADEX = ("Dirección Nacional de Migraciones: RaDEX online residence applications", "https://www.argentina.gob.ar/servicio/iniciar-tramite-de-residencia-radex")
+RADEX = ("Dirección Nacional de Migraciones: RaDEX online residence applications", "https://www.migraciones.gob.ar/radex/inicio-pasos.html")
 LEY = ("Ley 25.871 de Migraciones (text, InfoLEG)", "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm")
 QF_CIT = ("Quinterno & Fidanza: Argentine citizenship after DNU 366", "https://quinternofidanza.com/blog/ciudadania-argentina-guia.html")
 HCCH = ("HCCH: Apostille Convention status table", "https://www.hcch.net/en/instruments/conventions/status-table/?cid=41")

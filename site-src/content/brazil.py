@@ -76,7 +76,7 @@ ARTICLES = [
 "sources": [("Agência Brasil: Lula diz que Brasil trabalha para zerar apostas on-line", "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line"),
             ("Agência Brasil: após proibição das bets, 97% dos apostadores pararam ou reduziram jogo", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo"),
             ("Agência Senado: MP 1.394/2026 proíbe bets e determina encerramento das operações", "https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-bets-e-determina-encerramento-das-operacoes-em-30-dias"),
-            ("Agência Brasil: MP das Bets, o que muda", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/entenda-medida-provisoria-e-projeto-que-proibem-bets-no-brasil")],
+            ("Agência Brasil: MP das Bets, o que muda", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/mp-das-bets-veja-o-que-muda-e-saiba-datas-para-devolucao-de-valores")],
 "ru": {
 "title": "Запрет онлайн-ставок в Бразилии: Лула обещает добить нелегальные сайты, а опрос показывает, что 97% игроков стали ставить меньше",
 "desc": "С конца сентября в Бразилии запрещены ставки на спорт и онлайн-казино, включая зарубежные сайты. 6 декабря Лула пообещал «обнулить» ставки, а Конгресс должен утвердить временную меру до 5 марта 2027 года.",
