@@ -338,6 +338,12 @@
       "post_id": "122098802871579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-pix-how-it-works-2026/": {
+      "at": "2026-12-10T12:25:09Z",
+      "bucket": "new",
+      "post_id": "122098864869579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-real-falls-dollar-5-68-fiscal-tension/": {
       "at": "2026-12-07T08:36:56Z",
       "bucket": "backlog",
@@ -860,7 +866,7 @@
     },
     "2026-12-10": {
       "backlog": 2,
-      "new": 2
+      "new": 3
     }
   }
 }
