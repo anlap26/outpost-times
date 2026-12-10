@@ -1,0 +1,139 @@
+"""Search-title overrides (10 Dec 2026, approved by Kelli: «Да, значит, исправляй заголовки»).
+
+Only the <title> tag, the meta description, og:title/og:description and
+twitter:title/twitter:description change. The visible H1, breadcrumbs, schema
+headline, cards, RSS and slugs keep the original title from the content files.
+
+To revert one page: delete its entry below and rebuild.
+Old values of every changed page are recorded in
+site-src/seo-title-changes-2026-12-10.md.
+
+Keys are site paths with a trailing slash, e.g. "/en/new-zealand/x/".
+Values: {"title": ..., "desc": ...}; either key may be omitted.
+The brand " | Outpost Times" is appended to <title> by build.py as before.
+"""
+
+OVERRIDES = {
+    # ---------- From the draft table ----------
+    "/en/new-zealand/new-zealand-when-to-go-seasons-2026/": {
+        "title": "Seasons in New Zealand: month by month, weather and when to go",
+        "desc": "Seasons in New Zealand month by month: summer from December to February, autumn from March to May, winter from June to August and spring from September to November, with weather, crowds and prices.",
+    },
+    "/en/south-africa/kruger-park-fees-safari-planning-2026/": {
+        "title": "Kruger National Park entrance fee 2026: daily fees, gates and safari planning",
+        "desc": "Kruger National Park entrance fee from 1 November 2026: R692 per adult and R345 per child for international visitors, charged per person per day. How to pay, book and plan a safari.",
+    },
+    "/en/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
+        "title": "Brazil vaccinations 2026: yellow fever, dengue and travel health",
+        "desc": "Brazil vaccinations for travellers: no certificate is required on entry, but the Ministry of Health recommends the yellow fever vaccine at least 10 days before the trip. Dengue, chikungunya and mosquito protection.",
+    },
+    "/en/argentina/argentina-sim-card-esim-mobile-internet-2026/": {
+        "title": "Argentina SIM card 2026: Personal, Claro, Movistar and eSIM",
+        "desc": "Argentina SIM card with a foreign passport: Personal at Ezeiza airport, Claro and Movistar, eSIM, registration and data prices (Movistar 3 GB for about ARS 7,000 for 30 days).",
+    },
+    "/en/south-africa/spravochnik/banki/": {
+        "title": "Nedbank account opening requirements for foreigners: Standard Bank, FNB, Capitec",
+        "desc": "Nedbank account opening requirements for foreigners: open in a branch with a passport and a permit. Standard Bank, FNB, Capitec, Absa and Discovery rules for non-residents and temporary residents.",
+    },
+    "/en/serbia/serbia-presidential-election-27-december-2026/": {
+        "title": "Serbia presidential elections 2026: 27 December, key dates and a possible runoff",
+        "desc": "Serbia presidential elections 2026 take place on Sunday, 27 December. Key campaign dates, the final candidate list due on 11 December and a possible runoff on 10 January 2027.",
+    },
+    "/en/serbia/serbia-presidential-candidates-deadline-december-2026/": {
+        "title": "Serbia presidential election 2026 candidates: who is running for president",
+        "desc": "Serbia presidential election 2026 candidates: nominations closed on 6 December. The final list and ballot order are due by 11 December, ahead of the vote on 27 December.",
+    },
+    # ---------- Other pages with impressions where the title did not match the query ----------
+    "/en/new-zealand/new-zealand-north-vs-south-island-2026/": {
+        "title": "New Zealand north vs south island: which to choose for your trip",
+        "desc": "New Zealand north vs south island: volcanoes, geysers, beaches and Māori culture in the north; mountains, fiords, glaciers and lakes in the south, and how to choose if time is short.",
+    },
+    "/en/brazil/brazil-digital-nomad-visa-guide-2026/": {
+        "title": "Digital nomad visa Brazil 2026: requirements, documents and where to apply",
+        "desc": "Digital nomad visa Brazil requirements 2026: at least US$1,500 a month in foreign income or US$18,000 in savings, one year renewable, required documents and where to apply.",
+    },
+    "/en/belize/belize-state-of-emergency-ended-30-november-2026-what-changes/": {
+        "title": "Belize state of emergency 2026: ended on 30 November, what changes",
+        "desc": "Belize state of emergency ended on 30 November 2026 after a month in parts of Belize City. Police say 14 people were detained, and the UK and Canada removed it from their travel advice.",
+    },
+    "/en/el-salvador/el-salvador-elections-2027-diaspora-six-seats/": {
+        "title": "El Salvador elections 2027: 28 February, and six seats for the diaspora",
+        "desc": "El Salvador elections 2027 are on 28 February. Voters choose the president, legislature and councils, and for the first time six of 60 lawmakers are chosen by citizens abroad.",
+    },
+    "/ru/uruguay/uruguay-safety-crime-emergency-numbers-2026/": {
+        "title": "Уровень преступности в Уругвае в 2026 году: безопасность, районы Монтевидео, 911",
+        "desc": "Уровень преступности в Уругвае: в 2025 году 10,3 убийства на 100 тысяч жителей, грабежи снизились на 10%. Спокойные районы Монтевидео, уличные кражи и номер 911.",
+    },
+    "/en/egypt/hurghada-weather-sea-temperature-by-month/": {
+        "title": "Hurghada weather by month and sea temperature: January to December",
+        "desc": "Hurghada weather by month: average day and night air temperatures and sea temperature from January to December, from long-term normals. When to swim, when it is windy or hot, and what to pack.",
+    },
+    "/en/brazil/brazil-cpf-how-to-get-abroad-2026/": {
+        "title": "How to get a CPF in Brazil: what it is, and how foreigners apply from abroad",
+        "desc": "How to get a CPF in Brazil for free through Receita Federal and a Brazilian consulate, or after arrival. You need a CPF for a bank account, phone line, lease and online shopping.",
+    },
+    "/en/south-africa/south-africa-permanent-residence-citizenship-2026/": {
+        "title": "South Africa permanent residence 2026: how many years and citizenship",
+        "desc": "South Africa permanent residence: after five years on a work visa, through retirement income, R12 million net worth or marriage, and when you can apply for citizenship.",
+    },
+    "/en/el-salvador/el-salvador-economy-growth-imf-4-5-percent/": {
+        "title": "El Salvador economy 2026: IMF sees 4.5% growth, faster than its neighbours",
+        "desc": "El Salvador economy 2026: the IMF projects 4.5% growth amid a construction and tourism boom, but nearly one in four people live below the poverty line.",
+    },
+    "/ru/kenya/kenya-embassies-visa-eta-moscow-kyiv-2026/": {
+        "title": "Виза в Кению для украинцев и других иностранцев: eTA, стоимость и посольства",
+        "desc": "Виза в Кению для украинцев: с января 2024 года вместо визы оформляют электронное разрешение eTA онлайн, правила такие же, как для граждан других стран. Пошагово: как подать, сколько стоит и когда нужно посольство.",
+    },
+    "/ru/brazil/living-in-brazil-pros-and-cons/": {
+        "title": "Плюсы и минусы жизни в Бразилии для тех, кто думает о переезде",
+        "desc": "Плюсы и минусы жизни в Бразилии: климат, безвиз и понятные визы, Pix и цифровые банки, бесплатная медицина SUS — и уличная преступность, бюрократия, налоги, португальский язык и цены в крупных городах.",
+    },
+    "/en/brazil/brazil-cost-of-living-rent-by-city-2026/": {
+        "title": "How much is rent in Brazil in 2026? Cost of living by city",
+        "desc": "How much is rent in Brazil: FipeZAP asking rents for October 2026, from R$42.85 per m² a month in Fortaleza to R$66.16 in São Paulo, plus the food basket and the minimum wage.",
+    },
+    "/ru/serbia/serbia-cards-money-transfers-from-russia-2026/": {
+        "title": "Банковские карты в Сербии в 2026 году: Мир не работает, UnionPay, наличные и переводы",
+        "desc": "Какие банковские карты работают в Сербии: карты Мир не принимает ни один банк, где снимать деньги по UnionPay, сколько теряешь на обмене в Белграде и какие каналы переводов остались.",
+    },
+    "/en/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
+        "title": "Bilingual schools in São Paulo and Brazil: kindergartens and learning Portuguese",
+        "desc": "Bilingual schools in São Paulo and international schools in Brazil: how education works, migrant children's right to enrol in public school, Portuguese courses and the Celpe-Bras exam.",
+    },
+    "/en/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
+        "title": "Eskom load shedding December 2026: 567 days without load shedding",
+        "desc": "Eskom load shedding December 2026: on 4 December Eskom said South Africa had recorded 567 consecutive days without load shedding since 16 May 2025, and the Western Cape is clear of load reduction.",
+    },
+    "/en/south-africa/south-africa-driving-licence-car-rental-2026/": {
+        "title": "International driving permit South Africa 2026: foreign licence and car hire rules",
+        "desc": "International driving permit and foreign driving licence in South Africa: when visitors can drive on a foreign licence, when an English translation or IDP is needed, and how to exchange a licence.",
+    },
+    "/en/tanzania/tanzania-zanzibar-residence-permits-class-a-b-c-2026/": {
+        "title": "Tanzania residence permit 2026: Class A, B and C in Tanzania and Zanzibar",
+        "desc": "Tanzania residence permit in 2026: Class A for investors, B for employees, C for retirees, volunteers and researchers, official fees and Zanzibar residence through property.",
+    },
+    "/en/egypt/egypt-citizenship-investment-naturalisation-2026/": {
+        "title": "Egypt citizenship by investment 2026: cost, marriage and residence",
+        "desc": "Egypt citizenship in 2026: four investment routes from US$250,000, naturalisation after about 10 years of residence, rules for spouses, and why an Egyptian passport adds little for travel.",
+    },
+    "/en/kenya/kenya-residence-permits-work-retirement-class-k-2026/": {
+        "title": "Kenyan residence permit 2026: Class K, work, business and remote work",
+        "desc": "Kenyan residence permit classes: K for retirees with at least US$24,000 a year, D for employment, G for investors and N for remote work. How to apply online through eFNS.",
+    },
+    "/en/new-zealand/new-zealand-moving-with-pets-2026/": {
+        "title": "New Zealand dog import requirements 2026: quarantine and the new MPI rules",
+        "desc": "New Zealand dog import requirements under the MPI standard in force since 1 July 2026: country categories, rabies vaccination and the antibody test, and a minimum 10-day quarantine.",
+    },
+    "/en/serbia/serbia-remote-work-digital-nomads-2026/": {
+        "title": "Serbia digital nomad visa 2026: no dedicated visa, and what the options are",
+        "desc": "Serbia digital nomad visa: there is still no dedicated visa in December 2026. Remote workers use ordinary residence grounds and can look at flat-rate tax, freelancer tax or their own company.",
+    },
+    "/en/brazil/rio-new-year-reveillon-2027-copacabana/": {
+        "title": "Reveillon 2027 Rio: New Year on Copacabana, programme, fireworks and tips",
+        "desc": "Reveillon 2027 in Rio de Janeiro: the Copacabana Réveillon line-up (Djavan, Simone Mendes, Pedro Sampaio), 12 minutes of fireworks from 19 barges, a drone show, other venues, weather and safety.",
+    },
+    "/ru/serbia/serbia-company-doo-registration-taxes-2026/": {
+        "title": "Регистрация компании в Сербии (d.o.o.) для иностранца: налоги и ВНЖ",
+        "desc": "Регистрация компании в Сербии: чем d.o.o. отличается от ИП, сколько стоит регистрация, капитал 100 динаров, 15% налог на прибыль и 15% на дивиденды, зарплата директора и ВНЖ через свою компанию.",
+    },
+}

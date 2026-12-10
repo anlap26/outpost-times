@@ -323,6 +323,14 @@ def icon_links():
     )
 
 def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head="", img=None):
+    # Search-title overrides: change only <title>, meta description, og/twitter title+description.
+    try:
+        import seo_titles
+        _ov = seo_titles.OVERRIDES.get(path if path.endswith("/") else path + "/")
+    except ImportError:
+        _ov = None
+    seo_title = (_ov or {}).get("title") or title
+    desc = (_ov or {}).get("desc") or desc
     email = (CFG.get("contact_email") or "").strip()
     foot_mail = f'<a href="mailto:{E(email)}">{E(email)}</a>' if email else ""
     alt_l = "en" if l == "ru" else "ru"
@@ -337,7 +345,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
     if not th and is_african(slug):
         th = 'warm-africa'
     bodycls = f'theme-{th}' if th else 'theme-base'
-    full_title = title if title == brand(l) else f"{title} | {brand(l)}"
+    full_title = seo_title if seo_title == brand(l) else f"{seo_title} | {brand(l)}"
     alt_locale = T[alt_l]["locale"]
     return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
@@ -345,7 +353,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
 <link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
-<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
+<meta property="og:type" content="{og_type}"><meta property="og:title" content="{E(seo_title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url(path)}"><meta property="og:site_name" content="{E(brand(l))}"><meta property="og:locale" content="{t['locale']}"><meta property="og:locale:alternate" content="{alt_locale}"><meta property="og:image" content="{ogimg}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{E(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(seo_title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{ogimg}"><meta name="twitter:image:alt" content="{E(title)}">
 {icon_links()}<style>{CSS}{CONSENT_CSS}</style>{extra_head}
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>{ga_snippet()}{adsense_snippet()}</head>
 <body class="{bodycls}"><header><div class="w"><a class="logo" href="{href(f'/{l}/')}">{logo_html(l)}</a><nav>{nav}</nav>{tg_nav(l, path)}<a class="lang" href="{href(alt_path)}" hreflang="{alt_l}">{t['other']}</a></div></header>
