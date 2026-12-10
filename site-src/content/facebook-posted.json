@@ -704,6 +704,12 @@
       "post_id": "122098804167579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-one-million-tourists-october-2026/": {
+      "at": "2026-12-10T15:33:07Z",
+      "bucket": "backlog",
+      "post_id": "122098964241579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -877,7 +883,7 @@
       "news": 24
     },
     "2026-12-10": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 4
     }
   }
