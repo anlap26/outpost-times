@@ -344,6 +344,12 @@
       "post_id": "122098864869579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-public-holidays-carnival-2026-2027/": {
+      "at": "2026-12-10T15:33:07Z",
+      "bucket": "new",
+      "post_id": "122098963413579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-real-falls-dollar-5-68-fiscal-tension/": {
       "at": "2026-12-07T08:36:56Z",
       "bucket": "backlog",
@@ -872,7 +878,7 @@
     },
     "2026-12-10": {
       "backlog": 3,
-      "new": 3
+      "new": 4
     }
   }
 }
