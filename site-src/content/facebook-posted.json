@@ -800,6 +800,12 @@
       "post_id": "122095432935579274",
       "status": "sent"
     },
+    "/ru/world/aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026/": {
+      "at": "2026-12-10T17:42:59Z",
+      "bucket": "news",
+      "post_id": "122099031975579274",
+      "status": "sent"
+    },
     "/ru/world/afd-saxony-anhalt-siegmund-five-extra-votes-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -884,7 +890,8 @@
     },
     "2026-12-10": {
       "backlog": 4,
-      "new": 4
+      "new": 4,
+      "news": 1
     }
   }
 }
