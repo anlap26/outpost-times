@@ -201,7 +201,7 @@ NEWS.append(dict(slug="madagascar-gen-z-leaders-demand-assembly-dissolution-dece
 ))
 
 
-ARTICLES = []  # TEMP-NONEWS
+ARTICLES = NEWS
 IMG = {}
 for _a in ARTICLES:
     IMG[_a["slug"]] = _a.pop("hero")
