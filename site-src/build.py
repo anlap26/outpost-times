@@ -539,38 +539,111 @@ def build_article(a, l):
              f'<meta property="article:author" content="{E(brand(l))} — {E(t["team"])}">')
     write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra, img=ik))
 
+HOME_CSS = """
+.hm{--ac:#C35646}.hm h2{font-size:21px;margin:0}.hm .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hm-lead{display:block;color:inherit;text-decoration:none;margin:0 0 26px}.hm-lead:hover{text-decoration:none}.hm-lead:hover h2{text-decoration:underline}
+.hm-lead .im{display:block;border-radius:12px;overflow:hidden;background:#e6e8eb}.hm-lead img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hm-lead h2{font-size:32px;line-height:1.2;margin:10px 0 8px;color:var(--t)}.hm-lead p{margin:0 0 6px;font-size:18px;line-height:1.5;color:#333;max-width:760px}
+.hm-cap{font-size:12px;color:var(--m);margin:-18px 0 22px}.hm-cap a{color:var(--m);text-decoration:underline}
+.hm .cat{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ac)}
+.hm .dt{display:block;font-size:12.5px;color:var(--m);margin-top:6px}
+.hm-sec{margin:0 0 30px}.hm-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ac);padding-bottom:6px;margin:0 0 14px}
+.hm-h a{font-size:14px;font-weight:600;white-space:nowrap}
+.hm-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.hm-c{border:1px solid var(--b);border-radius:10px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.hm-c a{color:inherit;text-decoration:none;display:flex;flex-direction:column;height:100%}.hm-c a:hover h3{text-decoration:underline}
+.hm-c .im{display:block;background:#e6e8eb}.hm-c img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.hm-c .ph{position:relative;aspect-ratio:16/9;background:#f4eeea}.hm-c .ph img{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:auto;height:68%;aspect-ratio:auto;opacity:.6}
+.hm-c .pad{display:block;padding:10px 12px 12px}.hm-c h3{font-size:15.5px;line-height:1.3;margin:5px 0 0;color:var(--t)}
+.hm-tg{border:1px solid var(--b);border-radius:12px;background:#f7fbff;padding:14px 16px;margin:6px 0 30px}.hm-tg h2{font-size:18px;margin:0 0 10px}
+.hm-tg ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.hm-tg a{display:inline-flex;align-items:center;gap:6px;border:1px solid #229ED9;color:#1b7fb0;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;background:#fff}
+.hm-tg svg{width:18px;height:18px}
+@media(max-width:900px){.hm-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.hm-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hm-lead h2{font-size:25px}.hm-lead p{font-size:16.5px}.hm-c h3{font-size:14.5px}.hm-c .pad{padding:8px 10px 10px}.hm-g.hm-latest{grid-template-columns:1fr}.hm-g.hm-latest .hm-c h3{font-size:17px}}
+"""
+
+def _hm_img(a):
+    return theme.ART_IMG.get(a["slug"]) or theme.COUNTRY_IMG.get(a["country"])
+
+def hm_card(a, l, first=False):
+    d = a[l]; c = COUNTRIES[a["country"]]
+    ik = _hm_img(a)
+    link = href(art_path(a, l))
+    im = ""
+    if ik:
+        alt = theme.ALT[ik][0 if l == "ru" else 1] if ik in theme.ALT else d["title"]
+        im = (f'<span class="im"><img src="{theme.img_url(ik,600,sys.modules[__name__])}" srcset="{theme.img_url(ik,600,sys.modules[__name__])} 600w, {theme.img_url(ik,1200,sys.modules[__name__])} 1200w" '
+              f'sizes="(max-width:700px) 50vw, 230px" width="1600" height="900" alt="{E(alt)}" loading="lazy" decoding="async"></span>')
+    if not im:
+        im = f'<span class="im ph"><img src="{href("/assets/logo.png")}" width="120" height="120" alt="" loading="lazy" decoding="async"></span>'
+    kind = " · " + T[l]["guides"] if a["type"] == "guide" else ""
+    return (f'<article class="hm-c"><a href="{link}">{im}<span class="pad"><span class="cat">{c["flag"]} {E(c[l])}{kind}</span>'
+            f'<h3>{E(d["title"])}</h3><time class="dt" datetime="{a["date"]}">{fmt_date(a["date"], l)}</time></span></a></article>')
+
+def hm_lead(a, l):
+    d = a[l]; c = COUNTRIES[a["country"]]
+    ik = _hm_img(a); link = href(art_path(a, l)); B = sys.modules[__name__]
+    im = ""
+    if ik:
+        alt = theme.ALT[ik][0 if l == "ru" else 1] if ik in theme.ALT else d["title"]
+        im = (f'<span class="im"><img src="{theme.img_url(ik,1200,B)}" srcset="{theme.img_url(ik,600,B)} 600w, {theme.img_url(ik,1200,B)} 1200w, {theme.img_url(ik,1600,B)} 1600w" '
+              f'sizes="(max-width:960px) 100vw, 928px" width="1600" height="900" alt="{E(alt)}" fetchpriority="high" decoding="async"></span>')
+    cap = theme.credit_text(ik, l) if ik else ""
+    return (f'<a class="hm-lead" href="{link}">{im}<span class="cat" style="margin-top:12px">{c["flag"]} {E(c[l])}</span>'
+            f'<h2>{E(d["title"])}</h2><p>{E(d["desc"])}</p><time class="dt" datetime="{a["date"]}">{fmt_date(a["date"], l)}</time></a>'
+            + (f'<p class="hm-cap">{cap}</p>' if cap else ""))
+
+def hm_telegram(l):
+    seen, items = set(), []
+    for slug, ch in (CFG.get("telegram_chats") or {}).items():
+        u = (ch.get("channel_url") or "").strip()
+        if not u or u in seen: continue
+        seen.add(u)
+        name = ch.get("channel_name_" + l) or ch.get("name_" + l) or ch.get("channel_name_en") or u
+        items.append(f'<li><a href="{E(u)}" rel="noopener" target="_blank">{TG_ICON}{E(name)}</a></li>')
+    if not items: return ""
+    h = "Telegram-каналы Outpost Times" if l == "ru" else "Outpost Times on Telegram"
+    return f'<aside class="hm-tg" aria-label="Telegram"><h2>{h}</h2><ul>{"".join(items)}</ul></aside>'
+
 def build_home(l):
     t = T[l]; path = f"/{l}/"
-    arts = [a for a in ARTS]
-    news = [a for a in arts if a["type"] == "news"]; guides = [a for a in arts if a["type"] == "guide"]
     intro = ("Главные мировые новости: коротко, по делу и всегда с источниками. Отдельные разделы — ЮАР и Африка с фокусом на Кейптауне, а также Бразилия, Сальвадор и Сербия."
              if l == "ru" else "Top world news: short, factual, and always sourced. Dedicated sections cover South Africa & Africa with a Cape Town focus, as well as Brazil, El Salvador and Serbia.")
-    sa_news = [a for a in news if a["country"]=="south-africa"][:3]
-    sa_c = COUNTRIES.get("south-africa")
-    sa_lead = ("Новости ЮАР и Африки, с фокусом на Кейптауне: безопасность, цены, визы, жильё."
-               if l == "ru" else "South Africa and Africa news, with a Cape Town focus: safety, prices, visas, housing.")
-    if sa_c and sa_news:
-        feat = (f'<section class="feature"><p class="tag">{t["featured"]}</p><div class="ft-photo"><img src="{theme.img_url("hero-capetown",1200,sys.modules[__name__])}" srcset="{theme.img_url("hero-capetown",600,sys.modules[__name__])} 600w, {theme.img_url("hero-capetown",1200,sys.modules[__name__])} 1200w" sizes="(max-width:960px) 100vw, 920px" width="1600" height="900" alt="{E(theme.ALT["hero-capetown"][0 if l=="ru" else 1])}" fetchpriority="high"><p class="cap">{theme.credit_text("hero-capetown", l)}</p></div><h2>{sa_c["flag"]} {E(sa_c[l])}</h2>'
-                f'<p class="lead">{E(sa_lead)}</p>'
-                f'<p><a class="cta" href="{href(f"/{l}/south-africa/")}">{t["more"]} →</a> · <a href="{href(directory.cat_path(l, None))}">📖 {directory.L[l]["hub"]}</a></p>'
-                f'<div class="grid">{"".join(card(a,l) for a in sa_news)}</div></section>')
-    else:
-        feat = ""
-    qas = [a for a in arts if a["type"]=="qa"]
-    qa_html = f"<h2>{t['qa']}</h2><div class=\"grid\">{''.join(card(a,l) for a in qas)}</div>" if qas else ""
-    wnews = [a for a in news if a["country"] == "world" and not a.get("special")]
-    world_html = (f'<h2>{"Главное в мире" if l=="ru" else "World news"}</h2><div class="grid">{"".join(card(a,l) for a in wnews)}</div><p><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></p>') if wnews else ""
-    news = [a for a in news if a["country"] != "world"]
+    arts = [a for a in ARTS if not a.get("special")]  # ARTS is sorted newest first
+    news = [a for a in arts if a["type"] == "news"]
+    guides = [a for a in arts if a["type"] == "guide"]
+    qas = [a for a in arts if a["type"] == "qa"]
+    pic = [a for a in news if _hm_img(a)]  # lead and latest strip need a photo
+    lead = pic[0] if pic else None
+    latest = [a for a in pic if a is not lead][:8]
+    shown = {a["slug"] for a in ([lead] if lead else []) + latest}
+    # country blocks: world first, then the rest by the date of their newest news item
+    def newest(c): return max([a["date"] for a in news if a["country"] == c] or ["0"])
+    order = ["world"] + sorted([c for c in COUNTRIES if c != "world"], key=lambda c: newest(c), reverse=True)
+    sections = []
+    ld_items = ([lead] if lead else []) + latest
+    for c in order:
+        pool = [a for a in arts if a["country"] == c and a["type"] in ("news", "guide") and a["slug"] not in shown]
+        pool = [a for a in pool if a["type"] == "news"] + [a for a in pool if a["type"] == "guide"]
+        pick = pool[:4]
+        if not pick: continue
+        ld_items += pick
+        cn = COUNTRIES[c]
+        title = ("Мировые новости" if l == "ru" else "World news") if c == "world" else cn[l]
+        sections.append(f'<section class="hm-sec" aria-label="{E(title)}"><div class="hm-h"><h2>{cn["flag"]} {E(title)}</h2>'
+                        f'<a href="{href(f"/{l}/{c}/")}">{t["more"]} →</a></div><div class="hm-g">{"".join(hm_card(a, l) for a in pick)}</div></section>')
+    qa_html = (f'<section class="hm-sec"><div class="hm-h"><h2>{t["qa"]}</h2></div><div class="hm-g">{"".join(hm_card(a, l) for a in qas[:4])}</div></section>') if qas else ""
     home_title = CFG["tagline"][l]
-    body = f"""<h1>{E(home_title)}</h1>
-{special_block(l)}{world_html}{feat}<h2>{t['latest']}</h2><div class="grid">{''.join(card(a,l) for a in news)}</div>
-<h2>{t['guides']}</h2><div class="grid">{''.join(card(a,l) for a in guides)}</div>{qa_html}"""
+    latest_html = (f'<section class="hm-sec" aria-label="{t["latest"]}"><div class="hm-h"><h2>{t["latest"]}</h2><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></div>'
+                   f'<div class="hm-g hm-latest">{"".join(hm_card(a, l) for a in latest)}</div></section>') if latest else ""
+    body = (f'<div class="hm"><h1 class="sr">{E(home_title)} — {E(brand(l))}</h1>{hm_lead(lead, l) if lead else ""}{latest_html}'
+            f'{"".join(sections[:2])}{special_block(l)}{"".join(sections[2:])}{hm_telegram(l)}{qa_html}</div>')
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": intro},
-          {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(wnews + news)]}]
+          {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(ld_items)]}]
     kw = ("мировые новости, новости мира, международные новости, ЮАР и Африка, Кейптаун, Outpost Times"
           if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
-    write(path, page(l, path, home_title, intro[:158], kw, body, ld))
+    write(path, page(l, path, home_title, intro[:158], kw, body, ld, extra_head=f"<style>{HOME_CSS}</style>"))
 
 AFRICA_NEW = ["kenya", "egypt", "morocco", "tanzania"]
 CT_EXISTING = ["cape-town-cost-of-living-and-rent-2026", "cape-town-safety-districts-and-places-2026", "cape-town-weather-by-month-2026",
