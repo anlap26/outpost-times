@@ -186,3 +186,13 @@ ALT.update({
  "world-landtag": ("Здание ландтага Саксонии-Анхальт на Домплац в Магдебурге", "The Saxony-Anhalt state parliament on Domplatz in Magdeburg"),
  "world-fcdo": ("Здание Министерства иностранных дел Великобритании на Уайтхолле", "The Foreign, Commonwealth and Development Office building on Whitehall, London"),
 })
+from ._dec10 import WORLD as WORLD10
+ARTICLES += WORLD10
+IMG.update({
+ "aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026": "world-aceh",
+ "taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026": "world-taganrog",
+})
+ALT.update({
+ "world-aceh": ("Дом в Ачех-Тамианге после паводка: грязь у крыльца и разбор вещей (снимок из архива, не с нынешнего паводка)", "A house in Aceh Tamiang after a flood, with mud by the porch (library photo, not from this week's floods)"),
+ "world-taganrog": ("Набережная Таганрога у Азовского моря (архивный снимок, не место удара)", "The Taganrog embankment on the Sea of Azov (library photo, not the strike site)"),
+})

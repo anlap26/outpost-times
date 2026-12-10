@@ -2502,5 +2502,21 @@
   "artist": "Basile Morin",
   "page": "https://commons.wikimedia.org/wiki/File:Boats_on_the_Mekong_with_dark_clouds_and_blue_sky_in_the_late_afternoon_in_Luang_Prabang_Laos.jpg",
   "query": "Mekong boats Luang Prabang"
+ },
+ "world-aceh": {
+  "file": "Kondisi rumah masyarakat pasca bencana banjir Aceh Tamiang.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nasution007",
+  "page": "https://commons.wikimedia.org/wiki/File:Kondisi_rumah_masyarakat_pasca_bencana_banjir_Aceh_Tamiang.jpg",
+  "query": "Aceh Tamiang flood aftermath"
+ },
+ "world-taganrog": {
+  "file": "Taganrog. Chekhov Embankment DSC00597 2600.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexxx1979",
+  "page": "https://commons.wikimedia.org/wiki/File:Taganrog._Chekhov_Embankment_DSC00597_2600.jpg",
+  "query": "Taganrog embankment"
  }
 }
