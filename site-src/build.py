@@ -323,7 +323,8 @@ def icon_links():
     )
 
 def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="website", noindex=False, extra_head="", img=None):
-    # Search-title overrides: change only <title>, meta description, og/twitter title+description.
+    # Search-title overrides (site-src/seo_titles.py): <title>, meta description, og/twitter title+description
+    # and this page's JSON-LD headline / breadcrumb name. Visible H1, cards and RSS keep the content title.
     try:
         import seo_titles
         _ov = seo_titles.OVERRIDES.get(path if path.endswith("/") else path + "/")
@@ -331,6 +332,24 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
         _ov = None
     seo_title = (_ov or {}).get("title") or title
     desc = (_ov or {}).get("desc") or desc
+    if _ov and _ov.get("title") and seo_title != title and isinstance(ld, list):
+        # JSON-LD of this page: Article/NewsArticle/CollectionPage headline|name and the
+        # breadcrumb entry that points to this page follow the search title.
+        import copy as _copy
+        ld = _copy.deepcopy(ld)
+        _self = url(path)
+        for _n in ld:
+            if not isinstance(_n, dict):
+                continue
+            _t = _n.get("@type")
+            if _t in ("Article", "NewsArticle", "BlogPosting") and _n.get("headline") == title[:110]:
+                _n["headline"] = seo_title[:110]
+            if _t in ("CollectionPage", "WebPage") and _n.get("name") == title:
+                _n["name"] = seo_title
+            if _t == "BreadcrumbList":
+                for _it in _n.get("itemListElement", []):
+                    if _it.get("item") == _self and _it.get("name") == title:
+                        _it["name"] = seo_title
     email = (CFG.get("contact_email") or "").strip()
     foot_mail = f'<a href="mailto:{E(email)}">{E(email)}</a>' if email else ""
     alt_l = "en" if l == "ru" else "ru"

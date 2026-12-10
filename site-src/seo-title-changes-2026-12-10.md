@@ -2,7 +2,9 @@
 
 Approved by Kelli on 10 Dec 2026: «Да, значит, исправляй заголовки».
 
-Changed: the `<title>` tag, meta description, og:title/og:description, twitter:title/twitter:description. Not changed: visible H1, breadcrumbs, schema headline, cards, RSS, slugs, sitemaps.
+Changed: the `<title>` tag, meta description, og:title/og:description, twitter:title/twitter:description, and this page's JSON-LD `headline` (or `CollectionPage` name) and the breadcrumb entry pointing to the page. Not changed: visible H1, visible breadcrumbs, cards, RSS, slugs, sitemaps.
+
+Update 10 Dec 2026, later the same day: JSON-LD was added to the override so a full rebuild cannot leave the structured-data headline on the old title. All overrides are applied by `build.py` from `site-src/seo_titles.py`, never by editing `docs/` directly.
 
 How: overrides live in `site-src/seo_titles.py` and are applied in `page()` in `site-src/build.py`.
 To revert a page: delete its entry from `OVERRIDES` in `site-src/seo_titles.py`, run `python3 build.py` in `site-src/`, commit with `[skip-social]`.
