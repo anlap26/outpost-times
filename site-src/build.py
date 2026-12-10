@@ -6,7 +6,7 @@ import sys
 from content import serbia, brazil, el_salvador, south_africa
 from content import world, world_2027
 from content import sa_guides_a, sa_guides_b, sa_guides_c, sa_guides_d
-from content import kenya, egypt, morocco, tanzania, cape_town, johannesburg, pretoria
+from content import kenya, egypt, morocco, tanzania, madagascar, guides_mg, cape_town, johannesburg, pretoria
 from content import guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c
 from content import travel_b1, travel_b2, travel_b4
 from content import sa_guides_e, world_guides_2027, popular_links, sa_photos
@@ -56,8 +56,8 @@ BPATH = urlparse(BASE).path.rstrip("/")  # "" on a custom domain
 LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
-ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + johannesburg.ARTICLES + pretoria.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + world.ARTICLES + world_2027.ARTICLES + [a for m in SECTION_NEWS for a in m.ARTICLES] + [a for m in GUIDE_MODS for a in m.ARTICLES]
-for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador]:
+ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + johannesburg.ARTICLES + pretoria.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + madagascar.ARTICLES + guides_mg.ARTICLES + world.ARTICLES + world_2027.ARTICLES + [a for m in SECTION_NEWS for a in m.ARTICLES] + [a for m in GUIDE_MODS for a in m.ARTICLES]
+for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador, madagascar, guides_mg]:
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 popular_links.apply(ARTS)
@@ -65,7 +65,7 @@ sa_photos.apply(ARTS)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
 import pillars, regions
-PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania", "new-zealand", "argentina", "uruguay", "paraguay", "belize"]
+PILLAR_HUBS = ["brazil", "south-africa", "kenya", "egypt", "morocco", "tanzania", "madagascar", "new-zealand", "argentina", "uruguay", "paraguay", "belize"]
 theme.COUNTRY_IMG.update(travel_b4.COUNTRY_IMG)
 pillars.TRAVEL_SLUGS.update(x["slug"] for m in (travel_b1, travel_b2) for x in m.ARTICLES)
 SECTION_GROUPS["brazil"] = [(("С чего начать", "Getting started"), ["moving-to-brazil-step-by-step-plan", "living-in-brazil-pros-and-cons"])] + [
@@ -687,7 +687,7 @@ def build_home(l):
           if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
     write(path, page(l, path, home_title, intro[:158], kw, body, ld, extra_head=f"<style>{HOME_CSS}</style>"))
 
-AFRICA_NEW = ["kenya", "egypt", "morocco", "tanzania"]
+AFRICA_NEW = ["kenya", "egypt", "morocco", "tanzania", "madagascar"]
 CT_EXISTING = ["cape-town-cost-of-living-and-rent-2026", "cape-town-safety-districts-and-places-2026", "cape-town-weather-by-month-2026",
                "russian-consulate-cape-town-embassy-pretoria-contacts", "south-africa-visa-entry-rules-for-russians-2026",
                "south-africa-remote-work-visa-digital-nomad-2026", "dengi-karty-i-banki-v-yuar", "sim-internet-transport-i-load-shedding-v-keptaune",

@@ -290,6 +290,15 @@
       "theme": "warm-africa"
     },
     {
+      "slug": "madagascar",
+      "ru": "Мадагаскар",
+      "en": "Madagascar",
+      "flag": "🇲🇬",
+      "intro_ru": "Мадагаскар для поездок и длительных остановок: виза и eVisa, сезон дождей и циклоны, деньги и банкоматы, безопасность, Нуси-Бе и свежие новости.",
+      "intro_en": "Madagascar for trips and longer stays: the visa and eVisa, rainy season and cyclones, money and ATMs, safety, Nosy Be and the latest news.",
+      "theme": "warm-africa"
+    },
+    {
       "slug": "cambodia",
       "ru": "Камбоджа",
       "en": "Cambodia",

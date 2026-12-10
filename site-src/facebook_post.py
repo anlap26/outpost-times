@@ -69,13 +69,14 @@ NOTE = (
     "Backlog items drip on the scheduled runs."
 )
 
-AFRICA_COUNTRIES = ("south-africa", "kenya", "egypt", "morocco", "tanzania")
+AFRICA_COUNTRIES = ("south-africa", "kenya", "egypt", "morocco", "tanzania", "madagascar")
 AFRICA_GUIDE_PREFIXES = {
     "south-africa": ("south-africa-",),
     "kenya": ("kenya-",),
     "egypt": ("egypt-",),
     "morocco": ("morocco-",),
     "tanzania": ("tanzania-", "zanzibar-", "tanzania-zanzibar-"),
+    "madagascar": ("madagascar-", "nosy-be-"),
 }
 COUNTRY_TAGS = {
     "south-africa": "#ЮАР",
@@ -83,6 +84,7 @@ COUNTRY_TAGS = {
     "egypt": "#Египет",
     "morocco": "#Марокко",
     "tanzania": "#Танзания",
+    "madagascar": "#Мадагаскар",
     "serbia": "#Сербия",
     "brazil": "#Бразилия",
     "georgia": "#Грузия",

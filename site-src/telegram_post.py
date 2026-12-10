@@ -104,7 +104,7 @@ AFRICA_TEXT_RE = re.compile(
     r"танзани|tanzania|занзибар|zanzibar|нигери|nigeria|\bгана\b|\bghana\b|"
     r"эфиоп|ethiopia|руанд|rwanda|намиби|namibia|ботсван|botswana|"
     r"зимбабв|zimbabwe|мозамбик|mozambique|маврикий|mauritius|"
-    r"сейшел|seychelles|тунис|\btunisia\b|алжир|\balgeria\b",
+    r"сейшел|seychelles|тунис|\btunisia\b|алжир|\balgeria\b|мадагаскар|madagascar",
     re.I,
 )
 
@@ -300,6 +300,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     from content import brazil, el_salvador, sa_directory, sa_guides_a, sa_guides_b
     from content import sa_guides_c, sa_guides_d, serbia, south_africa, world
     from content import cape_town, egypt, johannesburg, kenya, morocco, pretoria, tanzania
+    from content import madagascar, guides_mg
     from content import guides_rs_a, guides_rs_b, guides_rs_c
     from content import guides_br_a, guides_br_b, guides_br_c
     from content import new_zealand, guides_nz_a, guides_nz_b, guides_nz_c, guides_nz_d
@@ -335,6 +336,8 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + egypt.ARTICLES
         + morocco.ARTICLES
         + tanzania.ARTICLES
+        + madagascar.ARTICLES
+        + guides_mg.ARTICLES
         + world.ARTICLES
     )
     items: list[Item] = []

@@ -27,6 +27,7 @@ COUNTRIES = {
     "argentina": ("argentina", ["travel_b4"], ("Аргентине", "Argentina"), ("argentina-", "buenos-aires-", "moving-to-argentina")),
     "uruguay": ("uruguay", ["travel_b4"], ("Уругвае", "Uruguay"), ("uruguay-", "montevideo-", "moving-to-uruguay")),
     "paraguay": ("paraguay", ["travel_b4"], ("Парагвае", "Paraguay"), ("paraguay-", "asuncion-", "moving-to-paraguay")),
+    "madagascar": ("madagascar", ["guides_mg"], ("Мадагаскаре", "Madagascar"), ("madagascar-", "nosy-be-")),
     "belize": ("belize", ["travel_b4"], ("Белизе", "Belize"), ("belize-", "moving-to-belize")),
 }
 BAD_RU = re.compile(r"русск|на русском|релокант", re.I)
