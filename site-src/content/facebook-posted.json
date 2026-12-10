@@ -536,6 +536,12 @@
       "post_id": "122098196091579274",
       "status": "sent"
     },
+    "/ru/madagascar/madagascar-assembly-impeaches-rajoelina-116-votes-december-2026/": {
+      "at": "2026-12-10T18:34:08Z",
+      "bucket": "news",
+      "post_id": "122099060907579274",
+      "status": "sent"
+    },
     "/ru/madagascar/madagascar-cyclone-season-2026-2027-outlook-december-2026/": {
       "at": "2026-12-10T18:34:08Z",
       "bucket": "news",
@@ -939,7 +945,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 9
+      "news": 10
     }
   }
 }
