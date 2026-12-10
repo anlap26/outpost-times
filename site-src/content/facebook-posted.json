@@ -332,6 +332,12 @@
       "post_id": "122095410795579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-pharmacies-prescriptions-farmacia-popular-2026/": {
+      "at": "2026-12-10T10:43:15Z",
+      "bucket": "new",
+      "post_id": "122098802871579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-real-falls-dollar-5-68-fiscal-tension/": {
       "at": "2026-12-07T08:36:56Z",
       "bucket": "backlog",
@@ -848,7 +854,7 @@
     },
     "2026-12-10": {
       "backlog": 1,
-      "new": 1
+      "new": 2
     }
   }
 }
