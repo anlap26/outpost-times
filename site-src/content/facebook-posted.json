@@ -560,6 +560,12 @@
       "post_id": "122099059611579274",
       "status": "sent"
     },
+    "/ru/madagascar/madagascar-shrimp-mangrove-crab-fishing-ban-three-months-december-2026/": {
+      "at": "2026-12-10T18:34:08Z",
+      "bucket": "news",
+      "post_id": "122099061783579274",
+      "status": "sent"
+    },
     "/ru/malaysia/malaysia-de-rantau-48-months-three-renewals-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -945,7 +951,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 10
+      "news": 11
     }
   }
 }
