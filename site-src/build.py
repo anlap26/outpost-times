@@ -18,7 +18,7 @@ import importlib
 SECTION_SPEC = {
     "brazil": (None, []),
     "georgia": ("georgia", ["guides_ge_a", "guides_ge_b", "guides_ge_c", "guides_ge_d"]),
-    "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c"]),
+    "armenia": ("armenia", ["guides_am_a", "guides_am_b", "guides_am_c", "guides_am_guest"]),
     "new-zealand": ("new_zealand", ["guides_nz_a", "guides_nz_b", "guides_nz_c", "guides_nz_d"]),
     "serbia": (None, ["guides_rs_a", "guides_rs_b", "guides_rs_c", "guides_rs_d"]),
     "el-salvador": (None, ["guides_sv_a", "guides_sv_b", "guides_sv_c"]),
@@ -365,12 +365,21 @@ def card(a, l):
     th_html = theme.thumb(ik, l, sys.modules[__name__], href(art_path(a, l))) if ik else ""
     return f'<div class="card">{th_html}{tag}<h3><a href="{href(art_path(a,l))}">{E(d["title"])}</a></h3><p>{E(d["desc"])}</p><p><small>{fmt_date(a["date"], l)}</small></p></div>'
 
-_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+_LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:follow:|sponsored:)?)(https?://[^)\s]+)\)")
 
 def inline(text):
-    """Escape text; turn [label](https://url) into an external link."""
+    """Escape text; turn [label](https://url) into an external link (nofollow by default).
+    Prefixes: [label](follow:https://url) -> plain editorial link, no rel attribute (dofollow);
+    [label](sponsored:https://url) -> rel="sponsored noopener" (paid/partner links)."""
     t = E(text)
-    return _LINK_RE.sub(lambda m: f'<a href="{m.group(2)}" rel="nofollow noopener" target="_blank">{m.group(1)}</a>', t)
+    def rep(m):
+        label, kind, href = m.group(1), m.group(2), m.group(3)
+        if kind == "follow:":
+            return f'<a href="{href}">{label}</a>'
+        if kind == "sponsored:":
+            return f'<a href="{href}" rel="sponsored noopener" target="_blank">{label}</a>'
+        return f'<a href="{href}" rel="nofollow noopener" target="_blank">{label}</a>'
+    return _LINK_RE.sub(rep, t)
 
 CUR_LANG = ['ru']
 
@@ -393,6 +402,10 @@ def render_body(paras):
             if not inlist: out.append("<ul>"); inlist = True
             out.append(f"<li>{inline(p[2:])}</li>"); continue
         if inlist: out.append("</ul>"); inlist = False
+        if p.startswith("!btn:"):  # partner booking button: "!btn:Label|https://url" (sponsored link)
+            label, _, href = p[5:].partition("|")
+            out.append(f'<p class="partner-btn" style="margin:14px 0"><a class="btn" style="display:inline-block;flex:none;background:var(--c);color:#fff;padding:9px 16px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none" href="{E(href.strip())}" rel="sponsored noopener" target="_blank">{E(label.strip())}</a></p>')
+            continue
         if p.startswith("!img:"):  # in-body photo: "!img:key" (licensed, credited, lazy-loaded)
             k = p[5:].strip()
             if k in theme.ALT and k in theme.CREDITS:
@@ -503,6 +516,23 @@ def special_block(l):
             f'<div class="st"><p class="tag">{tag}</p><h2><a href="{href(art_path(a, l))}" style="color:inherit">{E(title)}</a></h2><p>{E(desc)}</p>'
             f'<p><a class="cta" href="{href(art_path(a, l))}">{cta} →</a></p></div></section>')
 
+def guest_byline(a, l):
+    g = a.get("guest")
+    return f'<span class="guest-label">{E(g["label"][l])}</span>' if g else ""
+
+def guest_author_ld(a):
+    g = a.get("guest")
+    if not g: return None
+    return {"@type": "Organization", "name": g["org"], "url": g["url"]}
+
+def src_block(a, l, srcs, t):
+    """Sources box; for guest articles an author box with the guest's bio instead."""
+    g = a.get("guest")
+    if g:
+        return (f'<aside class="src guest-box"><strong>{E(g["label"][l])}</strong>'
+                f'<p>{inline(g["bio"][l])}</p></aside>')
+    return f'<div class="src"><strong>{t["sources"]}:</strong><ul>{srcs}</ul><small>{t["sec_note"]}</small></div>'
+
 def build_article(a, l):
     d, t, c = a[l], T[l], COUNTRIES[a["country"]]
     path = art_path(a, l)
@@ -514,7 +544,7 @@ def build_article(a, l):
     art_ld = {"@type": "NewsArticle" if a["type"] == "news" else "Article", "headline": d["title"][:110], "description": d["desc"],
               "datePublished": pub, "dateModified": pub, "inLanguage": l, "mainEntityOfPage": url(path),
               "image": [url(f"/assets/img/{theme.ART_IMG[a['slug']]}-og.jpg") if a["slug"] in theme.ART_IMG else url("/assets/og.png")], "keywords": d["keywords"],
-              "author": {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
+              "author": guest_author_ld(a) or {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
               "publisher": {"@id": url("/#org")}, "articleSection": c[l],
               "contentLocation": {"@type": "Country", "name": c["en"]},
               "isBasedOn": [u for _, u in a["sources"]], "citation": [u for _, u in a["sources"]]}
@@ -530,13 +560,13 @@ def build_article(a, l):
     if a.get('special'):
         art_fig = special_cover(l, d['title'])
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
-<article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · <a href="{href(f'/{l}/about/')}">{E(brand(l))} — {t['team']}</a></div>
+<article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · {guest_byline(a, l) or f'<a href="{href(f"/{l}/about/")}">{E(brand(l))} — {t["team"]}</a>'}</div>
 <p class="lead">{E(d['desc'])}</p>{art_fig}{render_body(d['body'])}{faq_html}
-<div class="src"><strong>{t['sources']}:</strong><ul>{srcs}</ul><small>{t['sec_note']}</small></div></article>{chat_block(a['country'], l)}{rel_html}"""
+{src_block(a, l, srcs, t)}</article>{chat_block(a['country'], l)}{rel_html}"""
     extra = (f'<meta property="article:published_time" content="{pub}">'
              f'<meta property="article:modified_time" content="{pub}">'
              f'<meta property="article:section" content="{E(c[l])}">'
-             f'<meta property="article:author" content="{E(brand(l))} — {E(t["team"])}">')
+             f'<meta property="article:author" content="{E(a["guest"]["org"] if a.get("guest") else brand(l) + " — " + t["team"])}">')
     write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra, img=ik))
 
 HOME_CSS = """
