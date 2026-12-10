@@ -158,6 +158,12 @@
       "post_id": "122099046195579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-residence-application-internal-passport-mcs-permits-december-2026/": {
+      "at": "2026-12-10T18:06:42Z",
+      "bucket": "news",
+      "post_id": "122099047863579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-residence-permit-renewal-mcs-permits-new-application-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -909,7 +915,7 @@
     "2026-12-10": {
       "backlog": 4,
       "new": 4,
-      "news": 4
+      "news": 5
     }
   }
 }
