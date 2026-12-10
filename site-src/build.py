@@ -12,6 +12,8 @@ from content import travel_b1, travel_b2, travel_b4
 from content import sa_guides_e, world_guides_2027, popular_links, sa_photos
 GUIDE_MODS = [guides_za, guides_ke, guides_eg, guides_ma, guides_tz, guides_br_a, guides_br_b, guides_br_c, travel_b1, travel_b2, travel_b4]
 GUIDE_MODS += [sa_guides_e, world_guides_2027]
+from content import guides_dec10_a, guides_dec10_b  # search-demand guides, 10 Dec 2026
+GUIDE_MODS += [guides_dec10_a, guides_dec10_b]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
