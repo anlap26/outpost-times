@@ -314,6 +314,12 @@
       "post_id": "122098218189579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-permanent-residence-indefinite-term-2026/": {
+      "at": "2026-12-10T09:06:46Z",
+      "bucket": "new",
+      "post_id": "122098753707579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pf-sismigra-gov-br-login-migration-appointments/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -833,6 +839,10 @@
       "backlog": 4,
       "new": 4,
       "news": 24
+    },
+    "2026-12-10": {
+      "backlog": 0,
+      "new": 1
     }
   }
 }
