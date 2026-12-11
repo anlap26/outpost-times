@@ -830,6 +830,12 @@
       "post_id": "122095571625579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-russian-gas-contract-extended-january-2027-one-month/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099357793579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-students-nominate-jugoslav-gasic-prime-minister-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1070,7 +1076,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 16
+      "news": 17
     }
   }
 }
