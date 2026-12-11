@@ -728,6 +728,12 @@
       "post_id": "122096111283579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-second-bank-account-reserve-bank-cyber-attacks-december-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099353617579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-skilled-migrant-prioritisation-change-30-november-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1046,7 +1052,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 12
+      "news": 13
     }
   }
 }
