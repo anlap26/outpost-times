@@ -890,6 +890,12 @@
       "post_id": "122098804167579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-january-2027-fuel-price-outlook-diesel-petrol-rand/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099369523579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-one-million-tourists-october-2026/": {
       "at": "2026-12-10T15:33:07Z",
       "bucket": "backlog",
@@ -1094,7 +1100,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 19
+      "news": 20
     }
   }
 }
