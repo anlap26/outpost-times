@@ -806,6 +806,12 @@
       "post_id": "122096119263579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099356329579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-no-sanctions-on-russia-cupic-gas/": {
       "at": "2026-12-09T12:21:44Z",
       "bucket": "backlog",
@@ -1064,7 +1070,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 15
+      "news": 16
     }
   }
 }
