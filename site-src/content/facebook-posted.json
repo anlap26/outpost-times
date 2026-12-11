@@ -530,6 +530,12 @@
       "post_id": "122099365491579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-tourism-record-4-2-million-visitors-airport-high-season-december-2026/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099367573579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-villa-navidena-historic-centre-road-closures-parking-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -1088,7 +1094,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 18
+      "news": 19
     }
   }
 }
