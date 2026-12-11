@@ -926,6 +926,12 @@
       "post_id": "122095104189579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-russian-tourist-arrivals-october-2026/": {
+      "at": "2026-12-11T08:52:45Z",
+      "bucket": "backlog",
+      "post_id": "122099430861579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-supermarkets-checkers-pick-n-pay-woolworths-delivery-2026/": {
       "at": "2026-12-05T19:55:56Z",
       "bucket": "backlog",
@@ -1122,7 +1128,7 @@
       "news": 11
     },
     "2026-12-11": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 4,
       "news": 24
     }
