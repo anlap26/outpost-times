@@ -548,6 +548,12 @@
       "post_id": "122095416147579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-stray-dogs-law-adopted-fines-caretakers-december-2026/": {
+      "at": "2026-12-11T06:30:06Z",
+      "bucket": "news",
+      "post_id": "122099346027579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-ukrainian-protesters-migration-detention-deportation-december-2026/": {
       "at": "2026-12-07T06:40:41Z",
       "bucket": "news",
@@ -1010,7 +1016,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 2,
-      "news": 7
+      "news": 8
     }
   }
 }
