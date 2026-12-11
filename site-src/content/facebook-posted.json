@@ -692,6 +692,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-hawkes-bay-total-fire-ban-waikoau-swannanoa-fires-december-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099352471579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-house-prices-qv-november-2026-fourth-annual-fall/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1040,7 +1046,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 11
+      "news": 12
     }
   }
 }
