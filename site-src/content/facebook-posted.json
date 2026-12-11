@@ -746,6 +746,12 @@
       "post_id": "122095423575579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-us-visa-waiver-esta-ebsp-deadline-31-december-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099354787579274",
+      "status": "sent"
+    },
     "/ru/paraguay/paraguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1052,7 +1058,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 13
+      "news": 14
     }
   }
 }
