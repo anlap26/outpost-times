@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2026-12-11",
-"h": "8d42d7032f3fd375"
+"h": "16afc4544c9549ca"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -140,8 +140,16 @@
 "h": "8213a951f7bc68a5"
 },
 "/en/serbia/": {
-"d": "2026-12-10",
-"h": "3b28c4cac8fe031c"
+"d": "2026-12-11",
+"h": "86d21fddebf798fc"
+},
+"/en/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
+"d": "2026-12-11",
+"h": "1366af7ee68d17a9"
+},
+"/en/serbia/serbia-russian-gas-contract-extended-january-2027-one-month/": {
+"d": "2026-12-11",
+"h": "738d6fab4c0843a9"
 },
 "/en/south-africa/": {
 "d": "2026-12-10",
@@ -185,7 +193,7 @@
 },
 "/ru/": {
 "d": "2026-12-11",
-"h": "0e5210e244ef834d"
+"h": "3f0dbb82ade35cdb"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -320,8 +328,16 @@
 "h": "ca1b694e6872ae30"
 },
 "/ru/serbia/": {
-"d": "2026-12-10",
-"h": "3b7de5f409f4da8d"
+"d": "2026-12-11",
+"h": "d986c4e6eee73058"
+},
+"/ru/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
+"d": "2026-12-11",
+"h": "238a4154f13d715a"
+},
+"/ru/serbia/serbia-russian-gas-contract-extended-january-2027-one-month/": {
+"d": "2026-12-11",
+"h": "3d2134fa27d94b67"
 },
 "/ru/south-africa/": {
 "d": "2026-12-10",

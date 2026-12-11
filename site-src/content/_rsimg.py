@@ -24,6 +24,7 @@ ALT = {
  "rs-studenica": ("Монастырь Студеница", "Studenica monastery"),
  "rs-dorcol": ("Жилые дома на Дорчоле", "Apartment blocks in Dorćol"),
  "rs-prokop": ("Поезд на станции Белград-Центр (Прокоп)", "A train at Belgrade Centre station (Prokop)"),
+ "rs-srbijagas": ("Здание компании «Сербиягаз» в Нови-Саде", "The Srbijagas headquarters in Novi Sad"),
  "rs-djavolja": ("Земляные пирамиды Дьявольского города", "The earth pyramids of Devil's Town"),
 }
 P = "serbia-"

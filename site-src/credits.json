@@ -2726,5 +2726,13 @@
   "artist": "Kober",
   "page": "https://commons.wikimedia.org/wiki/File:Parliament_building._Rustaveli_Avenue,_Tbilisi._Georgia's_Independence_Day_celebrations_26.05.2017.jpg",
   "query": "Parliament building Rustaveli Avenue Tbilisi"
+ },
+ "rs-srbijagas": {
+  "file": "Srbijagas headquarters.jpg",
+  "lic": "CC BY-SA 3.0 rs",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+  "artist": "JustARandomSquid",
+  "page": "https://commons.wikimedia.org/wiki/File:Srbijagas_headquarters.jpg",
+  "query": "Srbijagas headquarters"
  }
 }

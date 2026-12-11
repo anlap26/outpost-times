@@ -1,5 +1,76 @@
 ARTICLES = [
 {
+"slug": "serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026",
+"related": ["serbia-bank-account-foreigners-2026", "serbia-cost-of-living-2026", "serbia-buying-property-foreigners-2026", "serbia-renting-apartment-belgrade-2026", "serbia-cards-money-transfers-from-russia-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-11",
+"sources": [("National Bank of Serbia: Key policy rate kept unchanged, 10 Dec 2026", "https://nbs.rs/en/scripts/showcontent/index.html?id=21953"),
+            ("N1: NBS decides to keep key policy rate unchanged, 10 Dec 2026", "https://n1info.rs/english/news/nbs-decides-to-keep-key-policy-rate-unchanged/")],
+"ru": {
+"title": "Ключевая ставка в Сербии осталась 6%: НБС ждёт инфляцию выше цели до конца 2027 года",
+"desc": "Ключевая ставка в Сербии 10 декабря сохранена на уровне 6,00%. Народный банк Сербии объяснил это тем, что прошлое повышение ещё не отразилось на кредитах. Инфляция в октябре — 4,4%, топливо за год подорожало на 19%. Следующее решение — 12 января 2027 года.",
+"keywords": "ключевая ставка в Сербии, Народный банк Сербии ставка декабрь 2026, инфляция в Сербии 2026, кредит в Сербии, ипотека в Сербии, курс динара, новости Сербии",
+"body": [
+"Исполнительный совет Народного банка Сербии (НБС) 10 декабря оставил ключевую ставку без изменений — 6,00%. Ставка по депозитным операциям осталась на уровне 4,75%, по кредитным — 7,25%. В НБС объяснили, что эффект предыдущего повышения на 0,25 процентного пункта ещё передаётся в кредиты, депозиты и инфляцию.",
+"## Инфляция растёт, как и ожидалось",
+"Годовая инфляция в Сербии в октябре выросла до 4,4%. Главные причины — подорожание продуктов и безалкогольных напитков, а также топлива на фоне высоких мировых цен на нефть. Продукты впервые более чем за год подорожали в годовом выражении, на 1,2%, а нефтепродукты — на 19%. Базовая инфляция осталась на уровне 4,9%.",
+"По ноябрьскому прогнозу НБС, до конца года инфляция будет держаться около верхней границы целевого коридора (3% плюс-минус 1,5 пункта), а большую часть следующего года — выше неё. В коридор она должна вернуться только к концу 2027 года. В ноябре мировая нефть подешевела, и топливо на заправках в последние недели стало дешевле, но НБС предупреждает: конфликт на Ближнем Востоке сохраняет риск, что дорогие энергоносители сильнее отразятся на ценах других товаров и услуг.",
+"## Экономика и рынок труда",
+"Рост ВВП в третьем квартале составил 4,4% в годовом выражении, с начала года — 3,7%. НБС ждёт 3,5% по итогам года и 4% в 2027-м. Безработица в третьем квартале снизилась до 7,7%, а рост реальных зарплат в сентябре замедлился до 5%. Следующее заседание по ставке назначено на 12 января 2027 года.",
+"## Что это значит для живущих в Сербии",
+"Если у вас кредит или ипотека с плавающей ставкой в динарах, платёж сейчас не вырастет, но и снижения в ближайшие месяцы ждать не стоит: НБС прямо говорит об осторожной политике. Тем, кто собирается брать кредит или покупать жильё, стоит закладывать нынешние ставки на весь 2027 год. Планируя бюджет на следующий год, учитывайте прогноз НБС: большую часть 2027 года инфляция будет выше 4,5%, и сильнее всего это заметно по продуктам и топливу. Курс динара НБС по-прежнему держит стабильным.",
+]},
+"en": {
+"title": "Serbia key interest rate stays at 6%: the NBS expects inflation above target until late 2027",
+"desc": "Serbia's key interest rate was left at 6.00% on 10 December. The National Bank of Serbia said the previous hike was still feeding through to loans. Inflation was 4.4% in October and fuel was 19% dearer than a year earlier. The next decision is on 12 January 2027.",
+"keywords": "Serbia key interest rate, National Bank of Serbia rate December 2026, Serbia inflation 2026, loan in Serbia, mortgage in Serbia, dinar exchange rate, Serbia news",
+"body": [
+"The Executive Board of the National Bank of Serbia (NBS) on 10 December kept the key policy rate unchanged at 6.00%. The deposit facility rate stays at 4.75% and the lending facility rate at 7.25%. The NBS said the effects of its previous 25 basis point increase were still being passed through to lending, deposits and inflation.",
+"## Inflation rising as expected",
+"Annual inflation in Serbia rose to 4.4% in October, mainly because of dearer food and soft drinks and dearer fuel amid high global oil prices. Food prices rose year on year for the first time in more than a year, by 1.2%, and petroleum products by 19%. Core inflation stayed at 4.9%.",
+"In its November projection the NBS expects inflation to hover around the upper bound of its target band (3% plus or minus 1.5 points) until the end of this year and to sit above it for most of next year. It should return to the band only towards the end of 2027. Global oil prices fell in November and pump prices have come down in recent weeks, but the NBS warns that the conflict in the Middle East keeps alive the risk that expensive energy will feed more strongly into the prices of other goods and services.",
+"## The economy and jobs",
+"GDP grew 4.4% year on year in the third quarter and 3.7% since the start of the year. The NBS expects 3.5% for the full year and 4% in 2027. Unemployment fell to 7.7% in the third quarter, while real wage growth slowed to 5% in September. The next rate-setting meeting is on 12 January 2027.",
+"## What it means for people living in Serbia",
+"If you have a variable-rate loan or mortgage in dinars, your repayment will not go up now, but don't expect a cut in the coming months either: the NBS openly describes its policy as cautious. If you plan to borrow or buy property, budget for today's rates throughout 2027. When planning next year's budget, keep the NBS forecast in mind: inflation above 4.5% for most of 2027, felt most in food and fuel. The NBS continues to keep the dinar exchange rate stable.",
+]},
+},
+{
+"slug": "serbia-russian-gas-contract-extended-january-2027-one-month",
+"related": ["serbia-cost-of-living-2026", "serbia-renting-apartment-belgrade-2026", "serbia-belgrade-neighbourhoods-guide-2026", "serbia-novi-sad-living-guide-2026", "serbia-buying-property-foreigners-2026"],
+"country": "serbia", "type": "news", "date": "2026-12-11",
+"sources": [("RTS / Tanjug: Gasni aranžman sa Rusijom produžen do 31. januara, 10 Dec 2026", "https://www.rts.rs/lat/vesti/ekonomija/6103357/gasni-aranzman-sa-rusijom-produzen-do-31-januara.html"),
+            ("Interfax: Contract for Russian natural gas supplies to Serbia extended for just one month for first time, 10 Dec 2026", "https://interfax.com/newsroom/top-stories/120274/"),
+            ("Danas / FoNet: Isporuka ruskog gasa Srbiji produžena za samo mesec dana, do kraja januara 2027, 10 Dec 2026", "https://www.danas.rs/vesti/ekonomija/isporuka-ruskog-gasa-srbiji-produzena-za-samo-mesec-dana-do-kraja-januara-2027/")],
+"ru": {
+"title": "Контракт на газ для Сербии продлён только до 31 января 2027 года: впервые всего на месяц",
+"desc": "Контракт на газ для Сербии «Газпром» и «Сербиягаз» продлили 10 декабря до 31 января 2027 года. Раньше договор продлевали на три месяца, теперь впервые на один. Объёмы и цену не назвали. Почти весь газ в Сербии российский.",
+"keywords": "контракт на газ Сербия, газ для Сербии январь 2027, Сербиягаз Газпром, отопление в Сербии зимой, цены на газ Сербия, Турецкий поток Сербия, новости Сербии",
+"body": [
+"«Газпром» и сербская госкомпания «Сербиягаз» продлили контракт на поставку российского газа в Сербию до 31 января 2027 года. Об этом 10 декабря сообщил «Газпром» после встречи главы правления Алексея Миллера с гендиректором «Сербиягаза» Душаном Баятовичем, а Баятович подтвердил это RTS.",
+"## Впервые всего на месяц",
+"Как отмечают Interfax и газета Danas, это первый случай, когда договор продлили только на один месяц. Трёхлетний контракт истёк в конце мая 2025 года, после чего его продлевали дополнительными соглашениями на несколько месяцев: последний раз — с 1 июня по 30 сентября, затем — с 30 сентября по 31 декабря. Долгосрочный договор 2022 года обеспечивал поставки 2,5 млрд кубометров в год.",
+"Объёмы и цену в сообщении не указали. В «Газпроме» подчеркнули, что надёжность снабжения Сербии во многом обеспечена российским газом и построенной инфраструктурой, «что особенно актуально в осенне-зимний период».",
+"## Почему это важно",
+"В 2024 году Сербия потребила 2,65 млрд кубометров газа, и почти весь он был российским. Поставки российского газа в регион начались ещё в 1978 году, а с 2021 года газ идёт по «Турецкому потоку» через Турцию и Болгарию. Короткий срок продления означает, что вопрос поставок после января придётся решать снова уже через несколько недель, в разгар отопительного сезона. Параллельно остаётся нерешённой ситуация с NIS — нефтяной компанией, входящей в группу «Газпром»: она находится под санкциями США с 2025 года и работает по краткосрочным лицензиям.",
+"## Что это значит для живущих в Сербии",
+"Поставки на январь договором обеспечены. Если вы снимаете квартиру с газовым котлом или в доме, который подключён к городской теплосети, работающей на газе, следите за новостями в конце января: тогда станет ясно, на какой срок и на каких условиях продлят поставки. Если вы выбираете жильё на зиму, полезно заранее уточнить у хозяина, как отапливается квартира и сколько стоило отопление прошлой зимой. В квартирах с электрическим отоплением или кондиционерами газовый контракт напрямую на счета не влияет, но и там зимние счета обычно заметно выше летних, так что эту статью расходов лучше заложить в бюджет сразу.",
+]},
+"en": {
+"title": "Serbia gas contract with Russia extended only to 31 January 2027, for just one month for the first time",
+"desc": "Serbia's gas contract was extended by Gazprom and Srbijagas on 10 December until 31 January 2027. It used to be extended for three months at a time; this is the first one-month extension. Volumes and price were not disclosed. Almost all of Serbia's gas comes from Russia.",
+"keywords": "Serbia gas contract, gas for Serbia January 2027, Srbijagas Gazprom, heating in Serbia in winter, gas prices Serbia, TurkStream Serbia, Serbia news",
+"body": [
+"Gazprom and Serbia's state gas company Srbijagas have extended the contract for Russian gas supplies to Serbia until 31 January 2027. Gazprom announced it on 10 December after a meeting between its management board chairman Alexei Miller and Srbijagas director general Dušan Bajatović, and Bajatović confirmed it to RTS.",
+"## Only one month, for the first time",
+"Interfax and the daily Danas note that this is the first time the contract has been extended by just one month. The three-year contract expired at the end of May 2025 and has since been extended by annexes for several months at a time: most recently from 1 June to 30 September, and then from 30 September to 31 December. The 2022 long-term deal provided for 2.5 billion cubic metres a year.",
+"The statement gave no volumes or price. Gazprom said the reliability of Serbia's supply was largely ensured by Russian gas and the infrastructure built for it, \"which is especially relevant in the current autumn-winter period\".",
+"## Why it matters",
+"Serbia used 2.65 billion cubic metres of gas in 2024, almost all of it Russian. Russian gas deliveries to the region began back in 1978, and since 2021 the gas has arrived via TurkStream through Turkey and Bulgaria. The short extension means the question of supplies after January will be back on the table within weeks, at the height of the heating season. Meanwhile, the situation of NIS, the oil company in the Gazprom group, remains unresolved: it has been under US sanctions since 2025 and operates on short-term licences.",
+"## What it means for people living in Serbia",
+"Supplies for January are covered by the contract. If you rent a flat with a gas boiler, or in a building connected to a gas-fired district heating network, watch the news at the end of January, when it will become clear for how long and on what terms supplies are extended. If you are choosing a place for the winter, ask the landlord in advance how the flat is heated and what heating cost last winter.",
+]},
+},
+{
 "slug": "serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026",
 "related": ["serbia-bank-account-foreigners-2026", "serbia-cards-money-transfers-from-russia-2026", "serbia-pausal-flat-rate-entrepreneur-tax-2026", "serbia-company-doo-registration-taxes-2026", "serbia-cost-of-living-2026"],
 "country": "serbia", "type": "news", "date": "2026-12-07",
@@ -429,7 +500,8 @@ ARTICLES = [
 ]
 
 IMG = {a["slug"]: "rs-belgrade" for a in ARTICLES}
-IMG.update({"serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026": "rs-bank-building", "serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026": "rs-snow-library",
+IMG.update({"serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026": "rs-nbs", "serbia-russian-gas-contract-extended-january-2027-one-month": "rs-srbijagas",
+ "serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026": "rs-bank-building", "serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026": "rs-snow-library",
  "serbia-black-ice-red-alert-302-accidents-december-2026": "rs-tram", "serbia-presidential-candidates-deadline-december-2026": "rs-assembly",
  "serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026": "rs-horgos", "serbia-presidential-election-27-december-2026": "rs-assembly",
  "serbia-arrests-russians-crypto-laundering-seva": "rs-usce", "serbia-no-sanctions-on-russia-cupic-gas": "rs-assembly",
