@@ -1070,6 +1070,12 @@
       "post_id": "122096904705579274",
       "status": "sent"
     },
+    "/ru/world/us-house-passes-iran-war-powers-resolution-213-208-december-2026/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099373789579274",
+      "status": "sent"
+    },
     "/ru/world/venezuela-earthquake-recovery-22-billion-december-2026/": {
       "at": "2026-12-08T14:54:33Z",
       "bucket": "backlog",
@@ -1112,7 +1118,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 22
+      "news": 23
     }
   }
 }
