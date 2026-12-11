@@ -440,6 +440,12 @@
       "post_id": "122099349429579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "new",
+      "post_id": "122099358975579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
       "at": "2026-12-06T08:14:01Z",
       "bucket": "backlog",
@@ -1075,7 +1081,7 @@
     },
     "2026-12-11": {
       "backlog": 0,
-      "new": 3,
+      "new": 4,
       "news": 17
     }
   }
