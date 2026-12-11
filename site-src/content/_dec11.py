@@ -1,0 +1,61 @@
+"""News published 11 December 2026. Imported by world.py. Not a standalone section."""
+
+MALDIVES = dict(
+ slug="cyclone-kaani-maldives-severe-storm-crosses-december-2026", country="world", type="news", date="2026-12-11",
+ sources=[
+  ("Edition.mv: Cyclone Kaani crossed Maldives as severe cyclone: MET, 11 Dec 2026", "https://www.edition.mv/news/56503"),
+  ("PSM News: Met Office warns of swell surges as Cyclone Kaani crosses Maldives", "https://cms.psmnews.mv/en/194247"),
+  ("Maldives Observer: Cyclone Kaani forecast to cross the Maldives on 11 December", "https://maldivesobserver.com/story/2026/12/cyclone-kaani-maldives-11-december-2026"),
+  ("The President's Office: President announces State of National Disaster in response to Cyclone Kaani, 10 Dec 2026", "https://presidency.gov.mv/Press/Article/37854"),
+  ("The President's Office: Special Task Force updates on nationwide precautionary measures, 8 Dec 2026", "https://presidency.gov.mv/Press/Article/37839"),
+  ("MMTV: Over 4,240 people in temporary shelters, 33 schools in use", "https://en.mmtv.mv/14187"),
+  ("MMTV: Kaani crosses Maldives, severe weather to persist nationwide", "https://en.mmtv.mv/14191"),
+  ("eTruth MV: Cyclone Kaani hits the Maldives, displacing over 4,240 people and damaging island infrastructure", "https://etruth.mv/cyclone-kaani-hits-the-maldives-displacing-over-4240-people-and-damaging-island-infrastructure/"),
+  ("Edition.mv: More than 20 flights cancelled due to Cyclone Kaani, 11 Dec 2026", "https://edition.mv/news/56499"),
+  ("PSM News: MACL urges travellers to check flight details amid Cyclone Kaani", "https://psmnews.mv/en/194463"),
+  ("Edition.mv: Tourists moved to safer areas at resorts threatened by cyclone, 10 Dec 2026", "https://edition.mv/news/56488"),
+  ("Raajje.mv: NDMA clarifies that a document warning of an impending tsunami is a forgery, 20 Nov 2026", "https://raajje.mv/193901")],
+ related=["aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026", "nepal-declares-3915-missing-dead-flood-toll-5366-december-2026", "el-nino-strongest-since-1950-wmo-december-2026", "new-year-2027-warm-destinations", "ees-etias-2027-what-changes-for-travellers"],
+ ru=dict(
+  title="Циклон Каани на Мальдивах: сильный шторм прошёл через архипелаг, тысячи людей в убежищах",
+  desc="Циклон Каани на Мальдивах: центр сильного шторма пересёк архипелаг в ночь на 11 декабря. Более 4240 человек размещены во временных убежищах, отменён 21 рейс. Цунами не было: речь идёт о циклоне.",
+  keywords="циклон Каани на Мальдивах, циклон Мальдивы декабрь 2026, Мальдивы шторм, Мальдивы рейсы отменены, Мальдивы цунами, Velana, мировые новости",
+  body=[
+   "Циклон Каани на Мальдивах пересёк архипелаг в ночь на пятницу, 11 декабря, уже в стадии сильного циклонического шторма, сообщила Мальдивская метеослужба. К утру центр шторма находился примерно в 40 км западнее острова Кадду в атолле Лааму. Это циклон, а не цунами: предупреждений о цунами власти не объявляли.",
+   "## Как проходил шторм",
+   "Ещё 9 декабря метеослужба прогнозировала, что Каани пройдёт между атоллами Вааву и Тхаа с полуночи до 18:00 11 декабря, с устойчивым ветром 68–75 миль в час и волнами высотой 11–15 футов. Позже траектория сместилась южнее: ночью шторм шёл между атоллами Миму и Лааму. Индийский метеорологический департамент предупреждал о нагоне воды на 1,5–2,5 метра выше обычного прилива и возможном затоплении низких участков. Когда ядро циклона проходило над атоллами Миму, Фаафу, Дхаалу, Тхаа и Лааму, там были очень сильный ветер и приливные нагоны.",
+   "К утру часть красных предупреждений понизили до оранжевых. Метеослужба ожидает, что циклон ослабнет примерно к 11:00, но дожди, в том числе сильные в районе Мале, могут продолжаться большую часть дня.",
+   "## Режим национального бедствия и убежища",
+   "В четверг, 10 декабря, президент Мохамед Муиззу объявил режим национального бедствия на всей территории Мальдив. Ещё раньше правительство создало специальный штаб: полицейские на всех островах обходили дома и объясняли меры безопасности, а школы готовили под временные убежища. По данным Министерства образования, во временных убежищах находятся более 4240 человек, 33 школы используются как пункты размещения, на некоторых островах людей принимают и мечети.",
+   "## Ущерб",
+   "На нескольких островах море выходило на берег, повалено много деревьев; пострадавших, по данным на утро пятницы, не было. Издание eTruth MV сообщает, что в Вилуфуши (атолл Тхаа) ветер сорвал части крыш медицинского центра, школы и островного суда, а в Мале волны затопили участки улицы Бодутакуруфану-магу и промышленной зоны. В Лааму Исдху дерево упало на временное убежище, где находились более 400 человек.",
+   "## Рейсы и туристы",
+   "В пятницу отменён 21 рейс, в том числе 11 международных прибытий, среди них рейсы Qatar Airways, British Airways, IndiGo и SriLankan Airlines. Компания Maldives Airports Company просит пассажиров уточнять статус рейса у авиакомпании до поездки в аэропорт Велана; для застрявших пассажиров выделили зону ожидания на втором этаже терминала 2. Авиакомпания Maldivian приостановила рейсы из Мале в южные аэропорты с 18:00 10 декабря до 17:00 11 декабря, а Villa Air остановила полёты гидросамолётов на 10 и 11 декабря. Министр туризма сообщил, что гостей из вилл на воде в самых опасных районах переселили в номера на суше.",
+   "## Цунами или циклон",
+   "В ноябре 2026 года в сети распространялся документ от имени Национального агентства по управлению бедствиями (NDMA) с предупреждением о цунами после землетрясения на Суматре. NDMA 20 ноября назвало этот документ подделкой и заявило, что никаких предупреждений о цунами не выпускало. Нынешняя угроза для Мальдив — тропический циклон: сильный ветер, ливни и нагон морской воды.",
+   "## Что делать туристам и жителям",
+   "Перед вылетом или трансфером на курорт стоит проверить рейс у авиакомпании и уточнить у отеля или гестхауса, как будет организована переправа. Следите за предупреждениями метеослужбы и NDMA и не выходите в море без необходимости. Экстренные номера: полиция — 119, пожарно-спасательная служба — 118, береговая охрана — 191."],
+  faq=[("Циклон Каани — это цунами?", "Нет. Каани — тропический циклон. Предупреждений о цунами власти Мальдив не объявляли, а ноябрьский документ о цунами NDMA назвало подделкой."), ("Когда циклон прошёл через Мальдивы?", "В ночь на пятницу, 11 декабря 2026 года; к утру центр шторма был примерно в 40 км западнее Кадду в атолле Лааму."), ("Сколько людей в убежищах?", "По данным Министерства образования, более 4240 человек; 33 школы используются как временные убежища.")]),
+ en=dict(
+  title="Cyclone Kaani Maldives: severe storm crosses the islands, thousands in shelters",
+  desc="Cyclone Kaani Maldives: the centre of the severe storm crossed the archipelago overnight into 11 December. More than 4,240 people are in temporary shelters and 21 flights were cancelled. There was no tsunami warning.",
+  keywords="Cyclone Kaani Maldives, Maldives cyclone December 2026, Maldives storm, Maldives flights cancelled, Maldives tsunami, Velana airport, world news",
+  body=[
+   "Cyclone Kaani Maldives crossed the archipelago overnight into Friday, 11 December, as a severe cyclonic storm, the Maldives Meteorological Service said. By morning the storm's centre was about 40 km west of Kadhdhoo in Laamu Atoll. The threat is a cyclone, not a tsunami: the authorities have issued no tsunami warning.",
+   "## How the storm passed",
+   "On 9 December the Met Office forecast that Kaani would cross between Vaavu and Thaa atolls between midnight and 6 p.m. on 11 December, with sustained winds of 68–75 mph and waves of 11–15 feet. The track later shifted south, and overnight the storm moved between Meemu and Laamu atolls. The India Meteorological Department had warned of a storm surge of 1.5 to 2.5 metres above the normal tide, likely to flood low-lying areas. As the cyclone's core passed over Meemu, Faafu, Dhaalu, Thaa and Laamu atolls, those areas had very strong winds and tidal surges.",
+   "By morning some red alerts had been lowered to orange. The Met Office expects the cyclone to weaken around 11 a.m., but rain, including heavy showers in the Malé area, may continue for most of the day.",
+   "## National disaster and shelters",
+   "On Thursday, 10 December, President Mohamed Muizzu announced a State of National Disaster across the Maldives. Earlier in the week the government set up a special task force: police on every island made household visits to give safety advice, and schools were prepared as temporary shelters. According to the Ministry of Education, more than 4,240 people are in temporary shelters, 33 schools are being used to house them, and mosques on some islands are also sheltering residents.",
+   "## Damage",
+   "Sea surges were reported on some islands and many trees were uprooted; no injuries had been reported as of Friday morning. eTruth MV reports that in Vilufushi, Thaa Atoll, wind blew off parts of the roofs of the health centre, the school and the island court, and that swells flooded parts of Boduthakurufaanu Magu and the Industrial Village in Malé. In Isdhoo, Laamu Atoll, a tree fell onto a temporary shelter housing more than 400 people.",
+   "## Flights and tourists",
+   "Twenty-one flights were cancelled on Friday, including 11 international arrivals, among them flights of Qatar Airways, British Airways, IndiGo and SriLankan Airlines. Maldives Airports Company asks passengers to check their flight status with their airline before going to Velana International Airport; a waiting area for stranded passengers was set up on the first floor of Terminal 2. Maldivian suspended flights from Malé to southern airports from 6 p.m. on 10 December until 5 p.m. on 11 December, and Villa Air suspended seaplane flights on 10 and 11 December. The tourism minister said guests in overwater villas in the areas expected to be hit hardest had been moved to rooms on land.",
+   "## Tsunami or cyclone",
+   "In November 2026 a document circulated in the name of the National Disaster Management Authority (NDMA) warning of a tsunami after an earthquake in Sumatra. On 20 November NDMA said the document was a forgery and that it had issued no tsunami warnings. The current threat to the Maldives is a tropical cyclone: strong wind, heavy rain and sea surges.",
+   "## What travellers and residents should do",
+   "Before a flight or a resort transfer, check the flight with the airline and ask the hotel or guesthouse how the transfer will run. Follow Met Office and NDMA warnings and avoid unnecessary sea travel. Emergency numbers: Police 119, Fire and Rescue 118, Coast Guard 191."],
+  faq=[("Is Cyclone Kaani a tsunami?", "No. Kaani is a tropical cyclone. The Maldives authorities issued no tsunami warning, and NDMA called the November tsunami document a forgery."), ("When did the cyclone cross the Maldives?", "Overnight into Friday, 11 December 2026; by morning the centre was about 40 km west of Kadhdhoo in Laamu Atoll."), ("How many people are in shelters?", "More than 4,240, according to the Ministry of Education; 33 schools are used as temporary shelters.")]),
+)
+
+WORLD = [MALDIVES]

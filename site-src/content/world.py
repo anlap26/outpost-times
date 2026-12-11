@@ -196,3 +196,5 @@ ALT.update({
  "world-aceh": ("Дом в Ачех-Тамианге после паводка: грязь у крыльца и разбор вещей (снимок из архива, не с нынешнего паводка)", "A house in Aceh Tamiang after a flood, with mud by the porch (library photo, not from this week's floods)"),
  "world-taganrog": ("Набережная Таганрога у Азовского моря (архивный снимок, не место удара)", "The Taganrog embankment on the Sea of Azov (library photo, not the strike site)"),
 })
+from ._dec11 import WORLD as WORLD11
+ARTICLES += WORLD11

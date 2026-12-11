@@ -2,6 +2,7 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "world-maldives-kaani": ("Грозовые тучи и полосы дождя над морем у пляжа на Мальдивах (архивный снимок циклона Окхи, декабрь 2017 года)", "Storm clouds and rain bands over the sea off a Maldives beach (library photo of Cyclone Ockhi, December 2017)"),
  "world-aceh": ("Дом в Ачех-Тамианге после паводка: грязь у крыльца (архивный снимок, не с нынешнего паводка)", "A house in Aceh Tamiang after a flood, with mud by the porch (library photo, not from this week's floods)"),
  "world-taganrog": ("Набережная Таганрога у Азовского моря (архивный снимок, не место удара)", "The Taganrog embankment on the Sea of Azov (library photo, not the strike site)"),
  "world-hormuz": ("Суда у побережья Бендер-Аббаса в Персидском заливе", "Ships off the coast of Bandar Abbas in the Persian Gulf"),
@@ -66,6 +67,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "cyclone-kaani-maldives-severe-storm-crosses-december-2026": "world-maldives-kaani",
  "aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026": "world-aceh", "taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026": "world-taganrog",
  "iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026": "world-hormuz", "uk-social-media-ban-under-16s-26-may-2027": "world-uk-teens-phone",
  "houthi-strike-riyadh-kingdom-tower-13-injured-december-2026": "world-riyadh",
