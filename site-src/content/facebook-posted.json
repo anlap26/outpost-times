@@ -218,6 +218,12 @@
       "post_id": "122095338765579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-cbs-tax-rate-10-5-percent-2027-senate-approves/": {
+      "at": "2026-12-11T05:37:01Z",
+      "bucket": "news",
+      "post_id": "122099319963579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-childbirth-child-born-citizenship-family-residence-2026/": {
       "at": "2026-12-06T05:35:30Z",
       "bucket": "new",
@@ -968,7 +974,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 1,
-      "news": 1
+      "news": 2
     }
   }
 }
