@@ -410,6 +410,12 @@
       "post_id": "122099274819579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
+      "at": "2026-12-11T05:37:01Z",
+      "bucket": "news",
+      "post_id": "122099322837579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
       "at": "2026-12-06T08:14:01Z",
       "bucket": "backlog",
@@ -992,7 +998,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 1,
-      "news": 5
+      "news": 6
     }
   }
 }
