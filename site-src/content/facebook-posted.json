@@ -518,6 +518,12 @@
       "post_id": "122096113917579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-borjomi-bakuriani-kukushka-train-returns-december-2026/": {
+      "at": "2026-12-11T06:30:06Z",
+      "bucket": "news",
+      "post_id": "122099344857579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1004,7 +1010,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 2,
-      "news": 6
+      "news": 7
     }
   }
 }
