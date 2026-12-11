@@ -2,6 +2,11 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "br-hotel-lobby-rio": ("Лобби отеля на Копакабане в Рио-де-Жанейро", "Hotel lobby on Copacabana, Rio de Janeiro"),
+ "br-banknote-20": ("Банкнота 20 реалов с золотистой львиной игрункой", "A 20-real banknote featuring a golden lion tamarin"),
+ "br-fuel-station-teresina": ("Автозаправка в Терезине (архивное фото)", "A filling station in Teresina (archive photo)"),
+ "br-congresso": ("Здание Национального конгресса Бразилии в Бразилиа", "The National Congress building in Brasília"),
+ "br-bom-jesus-lapa": ("Солнечная улица в Бон-Жезус-да-Лапе, Баия (архивное фото)", "A sunny street in Bom Jesus da Lapa, Bahia (archive photo)"),
  "world-maldives-kaani": ("Грозовые тучи и полосы дождя над морем у пляжа на Мальдивах (архивный снимок циклона Окхи, декабрь 2017 года)", "Storm clouds and rain bands over the sea off a Maldives beach (library photo of Cyclone Ockhi, December 2017)"),
  "world-aceh": ("Дом в Ачех-Тамианге после паводка: грязь у крыльца (архивный снимок, не с нынешнего паводка)", "A house in Aceh Tamiang after a flood, with mud by the porch (library photo, not from this week's floods)"),
  "world-taganrog": ("Набережная Таганрога у Азовского моря (архивный снимок, не место удара)", "The Taganrog embankment on the Sea of Azov (library photo, not the strike site)"),
@@ -67,6 +72,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-rio-tourist-tax-20-reais-per-night-council-approves": "br-hotel-lobby-rio", "brazil-dollar-real-5-78-fed-hike-fiscal-pec-chamber": "br-banknote-20", "brazil-petrol-ethanol-tax-relief-extended-31-december-2026": "br-fuel-station-teresina", "brazil-cbs-tax-rate-10-5-percent-2027-senate-approves": "br-congresso", "brazil-heat-wave-red-alert-bahia-storms-sao-paulo-parana-december-2026": "br-bom-jesus-lapa",
  "cyclone-kaani-maldives-severe-storm-crosses-december-2026": "world-maldives-kaani",
  "aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026": "world-aceh", "taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026": "world-taganrog",
  "iran-offer-reopen-strait-of-hormuz-two-days-seven-demands-december-2026": "world-hormuz", "uk-social-media-ban-under-16s-26-may-2027": "world-uk-teens-phone",

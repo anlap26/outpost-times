@@ -2662,5 +2662,45 @@
   "artist": "Priyaflorenceshah",
   "page": "https://commons.wikimedia.org/wiki/File:Cyclone_Ockhi_makes_landfall_in_the_Maldives.jpg",
   "query": "cyclone Maldives rain clouds sea"
+ },
+ "br-hotel-lobby-rio": {
+  "file": "Hotel Copacabana Palace, Rio de Janeiro.jpg",
+  "lic": "CC0",
+  "lic_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hotel_Copacabana_Palace,_Rio_de_Janeiro.jpg",
+  "query": "Hotel Copacabana Palace, Rio de Janeiro"
+ },
+ "br-banknote-20": {
+  "file": "20 Brazilian Real banknote featuring a Golden Lion Tamarin monkey.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Oleg Yunakov",
+  "page": "https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg",
+  "query": "20 Brazilian Real banknote featuring a Go"
+ },
+ "br-fuel-station-teresina": {
+  "file": "Posto de combustível Shell em Teresina.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Túllio F",
+  "page": "https://commons.wikimedia.org/wiki/File:Posto_de_combustível_Shell_em_Teresina.jpg",
+  "query": "Posto de combustível Shell em Teresina"
+ },
+ "br-congresso": {
+  "file": "Congresso Nacional (28082801224).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Senado Federal",
+  "page": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional_(28082801224).jpg",
+  "query": "Congresso Nacional (28082801224)"
+ },
+ "br-bom-jesus-lapa": {
+  "file": "Rua em Bom Jesus da Lapa, janeiro de 2023 (1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Fronteira",
+  "page": "https://commons.wikimedia.org/wiki/File:Rua_em_Bom_Jesus_da_Lapa,_janeiro_de_2023_(1).jpg",
+  "query": "Rua em Bom Jesus da Lapa, janeiro de 2023"
  }
 }
