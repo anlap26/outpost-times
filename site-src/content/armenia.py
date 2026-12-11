@@ -3,6 +3,81 @@ MIA_PLATFORM = ("Migration and Citizenship Service of Armenia: how the mcs-permi
 
 ARTICLES = [
 {
+"slug": "armenia-budget-2027-adopted-minimum-wage-75000-unchanged",
+"country": "armenia", "type": "news", "date": "2026-12-11",
+"sources": [("Armenpress: Parliament adopts 2027 state budget bill, 10 Dec 2026", "https://armenpress.am/en/article/1267950"),
+            ("Azatutyun: Armenian Parliament OKs Further Rise In Public Spending, 10 Dec 2026", "https://www.azatutyun.am/a/33917136.html"),
+            ("NEWS.am: Parliament passes bill on Armenia state budget for 2027, 10 Dec 2026", "https://news.am/en/news/1080345"),
+            ("NEWS.am: Правительство Армении воздержалось от одобрения законопроекта об увеличении минимальной зарплаты, 10 Dec 2026", "https://news.am/ru/news/1080348"),
+            ("Noyan Tapan: The government has given a negative conclusion to the proposal to raise the minimum wage to 90,000 drams, 10 Dec 2026", "https://www.nt.am/en/news/364732/")],
+"ru": {
+"title": "Бюджет Армении на 2027 год принят: расходы 4 трлн драмов, минимальная зарплата остаётся 75 000",
+"desc": "Бюджет Армении на 2027 год парламент принял 10 декабря: расходы 4,07 трлн драмов, рост экономики 5,8%, госдолг 47,4% ВВП. Повышения минимальной зарплаты до 90 000 драмов не будет: правительство дало отрицательное заключение на законопроект оппозиции.",
+"keywords": "бюджет Армении 2027, минимальная зарплата в Армении 2027, минимальная зарплата 75000 драмов, госдолг Армении, пенсии Армения 2027, расходы на здравоохранение Армения, новости Армении",
+"body": [
+"Национальное собрание Армении 10 декабря приняло государственный бюджет на 2027 год: 64 депутата проголосовали за, 32 против, один воздержался. Об этом сообщают Арменпресс и NEWS.am. В тот же день правительство отказалось поддержать оппозиционный законопроект о повышении минимальной зарплаты, хотя часть СМИ поначалу написала обратное.",
+"## Главные цифры бюджета",
+"Доходы запланированы на уровне около 3,604 трлн драмов, расходы — 4,072 трлн драмов. Это 26,5% и 29,9% ВВП соответственно; налоговые доходы должны составить 25,4% ВВП. Номинальный ВВП в 2027 году ожидают на уровне 13,614 трлн драмов, реальный рост экономики — 5,8%. Госдолг к концу года прогнозируется в 6,447 трлн драмов, или 47,4% ВВП.",
+"По подсчётам Азатутюн, расходы вырастут более чем на 12%. Крупнейшим получателем денег останется Министерство труда и социальных вопросов: 1,1 трлн драмов на пенсии и социальные программы. На образование, науку и культуру выделено 440 млрд драмов, на здравоохранение — 350 млрд. Расходы на оборону вырастут более чем на 9%, до 616,5 млрд драмов, а финансирование МВД, в которое входит полиция, — на 40%, до 145 млрд. При этом расходы на пособия по бедности сокращаются на треть. На обслуживание долга уйдёт 447 млрд драмов.",
+"## Минимальная зарплата не меняется",
+"Утром 10 декабря несколько армянских СМИ сообщили, что правительство одобрило законопроекты о минимальной зарплате 90 000 драмов с 1 января 2027 года и ежегодной индексации пенсий и пособий. Пресс-секретарь министра труда Нвер Костанян опроверг это в разговоре с Арменпресс: законопроекты внесла фракция «Армения», и правительство утвердило не их, а отрицательное заключение на них, которое направят в парламент. Сейчас минимальная месячная зарплата в Армении — 75 000 драмов.",
+"## Что это значит для живущих в Армении",
+"Если вы нанимаете сотрудников или работаете по найму, ориентир на 2027 год прежний: минимальная зарплата 75 000 драмов, а законопроект о 90 000 правительство не поддержало. Рост расходов на полицию и социальные программы прямо на повседневную жизнь иностранцев не влияет. Важнее другое: правительство рассчитывает собрать на 16,6% больше доходов, и основная их часть — налоги. Если вы ИП или ведёте микробизнес, заранее проверьте пороги и ставки на 2027 год и держите отчётность в порядке.",
+]},
+"en": {
+"title": "Armenia 2027 budget passed: AMD 4 trillion in spending, minimum wage stays at AMD 75,000",
+"desc": "Armenia's 2027 budget was passed by parliament on 10 December: AMD 4.07 trillion in spending, 5.8% growth and public debt at 47.4% of GDP. The minimum wage will not rise to AMD 90,000: the government gave a negative opinion on the opposition bill.",
+"keywords": "Armenia budget 2027, Armenia minimum wage 2027, minimum wage AMD 75,000, Armenia public debt, Armenia pensions 2027, Armenia healthcare spending, Armenia news",
+"body": [
+"Armenia's National Assembly passed the 2027 state budget on 10 December, with 64 votes in favour, 32 against and one abstention, Armenpress and NEWS.am report. The same day the government refused to back an opposition bill to raise the minimum wage, although some media first reported the opposite.",
+"## The main budget figures",
+"Revenue is planned at about AMD 3.604 trillion and spending at AMD 4.072 trillion, or 26.5% and 29.9% of GDP; tax revenue is set at 25.4% of GDP. Nominal GDP is forecast at AMD 13.614 trillion in 2027, with real growth of 5.8%. Government debt is projected at AMD 6.447 trillion, or 47.4% of GDP, by the end of the year.",
+"Azatutyun calculates that spending will rise by more than 12%. The Ministry of Labour and Social Affairs remains the biggest recipient, with AMD 1.1 trillion for pensions and social programmes. Education, science and culture get AMD 440 billion and healthcare AMD 350 billion. Defence spending rises by more than 9% to AMD 616.5 billion, and funding for the Interior Ministry, which includes the police, by 40% to AMD 145 billion. Spending on poverty benefits, however, is cut by a third. Debt servicing will take AMD 447 billion.",
+"## The minimum wage is not changing",
+"On the morning of 10 December several Armenian outlets reported that the government had approved bills setting a minimum wage of AMD 90,000 from 1 January 2027 and annual indexation of pensions and benefits. Nver Kostanyan, spokesperson for the labour minister, denied this to Armenpress: the bills were tabled by the opposition Armenia faction, and the government approved not the bills but a negative opinion on them, which goes to parliament. The minimum monthly wage in Armenia is currently AMD 75,000.",
+"## What it means for people living in Armenia",
+"If you employ staff or work for an Armenian employer, the benchmark for 2027 stays the same: a minimum wage of AMD 75,000, and the government has not backed the AMD 90,000 bill. Higher spending on the police and social programmes does not directly change daily life for foreigners. What matters more is that the government expects to collect 16.6% more revenue, most of it from taxes. If you are a sole trader or run a microbusiness, check the 2027 thresholds and rates in advance and keep your reporting in order.",
+]},
+"related": ["armenia-individual-entrepreneur-turnover-tax-microbusiness-2026", "armenia-tax-residency-183-days-income-tax-2026", "armenia-cost-of-living-2026", "armenia-work-eaeu-certificate-work-visa-2026", "armenia-healthcare-universal-insurance-polyclinic-2026"]
+},
+{
+"slug": "armenia-russia-export-restrictions-not-lifted-eaeu-december-2026",
+"country": "armenia", "type": "news", "date": "2026-12-11",
+"sources": [("ARKA: Пашинян об армянском экспорте в РФ: политических препятствий нет, решаются технические вопросы, 10 Dec 2026", "https://arka.am/news/economy/pashinyan-ob-armyanskom-eksporte-v-rf-politicheskikh-prepyatstviy-net-reshayutsya-tekhnicheskie-vopr/"),
+            ("ARKA: Armenia and Russia have reached political agreements on restrictions on the export of Armenian goods – Papoyan, 9 Dec 2026", "https://arka.am/en/news/economy/armenia-and-russia-have-reached-political-agreements-on-restrictions-on-the-export-of-armenian-goods/"),
+            ("Azatutyun: Pashinian Brings Up 'Trade Restrictions' On Another Trip To Moscow, 10 Dec 2026", "https://www.azatutyun.am/a/33917262.html"),
+            ("Azatutyun: «No change»: exporters still waiting for the Russian market to reopen, 9 Dec 2026 (in Armenian)", "https://www.azatutyun.am/a/och-mi-popokhoutyoun-artahanoghnery-der-spasoum-en-rousastani-shoukayi-batsmany/33915765.html")],
+"ru": {
+"title": "Ограничения на ввоз армянских товаров в Россию пока не сняты: что сказали Пашинян и министр экономики",
+"desc": "Ограничения на ввоз армянских товаров в Россию действуют до сих пор. Пашинян 10 декабря заявил, что политических препятствий больше нет и остались технические вопросы, а министр экономики Папоян признал: фактически запреты не отменены.",
+"keywords": "ограничения на ввоз армянских товаров в Россию, экспорт Армении в Россию, Россельхознадзор Армения, ЕАЭС Армения 2026, армянские фрукты и коньяк Россия, Пашинян Москва, новости Армении",
+"body": [
+"Ограничения России на ввоз армянской сельхозпродукции и напитков, введённые этим летом, пока действуют. Премьер-министр Никол Пашинян 10 декабря, второй раз за десять дней приехав в Москву, на этот раз на заседание Евразийского межправительственного совета, заявил на брифинге, что политических препятствий для армянского экспорта больше нет. Теперь, по его словам, технические вопросы должны решить сами компании при поддержке правительства. Конкретной информации о том, началась ли эта работа, у него нет. Об этом сообщает агентство АРКА.",
+"## Что говорят в правительстве",
+"Днём раньше, 9 декабря, министр экономики Геворг Папоян сказал, что фактически ограничения ещё не сняты, но политические договорённости позволяют перевести переговоры на новый этап. Армения ранее обратилась в Евразийскую экономическую комиссию с просьбой признать российские меры торговым барьером и рассматривает запрос консультативного заключения Суда ЕАЭС. Если вопрос решится переговорами, такое заключение, по словам Папояна, не понадобится.",
+"На заседании совета в Москве Пашинян, не называя Россию, призвал последовательно устранять барьеры во взаимной торговле внутри союза и отвёл особую роль Евразийской экономической комиссии. По данным Азатутюн, после переговоров с Владимиром Путиным 2 декабря Пашинян дал понять, что Москва в принципе согласна снять ограничения, но российские официальные лица этого пока не подтвердили. Следующий саммит ЕАЭС в России запланирован на 22 декабря.",
+"## Что именно запрещено",
+"С конца мая 2026 года Россия поэтапно ограничивал ввоз отдельных категорий армянских товаров, ссылаясь на нарушения фитосанитарных норм. С 12 июня ограничения распространяются на всю подкарантинную продукцию из Армении, в том числе на её транзит через Россию в другие страны ЕАЭС. Экспортёры, по данным армянских СМИ, перемен пока не видят.",
+"## Что это значит для живущих в Армении",
+"Для покупателей в Армении закрытый российский рынок может означать больше местных фруктов, овощей и цветов в продаже. Если вы работаете с армянскими поставщиками, экспортируете продукцию или планируете бизнес, который зависит от российского рынка или транзита через Россию, пока исходите из того, что ограничения действуют: заявления о политических договорённостях ещё не стали отменой запретов. Следите за решениями Россельхознадзора и итогами саммита ЕАЭС 22 декабря.",
+]},
+"en": {
+"title": "Russian restrictions on Armenian imports still in place: what Pashinyan and the economy minister said",
+"desc": "Russian restrictions on imports of Armenian goods are still in force. On 10 December Pashinyan said there were no longer any political obstacles and only technical issues remained, while Economy Minister Papoyan admitted the bans have not actually been lifted.",
+"keywords": "Russia restrictions Armenian goods, Armenia exports to Russia, Rosselkhoznadzor Armenia, EAEU Armenia 2026, Armenian fruit and brandy Russia, Pashinyan Moscow, Armenia news",
+"body": [
+"The restrictions Russia imposed this summer on imports of Armenian farm produce and drinks are still in force. Prime Minister Nikol Pashinyan, in Moscow on 10 December for the second time in ten days, this time for the Eurasian Intergovernmental Council, told a briefing that there were no longer any political obstacles to Armenian exports. Technical issues, he said, now have to be settled by the companies themselves with government support. He said he had no specific information on whether that work had begun, the ARKA news agency reports.",
+"## What the government says",
+"A day earlier, on 9 December, Economy Minister Gevorg Papoyan said the restrictions had not actually been lifted yet, but that the political agreements reached allow talks to move to a new stage. Armenia had earlier asked the Eurasian Economic Commission to recognise the Russian measures as a trade barrier and is considering asking the EAEU Court for an advisory opinion. If the issue is resolved through talks, Papoyan said, that opinion will not be needed.",
+"At the council meeting in Moscow, Pashinyan, without naming Russia, called for the consistent removal of barriers to trade within the union and said the Eurasian Economic Commission had a special role to play. According to Azatutyun, after his talks with Vladimir Putin on 2 December Pashinyan implied that Moscow had agreed in principle to lift the restrictions, but Russian officials have not confirmed this so far. The next EAEU summit in Russia is scheduled for 22 December.",
+"## What is banned",
+"From the end of May 2026 Russia restricted imports of Armenian goods category by category, citing breaches of phytosanitary rules. Since 12 June the restrictions have covered all Armenian products subject to quarantine control, including their transit through Russia to other EAEU countries. Exporters, Armenian media report, have not seen any change so far.",
+"## What it means for people living in Armenia",
+"For shoppers in Armenia a closed Russian market can mean more local fruit, vegetables and flowers on sale. If you work with Armenian suppliers, export goods or plan a business that depends on the Russian market or on transit through Russia, assume for now that the restrictions still apply: statements about political agreements have not yet turned into the bans being lifted. Watch for Rosselkhoznadzor decisions and the outcome of the EAEU summit on 22 December.",
+]},
+"related": ["armenia-work-eaeu-certificate-work-visa-2026", "armenia-individual-entrepreneur-turnover-tax-microbusiness-2026", "armenia-supermarkets-markets-food-2026", "armenia-cost-of-living-2026", "armenia-entry-rules-russians-internal-passport-180-days-2026"]
+},
+{
 "slug": "armenia-universal-health-insurance-expansion-family-2027",
 "country": "armenia", "type": "news", "date": "2026-12-10",
 "sources": [("ARKA: Armenia expands universal health insurance system, who can add family members, 9 Dec 2026", "https://arka.am/news/society/v-armenii-rasshirili-sistemu-vseobshchego-meditsinskogo-strakhovaniya-kto-smozhet-vklyuchit-v-nee-ch/"),
@@ -396,7 +471,9 @@ ARTICLES = [
 },
 ]
 
-IMG = {"armenia-universal-health-insurance-expansion-family-2027": "am-cascade",
+IMG = {"armenia-budget-2027-adopted-minimum-wage-75000-unchanged": "am-parliament",
+       "armenia-russia-export-restrictions-not-lifted-eaeu-december-2026": "am-gum",
+       "armenia-universal-health-insurance-expansion-family-2027": "am-cascade",
        "armenia-microbusiness-threshold-50-million-tax-code-amendments-2026": "am-vernissage",
        "armenia-residence-application-internal-passport-mcs-permits-december-2026": "am-zvartnots",
        "armenia-closed-roads-lars-black-ice-snow-weekend-december-2026": "am-sevan",
