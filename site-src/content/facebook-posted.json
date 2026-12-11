@@ -380,6 +380,12 @@
       "post_id": "122096168421579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-renting-apartment-fiador-seguro-fianca-caucao-2026/": {
+      "at": "2026-12-11T03:53:32Z",
+      "bucket": "new",
+      "post_id": "122099274819579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
       "at": "2026-12-06T08:14:01Z",
       "bucket": "backlog",
@@ -961,7 +967,7 @@
     },
     "2026-12-11": {
       "backlog": 0,
-      "new": 0,
+      "new": 1,
       "news": 1
     }
   }
