@@ -1,11 +1,11 @@
 {
 "/": {
 "d": "2026-12-11",
-"h": "a04b695ab6bd5051"
+"h": "ba469cdfbcc61430"
 },
 "/en/": {
 "d": "2026-12-11",
-"h": "34236e002cbfd3c7"
+"h": "1db3f8ff23378d54"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -17,7 +17,7 @@
 },
 "/en/africa/": {
 "d": "2026-12-11",
-"h": "1852ad6a36e888b1"
+"h": "9fe7cdb17d6f1004"
 },
 "/en/argentina/": {
 "d": "2026-12-11",
@@ -193,7 +193,7 @@
 },
 "/en/south-africa/": {
 "d": "2026-12-11",
-"h": "394fce609a4193f2"
+"h": "ea393ae8eeba3cac"
 },
 "/en/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -210,6 +210,10 @@
 "/en/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "b166c2f07369c624"
+},
+"/en/south-africa/south-africa-january-2027-fuel-price-outlook-diesel-petrol-rand/": {
+"d": "2026-12-11",
+"h": "41a3030966546efe"
 },
 "/en/south-africa/south-africa-permanent-residence-how-to-apply-bi-947-fees-documents-2026/": {
 "d": "2026-12-11",
@@ -233,15 +237,31 @@
 },
 "/en/world/": {
 "d": "2026-12-11",
-"h": "967a32eb848f4905"
+"h": "428b702521c2788f"
+},
+"/en/world/copernicus-november-2026-first-month-above-2c-pre-industrial-warmest-autumn/": {
+"d": "2026-12-11",
+"h": "84751727f92ccb19"
 },
 "/en/world/cyclone-kaani-maldives-severe-storm-crosses-december-2026/": {
 "d": "2026-12-11",
 "h": "b689dd634f78ac8d"
 },
+"/en/world/israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026/": {
+"d": "2026-12-11",
+"h": "4adfed2ef2808888"
+},
+"/en/world/us-house-passes-iran-war-powers-resolution-213-208-december-2026/": {
+"d": "2026-12-11",
+"h": "8bb15df23eaad385"
+},
+"/en/world/von-der-leyen-will-not-seek-third-term-european-commission-december-2026/": {
+"d": "2026-12-11",
+"h": "722e80a1e54f5475"
+},
 "/ru/": {
 "d": "2026-12-11",
-"h": "e18df665923554fb"
+"h": "d9feb3861eae81e5"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -253,7 +273,7 @@
 },
 "/ru/africa/": {
 "d": "2026-12-11",
-"h": "08a62f57c7defed3"
+"h": "ee130caef04e6d42"
 },
 "/ru/argentina/": {
 "d": "2026-12-11",
@@ -429,7 +449,7 @@
 },
 "/ru/south-africa/": {
 "d": "2026-12-11",
-"h": "0856913fd6ea1797"
+"h": "32660f3221f589af"
 },
 "/ru/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -446,6 +466,10 @@
 "/ru/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "e56bd56a50eeba37"
+},
+"/ru/south-africa/south-africa-january-2027-fuel-price-outlook-diesel-petrol-rand/": {
+"d": "2026-12-11",
+"h": "c251418fb8ca6d5b"
 },
 "/ru/south-africa/south-africa-permanent-residence-how-to-apply-bi-947-fees-documents-2026/": {
 "d": "2026-12-11",
@@ -469,10 +493,26 @@
 },
 "/ru/world/": {
 "d": "2026-12-11",
-"h": "2b09dfbbf4b35f8d"
+"h": "a9f3503a78c5f380"
+},
+"/ru/world/copernicus-november-2026-first-month-above-2c-pre-industrial-warmest-autumn/": {
+"d": "2026-12-11",
+"h": "619214c1813c2d1e"
 },
 "/ru/world/cyclone-kaani-maldives-severe-storm-crosses-december-2026/": {
 "d": "2026-12-11",
 "h": "6d83164d5e63d422"
+},
+"/ru/world/israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026/": {
+"d": "2026-12-11",
+"h": "9d1c9cbb5fce5d71"
+},
+"/ru/world/us-house-passes-iran-war-powers-resolution-213-208-december-2026/": {
+"d": "2026-12-11",
+"h": "820b8935cfd40942"
+},
+"/ru/world/von-der-leyen-will-not-seek-third-term-european-commission-december-2026/": {
+"d": "2026-12-11",
+"h": "b762e5449ab79ac3"
 }
 }

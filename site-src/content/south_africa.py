@@ -714,3 +714,6 @@ ARTICLES = [
 ]
 from ._dec9 import SA
 ARTICLES.insert(0, SA)
+
+from ._dec11b import SA_FUEL
+ARTICLES.insert(0, SA_FUEL)

@@ -198,3 +198,6 @@ ALT.update({
 })
 from ._dec11 import WORLD as WORLD11
 ARTICLES += WORLD11
+
+from ._dec11b import WORLD as WORLD11B
+ARTICLES += WORLD11B

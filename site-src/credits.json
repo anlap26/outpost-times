@@ -2750,5 +2750,37 @@
   "artist": "111 Emergency from New Zealand",
   "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Fire_Truck_In_New_Zeland.jpg",
   "query": "Mitsubishi Fire Truck In New Zeland.jpg"
+ },
+ "world-israel-knesset": {
+  "file": "Knesset front side - 2022.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Clema12",
+  "page": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+  "query": "Knesset building Jerusalem"
+ },
+ "world-us-capitol": {
+  "file": "US Capitol east side.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Martin Falbisoner",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+  "query": "United States Capitol"
+ },
+ "world-berlaymont": {
+  "file": "Berlaymont building Brussels.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "KenSwe72",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+  "query": "Berlaymont building Brussels"
+ },
+ "world-earth-bluemarble": {
+  "file": "The Blue Marble, AS17-148-22727.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Harrison Schmitt / Apollo 17",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+  "query": "Blue Marble Earth from space NASA"
  }
 }

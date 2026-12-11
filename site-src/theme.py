@@ -2,6 +2,10 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "world-earth-bluemarble": ("Земля из космоса, снимок экипажа «Аполлона-17» 1972 года (архивный снимок)", "The Earth seen from space, photographed by the Apollo 17 crew in 1972 (library photo)"),
+ "world-israel-knesset": ("Здание Кнессета в Иерусалиме (архивный снимок)", "The Knesset building in Jerusalem (library photo)"),
+ "world-us-capitol": ("Здание Капитолия США в Вашингтоне, восточный фасад (архивный снимок)", "The US Capitol in Washington, east front (library photo)"),
+ "world-berlaymont": ("Здание Берлемон в Брюсселе, где работает Еврокомиссия (архивный снимок)", "The Berlaymont building in Brussels, seat of the European Commission (library photo)"),
  "br-hotel-lobby-rio": ("Лобби отеля на Копакабане в Рио-де-Жанейро", "Hotel lobby on Copacabana, Rio de Janeiro"),
  "br-banknote-20": ("Банкнота 20 реалов с золотистой львиной игрункой", "A 20-real banknote featuring a golden lion tamarin"),
  "br-fuel-station-teresina": ("Автозаправка в Терезине (архивное фото)", "A filling station in Teresina (archive photo)"),
@@ -75,6 +79,11 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026": "world-israel-knesset",
+ "us-house-passes-iran-war-powers-resolution-213-208-december-2026": "world-us-capitol",
+ "von-der-leyen-will-not-seek-third-term-european-commission-december-2026": "world-berlaymont",
+ "copernicus-november-2026-first-month-above-2c-pre-industrial-warmest-autumn": "world-earth-bluemarble",
+ "south-africa-january-2027-fuel-price-outlook-diesel-petrol-rand": "za-petrol",
  "brazil-rio-tourist-tax-20-reais-per-night-council-approves": "br-hotel-lobby-rio", "brazil-dollar-real-5-78-fed-hike-fiscal-pec-chamber": "br-banknote-20", "brazil-petrol-ethanol-tax-relief-extended-31-december-2026": "br-fuel-station-teresina", "brazil-cbs-tax-rate-10-5-percent-2027-senate-approves": "br-congresso", "brazil-heat-wave-red-alert-bahia-storms-sao-paulo-parana-december-2026": "br-bom-jesus-lapa",
  "cyclone-kaani-maldives-severe-storm-crosses-december-2026": "world-maldives-kaani",
  "aceh-sumatra-floods-landslides-seven-areas-5034-cut-off-december-2026": "world-aceh", "taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026": "world-taganrog",
