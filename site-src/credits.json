@@ -2702,5 +2702,29 @@
   "artist": "Fronteira",
   "page": "https://commons.wikimedia.org/wiki/File:Rua_em_Bom_Jesus_da_Lapa,_janeiro_de_2023_(1).jpg",
   "query": "Rua em Bom Jesus da Lapa, janeiro de 2023"
+ },
+ "ge-stray-dog": {
+  "file": "Тбилиси, собака на Ботанической (1).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nikolai Bulykin",
+  "page": "https://commons.wikimedia.org/wiki/File:Тбилиси,_собака_на_Ботанической_(1).jpg",
+  "query": "Тбилиси, собака на Ботанической"
+ },
+ "ge-kukushka": {
+  "file": "Kukushka-borjomi-bakuriani-railway.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Alexjtb",
+  "page": "https://commons.wikimedia.org/wiki/File:Kukushka-borjomi-bakuriani-railway.jpg",
+  "query": "Kukushka Borjomi Bakuriani railway"
+ },
+ "ge-parliament": {
+  "file": "Parliament building. Rustaveli Avenue, Tbilisi. Georgia's Independence Day celebrations 26.05.2017.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kober",
+  "page": "https://commons.wikimedia.org/wiki/File:Parliament_building._Rustaveli_Avenue,_Tbilisi._Georgia's_Independence_Day_celebrations_26.05.2017.jpg",
+  "query": "Parliament building Rustaveli Avenue Tbilisi"
  }
 }
