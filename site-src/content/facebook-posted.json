@@ -266,6 +266,12 @@
       "post_id": "122095406235579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-dollar-real-5-78-fed-hike-fiscal-pec-chamber/": {
+      "at": "2026-12-11T05:37:01Z",
+      "bucket": "news",
+      "post_id": "122099320515579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-e-visa-usa-canada-australia-2026/": {
       "at": "2026-12-07T06:40:41Z",
       "bucket": "new",
@@ -974,7 +980,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 1,
-      "news": 2
+      "news": 3
     }
   }
 }
