@@ -524,6 +524,12 @@
       "post_id": "122098008969579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-presidential-candidates-2027-five-tickets-registered-tse/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099365491579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-villa-navidena-historic-centre-road-closures-parking-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -1082,7 +1088,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 17
+      "news": 18
     }
   }
 }
