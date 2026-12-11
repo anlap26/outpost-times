@@ -410,6 +410,12 @@
       "post_id": "122099274819579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-retirement-visa-pension-2026/": {
+      "at": "2026-12-11T05:37:01Z",
+      "bucket": "new",
+      "post_id": "122099323437579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
       "at": "2026-12-11T05:37:01Z",
       "bucket": "news",
@@ -997,7 +1003,7 @@
     },
     "2026-12-11": {
       "backlog": 0,
-      "new": 1,
+      "new": 2,
       "news": 6
     }
   }
