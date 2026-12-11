@@ -134,6 +134,12 @@
       "post_id": "122096115849579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-budget-2027-adopted-minimum-wage-75000-unchanged/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099349657579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-closed-roads-lars-black-ice-snow-weekend-december-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1028,7 +1034,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 9
+      "news": 10
     }
   }
 }
