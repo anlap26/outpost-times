@@ -866,6 +866,12 @@
       "post_id": "122098213239579274",
       "status": "sent"
     },
+    "/ru/world/cyclone-kaani-maldives-severe-storm-crosses-december-2026/": {
+      "at": "2026-12-11T03:53:32Z",
+      "bucket": "news",
+      "post_id": "122099273877579274",
+      "status": "sent"
+    },
     "/ru/world/el-nino-strongest-since-1950-wmo-december-2026/": {
       "at": "2026-12-08T08:26:49Z",
       "bucket": "backlog",
@@ -952,6 +958,11 @@
       "backlog": 4,
       "new": 4,
       "news": 11
+    },
+    "2026-12-11": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
