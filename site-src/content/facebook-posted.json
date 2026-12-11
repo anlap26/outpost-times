@@ -302,6 +302,12 @@
       "post_id": "122097024801579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-heat-wave-red-alert-bahia-storms-sao-paulo-parana-december-2026/": {
+      "at": "2026-12-11T05:37:01Z",
+      "bucket": "news",
+      "post_id": "122099321175579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -980,7 +986,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 1,
-      "news": 3
+      "news": 4
     }
   }
 }
