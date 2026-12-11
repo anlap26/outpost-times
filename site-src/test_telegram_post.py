@@ -102,7 +102,9 @@ class CaptionAndTopicsTests(unittest.TestCase):
         self.assertIn(base + it.key, post["text"])
         row = post["reply_markup"]["inline_keyboard"][0]
         self.assertEqual(row[0]["text"], "Читать на сайте")
-        self.assertEqual(row[0]["url"], base + it.key)
+        tagged = base + it.key + "?utm_source=telegram&utm_medium=social&utm_campaign=cape-town-property-prices-up-12-percent-2026"
+        self.assertEqual(row[0]["url"], tagged)
+        self.assertEqual(post["url"], base + it.key)  # live check keeps the clean URL
         self.assertEqual(row[1]["text"], "💬 Обсудить в чате")
         self.assertTrue(row[1]["url"].startswith("https://t.me/+"))
 
@@ -211,6 +213,7 @@ class CaptionAndTopicsTests(unittest.TestCase):
         self.assertEqual(note["chat_id"], -1005849595139)
         self.assertEqual(note["message_thread_id"], 12)
         self.assertIn("@outposttimes_serbia", note["text"])
+        self.assertIn('href="https://outposttimes.com/ru/serbia/example/?utm_source=telegram&amp;utm_medium=social&amp;utm_campaign=example"', note["text"])
 
 
     def test_serbia_chat_button_when_invite_configured(self):

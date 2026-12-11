@@ -509,14 +509,29 @@ def page_url(base: str, path: str) -> str:
     return base.rstrip("/") + path
 
 
+def with_telegram_utm(url: str, path: str) -> str:
+    """Article link as posted to Telegram: tagged so GA4 counts the visit as
+    telegram / social even when the Telegram app sends no referrer."""
+    if not url or "utm_source=" in url:
+        return url
+    parts = [p for p in (path or "").split("/") if p]
+    campaign = urllib.parse.quote(parts[-1], safe="-_.~") if parts else ""
+    sep = "&" if "?" in url else "?"
+    tagged = f"{url}{sep}utm_source=telegram&utm_medium=social"
+    if campaign:
+        tagged += f"&utm_campaign={campaign}"
+    return tagged
+
+
 def image_url(base: str, key: str) -> str:
     return f"{base.rstrip('/')}/assets/img/{key}-og.jpg"
 
 
 def build_post(item: Item, base: str, invite: str, channel: str | None = None) -> dict:
     url = page_url(base, item.key)
-    caption = render_caption(item.title, item.lede, url)
-    markup = inline_keyboard(url, invite)
+    link = with_telegram_utm(url, item.key)
+    caption = render_caption(item.title, item.lede, link)
+    markup = inline_keyboard(link, invite)
     post = {
         "method": "sendPhoto" if item.image_key else "sendMessage",
         "chat_id": channel or CHANNEL,
@@ -542,9 +557,10 @@ def build_topic_note(
     chat_id: int | str | None = None,
 ) -> dict:
     url = page_url(base, item.key)
+    link = with_telegram_utm(url, item.key)
     title = escape_text(item.title)
     channel_ref = str(channel or CHANNEL)
-    text = f'📝 В канале: <a href="{escape_attr(url)}">{title}</a>\n{escape_text(channel_ref)}'
+    text = f'📝 В канале: <a href="{escape_attr(link)}">{title}</a>\n{escape_text(channel_ref)}'
     return {
         "method": "sendMessage",
         "chat_id": CHAT_ID if chat_id is None else chat_id,
