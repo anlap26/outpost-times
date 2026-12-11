@@ -1040,6 +1040,12 @@
       "post_id": "122096904117579274",
       "status": "sent"
     },
+    "/ru/world/israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099372541579274",
+      "status": "sent"
+    },
     "/ru/world/nepal-declares-3915-missing-dead-flood-toll-5366-december-2026/": {
       "at": "2026-12-08T11:48:06Z",
       "bucket": "backlog",
@@ -1106,7 +1112,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 21
+      "news": 22
     }
   }
 }
