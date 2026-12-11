@@ -1082,6 +1082,12 @@
       "post_id": "122097187923579274",
       "status": "sent"
     },
+    "/ru/world/von-der-leyen-will-not-seek-third-term-european-commission-december-2026/": {
+      "at": "2026-12-11T07:11:06Z",
+      "bucket": "news",
+      "post_id": "122099375457579274",
+      "status": "sent"
+    },
     "/ru/world/world-in-2027-expat-forecast/": {
       "at": "2026-12-06T14:39:15Z",
       "bucket": "backlog",
@@ -1118,7 +1124,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 4,
-      "news": 23
+      "news": 24
     }
   }
 }
