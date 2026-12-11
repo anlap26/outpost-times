@@ -37,6 +37,8 @@ _M = {
  "investor-residence-freedom-visa-2026": ("sv-btc", "sv-libertad", "sv-antiguo"),
  "permanent-residence-citizenship-2026": ("sv-cathedral", "sv-palacio", "sv-santaana"),
  "documents-apostille-translation-2026": ("sv-teatro", "sv-binaes", "sv-palacio"),
+ "presidential-candidates-2027-five-tickets-registered-tse": ("sv-palacio", "sv-cathedral", "sv-teatro"),
+ "tourism-record-4-2-million-visitors-airport-high-season-december-2026": ("sv-airport", "sv-tunco", "sv-ataco"),
  "idb-100-million-loan-new-300-bed-adult-hospital-december-2026": ("sv-rosales", "sv-hospital", "sv-palacio"),
  "villa-navidena-historic-centre-road-closures-parking-december-2026": ("sv-plaza-libertad", "sv-gerardo-barrios", "sv-cathedral"),
  "zero-homicides-289-days-december-2026": ("sv-palacio", "sv-cathedral", "sv-teatro"),
