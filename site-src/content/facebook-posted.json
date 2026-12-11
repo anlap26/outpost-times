@@ -422,6 +422,12 @@
       "post_id": "122099322837579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-safety-scams-emergency-numbers-2026/": {
+      "at": "2026-12-11T06:30:06Z",
+      "bucket": "new",
+      "post_id": "122099349429579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
       "at": "2026-12-06T08:14:01Z",
       "bucket": "backlog",
@@ -1021,7 +1027,7 @@
     },
     "2026-12-11": {
       "backlog": 0,
-      "new": 2,
+      "new": 3,
       "news": 9
     }
   }
