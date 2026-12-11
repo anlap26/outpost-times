@@ -40,4 +40,6 @@ ALT = {
  'nz-ponsonby': ('Перекрёсток Карангахапе-роуд и Понсонби-роуд в Окленде', 'Karangahape Road and Ponsonby Road intersection, Auckland'),
  'nz-tepapa': ('Национальный музей Те Папа на набережной Веллингтона', 'Te Papa national museum on the Wellington waterfront'),
  'nz-school': ("Здание школы Auckland Girls' Grammar School в Окленде", "Auckland Girls' Grammar School, Auckland"),
+ 'nz-reserve-bank': ('Здание Резервного банка Новой Зеландии на улице Те-Террас в Веллингтоне', 'The Reserve Bank of New Zealand building on The Terrace, Wellington'),
+ 'nz-fire-engine': ('Пожарная машина пожарной службы Новой Зеландии', 'A New Zealand Fire Service fire engine'),
 }

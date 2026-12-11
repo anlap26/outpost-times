@@ -2734,5 +2734,21 @@
   "artist": "JustARandomSquid",
   "page": "https://commons.wikimedia.org/wiki/File:Srbijagas_headquarters.jpg",
   "query": "Srbijagas headquarters"
+ },
+ "nz-reserve-bank": {
+  "file": "Reserve Bank of New Zealand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Kaihsu Tai",
+  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_New_Zealand.jpg",
+  "query": "Reserve Bank of New Zealand.jpg"
+ },
+ "nz-fire-engine": {
+  "file": "Mitsubishi Fire Truck In New Zeland.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "111 Emergency from New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Fire_Truck_In_New_Zeland.jpg",
+  "query": "Mitsubishi Fire Truck In New Zeland.jpg"
  }
 }

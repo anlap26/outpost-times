@@ -24,7 +24,164 @@ RNZ_ACTING = ("RNZ: Christopher Luxon becomes acting Finance Minister (6 Decembe
 EMP_PH = ("Employment New Zealand: public holidays and anniversary dates 2026–2027", "https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates")
 RNZ_PH = ("RNZ: When are the public holidays in 2027 and how can I make the most of my annual leave? (7 December 2026)", "https://www.rnz.co.nz/news/community/3060220/when-are-the-public-holidays-in-2027-and-how-can-i-make-the-most-of-my-annual-leave")
 
+D3 = "2026-12-11"
+RNZ_RB2 = ("RNZ: Consider accounts with multiple banks, Reserve Bank says after cyberattacks (11 December 2026)", "https://www.rnz.co.nz/news/personal-finance/3164267/consider-accounts-with-multiple-banks-reserve-bank-says-after-cyberattacks")
+POST_RB2 = ("The Post: Reserve Bank flags backup bank accounts as cyber risk rises (10–11 December 2026)", "https://www.thepost.co.nz/business/361133570/reserve-bank-flags-backup-bank-accounts-cyber-risk-rises")
+NZH_RB2 = ("NZ Herald: Reserve Bank recommends Kiwis have accounts with two banks as cyber incidents rise (11 December 2026)", "https://www.nzherald.co.nz/business/reserve-bank-recommends-kiwis-have-accounts-with-two-banks-as-cyber-incidents-rise/URGXKNY2MNE6BG264M2TG634DY/")
+RNZ_RBWEB = ("RNZ: Reserve Bank sets up second website after cyber threat (11 December 2026)", "https://www.rnz.co.nz/news/business/3167311/reserve-bank-sets-up-second-website-after-cyber-threat")
+RNZ_WW = ("RNZ: Woolworths' online closure 'could cost it $145 million' (11 December 2026)", "https://www.rnz.co.nz/news/business/3162815/woolworths-online-closure-could-cost-it-145-million")
+ONE_WW = ("1News: Woolworths shuts NZ online shopping, rewards over cyber threat (8 December 2026)", "https://www.1news.co.nz/2026/12/08/woolworths-shuts-nz-online-shopping-rewards-over-cyber-threat/")
+STUFF_WW = ("Stuff: Woolworths cyber attack: what we know and what we still don't (9 December 2026)", "https://www.stuff.co.nz/nz-news/361069180/woolworths-cyber-attack-what-we-know-and-what-we-still-dont")
+SMN_WW = ("Supermarket News: WWNZ managing director provides service update (10 December 2026)", "https://supermarketnews.co.nz/news/woolworths/wwnz-managing-director-provides-service-update/")
+FENZ_HB2 = ("Fire and Emergency New Zealand: Hawke's Bay fires update #2 (11 December 2026)", "https://www.fireandemergency.nz/incidents-and-news/news-and-media/hawkes-bay-fires-update-2/")
+FENZ_BAN = ("Fire and Emergency New Zealand: Open air fires now prohibited in Hawke's Bay region (10 December 2026)", "https://www.fireandemergency.nz/incidents-and-news/news-and-media/new-news-page-373/")
+RNZ_BAN = ("RNZ: Fire and Emergency says total fire ban necessary in Hawke's Bay (11 December 2026)", "https://www.rnz.co.nz/news/weather/3167941/fire-and-emergency-says-total-fire-ban-necessary-in-hawke-s-bay")
+RNZ_EXTREME = ("RNZ: Emergency services face another day of weather extremes (11 December 2026)", "https://www.rnz.co.nz/news/emergencies/3157462/emergency-services-face-another-day-of-weather-extremes")
+NZH_WKU = ("NZ Herald / Hawke's Bay Today: Waikoau Village fire destroys six homes as residents count losses (11 December 2026)", "https://www.nzherald.co.nz/hawkes-bay-today/news/waikoau-fire-homes-destroyed-devastated-firefighters-contain-blaze-overnight/JZJPGXXYZRHIZMMSLFOD6E3OTY/")
+RNZ_DUN = ("RNZ: Severe thunderstorm warning for Dunedin, warnings in effect for other parts of the South Island (11 December 2026)", "https://www.rnz.co.nz/news/weather/3167908/severe-thunderstorm-warning-for-dunedin-warnings-in-effect-for-other-parts-of-the-south-island")
+RNZ_EBSP2 = ("RNZ: Government refuses to answer questions on US border deal (11 December 2026)", "https://www.rnz.co.nz/news/politics/3159181/government-refuses-to-answer-questions-on-us-border-deal")
+RNZ_EBSP1 = ("RNZ: Officials warn against proposed border security agreement to share travellers' data with US (9 December 2026)", "https://www.rnz.co.nz/news/politics/3125567/officials-warn-against-proposed-border-security-agreement-to-share-travellers-data-with-us")
+MFAT_EBSP = ("MFAT: Visa Waiver Program Enhanced Border Security Partnership, briefing released under the OIA", "https://www.mfat.govt.nz/assets/OIA/OIA-2026/OIA-31295-Response.pdf")
+
 ARTICLES = [
+{
+"slug": "new-zealand-second-bank-account-reserve-bank-cyber-attacks-december-2026",
+"country": "new-zealand", "type": "news", "date": D3,
+"sources": [RNZ_RB2, POST_RB2, NZH_RB2, RNZ_RBWEB],
+"ru": {
+"title": "Второй банковский счёт в Новой Зеландии: Резервный банк советует запасной из-за кибератак",
+"desc": "Второй банковский счёт в Новой Зеландии теперь официально советует Резервный банк: 11 декабря 2026 года RBNZ предложил держать счета в двух разных банках на случай сбоя после кибератаки. Что это значит и как подготовиться.",
+"keywords": "второй банковский счёт Новая Зеландия, Резервный банк Новой Зеландии, RBNZ кибератака, банк в Новой Зеландии, кибератаки банки Новая Зеландия, BNZ NAB DDoS, Depositor Compensation Scheme, новости Новой Зеландии",
+"body": [
+"Резервный банк Новой Зеландии (RBNZ) 11 декабря 2026 года посоветовал жителям страны держать счета как минимум в двух разных банках или других депозитных организациях — кредитных союзах, строительных обществах. Повод — волна кибератак в Австралии и Новой Зеландии. Об этом сообщили RNZ, The Post и NZ Herald.",
+"## Что сказал Резервный банк",
+"Директор по специализированному надзору Скотт Маккиннон подчеркнул, что RBNZ доверяет устойчивости местных банков. Но, по его словам, кибератаки и другие сбои случаются и могут временно лишить людей доступа к счетам и платежам. «Иметь другой счёт с какими-то деньгами на нём — разумная предосторожность», — сказал он. Ответственность за защиту от кибератак при этом остаётся на самих банках. Регулятор ссылается и на отчёт Национального центра кибербезопасности (NCSC) за 2026 год: киберпреступность и вымогательство становятся серьёзнее.",
+"## Что происходит вокруг",
+"За последнюю неделю под удар попали несколько крупных австралийских компаний. В среду клиенты австралийского NAB, владельца новозеландского BNZ, не могли пользоваться банковскими услугами из-за DDoS-атаки; по данным NZ Herald, данные клиентов не пострадали. Сам Резервный банк перевёл свой сайт на резервную копию, чтобы закрыть возможную уязвимость. Платёжные и расчётные системы, на которые опираются банки, это не затронуло. В Woolworths с 8 декабря не работают онлайн-покупки. Глава NCSC Катриона Робинсон рассказала RNZ, что центр сейчас разбирает по одной атаке с использованием ИИ в день.",
+"Глава Банковской ассоциации Новой Зеландии Роджер Бомонт согласился, что запасной счёт в другом банке — здравая мысль. Он напомнил, что у банков страны более 10 миллионов уникальных клиентов, то есть многие уже пользуются несколькими банками. Вклады до 100 000 долларов в одном банке защищены схемой компенсации вкладчиков (Depositor Compensation Scheme). Держать наличные дома RBNZ не советовал.",
+"## Что это значит для живущих в Новой Зеландии",
+"Если вся зарплата, аренда и карта для покупок привязаны к одному банку, сбой на день-два оставит без доступа к деньгам. Практичнее завести второй счёт в банке другой группы. ANZ, ASB, BNZ и Westpac принадлежат австралийским банкам, Kiwibank — новозеландский, есть также кредитные союзы и строительные общества. Держите на втором счёте сумму на неделю расходов и вторую карту в кошельке. Граждане России, Украины и Беларуси, недавно переехавшие в страну, могут открыть второй счёт так же, как первый: понадобятся паспорт с визой, подтверждение адреса и, если уже есть, IRD-номер. И помните: банк никогда не просит по телефону или в сообщении код из SMS или пароль — во время громких атак мошенники особенно активны.",
+]},
+"en": {
+"title": "Second bank account in New Zealand: Reserve Bank advises a backup after cyber attacks",
+"desc": "A second bank account in New Zealand is now official advice: on 11 December 2026 the Reserve Bank urged people to bank with two different providers in case a cyber attack knocks one offline. What it means and how to prepare.",
+"keywords": "second bank account New Zealand, Reserve Bank of New Zealand, RBNZ cyber attack, banks New Zealand cyber attacks, backup bank account, BNZ NAB DDoS, Depositor Compensation Scheme, New Zealand news",
+"body": [
+"The Reserve Bank of New Zealand (RBNZ) on 11 December 2026 encouraged New Zealanders to hold accounts with at least two different deposit takers, which includes banks, credit unions and building societies. The trigger is a wave of cyber attacks in Australia and New Zealand, RNZ, The Post and the NZ Herald reported.",
+"## What the Reserve Bank said",
+"Scott McKinnon, Director of Specialist Supervision, said the RBNZ has confidence in local deposit takers and their systems. But cyber attacks and other operational incidents happen and can temporarily stop people accessing accounts or making payments. \"Having another account with some money available could help people continue to meet their everyday financial needs if their primary bank experiences an outage,\" he said. Banks remain responsible for managing cyber risk. The RBNZ also pointed to the National Cyber Security Centre's 2026 Cyber Threat Report, which found that cybercrime and extortion are becoming more severe.",
+"## What is going on",
+"Several large Australian companies have been hit over the past week. On Wednesday customers of Australia's NAB, the parent of BNZ, could not use banking services because of a DDoS attack; the NZ Herald said no data was at risk. The Reserve Bank itself moved its website to a backup site to protect it from a potential exploit, stressing that its payment and settlement systems were not affected. Woolworths has had online shopping switched off since 8 December. NCSC chief Catriona Robinson told RNZ the centre is dealing with one AI-driven attack a day.",
+"New Zealand Banking Association chief executive Roger Beaumont agreed a backup account at another bank is sensible. He noted that banks have more than 10 million unique customers, so many people already bank in more than one place. Deposits of up to $100,000 per bank are protected by the Depositor Compensation Scheme. The RBNZ did not recommend keeping cash at home.",
+"## What it means for people living in New Zealand",
+"If your salary, rent payments and everyday card all sit with one bank, an outage of a day or two can leave you without access to money. A second account at a bank from a different group is the practical fix. ANZ, ASB, BNZ and Westpac are owned by Australian banks, Kiwibank is New Zealand-owned, and there are credit unions and building societies too. Keep about a week of spending on the second account and carry its card. Citizens of Russia, Ukraine and Belarus who have recently moved can open a second account the same way as the first: passport with visa, proof of address and your IRD number if you already have one. And remember that a bank never asks for an SMS code or password by phone or message; scammers get busier during high-profile attacks.",
+]},
+"related": ["new-zealand-bank-account-2026", "new-zealand-first-weeks-checklist-2026", "new-zealand-tax-ird-number-kiwisaver-2026", "new-zealand-cost-of-living-by-city-2026", "new-zealand-sim-card-mobile-internet-2026", "new-zealand-ocr-raised-to-3-percent-december-2026"]
+},
+{
+"slug": "new-zealand-woolworths-online-shopping-down-cyber-attack-december-2026",
+"country": "new-zealand", "type": "news", "date": D3,
+"sources": [RNZ_WW, ONE_WW, STUFF_WW, SMN_WW],
+"ru": {
+"title": "Woolworths онлайн не работает: что известно о кибератаке и как покупать продукты",
+"desc": "Онлайн-заказы Woolworths в Новой Зеландии не работают с 8 декабря 2026 года из-за кибератаки: доставка, Direct to Boot и Everyday Rewards отключены, магазины открыты. Что с заказами, баллами и данными покупателей.",
+"keywords": "Woolworths онлайн не работает, Woolworths кибератака, Woolworths Новая Зеландия, Everyday Rewards баллы, доставка продуктов Новая Зеландия, New World Pak'nSave click and collect, Milkrun, новости Новой Зеландии",
+"body": [
+"Сеть супермаркетов Woolworths в Новой Зеландии с 8 декабря 2026 года не принимает онлайн-заказы. Компания отключила сайт, приложение, доставку, пункты выдачи и Direct to Boot, а также программу Everyday Rewards после того, как обнаружила признаки проникновения киберпреступников в свои системы. Сервис Milkrun тоже остановлен. На 11 декабря срока восстановления нет, сообщают RNZ, 1News и Stuff.",
+"## Как это началось",
+"За несколько дней до этого австралийская материнская компания Woolworths Group сообщила о взломе базы с 14 миллионами записей австралийских клиентов: имена, даты рождения, адреса, телефоны, электронная почта и номера карт Everyday Rewards. По словам компании, данные банковских карт и пароли не утекли, а новозеландских клиентов тот взлом не затронул. Затронул ли их второй инцидент, Woolworths пока не уточнила. Компания работает с Национальным центром кибербезопасности и Комиссаром по защите частной информации, по делу идёт уголовное расследование.",
+"## Что с заказами и баллами",
+"Неполученные онлайн-заказы отменены, заблокированные на картах суммы разблокированы, но в зависимости от банка деньги могут вернуться через несколько дней. Магазины Woolworths и FreshChoice работают как обычно, принимают EFTPOS, кредитные карты и наличные. Баллы Everyday Rewards в магазине можно получить по пластиковой карте, номеру участника или сохранённой копии карты. Если карта есть только в приложении, сохраните бумажные чеки: после восстановления системы баллы начислит служба поддержки. Доставка FreshChoice, по данным Stuff, работает.",
+"Ущерб для компании заметный. Аналитик Generate Грег Смит оценивает, что онлайн даёт около 18% продаж Woolworths, а неделя простоя может стоить около 120 млн австралийских долларов выручки — около 145 млн новозеландских. Foodstuffs, владелец New World и Pak'nSave, отметил рост онлайн-заказов.",
+"## Что это значит для живущих в Новой Зеландии",
+"До Рождества лучше не рассчитывать на доставку Woolworths. Если вы без машины или заказывали продукты на дом, оформите доставку или click and collect в New World или Pak'nSave заранее: слоты перед праздниками быстро заканчиваются. Следите за банковской выпиской, пока не вернутся деньги за отменённые заказы. Будьте осторожны с письмами и SMS «о возврате денег» или «о начислении баллов» от имени Woolworths: не переходите по ссылкам, а проверяйте информацию на официальных каналах компании. Если пароль от аккаунта Woolworths совпадает с паролем на других сайтах, смените его там. Граждане России, Украины и Беларуси, которые только обустраиваются, могут спокойно ходить в магазины сети: оплата на кассах работает как обычно.",
+]},
+"en": {
+"title": "Woolworths online shopping down in NZ: what the cyber attack means for shoppers",
+"desc": "Woolworths online shopping in New Zealand has been offline since 8 December 2026 after a cyber attack: delivery, Direct to Boot and Everyday Rewards are paused while stores stay open. What happens to orders, points and data.",
+"keywords": "Woolworths online shopping down, Woolworths cyber attack, Woolworths New Zealand, Everyday Rewards points, grocery delivery New Zealand, New World Pak'nSave click and collect, Milkrun, New Zealand news",
+"body": [
+"The Woolworths supermarket chain in New Zealand has not taken online orders since 8 December 2026. It shut its website, app, home delivery, pick-up lockers and Direct to Boot, along with Everyday Rewards, after finding signs that cyber criminals had got into more of its systems. Milkrun is paused too. As of 11 December there is no timeframe for restoring the service, RNZ, 1News and Stuff reported.",
+"## How it started",
+"A few days earlier the Australian parent, Woolworths Group, disclosed a breach of a database holding 14 million Australian customer records: names, dates of birth, home addresses, phone numbers, emails and Everyday Rewards card numbers. The company said card details, bank account information and passwords were not accessed, and that New Zealand customers were not affected by that breach. It has not said whether the second incident touched New Zealand data. Woolworths is working with the National Cyber Security Centre and the Office of the Privacy Commissioner, and the incident is subject to a criminal investigation.",
+"## Orders and points",
+"Online orders that had not been delivered were cancelled and payment holds released, though depending on your bank the money can take several days to reappear. Woolworths and FreshChoice stores are open as normal and take EFTPOS, credit cards and cash. In store you can still earn Everyday Rewards points with a physical card, your member number or a saved copy of the card. If your card lives only in the app, keep your paper receipts and contact Customer Care once systems are back so the points can be added. Stuff reported that FreshChoice deliveries are still running.",
+"The cost to the company is real. Greg Smith of Generate estimates online makes up about 18 percent of Woolworths' sales and a week-long shutdown could cost about A$120 million in revenue, roughly NZ$145 million. Foodstuffs, which owns New World and Pak'nSave, said it had seen online orders rise.",
+"## What it means for people living in New Zealand",
+"Don't count on Woolworths delivery before Christmas. If you don't drive or rely on home delivery, book delivery or click and collect at New World or Pak'nSave early, as pre-holiday slots go fast. Watch your bank statement until refunds for cancelled orders arrive. Be wary of emails and texts about \"refunds\" or \"bonus points\" in Woolworths' name: don't click the links, check the company's official channels instead. If your Woolworths password is the same one you use elsewhere, change it on those sites. Citizens of Russia, Ukraine and Belarus who are still settling in can shop in the chain's stores as usual: checkout payments work normally.",
+]},
+"related": ["new-zealand-cost-of-living-by-city-2026", "new-zealand-first-weeks-checklist-2026", "new-zealand-bank-account-2026", "new-zealand-salaries-minimum-wage-2026", "new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026"]
+},
+{
+"slug": "new-zealand-hawkes-bay-total-fire-ban-waikoau-swannanoa-fires-december-2026",
+"country": "new-zealand", "type": "news", "date": D3,
+"sources": [FENZ_HB2, FENZ_BAN, RNZ_BAN, RNZ_EXTREME, NZH_WKU, RNZ_DUN],
+"ru": {
+"title": "Запрет на открытый огонь в Хокс-Бей: пожары уничтожили дома в Вайкоау и Суоннаноа",
+"desc": "Полный запрет на открытый огонь в Хокс-Бей действует с 10 декабря 2026 года: под запретом мангалы на углях, костры, фейерверки и даже газонокосилки. Пожары уничтожили шесть домов в Вайкоау и четыре в Суоннаноа под Крайстчерчем.",
+"keywords": "запрет на открытый огонь Хокс-Бей, total fire ban Hawke's Bay, пожар Вайкоау, пожар Суоннаноа, пожары Новая Зеландия декабрь 2026, Fire and Emergency, наводнение Квинстаун, гроза Данидин, новости Новой Зеландии",
+"body": [
+"В регионе Хокс-Бей на Северном острове с 10 декабря 2026 года действует полный запрет на открытый огонь. Пожарная служба Fire and Emergency New Zealand (FENZ) ввела его по статье 52 закона о пожарной службе после того, как сильный ветер за один день разжёг в регионе 12 пожаров, 11 из них — в зарослях и на пастбищах.",
+"## Что сгорело",
+"Сильнее всего пострадала деревня Вайкоау у Тутиры к северу от Нейпира: огонь уничтожил шесть домов, почти половину посёлка. Погибших нет, причину пожара выясняет следователь-специалист. На Южном острове, в Суоннаноа к северу от Крайстчерча, сгорели четыре дома, два предприятия и около десятка хозяйственных построек, огонь прошёл 46 гектаров. Эвакуировали около 86 домохозяйств. По предварительной версии, пожар начался после того, как автомобиль врезался в опору линии электропередачи. Оба пожара локализованы. 11 декабря в Хокс-Бей ещё работали на трёх очагах: Mohaka Coast Road, Waikōau Road у Тутиры и Whanawhana Road у Матапиро.",
+"## Что запрещено",
+"Под запрет попали костры, мангалы на углях, печи для пиццы, камины и чаши для огня на улице, мусоросжигатели, отжиг травы и фейерверки. Нельзя делать ничего, что даёт искры: сварку и резку, косить траву газонокосилкой, ставить машину на высокую сухую траву. Все выданные разрешения на огонь приостановлены. Совет округа Гастингс остановил покос и обрезку деревьев. FENZ пересмотрит запрет в понедельник, 14 декабря. В районе Нейпира и Гастингса, а также в Уаирарапе и так действует сезон запрета на огонь.",
+"## Погода на выходные",
+"Синоптик Алвин Баккер ожидает в Хокс-Бей в пятницу и субботу до +28…+32 °C с тёплым западным ветром и связывает такую погоду с Эль-Ниньо: сильный ветер и сухо на восточных побережьях обоих островов. На юге проблема обратная: 10 декабря у озёр Уакатипу и Ванака закладывали мешки с песком, подтопило низкие участки набережных Квинстауна, Кингстона и Гленорки. Совет Отаго не исключает, что уровень озёр достигнет пика в субботу. Вечером 11 декабря для Данидина объявили штормовое предупреждение о грозе, в Кентербери действуют предупреждения о ливнях и сильном ветре, а в Саутленде в субботу утром возможны порывы до 120 км/ч.",
+"## Что это значит для живущих в Новой Зеландии",
+"Перед тем как разжечь гриль на углях или костёр, проверьте свой адрес на сайте checkitsalright.nz: там видно, какой сезон огня действует в вашем районе. Газовый гриль обычно разрешён, но в Хокс-Бей сейчас избегайте всего, что даёт искры. Туристам на кемпервэнах не стоит парковаться на сухой траве — горячий выхлоп может её поджечь. Увидели дым или огонь — сразу звоните 111. Граждане России, Украины и Беларуси, которые снимают жильё в сельской местности, могут проверить, есть ли у хозяина план эвакуации и где ближайший пункт сбора: при эвакуации в Суоннаноа отключилось электричество, и у многих не открывались ворота и двери гаражей.",
+]},
+"en": {
+"title": "Hawke's Bay total fire ban: fires destroy homes at Waikōau and Swannanoa",
+"desc": "A total fire ban has covered Hawke's Bay since 10 December 2026: charcoal barbecues, campfires, fireworks and even mowing are banned. Fires destroyed six homes at Waikōau and four at Swannanoa near Christchurch.",
+"keywords": "Hawke's Bay total fire ban, total fire ban New Zealand, Waikoau fire, Swannanoa fire, New Zealand fires December 2026, Fire and Emergency NZ, Queenstown lake flooding, Dunedin thunderstorm warning, New Zealand news",
+"body": [
+"A total fire ban has been in force across the Hawke's Bay region since 10 December 2026. Fire and Emergency New Zealand (FENZ) imposed it under Section 52 of the Fire and Emergency New Zealand Act after strong winds fanned 12 fires in the region in a single day, 11 of them vegetation fires.",
+"## What burned",
+"The worst hit was Waikōau, a village near Tūtira north of Napier, where six homes were destroyed, almost half the settlement. No one died, and a specialist fire investigator is looking into the cause. In the South Island, at Swannanoa north of Christchurch, four homes, two businesses and about a dozen smaller buildings were lost and 46 hectares burned. Around 86 households were evacuated. The fire is believed to have started when a vehicle hit a power pole. Both fires are contained. On 11 December crews in Hawke's Bay were still working on three sites: Mohaka Coast Road, Waikōau Road near Tūtira and Whanawhana Road near Matapiro.",
+"## What is banned",
+"The ban covers campfires, charcoal barbecues, pizza ovens, outdoor fireplaces and fire pits, incinerators, burn-offs and fireworks. Anything that can throw a spark is also out, including hot works, mowing and parking on long grass. All existing fire permits are suspended. Hastings District Council has stopped mowing and tree work. FENZ will review the ban on Monday 14 December. The Napier-Hastings area and Wairarapa were already in a prohibited fire season.",
+"## Weekend weather",
+"Meteorologist Alwynn Bakker expects high 20s to low 30s in Hawke's Bay on Friday and Saturday, with warm westerlies, and linked the pattern to El Niño: stronger winds and dry weather on the east of both islands. Further south the problem is water. On 10 December businesses near Lake Wakatipu and Lake Wānaka were sandbagged, and low-lying lakefront areas in Queenstown, Kingston and Glenorchy flooded. Otago Regional Council said lake levels could peak on Saturday. On the evening of 11 December MetService issued a severe thunderstorm warning for Dunedin, heavy rain and strong wind warnings were in place for Canterbury, and Southland could see gusts of up to 120 km/h on Saturday morning.",
+"## What it means for people living in New Zealand",
+"Before you light a charcoal barbecue or a campfire, check your address on checkitsalright.nz, which shows the fire season where you are. Gas barbecues are generally allowed, but in Hawke's Bay right now avoid anything that throws sparks. If you are touring in a campervan, don't park on dry grass: a hot exhaust can set it alight. If you see smoke or flames, call 111 straight away. Citizens of Russia, Ukraine and Belarus renting in rural areas should ask the landlord about an evacuation plan and the nearest assembly point. During the Swannanoa evacuation the power went out, and many people could not open electric gates or garage doors.",
+]},
+"related": ["new-zealand-earthquakes-natural-hazards-safety-2026", "new-zealand-climate-weather-by-region-2026", "new-zealand-campervan-freedom-camping-2026", "new-zealand-when-to-go-seasons-2026", "new-zealand-itinerary-2-3-weeks-2026"]
+},
+{
+"slug": "new-zealand-us-visa-waiver-esta-ebsp-deadline-31-december-2026",
+"country": "new-zealand", "type": "news", "date": D3,
+"sources": [RNZ_EBSP2, RNZ_EBSP1, MFAT_EBSP],
+"ru": {
+"title": "Безвиз в США для граждан Новой Зеландии под вопросом: что означает срок EBSP 31 декабря",
+"desc": "Безвиз в США для граждан Новой Зеландии может оказаться под угрозой: до 31 декабря 2026 года США ждут соглашения EBSP об обмене данными, а МИД предупредил, что страна не готова. Что известно и что делать путешественникам.",
+"keywords": "безвиз США граждане Новой Зеландии, ESTA Новая Зеландия, Visa Waiver Program, EBSP соглашение, поездка в США из Новой Зеландии, MFAT, паспорт Новой Зеландии, новости Новой Зеландии",
+"body": [
+"Правительство Новой Зеландии отказывается объяснить, подпишет ли оно с США соглашение Enhanced Border Security Partnership (EBSP), хотя до срока, который Вашингтон поставил всем 42 странам программы безвизового въезда (Visa Waiver Program), осталось три недели. Об этом 9 и 11 декабря сообщило RNZ. 9 декабря по закону об официальной информации был опубликован сильно отредактированный брифинг МИД (MFAT) министрам: в нём прямо говорится о риске «ограничения безвизового доступа».",
+"## Чего хотят США",
+"Новая Зеландия участвует в программе с 1991 года. Её граждане ездят в США на срок до 90 дней по ESTA — электронному разрешению, которое действует два года. По данным брифинга, так в США въезжают около 250 000 новозеландцев в год. Ещё в 2022 году министерство внутренней безопасности США потребовало от стран программы к 31 декабря 2026 года заключить EBSP. Суть — автоматическая проверка отпечатков пальцев граждан этих стран по базам судимостей в реальном времени при оформлении виз, ESTA и на границе. Документы Еврокомиссии, на которые ссылается RNZ, уточняют: после этого срока США будут оценивать выполнение требования при проверке участия стран в программе.",
+"## Почему Новая Зеландия не готова",
+"В брифинге от 16 сентября 2026 года чиновники пишут, что у страны нет цифровой системы для такого обмена, что соглашение в нынешнем виде противоречит законам Новой Зеландии, включая закон о защите частной информации, и что технически выполнить требования можно не раньше 2028 года. Оценки затрат и выгод не проводилось. Раздел о последствиях полностью закрыт.",
+"Офис министра иностранных дел Уинстона Питерса ответил двумя фразами: переговоры с США идут конструктивно, оснований считать, что США лишат обладателей новозеландских паспортов безвиза, нет, и Новая Зеландия не единственная страна с похожими трудностями. Партия «Зелёных» требует от правительства объяснений до начала праздничного сезона.",
+"## Что это значит для живущих в Новой Зеландии",
+"Сейчас ничего не изменилось: ESTA выдаются и действуют по прежним правилам, оформлять их нужно только на официальном сайте esta.cbp.dhs.gov. Если вы получили гражданство Новой Зеландии и планируете поездку в США в 2027 году, имеет смысл оформить ESTA заранее и следить за новостями в январе. Тех, у кого паспорт только России, Украины или Беларуси, это не касается: эти страны не входят в программу, и для поездки в США им и так нужна виза. Резиденты Новой Зеландии без её гражданства ездят в США по правилам для паспорта своей страны. На въезд в саму Новую Зеландию эта история не влияет.",
+]},
+"en": {
+"title": "US visa waiver for New Zealanders at risk? What the 31 December EBSP deadline means",
+"desc": "The US visa waiver for New Zealanders could be at risk: Washington wants an EBSP data-sharing deal by 31 December 2026 and officials warned New Zealand cannot comply. What we know and what travellers should do.",
+"keywords": "US visa waiver New Zealand, ESTA New Zealand, Visa Waiver Program, Enhanced Border Security Partnership, EBSP deadline, travel to the US from New Zealand, MFAT briefing, New Zealand news",
+"body": [
+"The New Zealand government is refusing to say whether it has signed or will sign the Enhanced Border Security Partnership (EBSP) with the United States, even though the deadline Washington set for all 42 Visa Waiver Program countries is three weeks away, RNZ reported on 9 and 11 December. A heavily redacted Ministry of Foreign Affairs and Trade (MFAT) briefing released on 9 December under the Official Information Act warns of \"possible restriction of visa waiver access\".",
+"## What the US wants",
+"New Zealand joined the Visa Waiver Program in 1991. Its citizens visit the US for up to 90 days on an ESTA, an electronic travel authorisation valid for two years, and the briefing says about 250,000 New Zealanders a year travel that way. In 2022 the US Department of Homeland Security told partner countries to conclude an EBSP by 31 December 2026. In practice that means real-time, automated fingerprint checks of a country's citizens against its criminal records when they apply for visas or ESTAs and at the border. European Commission documents cited by RNZ say that after the deadline DHS will assess compliance when reviewing countries' participation in the programme.",
+"## Why New Zealand is not ready",
+"In the briefing, dated 16 September 2026, officials say New Zealand lacks a digital system to do this, that the proposal breaches current New Zealand law including the Privacy Act, and that the country could not technically comply until at least 2028. No cost-benefit assessment has been done. The section on consequences is fully redacted.",
+"Foreign Minister Winston Peters' office replied with two lines: officials are in constructive talks with the US, there is no reason to believe New Zealand passport holders will lose visa waiver access, and New Zealand will not be the only partner facing similar issues. The Green Party wants ministers to explain their plans before the holiday season.",
+"## What it means for people living in New Zealand",
+"Nothing has changed yet: ESTAs are issued and used under the existing rules, and you should only apply on the official site, esta.cbp.dhs.gov. If you have become a New Zealand citizen and plan a US trip in 2027, it makes sense to get your ESTA early and watch the news in January. If you hold only a Russian, Ukrainian or Belarusian passport, this does not affect you: those countries are not in the programme and you already need a US visa. Residents who hold New Zealand residence but not citizenship also travel on their own country's passport and visa rules. Entry to New Zealand itself is not affected.",
+]},
+"related": ["new-zealand-residence-permanent-resident-citizenship-2026", "new-zealand-visa-requirements-russia-ukraine-belarus-2026", "new-zealand-flights-from-europe-cyprus-arrival-2026", "new-zealand-travel-budget-2026", "new-zealand-nzeta-who-can-use-2026"]
+},
 {
 "slug": "new-zealand-election-writ-returned-caretaker-government-december-2026",
 "country": "new-zealand", "type": "news", "date": D2,
@@ -375,6 +532,10 @@ ARTICLES = [
 },
 ]
 IMG = {
+ "new-zealand-second-bank-account-reserve-bank-cyber-attacks-december-2026": "nz-reserve-bank",
+ "new-zealand-woolworths-online-shopping-down-cyber-attack-december-2026": "nz-supermarket",
+ "new-zealand-hawkes-bay-total-fire-ban-waikoau-swannanoa-fires-december-2026": "nz-fire-engine",
+ "new-zealand-us-visa-waiver-esta-ebsp-deadline-31-december-2026": "nz-airport",
  "new-zealand-election-writ-returned-caretaker-government-december-2026": "nz-beehive",
  "new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent": "nz-auckland",
  "new-zealand-house-prices-qv-november-2026-fourth-annual-fall": "nz-auckland-houses",
