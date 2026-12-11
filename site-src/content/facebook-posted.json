@@ -176,6 +176,12 @@
       "post_id": "122095403085579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-russia-export-restrictions-not-lifted-eaeu-december-2026/": {
+      "at": "2026-12-11T06:39:08Z",
+      "bucket": "news",
+      "post_id": "122099350665579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-snow-roads-cold-snap-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1034,7 +1040,7 @@
     "2026-12-11": {
       "backlog": 0,
       "new": 3,
-      "news": 10
+      "news": 11
     }
   }
 }
