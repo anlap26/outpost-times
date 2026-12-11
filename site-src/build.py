@@ -16,6 +16,8 @@ from content import guides_dec10_a, guides_dec10_b  # search-demand guides, 10 D
 GUIDE_MODS += [guides_dec10_a, guides_dec10_b]
 from content import guides_dec10_c, guides_dec10_d, guides_dec10_e, guides_dec10_f, guides_dec10_g  # search-demand guides, batch 2, 10 Dec 2026
 GUIDE_MODS += [guides_dec10_c, guides_dec10_d, guides_dec10_e, guides_dec10_f, guides_dec10_g]
+from content import guides_dec11_za, guides_dec11_br, guides_dec11_ar, links_dec11  # search-demand guides, 11 Dec 2026
+GUIDE_MODS += [guides_dec11_za, guides_dec11_br, guides_dec11_ar]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -61,6 +63,7 @@ for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador, madagascar, guides_m
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 popular_links.apply(ARTS)
+links_dec11.apply(ARTS)
 sa_photos.apply(ARTS)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)

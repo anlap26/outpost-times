@@ -16,12 +16,20 @@
 "h": "6cf0f759effa98dd"
 },
 "/en/africa/": {
-"d": "2026-12-10",
-"h": "4d4ae84e071b59ef"
+"d": "2026-12-11",
+"h": "1852ad6a36e888b1"
 },
 "/en/argentina/": {
-"d": "2026-12-10",
-"h": "d48c17a7c5eb1f0c"
+"d": "2026-12-11",
+"h": "dfe511f15e01005a"
+},
+"/en/argentina/argentina-buying-property-foreigner-cuit-escribano-taxes-costs-2026/": {
+"d": "2026-12-11",
+"h": "51e67eacd86a0443"
+},
+"/en/argentina/argentina-rentista-residence-requirements-5-smvm-radex-2026/": {
+"d": "2026-12-11",
+"h": "832824184cfc1e18"
 },
 "/en/armenia/": {
 "d": "2026-12-11",
@@ -41,7 +49,7 @@
 },
 "/en/brazil/": {
 "d": "2026-12-11",
-"h": "47b814e108c62fb5"
+"h": "7c2fbabcc72356b9"
 },
 "/en/brazil/brazil-cbs-tax-rate-10-5-percent-2027-senate-approves/": {
 "d": "2026-12-11",
@@ -55,6 +63,10 @@
 "d": "2026-12-11",
 "h": "0bbe69707a693035"
 },
+"/en/brazil/brazil-international-schools-sao-paulo-rio-fees-admissions-2026/": {
+"d": "2026-12-11",
+"h": "1f835aabc37f14de"
+},
 "/en/brazil/brazil-petrol-ethanol-tax-relief-extended-31-december-2026/": {
 "d": "2026-12-11",
 "h": "a84f10d1d9812ff3"
@@ -62,6 +74,10 @@
 "/en/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
 "d": "2026-12-11",
 "h": "2fca9a50104f6e1d"
+},
+"/en/brazil/brazil-visa-cost-fees-embassy-moscow-federal-police-crnm-2026/": {
+"d": "2026-12-11",
+"h": "4d56fd42a336c507"
 },
 "/en/cambodia/": {
 "d": "2026-12-10",
@@ -121,7 +137,7 @@
 },
 "/en/latin-america/": {
 "d": "2026-12-11",
-"h": "1218dc5c5eaac395"
+"h": "e448ef9c9b6e0a6d"
 },
 "/en/madagascar/": {
 "d": "2026-12-10",
@@ -176,12 +192,16 @@
 "h": "738d6fab4c0843a9"
 },
 "/en/south-africa/": {
-"d": "2026-12-10",
-"h": "b63e1e29656d47bd"
+"d": "2026-12-11",
+"h": "394fce609a4193f2"
 },
 "/en/south-africa/cape-town/": {
 "d": "2026-12-10",
 "h": "eb9e9324cfb2ea34"
+},
+"/en/south-africa/johannesburg-pretoria-load-shedding-status-eskom-city-power-outages-2026/": {
+"d": "2026-12-11",
+"h": "90bd7317365b093b"
 },
 "/en/south-africa/johannesburg/": {
 "d": "2026-12-06",
@@ -190,6 +210,10 @@
 "/en/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "b166c2f07369c624"
+},
+"/en/south-africa/south-africa-permanent-residence-how-to-apply-bi-947-fees-documents-2026/": {
+"d": "2026-12-11",
+"h": "3cec1a25db2c0ce0"
 },
 "/en/southeast-asia/": {
 "d": "2026-12-10",
@@ -228,12 +252,20 @@
 "h": "068a8acfcbb47f91"
 },
 "/ru/africa/": {
-"d": "2026-12-10",
-"h": "bc7ddd4ecfae2d67"
+"d": "2026-12-11",
+"h": "08a62f57c7defed3"
 },
 "/ru/argentina/": {
-"d": "2026-12-10",
-"h": "c896bd0b1088a496"
+"d": "2026-12-11",
+"h": "628265e402bbb0fe"
+},
+"/ru/argentina/argentina-buying-property-foreigner-cuit-escribano-taxes-costs-2026/": {
+"d": "2026-12-11",
+"h": "339caa3aa9fbd82b"
+},
+"/ru/argentina/argentina-rentista-residence-requirements-5-smvm-radex-2026/": {
+"d": "2026-12-11",
+"h": "b90825887c0fa107"
 },
 "/ru/armenia/": {
 "d": "2026-12-11",
@@ -253,7 +285,7 @@
 },
 "/ru/brazil/": {
 "d": "2026-12-11",
-"h": "4c7610085f1c5b84"
+"h": "89969f9201271e21"
 },
 "/ru/brazil/brazil-cbs-tax-rate-10-5-percent-2027-senate-approves/": {
 "d": "2026-12-11",
@@ -267,6 +299,10 @@
 "d": "2026-12-11",
 "h": "a4701a32d37d9685"
 },
+"/ru/brazil/brazil-international-schools-sao-paulo-rio-fees-admissions-2026/": {
+"d": "2026-12-11",
+"h": "7021384a673f0f9f"
+},
 "/ru/brazil/brazil-petrol-ethanol-tax-relief-extended-31-december-2026/": {
 "d": "2026-12-11",
 "h": "7364b8d23c9ca7fe"
@@ -274,6 +310,10 @@
 "/ru/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
 "d": "2026-12-11",
 "h": "11d6d8630e04fc5a"
+},
+"/ru/brazil/brazil-visa-cost-fees-embassy-moscow-federal-police-crnm-2026/": {
+"d": "2026-12-11",
+"h": "010572b3116435e1"
 },
 "/ru/cambodia/": {
 "d": "2026-12-10",
@@ -333,7 +373,7 @@
 },
 "/ru/latin-america/": {
 "d": "2026-12-11",
-"h": "b80c985ebd5048d6"
+"h": "7a8b157e85f50b1e"
 },
 "/ru/madagascar/": {
 "d": "2026-12-10",
@@ -388,12 +428,16 @@
 "h": "3d2134fa27d94b67"
 },
 "/ru/south-africa/": {
-"d": "2026-12-10",
-"h": "d0ecf43e998d843a"
+"d": "2026-12-11",
+"h": "0856913fd6ea1797"
 },
 "/ru/south-africa/cape-town/": {
 "d": "2026-12-10",
 "h": "f121a13af48ee43f"
+},
+"/ru/south-africa/johannesburg-pretoria-load-shedding-status-eskom-city-power-outages-2026/": {
+"d": "2026-12-11",
+"h": "f38fd0752ae32f15"
 },
 "/ru/south-africa/johannesburg/": {
 "d": "2026-12-06",
@@ -402,6 +446,10 @@
 "/ru/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "e56bd56a50eeba37"
+},
+"/ru/south-africa/south-africa-permanent-residence-how-to-apply-bi-947-fees-documents-2026/": {
+"d": "2026-12-11",
+"h": "53729abf6b06a6ea"
 },
 "/ru/southeast-asia/": {
 "d": "2026-12-10",

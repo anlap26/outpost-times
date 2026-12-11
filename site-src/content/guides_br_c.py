@@ -867,13 +867,13 @@ IMG = {
 
 # Topic groups for the Brazil hub page (slugs from all Brazil guide modules)
 BR_GROUPS = [
- (("Въезд и визы", "Entry and visas"), ["brazil-entry-rules-visa-free-by-citizenship-2026", "brazil-e-visa-usa-canada-australia-2026", "brazil-digital-nomad-visa-guide-2026", "brazil-work-visa-vitem-v-2026", "brazil-retirement-visa-pension-2026", "brazil-investor-visa-property-business-2026", "brazil-student-visa-vitem-iv-2026"]),
+ (("Въезд и визы", "Entry and visas"), ["brazil-entry-rules-visa-free-by-citizenship-2026", "brazil-e-visa-usa-canada-australia-2026", "brazil-digital-nomad-visa-guide-2026", "brazil-work-visa-vitem-v-2026", "brazil-retirement-visa-pension-2026", "brazil-investor-visa-property-business-2026", "brazil-student-visa-vitem-iv-2026", "brazil-visa-cost-fees-embassy-moscow-federal-police-crnm-2026"]),
  (("ВНЖ, ПМЖ и гражданство", "Residence and citizenship"), ["brazil-federal-police-registration-crnm-2026", "brazil-permanent-residence-indefinite-term-2026", "brazil-citizenship-naturalization-celpe-bras-2026", "brazil-childbirth-child-born-citizenship-family-residence-2026"]),
  (("Документы", "Documents"), ["brazil-cpf-how-to-get-abroad-2026", "brazil-ctps-sus-card-documents-2026"]),
  (("Деньги, банки и налоги", "Money, banks and taxes"), ["brazil-banks-for-foreigners-nubank-inter-c6-2026", "brazil-pix-how-it-works-2026", "brazil-money-transfers-cards-cash-iof-2026", "brazil-tax-residency-irpf-carne-leao-2026"]),
  (("Медицина и аптеки", "Health and pharmacies"), ["brazil-healthcare-sus-private-health-plans-2026", "brazil-pharmacies-prescriptions-farmacia-popular-2026", "brazil-vaccines-yellow-fever-travel-health-2026"]),
  (("Жильё, цены и покупки", "Housing, prices and shopping"), ["brazil-renting-apartment-fiador-seguro-fianca-caucao-2026", "brazil-cost-of-living-rent-by-city-2026", "brazil-supermarkets-feiras-food-prices-2026", "brazil-online-shopping-customs-remessa-conforme-2026"]),
  (("Города", "Cities"), ["sao-paulo-living-guide-neighbourhoods-2026", "rio-de-janeiro-living-guide-neighbourhoods-2026", "florianopolis-living-guide-2026", "brazil-other-cities-salvador-curitiba-fortaleza-2026"]),
- (("Повседневная жизнь", "Everyday life"), ["brazil-sim-card-esim-vivo-claro-tim-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-safety-scams-emergency-numbers-2026", "brazil-public-holidays-carnival-2026-2027", "brazil-schools-kindergartens-learning-portuguese-2026", "brazil-moving-with-pets-2026"]),
+ (("Повседневная жизнь", "Everyday life"), ["brazil-sim-card-esim-vivo-claro-tim-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-safety-scams-emergency-numbers-2026", "brazil-public-holidays-carnival-2026-2027", "brazil-schools-kindergartens-learning-portuguese-2026", "brazil-international-schools-sao-paulo-rio-fees-admissions-2026", "brazil-moving-with-pets-2026"]),
  (("Путешествия", "Travel"), ["brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026"]),
 ]
