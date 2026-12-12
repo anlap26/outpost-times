@@ -572,6 +572,12 @@
       "post_id": "122099344857579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-crypto-exchange-batumi-illegal-nbg-permit-arrest-december-2026/": {
+      "at": "2026-12-12T08:42:18Z",
+      "bucket": "news",
+      "post_id": "122100133341579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1147,7 +1153,7 @@
     "2026-12-12": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
