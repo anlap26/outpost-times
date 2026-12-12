@@ -511,3 +511,6 @@ IMG.update(_rsimg.wire([a for a in ARTICLES if a["type"] == "guide"]))
 from ._dec9 import SERBIA
 ARTICLES.insert(0, SERBIA)
 IMG[SERBIA["slug"]] = "rs-assembly"
+from ._dec12 import SERBIA as _RS12
+ARTICLES.insert(0, _RS12)
+IMG[_RS12["slug"]] = "rs-bank-building"

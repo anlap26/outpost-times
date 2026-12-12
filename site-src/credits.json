@@ -2782,5 +2782,21 @@
   "artist": "Harrison Schmitt / Apollo 17",
   "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
   "query": "Blue Marble Earth from space NASA"
+ },
+ "am-child-seat": {
+  "file": "Modern child car seat closeup.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Shixart1985",
+  "page": "https://commons.wikimedia.org/wiki/File:Modern_child_car_seat_closeup.jpg",
+  "query": "child car seat"
+ },
+ "br-power-meter": {
+  "file": "Medidor monofásico.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Rjcastillo",
+  "page": "https://commons.wikimedia.org/wiki/File:Medidor_monofásico.jpg",
+  "query": "medidor de energia"
  }
 }

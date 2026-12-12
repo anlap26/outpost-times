@@ -371,3 +371,6 @@ IMG = {"georgia-surrogacy-ban-adopted-foreigners-transition-june-2027": "ge-parl
 from ._dec9 import GEORGIA
 ARTICLES.insert(0, GEORGIA)
 IMG[GEORGIA["slug"]] = "ge-rustaveli"
+from ._dec12 import GEORGIA as _GE12
+ARTICLES.insert(0, _GE12)
+IMG[_GE12["slug"]] = "ge-batumi"

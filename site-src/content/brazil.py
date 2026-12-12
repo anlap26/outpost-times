@@ -714,3 +714,5 @@ ARTICLES = [
         ("Can I apply from inside Brazil?", "Yes, through the Ministry of Justice; you can also apply at a Brazilian consulate."),
         ("Does it lead to permanent residence?", "It is not a direct path to permanent residence.")]}},
 ]
+from ._dec12 import BRAZIL as _BR12
+ARTICLES.insert(0, _BR12)

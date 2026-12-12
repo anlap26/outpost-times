@@ -2,6 +2,8 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "am-child-seat": ("Детское автокресло на заднем сиденье автомобиля", "A child car seat on the back seat of a car"),
+ "br-power-meter": ("Старый однофазный электросчётчик на стене", "An old single-phase electricity meter on a wall"),
  "world-earth-bluemarble": ("Земля из космоса, снимок экипажа «Аполлона-17» 1972 года (архивный снимок)", "The Earth seen from space, photographed by the Apollo 17 crew in 1972 (library photo)"),
  "world-israel-knesset": ("Здание Кнессета в Иерусалиме (архивный снимок)", "The Knesset building in Jerusalem (library photo)"),
  "world-us-capitol": ("Здание Капитолия США в Вашингтоне, восточный фасад (архивный снимок)", "The US Capitol in Washington, east front (library photo)"),
@@ -79,6 +81,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028": "br-power-meter",
  "israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026": "world-israel-knesset",
  "us-house-passes-iran-war-powers-resolution-213-208-december-2026": "world-us-capitol",
  "von-der-leyen-will-not-seek-third-term-european-commission-december-2026": "world-berlaymont",
