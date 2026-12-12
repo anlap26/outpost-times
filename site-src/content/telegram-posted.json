@@ -192,6 +192,11 @@
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
     },
+    "/ru/brazil/brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028/": {
+      "at": "2026-12-12T06:41:51Z",
+      "message_id": "16",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-tax-residency-irpf-carne-leao-2026/": {
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
