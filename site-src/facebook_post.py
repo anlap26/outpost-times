@@ -1034,7 +1034,7 @@ def execute(
     pending_news = [item for item in new_items(items, state) if is_news(item)]
     pending_guides = [item for item in new_items(items, state) if not is_news(item)]
     log(
-        f"mode={mode}; backlog pending {len(backlog_items(items, state))}; "
+        f"mode={mode}; old backlog pending {len(old_backlog_items(items, state))}; "
         f"news pending {len(pending_news)}; new pending {len(pending_guides)}"
     )
 
