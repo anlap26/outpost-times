@@ -482,6 +482,12 @@
       "post_id": "122100132909579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
+      "at": "2026-12-12T11:03:37Z",
+      "bucket": "new",
+      "post_id": "122100214587579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-womens-world-cup-2027-mascot-draw-tickets/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -848,6 +854,18 @@
       "post_id": "122095425087579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-digital-nomad-visa-2026-no-visa-which-permit-to-use/": {
+      "at": "2026-12-12T11:03:13Z",
+      "bucket": "new",
+      "post_id": "122100213735579274",
+      "status": "sent"
+    },
+    "/ru/serbia/serbia-explosion-baric-prva-iskra-factory-firefighter-killed-december-2026/": {
+      "at": "2026-12-12T11:06:55Z",
+      "bucket": "news",
+      "post_id": "122100219525579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -944,6 +962,12 @@
       "post_id": "122099369523579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-nedbank-account-opening-requirements-foreigners-2026/": {
+      "at": "2026-12-12T11:02:23Z",
+      "bucket": "new",
+      "post_id": "122100213405579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-one-million-tourists-october-2026/": {
       "at": "2026-12-10T15:33:07Z",
       "bucket": "backlog",
@@ -978,6 +1002,12 @@
       "at": "2026-12-11T08:52:45Z",
       "bucket": "backlog",
       "post_id": "122099430861579274",
+      "status": "sent"
+    },
+    "/ru/south-africa/south-africa-standard-bank-temporary-resident-account-requirements-2026/": {
+      "at": "2026-12-12T11:02:49Z",
+      "bucket": "new",
+      "post_id": "122100213579579274",
       "status": "sent"
     },
     "/ru/south-africa/south-africa-supermarkets-checkers-pick-n-pay-woolworths-delivery-2026/": {
@@ -1147,30 +1177,6 @@
       "bucket": "backlog",
       "post_id": "122095679181579274",
       "status": "sent"
-    },
-    "/ru/south-africa/south-africa-nedbank-account-opening-requirements-foreigners-2026/": {
-      "at": "2026-12-12T11:02:23Z",
-      "bucket": "new",
-      "post_id": "122100213405579274",
-      "status": "sent"
-    },
-    "/ru/south-africa/south-africa-standard-bank-temporary-resident-account-requirements-2026/": {
-      "at": "2026-12-12T11:02:49Z",
-      "bucket": "new",
-      "post_id": "122100213579579274",
-      "status": "sent"
-    },
-    "/ru/serbia/serbia-digital-nomad-visa-2026-no-visa-which-permit-to-use/": {
-      "at": "2026-12-12T11:03:13Z",
-      "bucket": "new",
-      "post_id": "122100213735579274",
-      "status": "sent"
-    },
-    "/ru/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
-      "at": "2026-12-12T11:03:37Z",
-      "bucket": "new",
-      "post_id": "122100214587579274",
-      "status": "sent"
     }
   },
   "usage": {
@@ -1207,7 +1213,7 @@
     "2026-12-12": {
       "backlog": 2,
       "new": 2,
-      "news": 4
+      "news": 5
     }
   }
 }
