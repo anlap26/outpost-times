@@ -818,6 +818,12 @@
       "post_id": "122096118663579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/": {
+      "at": "2026-12-12T08:42:18Z",
+      "bucket": "news",
+      "post_id": "122100134847579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-arrests-russians-crypto-laundering-seva/": {
       "at": "2026-12-07T11:45:49Z",
       "bucket": "backlog",
@@ -1153,7 +1159,7 @@
     "2026-12-12": {
       "backlog": 0,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
