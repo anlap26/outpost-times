@@ -980,6 +980,12 @@
       "post_id": "122098964241579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-permanent-residence-citizenship-2026/": {
+      "at": "2026-12-12T12:18:21Z",
+      "bucket": "backlog",
+      "post_id": "122100257451579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/": {
       "at": "2026-12-05T19:47:43Z",
       "bucket": "backlog",
@@ -1217,7 +1223,7 @@
       "news": 24
     },
     "2026-12-12": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 3,
       "news": 5
     }
