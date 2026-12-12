@@ -464,6 +464,12 @@
       "post_id": "122095412319579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028/": {
+      "at": "2026-12-12T08:42:18Z",
+      "bucket": "news",
+      "post_id": "122100132909579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-womens-world-cup-2027-mascot-draw-tickets/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -1141,7 +1147,7 @@
     "2026-12-12": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
