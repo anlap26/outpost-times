@@ -72,6 +72,7 @@ BTN_READ = "Читать на сайте"
 BTN_CHAT = "💬 Обсудить в чате"
 CAPTION_LIMIT = 1024
 USER_AGENT = "outpost-times-telegram-poster"
+GUIDES_SOCIAL_FROM = "2026-12-12"
 COMMIT_MESSAGE = "Telegram: отмечены отправленные статьи [skip-social]"
 PAUSE_SECONDS = 4  # 3–5 s between posts, within Telegram limits
 
@@ -342,6 +343,36 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + world.ARTICLES
         + guides_dec12_ot.ARTICLES
     )
+    # Guides from 12 Dec 2026 on (Kelli): every guide module is picked up, so a
+    # new guide file does not have to be registered here. Older guides stay as
+    # they were (only the modules listed above).
+    import importlib
+    import pkgutil
+    import content
+    known = {id(a) for a in articles}
+    seen = {(str(a.get("country") or ""), str(a.get("slug") or "")) for a in articles if isinstance(a, dict)}
+    extra_guides: list[dict] = []
+    for info in pkgutil.iter_modules(content.__path__):
+        if info.name.startswith("_"):
+            continue
+        mod = importlib.import_module(f"content.{info.name}")
+        candidates: list[dict] = [a for a in (getattr(mod, "ARTICLES", []) or []) if isinstance(a, dict)]
+        for name in dir(mod):
+            obj = getattr(mod, name)
+            if isinstance(obj, dict) and {"slug", "country", "ru"} <= obj.keys():
+                candidates.append(obj)
+        for art in candidates:
+            if id(art) in known or (art.get("type") or "news") == "news":
+                continue
+            if str(art.get("date") or "")[:10] < GUIDES_SOCIAL_FROM:
+                continue
+            key = (str(art.get("country") or ""), str(art.get("slug") or ""))
+            if not key[0] or not key[1] or key in seen:
+                continue
+            seen.add(key)
+            known.add(id(art))
+            extra_guides.append(art)
+    articles = list(articles) + extra_guides
     items: list[Item] = []
     for art in articles:
         country = art.get("country") or ""

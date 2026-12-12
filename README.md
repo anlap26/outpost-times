@@ -12,3 +12,7 @@ Country sections live at `/ru/<country>/` and `/en/<country>/`.
 
 - Logo and favicons: `site-src/assets/` (source stamp `logo-stamp-source.jpg`). Rebuild with `cd site-src && python3 make_logo_assets.py`. The 512×512 `logo.png` is the header, JSON-LD publisher logo and share icon; `logo-stamp.png` is the transparent mark used as a watermark.
 - Article photos: keep unwatermarked originals in `site-src/img-src/`. The build watermarks them into `docs/assets/img/` (stamp + `outposttimes.com` in the bottom-right corner). Re-running the build will not stamp an image twice.
+
+## Guides on Telegram and Facebook (from 12 Dec 2026)
+
+Kelli wants new guides to go to Telegram and Facebook as well. Commit new guides **without** `[skip-social]`; that marker still skips both the Telegram and the Facebook workflow on push. `site-src/telegram_post.py` picks up guides dated 12 December 2026 or later from every content module, so a new guide file does not need to be registered there. Facebook posts guides through its own queue (at most one new guide per run and four per day, oldest first), so a new guide can wait behind older unposted guides.
