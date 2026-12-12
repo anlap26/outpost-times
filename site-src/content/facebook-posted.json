@@ -920,6 +920,12 @@
       "post_id": "122098866345579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-property-prices-up-12-percent-2026/": {
+      "at": "2026-12-12T10:15:54Z",
+      "bucket": "backlog",
+      "post_id": "122100183483579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -1175,7 +1181,7 @@
       "news": 24
     },
     "2026-12-12": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 2,
       "news": 4
     }
