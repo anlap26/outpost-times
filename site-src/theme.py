@@ -2,6 +2,7 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "rs-baric-plant": ("Вид с воздуха на завод взрывчатых веществ в Бариче на берегу Савы и жилые дома рядом, 2015 год (архивное фото)", "Aerial view of the explosives factory in Barič on the Sava river and the houses next to it, 2015 (archive photo)"),
  "am-child-seat": ("Детское автокресло на заднем сиденье автомобиля", "A child car seat on the back seat of a car"),
  "br-power-meter": ("Старый однофазный электросчётчик на стене", "An old single-phase electricity meter on a wall"),
  "world-earth-bluemarble": ("Земля из космоса, снимок экипажа «Аполлона-17» 1972 года (архивный снимок)", "The Earth seen from space, photographed by the Apollo 17 crew in 1972 (library photo)"),

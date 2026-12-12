@@ -1,0 +1,60 @@
+"""Serbia breaking news, 12 Dec 2026: explosion at the Prva Iskra explosives factory in Barič. Inserted at the top of the Serbia module."""
+
+SERBIA_EXPLOSION = {
+"slug": "serbia-explosion-baric-prva-iskra-factory-firefighter-killed-december-2026",
+"country": "serbia", "type": "news", "date": "2026-12-12",
+"sources": [
+ ("Serbian Government: Powerful explosion at defence manufacturing plant Prva Iskra in Barič, 12 Dec 2026", "https://www.srbija.gov.rs/vest/en/291720/powerful-explosion-at-defence-manufacturing-plant-prva-iskra-in-baric.php"),
+ ("Serbian Government: Погинуо припадник спасилачке јединице и повређено 700 људи у Баричу, 12 Dec 2026", "https://www.srbija.gov.rs/vest/1013589/poginuo-pripadnik-spasilacke-jedinice-i-povredjeno-700-ljudi-u-baricu.php"),
+ ("RTS: Чаушић: Има страдалих у експлозији у Баричу, око 700 повређених, погинуо ватрогасац, 12 Dec 2026", "https://www.rts.rs/vesti/hronika/6105244/causic-ima-stradalih-u-eksploziji-u-baricu-oko-700-povredjenih-poginuo-vatrogasac.html"),
+ ("RTS: Гашић: Не искључујемо ниједну могућност, па ни диверзије, 12 Dec 2026", "https://www.rts.rs/vesti/hronika/6105295/gasicne-iskljucujemo-nijednu-mogucnost-pa-ni-diverzije.html"),
+ ("N1: Ministarstvo: Zbrinuto više od 1.000 povređenih, jedno dete na intenzivnom lečenju u Tiršovoj, 12 Dec 2026", "https://n1info.rs/vesti/ministarstvo-zbrinuto-vise-od-1000-povredjenih-jedno-dete-na-intenzivnom-lecenju-u-tirsovoj/"),
+ ("N1: Načelnik Uprave opštine Obrenovac: Još traje evakuacija Bariča i dela naselja Mislođin, 12 Dec 2026", "https://n1info.rs/vesti/nacelnik-uprave-opstine-obrenovac-jos-traje-evakuacija-barica-i-dela-naselja-mislodjin/"),
+ ("BBC News live: Serbia explosion, 12 Dec 2026", "https://www.bbc.com/news/live/cv5y1kekj08jt"),
+ ("CNN: Hundreds injured and others killed after massive blasts rip through Serbian explosives factory, 12 Dec 2026", "https://www.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk")],
+"ru": {
+"title": "Взрыв на заводе в Сербии: в Бариче под Белградом погиб пожарный, пострадали сотни людей",
+"desc": "Взрыв на заводе в Сербии: ночью 12 декабря взорвался цех завода взрывчатых веществ «Прва искра» в Бариче под Белградом. Погиб пожарный-спасатель, Министерство здравоохранения сообщает о более чем 1000 пострадавших, Барич эвакуирован.",
+"keywords": "взрыв на заводе в Сербии, взрыв Барич, взрыв в Сербии сегодня, Прва искра Барич, взрыв под Белградом, Обреновац взрыв, новости Сербии",
+"body": [
+"Взрыв на заводе в Сербии произошёл в ночь на субботу, 12 декабря 2026 года. Около 03:14 по местному времени взорвался блок А завода оборонной промышленности «Прва искра — Наменска» в посёлке Барич общины Обреновац, примерно в 24 км к юго-западу от Белграда (по данным CNN). За первым взрывом последовала серия мощных детонаций. Погиб пожарный-спасатель из Обреновца, сотни людей получили травмы, весь Барич эвакуирован.",
+"## Что известно о взрыве в Бариче",
+"Пожарно-спасательная служба получила сообщение о взрыве в 03:14, рассказал начальник Сектора по чрезвычайным ситуациям МВД Сербии Лука Чаушич (его слова приводит CNN со ссылкой на Reuters). По данным правительства Сербии, из-за угрозы новых взрывов и перехода огня на блок Б, где тоже хранятся взрывчатые вещества, была объявлена эвакуация всего посёлка. Позже Чаушич сообщил, что спасателям удалось защитить блок Б, где, по его словам, находились сотни тонн взрывчатки.",
+"Сейсмологическая служба Сербии, как пишет BBC, зафиксировала более 10 детонаций за 15 минут и толчок магнитудой 2,8, вызванный взрывом. Многие жители окрестностей сначала решили, что это землетрясение. Выбитые окна и двери находили даже в трёх километрах от завода.",
+"## Погибшие и пострадавшие",
+"Чаушич подтвердил, что есть погибшие, и сообщил о гибели одного сотрудника пожарно-спасательного подразделения из Обреновца. По его словам, пострадало около 700 человек. Общее число погибших власти пока официально не назвали. Специализированные группы начали поиск людей в разрушенных домах там, где это безопасно.",
+"Министерство здравоохранения Сербии, по данным N1, сообщило, что помощь оказана более чем 1000 пострадавших; 118 пациентов оставлены в белградских больницах, один ребёнок находится в реанимации Университетской детской клиники в Тиршовой. В школе в Обреновце открыт пункт приёма, где, по словам Чаушича, разместили около 250 человек. На случай нехватки мест подготовлена хала «Београд».",
+"## Причина взрыва",
+"Причина пока не установлена. Исполняющий обязанности министра обороны Братислав Гашич заявил, что в момент взрыва на производстве было немного сотрудников, и добавил: «Мы не исключаем ни одной версии, в том числе диверсии». Прокуратура по организованной преступности сообщила, что вместе с полицией, армией и службами безопасности готовит условия для безопасного осмотра места происшествия.",
+"## Что это значит для живущих в Сербии",
+"- Если вы живёте в Бариче, Мислоджине или Обреновце, выполняйте указания штаба по чрезвычайным ситуациям и полиции. Начальник управы Обреновца Дарко Павличич сообщил, что эвакуация Барича и части Мислоджина ещё продолжается, а в Обреновце объявлена чрезвычайная ситуация.",
+"- Водопроводную воду в Бариче, Мислоджине и Обреновце пока можно использовать только для технических и санитарных нужд, пить её нельзя, пока Институт общественного здравоохранения не закончит анализы. Воздух, по данным замера в 06:40, не был загрязнён.",
+"- Не ездите в сторону Барича и Обреновца без необходимости: дороги нужны спасателям, а в части завода ещё остаются взрывчатые вещества.",
+"- Экстренные номера в Сербии: 112 — единый номер, 192 — полиция, 193 — пожарные, 194 — скорая помощь. Подробнее — в нашем гиде [«Безопасность в Сербии: экстренные номера»](/ru/serbia/serbia-safety-emergency-numbers-2026/). Если вы получили травму, пригодится материал о [ночной неотложной помощи в Белграде](/ru/serbia/serbia-emergency-room-night-belgrade-2026/).",
+"- Следите за сообщениями МВД, Министерства здравоохранения и общины Обреновац. Министерство здравоохранения также открыло линии психологической помощи: 011 330 75 15, 069 282 30 04 и 066 844 75 91.",
+"Мы обновим материал, когда власти сообщат новые данные."
+]},
+"en": {
+"title": "Serbia explosion: firefighter killed, hundreds hurt in Baric explosives factory blast near Belgrade",
+"desc": "Serbia explosion: a block of the Prva Iskra explosives factory in Baric near Belgrade blew up early on 12 December. A firefighter was killed, the Health Ministry says more than 1,000 people were treated, and Baric was evacuated.",
+"keywords": "Serbia explosion, Baric explosives factory explosion, explosion near Belgrade, Prva Iskra Baric, Obrenovac explosion, Serbia news",
+"body": [
+"A Serbia explosion at an explosives factory shook the settlement of Baric, in the Obrenovac municipality south-west of Belgrade, in the early hours of Saturday, 12 December 2026. At about 03:14 local time Block A of the Prva Iskra defence plant blew up, followed by a series of powerful detonations. A firefighter and rescuer from Obrenovac was killed, hundreds of people were hurt and the whole of Baric was evacuated.",
+"## What is known about the Baric blast",
+"The fire and rescue service was alerted at 03:14, Luka Čaušić, head of the Interior Ministry's Emergency Situations Sector, said, according to CNN citing Reuters. The Serbian government said the entire settlement was ordered to evacuate because of the risk of further explosions and of the fire spreading to Block B, which also holds explosive materials. Čaušić later said rescuers had managed to protect Block B, which he said held hundreds of tonnes of explosives.",
+"The Seismological Survey of Serbia recorded more than 10 detonations within 15 minutes and a tremor of magnitude 2.8 caused by the explosion, the BBC reports. Many people nearby first thought it was an earthquake. Smashed windows and doors were found even about three kilometres from the plant.",
+"## Dead and injured",
+"Čaušić confirmed that there were fatalities and said one member of the Obrenovac fire and rescue unit had been killed. He put the number of injured at about 700. The authorities have not yet given an official overall death toll. Specialist teams have started searching damaged houses for people trapped in the rubble where it is safe to do so.",
+"Serbia's Health Ministry said, according to N1, that more than 1,000 injured people had been treated; 118 patients were kept in Belgrade hospitals and one child is in intensive care at the University Children's Clinic in Tiršova Street. A reception centre was set up in a school in Obrenovac, where about 250 people were housed, Čaušić said. The Belgrade Arena (Hala Beograd) has been prepared in case more space is needed.",
+"## Cause of the explosion",
+"The cause has not been established. Acting Defence Minister Bratislav Gašić said only a small number of employees were at the plant at the time and added: \"We do not rule out any possibility, including sabotage.\" The Organised Crime Prosecutor's Office said it was working with the police, the army and the security services to make a safe on-site inspection possible.",
+"## What it means for people living in Serbia",
+"- If you live in Baric, Mislođin or Obrenovac, follow the instructions of the emergency headquarters and the police. Darko Pavličić, head of the Obrenovac municipal administration, said the evacuation of Baric and part of Mislođin was still under way and that a state of emergency had been declared in Obrenovac.",
+"- Tap water in Baric, Mislođin and Obrenovac can be used only for technical and sanitary purposes for now; do not drink it until the public health institute finishes its tests. The air was not polluted at the 06:40 measurement.",
+"- Avoid travelling towards Baric and Obrenovac unless necessary: the roads are needed by emergency services, and explosive materials remain in parts of the plant.",
+"- Emergency numbers in Serbia: 112 (general), 192 (police), 193 (fire brigade), 194 (ambulance). See our guide to [safety and emergency numbers in Serbia](/en/serbia/serbia-safety-emergency-numbers-2026/). If you were hurt, our piece on [night-time emergency care in Belgrade](/en/serbia/serbia-emergency-room-night-belgrade-2026/) may help.",
+"- Follow announcements from the Interior Ministry, the Health Ministry and the Obrenovac municipality. The Health Ministry has also opened psychological support lines: 011 330 75 15, 069 282 30 04 and 066 844 75 91.",
+"We will update this article when the authorities release new figures."
+]},
+"related": ["serbia-safety-emergency-numbers-2026", "serbia-emergency-room-night-belgrade-2026", "serbia-health-insurance-rfzo-2026", "serbia-belgrade-neighbourhoods-guide-2026", "serbia-black-ice-red-alert-302-accidents-december-2026", "serbia-public-transport-taxi-driving-licence-2026"],
+}

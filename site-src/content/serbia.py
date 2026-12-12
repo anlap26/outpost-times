@@ -514,3 +514,6 @@ IMG[SERBIA["slug"]] = "rs-assembly"
 from ._dec12 import SERBIA as _RS12
 ARTICLES.insert(0, _RS12)
 IMG[_RS12["slug"]] = "rs-bank-building"
+from ._dec12_serbia_explosion import SERBIA_EXPLOSION as _RS12X
+ARTICLES.insert(0, _RS12X)
+IMG[_RS12X["slug"]] = "rs-baric-plant"

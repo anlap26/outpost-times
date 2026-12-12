@@ -2798,5 +2798,13 @@
   "artist": "Rjcastillo",
   "page": "https://commons.wikimedia.org/wiki/File:Medidor_monofásico.jpg",
   "query": "medidor de energia"
+ },
+ "rs-baric-plant": {
+  "file": "Sava by Barič IMG 0803 baric explosives plant.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bjoertvedt",
+  "page": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
+  "query": "Baric explosives plant"
  }
 }
