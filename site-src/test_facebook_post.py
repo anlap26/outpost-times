@@ -229,27 +229,50 @@ class PlanAndQuotaTests(unittest.TestCase):
         self.state = fb.initial_state(self.existing)
         self.items = self.existing + self.fresh
 
-    def test_push_sends_at_most_one_new_and_no_backlog(self):
+    def test_push_never_sends_the_old_backlog(self):
         actions = fb.plan(self.items, self.state, self.today, "push")
-        sends = [a for a in actions if a.kind == "send"]
-        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
-            ("new", "/ru/kenya/kenya-new-guide-2026/"),
-        ])
+        self.assertEqual([a for a in actions if a.kind == "send"], [])
         deferred_backlog = [a for a in actions if a.kind == "deferred" and a.bucket == "backlog"]
-        self.assertEqual(len(deferred_backlog), 3)
+        # The stored backlog plus the old guides dated before 12 Dec 2026.
+        self.assertEqual(len(deferred_backlog), 5)
 
-    def test_schedule_sends_one_new_and_one_backlog(self):
+    def test_push_sends_every_new_guide_dated_12_dec_or_later(self):
+        new = [
+            item(key=f"/ru/serbia/serbia-guide-{n}-2026/", slug=f"serbia-guide-{n}-2026",
+                 country="serbia", title="Новый гид", date=datetime.date(2026, 12, 12))
+            for n in range(3)
+        ]
+        actions = fb.plan(self.items + new, self.state, datetime.date(2026, 12, 12), "push")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([a.item.key for a in sends], [g.key for g in new])
+        self.assertTrue(all(a.bucket == "new" for a in sends))
+
+    def test_hourly_run_skips_backlog_when_new_content_goes_out(self):
+        new = item(key="/ru/serbia/serbia-guide-new-2026/", slug="serbia-guide-new-2026",
+                   country="serbia", title="Новый гид", date=datetime.date(2026, 12, 13))
+        actions = fb.plan(self.items + [new], self.state, datetime.date(2026, 12, 13), "schedule")
+        sends = [a for a in actions if a.kind == "send"]
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [("new", new.key)])
+
+    def test_hourly_run_sends_one_backlog_item(self):
         actions = fb.plan(self.items, self.state, self.today, "schedule")
         sends = [a for a in actions if a.kind == "send"]
         self.assertEqual([(a.bucket, a.item.key) for a in sends], [
-            ("new", "/ru/kenya/kenya-new-guide-2026/"),
             ("backlog", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/"),
         ])
 
-    def test_daily_caps_block_further_posts(self):
+    def test_backlog_waits_if_one_went_out_within_the_hour(self):
+        now = datetime.datetime(2026, 12, 6, 12, 17, tzinfo=datetime.timezone.utc)
+        self.state["posted"]["/ru/x/old/"] = {"at": "2026-12-06T11:50:00Z", "status": "sent", "bucket": "backlog"}
+        actions = fb.plan(self.items, self.state, self.today, "schedule", now)
+        self.assertEqual([a for a in actions if a.kind == "send"], [])
+        actions = fb.plan(self.items, self.state, self.today, "schedule", now + datetime.timedelta(minutes=30))
+        self.assertEqual(len([a for a in actions if a.kind == "send"]), 1)
+
+    def test_daily_caps_no_longer_limit_the_hourly_backlog(self):
         self.state["usage"] = {"2026-12-06": {"new": 4, "backlog": 4}}
         actions = fb.plan(self.items, self.state, self.today, "schedule")
-        self.assertTrue(all(a.kind == "deferred" for a in actions))
+        self.assertEqual(len([a for a in actions if a.kind == "send"]), 1)
 
     def _news(self, *slugs):
         items = []
@@ -273,7 +296,6 @@ class PlanAndQuotaTests(unittest.TestCase):
             ("news", "/ru/brazil/brazil-news-one-2026/"),
             ("news", "/ru/brazil/brazil-news-three-2026/"),
             ("news", "/ru/brazil/brazil-news-two-2026/"),
-            ("new", "/ru/kenya/kenya-new-guide-2026/"),
         ])
         self.assertTrue(all(a.kind == "deferred" for a in actions if a.bucket == "backlog"))
 
@@ -318,7 +340,7 @@ class PlanAndQuotaTests(unittest.TestCase):
         actions = fb.plan(self.existing[:1] + [news_old], state, self.today, "schedule")
         sends = [a for a in actions if a.kind == "send"]
         self.assertEqual([(a.bucket, a.item.key) for a in sends], [
-            ("backlog", "/ru/serbia/serbia-old-news-2026/"),
+            ("news", "/ru/serbia/serbia-old-news-2026/"),
         ])
         deferred = [a for a in actions if a.kind == "deferred" and a.bucket == "backlog"]
         self.assertEqual([a.item.key for a in deferred], [self.existing[0].key])
@@ -443,10 +465,10 @@ class PlanAndQuotaTests(unittest.TestCase):
             save=lambda: None,
         )
         self.assertEqual(code, 0)
-        self.assertEqual(len(sent), 2)
-        self.assertEqual(self.state["posted"][path_new]["bucket"], "new")
+        self.assertEqual(len(sent), 1)
+        self.assertNotIn(path_new, self.state["posted"])
         self.assertEqual(self.state["posted"][path_old]["bucket"], "backlog")
-        self.assertEqual(self.state["usage"]["2026-12-06"], {"new": 1, "backlog": 1})
+        self.assertEqual(self.state["usage"]["2026-12-06"], {"backlog": 1, "new": 0})
         self.assertTrue(all("EAA-secret-token" not in line for line in logs))
 
     def test_missing_token_exits_green_without_writing(self):

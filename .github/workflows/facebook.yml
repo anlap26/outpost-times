@@ -1,14 +1,15 @@
 # Posts Russian Outpost Times articles and guides to the Facebook Page once
-# each page is live. New country news has no daily cap: every new news item
-# is posted the same day, with about 2.5 minutes between posts, up to
-# MAX_NEWS_PER_RUN per job. New guides keep their own quota (at most one per
-# run and four per day). Pages that already existed when posting was switched
-# on sit in a priority backlog and drip at the same pace, but only on the
-# scheduled runs. News is always posted before guides.
+# each page is live.
 #
-# Scheduled times are 09:00, 11:00, 13:00, 16:00, 18:00 and 21:00
-# Asia/Nicosia in winter (EET, UTC+2). GitHub cron is UTC, so the clocks
-# shift one hour during EEST.
+# New content goes out immediately, all of it, on the push run that publishes
+# it: every new news item and every new guide/Q&A/directory page dated
+# 12 Dec 2026 or later. The scheduled runs only catch up new content whose
+# page was not live yet.
+#
+# Old guides (dated before 12 Dec 2026, including the stored priority
+# backlog) form one queue and drip one item per hour on the hourly cron at
+# :17. If new content is posted in the same run, the backlog item waits for
+# the next hour, and a backlog item is never posted twice within 50 minutes.
 #
 # Dedup and backlog state lives in site-src/content/facebook-posted.json.
 # This workflow commits that file with GITHUB_TOKEN, which does not start
@@ -30,13 +31,8 @@ on:
       - "site-src/content/facebook-posted.json"
       - "site-src/content/telegram-posted.json"
   schedule:
-    # 09:00, 11:00, 13:00, 16:00, 18:00, 21:00 Asia/Nicosia (EET, UTC+2)
-    - cron: "0 7 * * *"
-    - cron: "0 9 * * *"
-    - cron: "0 11 * * *"
-    - cron: "0 14 * * *"
-    - cron: "0 16 * * *"
-    - cron: "0 19 * * *"
+    # Hourly at :17 UTC: old backlog, one item per hour (plus catch-up of new content).
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

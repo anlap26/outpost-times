@@ -629,8 +629,56 @@ def new_items(items: list[Item], state: dict) -> list[Item]:
     return fresh
 
 
+NEW_SINCE = datetime.date(2026, 12, 12)
+BACKLOG_MIN_GAP = datetime.timedelta(minutes=50)
+
+
+def is_new_guide(item: Item) -> bool:
+    """Guides/Q&A/directory pages dated 12 Dec 2026 or later are new content."""
+    return not is_news(item) and item.date >= NEW_SINCE
+
+
+def old_backlog_items(items: list[Item], state: dict) -> list[Item]:
+    """Old queue: the stored priority backlog (its order kept), then every other
+    unposted guide/Q&A/directory page dated before 12 Dec 2026, oldest first.
+    Unposted news always counts as new content, never as backlog."""
+    listed = [
+        item for item in backlog_items(items, state)
+        if not is_news(item) and not is_new_guide(item)
+    ]
+    backlog_set = set(state.get("backlog") or [])
+    extra = [
+        item
+        for item in items
+        if not is_marked(state, item.key)
+        and item.key not in backlog_set
+        and not is_news(item)
+        and not is_new_guide(item)
+    ]
+    extra.sort(key=lambda item: (item.date, item.key))
+    return listed + extra
+
+
+def last_backlog_post(state: dict) -> datetime.datetime | None:
+    latest = None
+    for record in (state.get("posted") or {}).values():
+        if record.get("bucket") != "backlog" or record.get("status") != "sent":
+            continue
+        try:
+            moment = datetime.datetime.fromisoformat(str(record.get("at")).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if moment.tzinfo is None:
+            moment = moment.replace(tzinfo=datetime.timezone.utc)
+        if latest is None or moment > latest:
+            latest = moment
+    return latest
+
+
 def normalize_mode(mode: str) -> str:
     value = (mode or "push").strip().lower()
+    if value == "backlog":
+        return "backlog"
     if value in PUSH_MODES:
         return "push"
     if value in SCHEDULE_MODES:
@@ -638,29 +686,53 @@ def normalize_mode(mode: str) -> str:
     return "push"
 
 
-def plan(items: list[Item], state: dict, today: datetime.date, mode: str) -> list[Action]:
+def plan(
+    items: list[Item],
+    state: dict,
+    today: datetime.date,
+    mode: str,
+    now: datetime.datetime | None = None,
+) -> list[Action]:
+    """New content first, all of it; the old backlog only on the hourly run.
+
+    push: every unposted news item and every unposted guide dated 12 Dec 2026
+    or later; never the old backlog.
+    schedule: same new content (catch-up for pages that were not live yet);
+    never the old backlog.
+    backlog/schedule (hourly cron): new content first; one old backlog item only if
+    nothing new is planned in this run and no backlog item was posted in the
+    last 50 minutes.
+    """
     mode = normalize_mode(mode)
-    fresh_news = [item for item in new_items(items, state) if is_news(item)]
-    fresh_guides = [item for item in new_items(items, state) if not is_news(item)]
-    pending = backlog_items(items, state)
-    pending = [item for item in pending if is_news(item)] + [
-        item for item in pending if not is_news(item)
+    now = now or utcnow()
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=datetime.timezone.utc)
+    fresh = new_items(items, state)
+    backlog_set = set(state.get("backlog") or [])
+    fresh_news = [item for item in fresh if is_news(item)]
+    fresh_news += [
+        item for item in backlog_items(items, state)
+        if is_news(item)
     ]
-    used_new, used_backlog = usage_counts(state, today)
+    fresh_news.sort(key=lambda item: (item.date, item.key))
+    fresh_guides = [item for item in fresh if is_new_guide(item)]
+    fresh_guides += [item for item in backlog_items(items, state) if is_new_guide(item)]
+    fresh_guides.sort(key=lambda item: (item.date, item.key))
+    pending = old_backlog_items(items, state)
     room_news = max(0, MAX_NEWS_PER_RUN)
-    room_new = min(MAX_NEW_PER_RUN, max(0, MAX_NEW_PER_DAY - used_new))
-    room_back = min(MAX_BACKLOG_PER_RUN, max(0, MAX_BACKLOG_PER_DAY - used_backlog))
-    if mode == "push":
-        room_back = 0
     actions: list[Action] = []
     for index, item in enumerate(fresh_news):
-        kind = "send" if index < room_news else "deferred"
-        actions.append(Action(kind, "news", item))
-    for index, item in enumerate(fresh_guides):
-        kind = "send" if index < room_new else "deferred"
-        actions.append(Action(kind, "new", item))
+        actions.append(Action("send" if index < room_news else "deferred", "news", item))
+    for item in fresh_guides:
+        actions.append(Action("send", "new", item))
+    new_planned = any(a.kind == "send" for a in actions)
+    allow_backlog = mode in {"backlog", "schedule"} and not new_planned
+    if allow_backlog:
+        last = last_backlog_post(state)
+        if last is not None and now - last < BACKLOG_MIN_GAP:
+            allow_backlog = False
     for index, item in enumerate(pending):
-        kind = "send" if index < room_back else "deferred"
+        kind = "send" if allow_backlog and index < 1 else "deferred"
         actions.append(Action(kind, "backlog", item))
     return actions
 
@@ -955,7 +1027,7 @@ def execute(
     save,
 ) -> int:
     mode = normalize_mode(mode)
-    actions = plan(items, state, today, mode)
+    actions = plan(items, state, today, mode, now)
     to_send = [action for action in actions if action.kind == "send"]
     deferred = [action for action in actions if action.kind == "deferred"]
     _log_secrets(log, token, page_id)
@@ -981,6 +1053,12 @@ def execute(
 
     if dry_run:
         reachable = report_probe() if token and page_id else True
+        other = "push" if normalize_mode(mode) != "push" else "schedule"
+        other_send = [x for x in plan(items, state, today, other, now) if x.kind == "send"]
+        log(
+            f"DRY RUN preview for mode={other}: would send "
+            + (", ".join(f"{x.bucket} {x.item.key}" for x in other_send) or "nothing")
+        )
         if not actions:
             log("DRY RUN nothing new to post.")
         for action in actions:
