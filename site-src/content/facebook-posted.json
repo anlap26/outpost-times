@@ -902,6 +902,12 @@
       "post_id": "122098219083579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-credit-card-scam-festive-season-warning/": {
+      "at": "2026-12-12T08:42:18Z",
+      "bucket": "backlog",
+      "post_id": "122100136995579274",
+      "status": "sent"
+    },
     "/ru/south-africa/cape-town-level-1-water-restrictions-1-december-2026/": {
       "at": "2026-12-10T12:25:09Z",
       "bucket": "backlog",
@@ -1163,7 +1169,7 @@
       "news": 24
     },
     "2026-12-12": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 1,
       "news": 4
     }
