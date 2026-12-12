@@ -305,6 +305,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
     from content import guides_br_a, guides_br_b, guides_br_c
     from content import new_zealand, guides_nz_a, guides_nz_b, guides_nz_c, guides_nz_d
     from content import paraguay, b4_py_a, b4_py_b, b4_py_c
+    from content import guides_dec12_ot  # Nedbank, Standard Bank, Serbia digital nomad (12 Dec 2026)
 
     cfg = cfg if cfg is not None else load_site()
     extras = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
@@ -339,6 +340,7 @@ def collect_items(cfg: dict | None = None) -> list[Item]:
         + madagascar.ARTICLES
         + guides_mg.ARTICLES
         + world.ARTICLES
+        + guides_dec12_ot.ARTICLES
     )
     items: list[Item] = []
     for art in articles:
