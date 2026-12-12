@@ -5,7 +5,7 @@ sys.dont_write_bytecode = True
 import theme
 from content import travel_b1
 MODS = [travel_b1]
-for name in ("travel_b2", "travel_b4", "sa_guides_e", "world_guides_2027", "guides_dec11_za", "guides_dec11_br", "guides_dec11_ar"):
+for name in ("travel_b2", "travel_b4", "sa_guides_e", "world_guides_2027", "guides_dec11_za", "guides_dec11_br", "guides_dec11_ar", "guides_dec12_ot"):
     try: MODS.append(importlib.import_module("content." + name))
     except ModuleNotFoundError: pass
 from content import visa_ext

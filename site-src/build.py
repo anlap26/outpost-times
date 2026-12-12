@@ -18,6 +18,8 @@ from content import guides_dec10_c, guides_dec10_d, guides_dec10_e, guides_dec10
 GUIDE_MODS += [guides_dec10_c, guides_dec10_d, guides_dec10_e, guides_dec10_f, guides_dec10_g]
 from content import guides_dec11_za, guides_dec11_br, guides_dec11_ar, links_dec11  # search-demand guides, 11 Dec 2026
 GUIDE_MODS += [guides_dec11_za, guides_dec11_br, guides_dec11_ar]
+from content import guides_dec12_ot, links_dec12  # search-demand guides, 12 Dec 2026 (Nedbank, Standard Bank, Serbia digital nomad)
+GUIDE_MODS += [guides_dec12_ot]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -64,6 +66,7 @@ for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador, madagascar, guides_m
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 popular_links.apply(ARTS)
 links_dec11.apply(ARTS)
+links_dec12.apply(ARTS)
 sa_photos.apply(ARTS)
 import img_retrofit; img_retrofit.apply(ARTS, theme.CREDITS)
 import merges; merges.apply(ARTS)
@@ -401,6 +404,8 @@ def card(a, l):
 
 _LINK_RE = re.compile(r"\[([^\]]+)\]\(((?:follow:|sponsored:)?)(https?://[^)\s]+)\)")
 
+_INT_RE = re.compile(r"\[([^\]]+)\]\((/[^)\s]+)\)")
+
 def inline(text):
     """Escape text; turn [label](https://url) into an external link (nofollow by default).
     Prefixes: [label](follow:https://url) -> plain editorial link, no rel attribute (dofollow);
@@ -413,7 +418,9 @@ def inline(text):
         if kind == "sponsored:":
             return f'<a href="{href}" rel="sponsored noopener" target="_blank">{label}</a>'
         return f'<a href="{href}" rel="nofollow noopener" target="_blank">{label}</a>'
-    return _LINK_RE.sub(rep, t)
+    t = _LINK_RE.sub(rep, t)
+    # internal links: [label](/ru/country/slug/) -> plain same-site link (no nofollow, same tab)
+    return _INT_RE.sub(lambda m: '<a href="%s">%s</a>' % (href(m.group(2)), m.group(1)), t)
 
 CUR_LANG = ['ru']
 

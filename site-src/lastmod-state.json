@@ -16,8 +16,8 @@
 "h": "6cf0f759effa98dd"
 },
 "/en/africa/": {
-"d": "2026-12-11",
-"h": "9fe7cdb17d6f1004"
+"d": "2026-12-12",
+"h": "d4ba6eee3871c3f3"
 },
 "/en/argentina/": {
 "d": "2026-12-11",
@@ -37,7 +37,7 @@
 },
 "/en/brazil/": {
 "d": "2026-12-12",
-"h": "39b873b88c58da5c"
+"h": "bb6a90d0b8137d07"
 },
 "/en/brazil/brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028/": {
 "d": "2026-12-12",
@@ -113,15 +113,19 @@
 },
 "/en/serbia/": {
 "d": "2026-12-12",
-"h": "ed463f82ed4e82e2"
+"h": "a1ea0300b3862682"
 },
 "/en/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/": {
 "d": "2026-12-12",
 "h": "9d8f5b0a2d98808d"
 },
+"/en/serbia/serbia-digital-nomad-visa-2026-no-visa-which-permit-to-use/": {
+"d": "2026-12-12",
+"h": "a346a18ffd5477db"
+},
 "/en/south-africa/": {
-"d": "2026-12-11",
-"h": "ea393ae8eeba3cac"
+"d": "2026-12-12",
+"h": "e684b069723d30d1"
 },
 "/en/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -134,6 +138,14 @@
 "/en/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "b166c2f07369c624"
+},
+"/en/south-africa/south-africa-nedbank-account-opening-requirements-foreigners-2026/": {
+"d": "2026-12-12",
+"h": "f069220cddc1cef7"
+},
+"/en/south-africa/south-africa-standard-bank-temporary-resident-account-requirements-2026/": {
+"d": "2026-12-12",
+"h": "36e115ac25d8074b"
 },
 "/en/southeast-asia/": {
 "d": "2026-12-10",
@@ -168,8 +180,8 @@
 "h": "068a8acfcbb47f91"
 },
 "/ru/africa/": {
-"d": "2026-12-11",
-"h": "ee130caef04e6d42"
+"d": "2026-12-12",
+"h": "d9e4a73d6ab21aba"
 },
 "/ru/argentina/": {
 "d": "2026-12-11",
@@ -189,7 +201,7 @@
 },
 "/ru/brazil/": {
 "d": "2026-12-12",
-"h": "b7bda1f0711b6012"
+"h": "6ec3cfebebfaf0e5"
 },
 "/ru/brazil/brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028/": {
 "d": "2026-12-12",
@@ -265,15 +277,19 @@
 },
 "/ru/serbia/": {
 "d": "2026-12-12",
-"h": "444dac152797b307"
+"h": "56cdc5b21fa09e76"
 },
 "/ru/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/": {
 "d": "2026-12-12",
 "h": "9d2351f5d7ce28b2"
 },
+"/ru/serbia/serbia-digital-nomad-visa-2026-no-visa-which-permit-to-use/": {
+"d": "2026-12-12",
+"h": "8f9eeaaeae1b81de"
+},
 "/ru/south-africa/": {
-"d": "2026-12-11",
-"h": "32660f3221f589af"
+"d": "2026-12-12",
+"h": "cbc7cd19b7bc2426"
 },
 "/ru/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -286,6 +302,14 @@
 "/ru/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "e56bd56a50eeba37"
+},
+"/ru/south-africa/south-africa-nedbank-account-opening-requirements-foreigners-2026/": {
+"d": "2026-12-12",
+"h": "39c9467793c8676e"
+},
+"/ru/south-africa/south-africa-standard-bank-temporary-resident-account-requirements-2026/": {
+"d": "2026-12-12",
+"h": "f75501871b678f49"
 },
 "/ru/southeast-asia/": {
 "d": "2026-12-10",
