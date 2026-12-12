@@ -476,6 +476,12 @@
       "post_id": "122100182205579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-supermarkets-feiras-food-prices-2026/": {
+      "at": "2026-12-12T11:06:55Z",
+      "bucket": "new",
+      "post_id": "122100221841579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "news",
@@ -1212,7 +1218,7 @@
     },
     "2026-12-12": {
       "backlog": 2,
-      "new": 2,
+      "new": 3,
       "news": 5
     }
   }
