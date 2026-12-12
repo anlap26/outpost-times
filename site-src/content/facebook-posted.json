@@ -140,6 +140,12 @@
       "post_id": "122099349657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-child-car-seat-fine-40000-drams-parking-fines-december-2026/": {
+      "at": "2026-12-12T08:42:18Z",
+      "bucket": "news",
+      "post_id": "122100131535579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-closed-roads-lars-black-ice-snow-weekend-december-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1131,6 +1137,11 @@
       "backlog": 1,
       "new": 4,
       "news": 24
+    },
+    "2026-12-12": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
