@@ -438,5 +438,8 @@ ARTICLES = [
         ("When can a rentista get permanent residency?", "After one year of temporary residency.")]}},
 ]
 
+from ._dec13 import EL_SALVADOR as _SV13
+ARTICLES.insert(0, _SV13)
+
 from content import _svimg
 IMG = _svimg.wire(ARTICLES)

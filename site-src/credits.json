@@ -2806,5 +2806,53 @@
   "artist": "Bjoertvedt",
   "page": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0803_baric_explosives_plant.jpg",
   "query": "Baric explosives plant"
+ },
+ "ge-newyear-village": {
+  "file": "Tbilisi. New year Village 2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Eka Samkharadze",
+  "page": "https://commons.wikimedia.org/wiki/File:Tbilisi._New_year_Village_2026.jpg",
+  "query": "Tbilisi New Year village"
+ },
+ "am-smartphone": {
+  "file": "Smartphone in Hand (Unsplash).jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "NeONBRAND neonbrand",
+  "page": "https://commons.wikimedia.org/wiki/File:Smartphone_in_Hand_(Unsplash).jpg",
+  "query": "smartphone in hand"
+ },
+ "rs-obrenovac": {
+  "file": "Ulica Ljube Nenadovića (Obrenovac) - glavna raskrsnica.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "AlMaPo",
+  "page": "https://commons.wikimedia.org/wiki/File:Ulica_Ljube_Nenadovića_(Obrenovac)_-_glavna_raskrsnica.jpg",
+  "query": "Obrenovac"
+ },
+ "sv-sunzal": {
+  "file": "2010.05.05.085439 Palmeras ola El Sunzal El Salvador.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Hermann Luyken",
+  "page": "https://commons.wikimedia.org/wiki/File:2010.05.05.085439_Palmeras_ola_El_Sunzal_El_Salvador.jpg",
+  "query": "El Sunzal waves"
+ },
+ "nz-airport-arrival": {
+  "file": "Auckland Airport, arrival - maori folk art.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Szilas",
+  "page": "https://commons.wikimedia.org/wiki/File:Auckland_Airport,_arrival_-_maori_folk_art.jpg",
+  "query": "Auckland Airport arrivals"
+ },
+ "br-stf": {
+  "file": "Supremo Tribunal Federal building in Brasilia (30231210990).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "vcheregati",
+  "page": "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_building_in_Brasilia_(30231210990).jpg",
+  "query": "Supremo Tribunal Federal building"
  }
 }

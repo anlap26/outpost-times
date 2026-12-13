@@ -520,3 +520,6 @@ IMG[_RS12X["slug"]] = "rs-baric-plant"
 from ._dec12_serbia_followup import SERBIA_EXPLOSION_FOLLOWUP as _RS12F
 ARTICLES.insert(0, _RS12F)
 IMG[_RS12F["slug"]] = "rs-baric-plant"
+from ._dec13 import SERBIA as _RS13
+ARTICLES.insert(0, _RS13)
+IMG[_RS13["slug"]] = "rs-obrenovac"

@@ -2,6 +2,9 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "ge-newyear-village": ("Уличная еда в новогодней деревне Тбилиси (архивный снимок 2026 года)", "Street food at the Tbilisi New Year village (library photo, 2026)"),
+ "am-smartphone": ("Смартфон в руке", "A smartphone in a hand"),
+ "br-stf": ("Пленарный зал Верховного федерального суда Бразилии в Бразилиа", "The plenary hall of Brazil's Supreme Federal Court in Brasília"),
  "rs-baric-plant": ("Вид с воздуха на завод взрывчатых веществ в Бариче на берегу Савы и жилые дома рядом, 2015 год (архивное фото)", "Aerial view of the explosives factory in Barič on the Sava river and the houses next to it, 2015 (archive photo)"),
  "am-child-seat": ("Детское автокресло на заднем сиденье автомобиля", "A child car seat on the back seat of a car"),
  "br-power-meter": ("Старый однофазный электросчётчик на стене", "An old single-phase electricity meter on a wall"),
@@ -82,6 +85,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-5x2-stf-ruling-14-15-december-42-hour-week-2026": "br-stf",
  "brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028": "br-power-meter",
  "israel-eisenkot-sworn-in-prime-minister-netanyahu-ousted-december-2026": "world-israel-knesset",
  "us-house-passes-iran-war-powers-resolution-213-208-december-2026": "world-us-capitol",

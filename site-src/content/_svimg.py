@@ -1,5 +1,6 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-sunzal": ("Пальмы и волна на пляже Эль-Сунсаль у Пуэрто-де-Ла-Либертад", "Palms and a breaking wave at El Sunzal beach near Puerto de La Libertad"),
  "sv-hospital": ("Улица и машина скорой помощи у Национальной больницы Сан-Бартоло, Сальвадор", "Street with an ambulance outside San Bartolo National Hospital, El Salvador"),
  "sv-rosales": ("Фасад больницы Росалес в Сан-Сальвадоре", "The facade of Hospital Rosales in San Salvador"),
  "sv-plaza-libertad": ("Площадь Свободы в историческом центре Сан-Сальвадора", "Plaza Libertad in the historic centre of San Salvador"),
@@ -28,6 +29,7 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "strong-waves-rip-currents-14-16-december-2026-marn": ("sv-sunzal", "sv-tunco", "sv-libertad"),
  "entry-rules-visa-free-by-citizenship-2026": ("sv-airport", "sv-palacio", "sv-teatro"),
  "tourist-to-resident-90-days-extension-2026": ("sv-cathedral", "sv-airport", "sv-santaana"),
  "residence-categories-fees-2026": ("sv-palacio", "sv-cathedral", "sv-binaes"),

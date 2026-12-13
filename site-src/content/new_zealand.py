@@ -573,3 +573,6 @@ for _a in ARTICLES:
 from ._dec9 import NZ
 ARTICLES.insert(0, NZ)
 IMG[NZ["slug"]] = "nz-wellington"
+from ._dec13 import NZ as _NZ13
+ARTICLES.insert(0, _NZ13)
+IMG[_NZ13["slug"]] = "nz-airport-arrival"

@@ -1,5 +1,6 @@
 """New Zealand section: photo alt texts (credits live in credits.json) and hub structure."""
 ALT = {
+ 'nz-airport-arrival': ('Резные ворота маори в зале прилёта аэропорта Окленда', 'A carved Māori gateway in the arrivals area at Auckland Airport'),
  'nz-auckland': ('Окленд: вид на центр и Скай-Тауэр с воды', "Auckland's city centre and the Sky Tower seen from the harbour"),
  'nz-auckland-bridge': ('Харбор-бридж в Окленде', 'Auckland Harbour Bridge'),
  'nz-auckland-houses': ('Дом-вилла с верандой 1920-х годов в Окленде', 'A 1920s veranda villa in Auckland'),

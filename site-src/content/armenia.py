@@ -485,3 +485,6 @@ IMG = {"armenia-budget-2027-adopted-minimum-wage-75000-unchanged": "am-parliamen
 from ._dec12 import ARMENIA as _AM12
 ARTICLES.insert(0, _AM12)
 IMG[_AM12["slug"]] = "am-child-seat"
+from ._dec13 import ARMENIA as _AM13
+ARTICLES.insert(0, _AM13)
+IMG[_AM13["slug"]] = "am-smartphone"

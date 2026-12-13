@@ -1,5 +1,6 @@
 """Hero and in-body photos for the Serbia section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "rs-obrenovac": ("Главный перекрёсток улиц Любе Ненадовича и Воеводы Мишича в Обреновце", "The main crossroads of Ljube Nenadovića and Vojvode Mišića streets in Obrenovac"),
  "rs-belgrade": ("Крепость Калемегдан в Белграде", "Kalemegdan fortress in Belgrade"),
  "rs-bank-building": ("Здание бывшего Смедеревского банка в Белграде", "The former Smederevo Bank building in Belgrade"),
  "rs-snow-library": ("Университетская библиотека имени Светозара Марковича в Белграде под снегом", "The Svetozar Marković University Library in Belgrade under snow"),
