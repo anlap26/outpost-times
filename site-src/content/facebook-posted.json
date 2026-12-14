@@ -662,6 +662,12 @@
       "post_id": "122095416147579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-keda-adjara-spar-partner-store-roof-collapse-two-killed-december-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101780419579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-stray-dogs-law-adopted-fines-caretakers-december-2026/": {
       "at": "2026-12-11T06:30:06Z",
       "bucket": "news",
@@ -1290,7 +1296,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
