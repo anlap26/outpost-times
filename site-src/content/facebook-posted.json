@@ -296,6 +296,12 @@
       "post_id": "122097934035579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-digital-nomad-visa-guide-2026/": {
+      "at": "2026-12-14T10:02:38Z",
+      "bucket": "backlog",
+      "post_id": "122101884969579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-dollar-above-5-70-fiscal-package-monday/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1306,7 +1312,7 @@
       "news": 5
     },
     "2026-12-14": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 0,
       "news": 13
     }
