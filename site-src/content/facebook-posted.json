@@ -542,6 +542,12 @@
       "post_id": "122102166999579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-transport-metro-uber-flights-driving-licence-2026/": {
+      "at": "2026-12-14T20:52:03Z",
+      "bucket": "backlog",
+      "post_id": "122102409585579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
       "at": "2026-12-12T11:03:37Z",
       "bucket": "new",
@@ -1366,7 +1372,7 @@
       "news": 5
     },
     "2026-12-14": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 21
     }
