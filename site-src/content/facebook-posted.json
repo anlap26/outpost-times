@@ -1280,6 +1280,12 @@
       "post_id": "122097082245579274",
       "status": "sent"
     },
+    "/ru/world/rooppur-npp-three-russian-engineers-died-11-days-green-city-rosatom-cause-december-2026/": {
+      "at": "2026-12-14T18:16:40Z",
+      "bucket": "news",
+      "post_id": "122102297901579274",
+      "status": "sent"
+    },
     "/ru/world/taganrog-day-of-mourning-rostov-14-dead-nine-missing-december-2026/": {
       "at": "2026-12-10T17:42:59Z",
       "bucket": "news",
@@ -1362,7 +1368,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 20
+      "news": 21
     }
   }
 }
