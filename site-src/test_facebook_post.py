@@ -14,6 +14,9 @@ import facebook_post as fb
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "content", "facebook-posted.json")
+# Oldest old guide in PlanAndQuotaTests (all dated 5-6 Dec 2026): Egypt sorts
+# before Kenya and South Africa by path.
+OLDEST = "/ru/egypt/egypt-pharmacies-cairo-hurghada-el-ezaby-seif-2026/"
 
 
 def page(title: str, path: str, *, noindex: bool = False, og: bool = True) -> bytes:
@@ -247,18 +250,21 @@ class PlanAndQuotaTests(unittest.TestCase):
         self.assertEqual([a.item.key for a in sends], [g.key for g in new])
         self.assertTrue(all(a.bucket == "new" for a in sends))
 
-    def test_hourly_run_skips_backlog_when_new_content_goes_out(self):
+    def test_hourly_run_sends_backlog_even_when_new_content_goes_out(self):
         new = item(key="/ru/serbia/serbia-guide-new-2026/", slug="serbia-guide-new-2026",
                    country="serbia", title="Новый гид", date=datetime.date(2026, 12, 13))
         actions = fb.plan(self.items + [new], self.state, datetime.date(2026, 12, 13), "schedule")
         sends = [a for a in actions if a.kind == "send"]
-        self.assertEqual([(a.bucket, a.item.key) for a in sends], [("new", new.key)])
+        self.assertEqual([(a.bucket, a.item.key) for a in sends], [
+            ("new", new.key),
+            ("backlog", OLDEST),
+        ])
 
     def test_hourly_run_sends_one_backlog_item(self):
         actions = fb.plan(self.items, self.state, self.today, "schedule")
         sends = [a for a in actions if a.kind == "send"]
         self.assertEqual([(a.bucket, a.item.key) for a in sends], [
-            ("backlog", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/"),
+            ("backlog", OLDEST),
         ])
 
     def test_backlog_waits_if_one_went_out_within_the_hour(self):
@@ -307,8 +313,9 @@ class PlanAndQuotaTests(unittest.TestCase):
         self.assertEqual([(a.bucket, a.item.key) for a in sends], [
             ("news", "/ru/brazil/brazil-news-one-2026/"),
             ("news", "/ru/brazil/brazil-news-two-2026/"),
+            ("backlog", OLDEST),
         ])
-        self.assertTrue(all(a.kind == "deferred" for a in actions if a.bucket in {"new", "backlog"}))
+        self.assertEqual(sum(a.bucket == "backlog" for a in sends), 1)
 
     def test_news_above_per_run_limit_is_deferred(self):
         total = 5
@@ -341,9 +348,10 @@ class PlanAndQuotaTests(unittest.TestCase):
         sends = [a for a in actions if a.kind == "send"]
         self.assertEqual([(a.bucket, a.item.key) for a in sends], [
             ("news", "/ru/serbia/serbia-old-news-2026/"),
+            ("backlog", self.existing[0].key),
         ])
         deferred = [a for a in actions if a.kind == "deferred" and a.bucket == "backlog"]
-        self.assertEqual([a.item.key for a in deferred], [self.existing[0].key])
+        self.assertEqual([a.item.key for a in deferred], [])
 
     def test_execute_push_on_seeded_state_posts_nothing(self):
         logs: list[str] = []
@@ -395,8 +403,8 @@ class PlanAndQuotaTests(unittest.TestCase):
                 return 200, jpeg()
             if path in url:
                 return 200, page("Новый гид", path)
-            if "/ru/south-africa/south-africa-pharmacies" in url or url.endswith("prescriptions-2026/"):
-                return 200, page("Аптеки ЮАР", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/")
+            if OLDEST in url or url.endswith("egypt-pharmacies-cairo-hurghada-el-ezaby-seif-2026-og.jpg"):
+                return 200, page("Аптеки Египта", OLDEST)
             return 200, page("Аптеки ЮАР", "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/")
 
         code = fb.execute(
@@ -431,15 +439,15 @@ class PlanAndQuotaTests(unittest.TestCase):
         sent = []
         clock = Clock()
         path_new = "/ru/kenya/kenya-new-guide-2026/"
-        path_old = "/ru/south-africa/south-africa-pharmacies-clicks-dis-chem-prescriptions-2026/"
+        path_old = OLDEST
 
         def get(url):
             if url.endswith(".jpg"):
                 return 200, jpeg()
             if path_new in url:
                 return 200, page("Новый гид", path_new)
-            if path_old in url:
-                return 200, page("Аптеки ЮАР", path_old)
+            if path_old in url or url.endswith("egypt-pharmacies-cairo-hurghada-el-ezaby-seif-2026-og.jpg"):
+                return 200, page("Аптеки Египта", path_old)
             return 404, b""
 
         now = datetime.datetime(2026, 12, 6, 16, 0, tzinfo=datetime.timezone.utc)

@@ -639,8 +639,8 @@ def is_new_guide(item: Item) -> bool:
 
 
 def old_backlog_items(items: list[Item], state: dict) -> list[Item]:
-    """Old queue: the stored priority backlog (its order kept), then every other
-    unposted guide/Q&A/directory page dated before 12 Dec 2026, oldest first.
+    """Old queue: every unposted guide/Q&A/directory page dated before 12 Dec 2026,
+    oldest first (by date, then path), regardless of the stored backlog order.
     Unposted news always counts as new content, never as backlog."""
     listed = [
         item for item in backlog_items(items, state)
@@ -655,8 +655,7 @@ def old_backlog_items(items: list[Item], state: dict) -> list[Item]:
         and not is_news(item)
         and not is_new_guide(item)
     ]
-    extra.sort(key=lambda item: (item.date, item.key))
-    return listed + extra
+    return sorted(listed + extra, key=lambda item: (item.date, item.key))
 
 
 def last_backlog_post(state: dict) -> datetime.datetime | None:
@@ -725,8 +724,11 @@ def plan(
         actions.append(Action("send" if index < room_news else "deferred", "news", item))
     for item in fresh_guides:
         actions.append(Action("send", "new", item))
-    new_planned = any(a.kind == "send" for a in actions)
-    allow_backlog = mode in {"backlog", "schedule"} and not new_planned
+    # The hourly backlog item no longer waits when news or new guides are
+    # caught up in the same run: pending news used to hold the backlog back.
+    # It is still at most one backlog item per run and never twice within
+    # BACKLOG_MIN_GAP.
+    allow_backlog = mode in {"backlog", "schedule"}
     if allow_backlog:
         last = last_backlog_post(state)
         if last is not None and now - last < BACKLOG_MIN_GAP:
@@ -1033,9 +1035,12 @@ def execute(
     _log_secrets(log, token, page_id)
     pending_news = [item for item in new_items(items, state) if is_news(item)]
     pending_guides = [item for item in new_items(items, state) if not is_news(item)]
+    old_unlisted = [item for item in pending_guides if not is_new_guide(item)]
+    fresh_guides = [item for item in pending_guides if is_new_guide(item)]
     log(
-        f"mode={mode}; old backlog pending {len(old_backlog_items(items, state))}; "
-        f"news pending {len(pending_news)}; new pending {len(pending_guides)}"
+        f"mode={mode}; old backlog pending {len(old_backlog_items(items, state))} "
+        f"(of which {len(old_unlisted)} old guides are outside the stored backlog list); "
+        f"news pending {len(pending_news)}; new guides pending {len(fresh_guides)}"
     )
 
     def report_probe() -> bool:

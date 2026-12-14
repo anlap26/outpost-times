@@ -8,8 +8,9 @@
 #
 # Old guides (dated before 12 Dec 2026, including the stored priority
 # backlog) form one queue and drip one item per hour on the hourly cron at
-# :17. If new content is posted in the same run, the backlog item waits for
-# the next hour, and a backlog item is never posted twice within 50 minutes.
+# :17. A backlog item is never posted twice within 50 minutes. Since 14 Dec 2026 the
+# backlog item goes out even if the same run catches up news or new guides, and
+# the old queue is ordered oldest first.
 #
 # Dedup and backlog state lives in site-src/content/facebook-posted.json.
 # This workflow commits that file with GITHUB_TOKEN, which does not start
@@ -33,6 +34,11 @@ on:
   schedule:
     # Hourly at :17 UTC: old backlog, one item per hour (plus catch-up of new content).
     - cron: "17 * * * *"
+    # Fallbacks: GitHub often starts the :17 run late or drops it. These runs
+    # only post a backlog guide if none went out in the last 50 minutes
+    # (BACKLOG_MIN_GAP in facebook_post.py), so at most one backlog post per hour.
+    - cron: "37 * * * *"
+    - cron: "57 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
