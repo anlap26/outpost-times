@@ -866,6 +866,12 @@
       "post_id": "122100213735579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-explosion-baric-death-toll-11-kragujevac-fire-december-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101748799579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-explosion-baric-prva-iskra-factory-firefighter-killed-december-2026/": {
       "at": "2026-12-12T11:06:55Z",
       "bucket": "news",
@@ -1226,6 +1232,11 @@
       "backlog": 3,
       "new": 3,
       "news": 5
+    },
+    "2026-12-14": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
