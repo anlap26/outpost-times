@@ -926,6 +926,12 @@
       "post_id": "122100134847579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-api-bank-eu-sanctions-ministers-endorse-written-vote-17-december-2026/": {
+      "at": "2026-12-14T16:36:29Z",
+      "bucket": "news",
+      "post_id": "122102213385579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-arrests-russians-crypto-laundering-seva/": {
       "at": "2026-12-07T11:45:49Z",
       "bucket": "backlog",
@@ -1326,7 +1332,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
