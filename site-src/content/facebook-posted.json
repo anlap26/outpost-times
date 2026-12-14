@@ -230,6 +230,12 @@
       "post_id": "122095404885579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-5x2-stf-ruling-14-15-december-42-hour-week-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101754349579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-amazon-fires-smoke-santarem-emergency-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -1242,7 +1248,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
