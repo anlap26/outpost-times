@@ -482,6 +482,12 @@
       "post_id": "122099358975579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-shipwreck-alalunga-v-15-fishermen-missing-tramandai-december-2026/": {
+      "at": "2026-12-14T10:07:15Z",
+      "bucket": "news",
+      "post_id": "122101889673579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-sim-card-esim-vivo-claro-tim-2026/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "new",
@@ -1314,7 +1320,7 @@
     "2026-12-14": {
       "backlog": 1,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
