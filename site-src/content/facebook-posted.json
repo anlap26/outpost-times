@@ -836,6 +836,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-hamilton-glenview-house-fire-child-two-adults-killed-kainga-ora-december-2026/": {
+      "at": "2026-12-14T16:43:12Z",
+      "bucket": "news",
+      "post_id": "122102233983579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-hawkes-bay-total-fire-ban-waikoau-swannanoa-fires-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1344,7 +1350,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
