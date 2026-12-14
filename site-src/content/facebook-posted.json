@@ -920,6 +920,12 @@
       "post_id": "122095433751579274",
       "status": "sent"
     },
+    "/ru/paraguay/paraguay-asuncion-sixth-day-without-power-ande-60000-customers-river-paraguay-flood-7000-families-december-2026/": {
+      "at": "2026-12-14T16:43:12Z",
+      "bucket": "news",
+      "post_id": "122102235891579274",
+      "status": "sent"
+    },
     "/ru/paraguay/paraguay-inflation-november-2026-dollar-6250-guaranies/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1350,7 +1356,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 18
+      "news": 19
     }
   }
 }
