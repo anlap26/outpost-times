@@ -127,3 +127,7 @@ ARTICLES = [
 },
 ]
 IMG = {"paraguay-ueno-bank-depositors-transfer-other-banks-december-2026": "py-villamorra", "paraguay-inflation-november-2026-dollar-6250-guaranies": "py-lopez", "paraguay-2027-public-holidays-calendar-long-weekends": "py-panteon"}
+
+from ._dec14_eve import PARAGUAY as _PY14E
+ARTICLES.insert(0, _PY14E)
+IMG[_PY14E["slug"]] = "py-villamorra"

@@ -142,3 +142,7 @@ IMG = {"argentina-2027-public-holidays-calendar-published": "ar-rosada", "buenos
 from ._dec9 import ARGENTINA
 ARTICLES.insert(0, ARGENTINA)
 IMG[ARGENTINA["slug"]] = "ar-rosada"
+
+from ._dec14_eve import ARGENTINA as _AR14E
+ARTICLES.insert(0, _AR14E)
+IMG[_AR14E["slug"]] = "ar-rosada"

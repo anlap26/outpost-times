@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2026-12-14",
-"h": "873a840e5cdfa9ac"
+"h": "c842b6f4ff076e07"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -16,20 +16,28 @@
 "h": "6cf0f759effa98dd"
 },
 "/en/africa/": {
-"d": "2026-12-12",
-"h": "d4ba6eee3871c3f3"
+"d": "2026-12-14",
+"h": "225b0050d2144a6a"
 },
 "/en/argentina/": {
-"d": "2026-12-11",
-"h": "dfe511f15e01005a"
+"d": "2026-12-14",
+"h": "1bb852e3e066b6bd"
+},
+"/en/argentina/argentina-ley-27831-private-property-law-evictions-expropriation-rural-land-foreigners-december-2026/": {
+"d": "2026-12-14",
+"h": "fbc3b06fbac938e2"
 },
 "/en/armenia/": {
 "d": "2026-12-14",
-"h": "6286d19d48062cac"
+"h": "4681249433442235"
 },
 "/en/armenia/armenia-local-elections-13-december-masis-abovyan-nairi-nor-hachn-results/": {
 "d": "2026-12-14",
 "h": "92ec2018f42cf52a"
+},
+"/en/armenia/armenia-yerevan-gyumri-highway-talin-nine-crashes-28-vehicles-black-ice-december-2026/": {
+"d": "2026-12-14",
+"h": "71c1e45305833871"
 },
 "/en/belize/": {
 "d": "2026-12-06",
@@ -93,7 +101,7 @@
 },
 "/en/latin-america/": {
 "d": "2026-12-14",
-"h": "ed14a507c994bfe3"
+"h": "07a235d579a5af18"
 },
 "/en/madagascar/": {
 "d": "2026-12-10",
@@ -109,15 +117,23 @@
 },
 "/en/new-zealand/": {
 "d": "2026-12-14",
-"h": "d5778007c39efc8b"
+"h": "4fdc4420d113be16"
 },
 "/en/new-zealand/new-zealand-bunnings-second-data-breach-online-orders-phishing-warning-december-2026/": {
 "d": "2026-12-14",
 "h": "271b4f777697d999"
 },
+"/en/new-zealand/new-zealand-hamilton-glenview-house-fire-child-two-adults-killed-kainga-ora-december-2026/": {
+"d": "2026-12-14",
+"h": "a5da3001815eb20b"
+},
 "/en/paraguay/": {
-"d": "2026-12-10",
-"h": "c07c418bac823fd7"
+"d": "2026-12-14",
+"h": "9efa6489edd8ebef"
+},
+"/en/paraguay/paraguay-asuncion-sixth-day-without-power-ande-60000-customers-river-paraguay-flood-7000-families-december-2026/": {
+"d": "2026-12-14",
+"h": "942d97e0963437f3"
 },
 "/en/privacy/": {
 "d": "2026-12-06",
@@ -136,8 +152,8 @@
 "h": "6d15f532a0f83f78"
 },
 "/en/south-africa/": {
-"d": "2026-12-12",
-"h": "e684b069723d30d1"
+"d": "2026-12-14",
+"h": "eb4ff0026d780e45"
 },
 "/en/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -150,6 +166,10 @@
 "/en/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "b166c2f07369c624"
+},
+"/en/south-africa/south-africa-lebombo-border-mozambique-truck-queues-40km-extra-officers-drones-december-2026/": {
+"d": "2026-12-14",
+"h": "bc20c2bfcefff863"
 },
 "/en/southeast-asia/": {
 "d": "2026-12-10",
@@ -173,7 +193,7 @@
 },
 "/ru/": {
 "d": "2026-12-14",
-"h": "cb95c8a47cd0de08"
+"h": "8e4dacc40879a524"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -184,20 +204,28 @@
 "h": "068a8acfcbb47f91"
 },
 "/ru/africa/": {
-"d": "2026-12-12",
-"h": "d9e4a73d6ab21aba"
+"d": "2026-12-14",
+"h": "e57e3449a562b176"
 },
 "/ru/argentina/": {
-"d": "2026-12-11",
-"h": "628265e402bbb0fe"
+"d": "2026-12-14",
+"h": "93425284957c4811"
+},
+"/ru/argentina/argentina-ley-27831-private-property-law-evictions-expropriation-rural-land-foreigners-december-2026/": {
+"d": "2026-12-14",
+"h": "3344d788d68987c9"
 },
 "/ru/armenia/": {
 "d": "2026-12-14",
-"h": "030dcaa05156edd1"
+"h": "0e3d50375e983b17"
 },
 "/ru/armenia/armenia-local-elections-13-december-masis-abovyan-nairi-nor-hachn-results/": {
 "d": "2026-12-14",
 "h": "fdef25b03e86431d"
+},
+"/ru/armenia/armenia-yerevan-gyumri-highway-talin-nine-crashes-28-vehicles-black-ice-december-2026/": {
+"d": "2026-12-14",
+"h": "f06e85342bcf9552"
 },
 "/ru/belize/": {
 "d": "2026-12-06",
@@ -261,7 +289,7 @@
 },
 "/ru/latin-america/": {
 "d": "2026-12-14",
-"h": "4a1f286976413f0a"
+"h": "dfdb943dae7f0a50"
 },
 "/ru/madagascar/": {
 "d": "2026-12-10",
@@ -277,15 +305,23 @@
 },
 "/ru/new-zealand/": {
 "d": "2026-12-14",
-"h": "4bae1ba27b39c8d7"
+"h": "c0f36555e2babc1c"
 },
 "/ru/new-zealand/new-zealand-bunnings-second-data-breach-online-orders-phishing-warning-december-2026/": {
 "d": "2026-12-14",
 "h": "d931476b605c0bb8"
 },
+"/ru/new-zealand/new-zealand-hamilton-glenview-house-fire-child-two-adults-killed-kainga-ora-december-2026/": {
+"d": "2026-12-14",
+"h": "bf66397f33213ef1"
+},
 "/ru/paraguay/": {
-"d": "2026-12-10",
-"h": "5fe837af151b85a2"
+"d": "2026-12-14",
+"h": "2dc5be3f8b558715"
+},
+"/ru/paraguay/paraguay-asuncion-sixth-day-without-power-ande-60000-customers-river-paraguay-flood-7000-families-december-2026/": {
+"d": "2026-12-14",
+"h": "65faeef1ca45c947"
 },
 "/ru/privacy/": {
 "d": "2026-12-06",
@@ -304,8 +340,8 @@
 "h": "d10713b47bf58811"
 },
 "/ru/south-africa/": {
-"d": "2026-12-12",
-"h": "cbc7cd19b7bc2426"
+"d": "2026-12-14",
+"h": "606f145a0d3e66c0"
 },
 "/ru/south-africa/cape-town/": {
 "d": "2026-12-10",
@@ -318,6 +354,10 @@
 "/ru/south-africa/pretoria/": {
 "d": "2026-12-06",
 "h": "e56bd56a50eeba37"
+},
+"/ru/south-africa/south-africa-lebombo-border-mozambique-truck-queues-40km-extra-officers-drones-december-2026/": {
+"d": "2026-12-14",
+"h": "0dcd6c6ed2a4e855"
 },
 "/ru/southeast-asia/": {
 "d": "2026-12-10",

@@ -717,3 +717,13 @@ ARTICLES.insert(0, SA)
 
 from ._dec11b import SA_FUEL
 ARTICLES.insert(0, SA_FUEL)
+
+from ._dec14_eve import SOUTH_AFRICA as _ZA14E, ALT as _ZA14E_ALT
+ARTICLES.insert(0, _ZA14E)
+try:
+    IMG
+except NameError:
+    IMG = {}
+IMG[_ZA14E["slug"]] = "za-komatipoort-n4"
+ALT = globals().get("ALT", {})
+ALT.update(_ZA14E_ALT)
