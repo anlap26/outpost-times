@@ -464,6 +464,12 @@
       "post_id": "122099349429579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-sao-paulo-25-de-marco-fire-seven-storey-commercial-building-december-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101774551579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "new",
@@ -1278,7 +1284,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
