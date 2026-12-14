@@ -1,5 +1,6 @@
 """New Zealand section: photo alt texts (credits live in credits.json) and hub structure."""
 ALT = {
+ 'nz-bunnings': ('Магазин Bunnings Warehouse в Данидине (архивное фото)', 'A Bunnings Warehouse store in Dunedin (library photo)'),
  'nz-airport-arrival': ('Резные ворота маори в зале прилёта аэропорта Окленда', 'A carved Māori gateway in the arrivals area at Auckland Airport'),
  'nz-auckland': ('Окленд: вид на центр и Скай-Тауэр с воды', "Auckland's city centre and the Sky Tower seen from the harbour"),
  'nz-auckland-bridge': ('Харбор-бридж в Окленде', 'Auckland Harbour Bridge'),

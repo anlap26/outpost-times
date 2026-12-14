@@ -718,3 +718,6 @@ from ._dec12 import BRAZIL as _BR12
 ARTICLES.insert(0, _BR12)
 from ._dec13 import BRAZIL as _BR13
 ARTICLES.insert(0, _BR13)
+
+from ._dec14 import BRAZIL as _BR14
+ARTICLES.insert(0, _BR14)

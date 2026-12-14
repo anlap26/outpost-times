@@ -25,10 +25,12 @@ ALT = {
  "sv-teatro": ("Национальный театр в Сан-Сальвадоре", "The National Theatre in San Salvador"),
  "sv-puntamango": ("Серферы у Пунта-Манго", "Punta Mango surf spot"),
  "sv-tecla": ("Кафетал в Санта-Текле", "El Cafetalón in Santa Tecla"),
+ "sv-dollars": ("Банкноты США по 20 долларов, валюта Сальвадора", "US 20-dollar banknotes, the currency of El Salvador"),
  "sv-antiguo": ("Деловой район Антигуо-Кускатлан", "The business district of Antiguo Cuscatlán"),
 }
 P = "el-salvador-"
 _M = {
+ "aguinaldo-deadline-20-december-2026-labour-ministry": ("sv-dollars", "sv-antiguo", "sv-escalon"),
  "strong-waves-rip-currents-14-16-december-2026-marn": ("sv-sunzal", "sv-tunco", "sv-libertad"),
  "entry-rules-visa-free-by-citizenship-2026": ("sv-airport", "sv-palacio", "sv-teatro"),
  "tourist-to-resident-90-days-extension-2026": ("sv-cathedral", "sv-airport", "sv-santaana"),

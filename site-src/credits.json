@@ -2854,5 +2854,53 @@
   "artist": "vcheregati",
   "page": "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_building_in_Brasilia_(30231210990).jpg",
   "query": "Supremo Tribunal Federal building"
+ },
+ "ge-keda": {
+  "file": "Keda, Adjara, Georgia.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Aleksey Muhranoff",
+  "page": "https://commons.wikimedia.org/wiki/File:Keda,_Adjara,_Georgia.jpg",
+  "query": "Keda Adjara"
+ },
+ "am-abovyan": {
+  "file": "Abovyan city, Armenia.JPG",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Serouj",
+  "page": "https://commons.wikimedia.org/wiki/File:Abovyan_city,_Armenia.JPG",
+  "query": "Abovyan Armenia"
+ },
+ "rs-belgrade-fair": {
+  "file": "Београдски сајам Хала 1, Београд (Belgrade Fair – Hall 1, Serbia).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Petar Milošević",
+  "page": "https://commons.wikimedia.org/wiki/File:Београдски_сајам_Хала_1,_Београд_(Belgrade_Fair_–_Hall_1,_Serbia).jpg",
+  "query": "Beogradski sajam Belgrade Fair"
+ },
+ "sv-dollars": {
+  "file": "Folding money (20 dollar US banknotes).jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "United States Department of the Treasury",
+  "page": "https://commons.wikimedia.org/wiki/File:Folding_money_(20_dollar_US_banknotes).jpg",
+  "query": "US dollar banknotes"
+ },
+ "br-25-marco": {
+  "file": "(1) Rua 25 de Março, São Paulo - SP - 6862507346.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "bruno fernandes",
+  "page": "https://commons.wikimedia.org/wiki/File:(1)_Rua_25_de_Março,_São_Paulo_-_SP_-_6862507346.jpg",
+  "query": "Rua 25 de Março São Paulo"
+ },
+ "nz-bunnings": {
+  "file": "Bunnings Warehouse Dunedin, 12 Dec 2025.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Andykatib",
+  "page": "https://commons.wikimedia.org/wiki/File:Bunnings_Warehouse_Dunedin,_12_Dec_2025.jpg",
+  "query": "Bunnings Warehouse New Zealand"
  }
 }
