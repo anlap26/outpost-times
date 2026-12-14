@@ -201,3 +201,6 @@ ARTICLES += WORLD11
 
 from ._dec11b import WORLD as WORLD11B
 ARTICLES += WORLD11B
+
+from ._dec14_rooppur import ROOPPUR as _WORLD14R
+ARTICLES.insert(0, _WORLD14R)

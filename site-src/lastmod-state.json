@@ -1,11 +1,11 @@
 {
 "/": {
-"d": "2026-12-11",
-"h": "ba469cdfbcc61430"
+"d": "2026-12-14",
+"h": "b89e43793850616b"
 },
 "/en/": {
 "d": "2026-12-14",
-"h": "c842b6f4ff076e07"
+"h": "8972c0a7026e495e"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -188,12 +188,16 @@
 "h": "24a4a137e6aee78c"
 },
 "/en/world/": {
-"d": "2026-12-11",
-"h": "428b702521c2788f"
+"d": "2026-12-14",
+"h": "2d19df9be3cca8ed"
+},
+"/en/world/rooppur-npp-three-russian-engineers-died-11-days-green-city-rosatom-cause-december-2026/": {
+"d": "2026-12-14",
+"h": "9c8821da5d0fa716"
 },
 "/ru/": {
 "d": "2026-12-14",
-"h": "8e4dacc40879a524"
+"h": "f10ec9404500a4b9"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -376,7 +380,11 @@
 "h": "1fbbb96d78db899d"
 },
 "/ru/world/": {
-"d": "2026-12-11",
-"h": "a9f3503a78c5f380"
+"d": "2026-12-14",
+"h": "76a7eb1a19397862"
+},
+"/ru/world/rooppur-npp-three-russian-engineers-died-11-days-green-city-rosatom-cause-december-2026/": {
+"d": "2026-12-14",
+"h": "af74506468ea1e9a"
 }
 }
