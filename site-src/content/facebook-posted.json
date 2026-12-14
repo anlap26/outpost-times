@@ -920,6 +920,12 @@
       "post_id": "122096119263579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-mourning-13-15-december-obrenovac-water-ban-baric-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101768935579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1266,7 +1272,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
