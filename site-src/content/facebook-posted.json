@@ -158,6 +158,12 @@
       "post_id": "122096117445579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-imei-phone-registration-bill-first-reading-july-2027/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101751733579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-inflation-november-2026-food-prices/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1236,7 +1242,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
