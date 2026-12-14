@@ -2,6 +2,7 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "br-tramandai": ("Побережье Трамандаи в штате Риу-Гранди-ду-Сул (архивное фото)", "The coast at Tramandaí, Rio Grande do Sul (library photo)"),
  "ge-newyear-village": ("Уличная еда в новогодней деревне Тбилиси (архивный снимок 2026 года)", "Street food at the Tbilisi New Year village (library photo, 2026)"),
  "ge-keda": ("Кеда в Аджарии (архивное фото)", "Keda in Adjara (library photo)"),
  "am-abovyan": ("Город Абовян в Котайкской области (архивное фото)", "The city of Abovyan in Kotayk Province (library photo)"),
@@ -88,6 +89,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-shipwreck-alalunga-v-15-fishermen-missing-tramandai-december-2026": "br-tramandai",
  "brazil-sao-paulo-25-de-marco-fire-seven-storey-commercial-building-december-2026": "br-25-marco",
  "brazil-5x2-stf-ruling-14-15-december-42-hour-week-2026": "br-stf",
  "brazil-tarifa-hora-certa-aneel-time-of-use-electricity-2028": "br-power-meter",
