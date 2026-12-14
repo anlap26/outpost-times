@@ -1094,6 +1094,12 @@
       "post_id": "122099369523579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-lebombo-border-mozambique-truck-queues-40km-extra-officers-drones-december-2026/": {
+      "at": "2026-12-14T16:43:12Z",
+      "bucket": "news",
+      "post_id": "122102237931579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-nedbank-account-opening-requirements-foreigners-2026/": {
       "at": "2026-12-12T11:02:23Z",
       "bucket": "new",
@@ -1356,7 +1362,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 19
+      "news": 20
     }
   }
 }
