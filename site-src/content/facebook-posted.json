@@ -914,6 +914,12 @@
       "post_id": "122096278197579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-explosion-14-dead-1727-injured-belgrade-fair-evacuees-december-14-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101785471579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1302,7 +1308,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
