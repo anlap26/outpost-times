@@ -794,6 +794,12 @@
       "post_id": "122095420257579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-net-migration-22500-october-2026-stats-nz/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101765713579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-ocr-raised-to-3-percent-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1260,7 +1266,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
