@@ -527,3 +527,7 @@ IMG[_RS13["slug"]] = "rs-obrenovac"
 from ._dec14 import SERBIA as _RS14
 ARTICLES.insert(0, _RS14)
 IMG[_RS14["slug"]] = "rs-belgrade-fair"
+
+from ._dec14_serbia_api_bank_followup import SERBIA_API_BANK_FOLLOWUP as _RS14A
+ARTICLES.insert(0, _RS14A)
+IMG[_RS14A["slug"]] = "rs-bank-building"

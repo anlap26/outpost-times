@@ -1,0 +1,60 @@
+"""Serbia follow-up news, 14 Dec 2026: EU foreign ministers politically endorse the 22nd sanctions package (which lists API Bank); formal adoption moved to a written procedure with a 17 Dec deadline."""
+
+SERBIA_API_BANK_FOLLOWUP = {
+"slug": "serbia-api-bank-eu-sanctions-ministers-endorse-written-vote-17-december-2026",
+"country": "serbia", "type": "news", "date": "2026-12-14",
+"sources": [
+ ("The Kyiv Independent: EU ministers endorse 22nd package of Russia sanctions, but Denmark 'disappointed' with shortcomings, 14 Dec 2026", "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/"),
+ ("European Pravda: Source: EU's 22nd Russia sanctions package will be formally adopted on Thursday, 14 Dec 2026", "https://www.eurointegration.com.ua/eng/news/2026/12/14/7252102/"),
+ ("Radio Slobodna Evropa: Evropska unija sankcionisala API banku i tri firme iz Srbije, saznaje RSE, 11 Dec 2026", "https://www.slobodnaevropa.org/a/eu-sankcije-srbija-api-banka-firme-rusija/33917926.html"),
+ ("Danas (FoNet): API Banka nije primila zvaničnu potvrdu da su joj uvedene sankcije, 11 Dec 2026", "https://www.danas.rs/vesti/ekonomija/api-banka-nije-prmila-zvanicnu-potvrdu-da-su-joj-uvedene-sankcije/")],
+"ru": {
+"title": "API Bank санкции ЕС: министры одобрили 22-й пакет, но официальное решение отложено до 17 декабря",
+"desc": "API Bank санкции ЕС: 14 декабря министры иностранных дел ЕС политически одобрили 22-й пакет, куда, по данным RSE, вошёл сербский банк. Формальное принятие перенесли на письменную процедуру до 17 декабря. Что это значит для переводов и клиентов.",
+"keywords": "API Bank санкции ЕС, API Bank санкции, API банка Сербия, 22-й пакет санкций ЕС, санкции ЕС Сербия банк, визы ЕС для граждан России, переводы из Сербии в ЕС, новости Сербии",
+"body": [
+"Санкции ЕС в отношении API Bank пока не действуют официально: 14 декабря министры иностранных дел стран Евросоюза в Брюсселе политически одобрили 22-й пакет санкций против России, но формальное принятие перенесли на письменную процедуру со сроком до 17 декабря. Поэтому пакет ещё не стал законом и вступит в силу только через несколько дней после принятия, после публикации в Официальном журнале ЕС. Об этом пишет The Kyiv Independent. Как сообщало Радио Свободная Европа (RSE) со ссылкой на свои источники, в список пакета попал белградский API Bank; подробности — в нашем материале о том, [как API Bank оказался в 22-м пакете санкций ЕС](/ru/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/).",
+"## Почему решение отложили",
+"Пакет должны были официально принять прямо на встрече министров 14 декабря, но вместо этого его отправили на письменное голосование со сроком до 17 декабря, пишет The Kyiv Independent. Причину задержки издание называет неясной: один чиновник ЕС связал её с технической заминкой при подготовке текста на всех языках ЕС, другой — с тем, что решение придерживают до саммита лидеров ЕС 17 декабря.",
+"По данным European Pravda, источник в ЕС сообщил, что пакет, скорее всего, будет официально принят и опубликован утром в четверг, 17 декабря, и что в текст больше не будут вносить изменения. До этого, 11 декабря, содержание пакета согласовали послы стран ЕС.",
+"## Что входит в пакет",
+"По данным The Kyiv Independent, основные направления пакета — участие России в спорте, визы для бывших участников боевых действий и криптовалюты, в том числе использование Кыргызстана для обхода санкций. Меры против банков и криптоплатформ, по сведениям издания, согласовали без споров.",
+"А вот планы ограничить туристические визы для граждан России в итоге смягчили, и это вызвало критику Дании. Министр иностранных дел Дании Ларс Лёкке Расмуссен сказал журналистам, что «немного разочарован» и что это «будет трудно объяснить людям». Ранее Дания задерживала согласование всего пакета именно из-за смягчения визовых планов.",
+"После вступления пакета в силу санкции ЕС против России будут продлевать раз в три года, а не каждые шесть месяцев. Глава дипломатии ЕС Кая Каллас назвала это «ясным сигналом России, что мы сохраняем экономическое давление».",
+"## Что известно об API Bank",
+"Официальный список 22-го пакета пока не опубликован, поэтому окончательно подтвердить состав санкций можно будет только после публикации в Официальном журнале ЕС. По данным RSE, вместе с API Bank, владельцем которого называют Андрея Шляхового, в список вошли три сербские частные компании — SIK Inovacije, P.E.C.S. и GIGANT 2019. По ноябрьскому предложению Еврокомиссии, банк отнесён к финансовым организациям, которые оказывают платёжные услуги или услуги, связанные с криптоактивами, и тем самым помогают обходить санкции, а три компании, по версии Комиссии, экспортировали в Россию товары двойного назначения.",
+"11 декабря API Bank заявил, что не получал официального подтверждения или решения о санкциях и что, по его информации, список ещё не принят официально. Банк подчеркнул, что работает по законам Сербии, а безопасность и доверие клиентов остаются его приоритетом. Сербия к санкциям ЕС против России не присоединялась.",
+"## Что это значит для живущих в Сербии",
+"- Если у вас счёт или карта в API Bank, резких перемен прямо сейчас ждать не стоит: пакет ещё не принят официально и не вступил в силу. Но ключевая дата теперь — 17 декабря, когда ожидаются принятие и публикация списка.",
+"- Санкции ЕС обязательны для людей и компаний в Евросоюзе. Поэтому внутри Сербии банк продолжает работать по сербским правилам, а риски касаются прежде всего операций через банки ЕС: переводов в евро, оплат европейским компаниям и поступлений от европейских клиентов. Такие платежи после вступления санкций могут задерживаться или возвращаться.",
+"- Если вам платят из Европы, разумно заранее держать запасной счёт в другом сербском банке и сообщить его реквизиты контрагентам. Вклады в банках Сербии застрахованы Агентством по страхованию депозитов на сумму до 50 000 евро на одного вкладчика.",
+"- После публикации проверьте окончательный список в Официальном журнале ЕС и следите за сообщениями самого банка.",
+"- Тем, кто планирует поездки в ЕС, важно: по данным The Kyiv Independent, ограничения на туристические визы для граждан России смягчены, а запрет на въезд в пакете касается бывших участников боевых действий. Точные формулировки станут известны после публикации пакета.",
+"Мы следим за официальным принятием пакета."
+]},
+"en": {
+"title": "API Bank EU sanctions: ministers endorse 22nd package, but formal adoption slips to 17 December",
+"desc": "API Bank EU sanctions: on 14 December EU foreign ministers politically endorsed the 22nd package, which RSE says includes the Serbian bank. Formal adoption moved to a written procedure with a 17 December deadline. What it means for transfers and clients.",
+"keywords": "API Bank EU sanctions, API Bank sanctions, API banka Serbia, EU 22nd sanctions package, EU sanctions Serbia bank, EU visas Russian nationals, transfers from Serbia to the EU, Serbia news",
+"body": [
+"API Bank EU sanctions are not yet officially in place: on 14 December EU foreign ministers in Brussels politically endorsed the bloc's 22nd package of sanctions against Russia, but formal adoption was moved to a written procedure with a deadline of 17 December. So the package is not law yet and will enter into force only several days after adoption, once it is published in the EU's Official Journal. The Kyiv Independent reports. According to Radio Free Europe's Serbian service (RSE), citing its own sources, the Belgrade-based API Bank is on the package's list; details are in our earlier report on [how API Bank ended up in the EU's 22nd sanctions package](/en/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/).",
+"## Why the decision was delayed",
+"The package had been expected to be formally adopted at the ministers' meeting on 14 December, but it is instead being submitted to a written vote with a deadline of 17 December, The Kyiv Independent writes. The reason for the delay is unclear: one EU official put it down to a bureaucratic snag in preparing the text in all EU languages, while another said it is being held back for the EU leaders' summit on 17 December.",
+"According to European Pravda, an EU official said the package will most likely be formally adopted and published on the morning of Thursday, 17 December, and that no further changes will be made to its text. Before that, EU ambassadors agreed on the contents of the package on 11 December.",
+"## What the package covers",
+"According to The Kyiv Independent, the package focuses on Russia's participation in sports, visas for ex-combatants and cryptocurrency, including the use of Kyrgyzstan to evade sanctions. The measures targeting banks and crypto platforms are understood to have been agreed without controversy.",
+"Plans to restrict tourist visas for Russian nationals, however, were watered down, which drew criticism from Denmark. Danish Foreign Minister Lars Løkke Rasmussen told journalists he is \"a bit disappointed\" and that \"it will be difficult to explain to the people.\" Denmark had earlier delayed agreement on the whole package over the watering down of the visa plans.",
+"Once the package enters into force, EU sanctions on Russia will be renewed every three years instead of every six months. The EU's top diplomat, Kaja Kallas, called it \"a clear signal to Russia that we are keeping the economic pressure.\"",
+"## What is known about API Bank",
+"The official list of the 22nd package has not been published yet, so the final listings can only be confirmed once it appears in the EU's Official Journal. According to RSE, three private Serbian companies are listed alongside API Bank, owned by Andrey Shlyakhovoy: SIK Inovacije, P.E.C.S. and GIGANT 2019. Under the European Commission's November proposal, the bank is grouped with financial institutions that provide payment or crypto-asset services and so help circumvent sanctions, while the three companies are described by the Commission as exporters of dual-use goods to Russia.",
+"On 11 December API Bank said it had received no official confirmation or decision on sanctions and that, as far as it knew, the list had not yet been formally adopted. The bank stressed that it operates under Serbian law and that its clients' security and trust remain its priority. Serbia has not joined EU sanctions on Russia.",
+"## What it means for people living in Serbia",
+"- If you have an account or card with API Bank, no sudden change is expected right now: the package has not been formally adopted and is not in force. The key date is now 17 December, when adoption and publication of the list are expected.",
+"- EU sanctions bind people and companies in the European Union. Inside Serbia the bank keeps working under Serbian rules, so the risks mainly concern transactions routed through EU banks: euro transfers, payments to European companies and money from European clients. Once the sanctions apply, such payments may be delayed or returned.",
+"- If you are paid from Europe, it makes sense to keep a back-up account at another Serbian bank in advance and give those details to your clients. Deposits in Serbian banks are insured by the Deposit Insurance Agency up to €50,000 per depositor.",
+"- After publication, check the final list in the EU's Official Journal and follow the bank's own announcements.",
+"- For anyone planning trips to the EU: according to The Kyiv Independent, the restrictions on tourist visas for Russian nationals were watered down, while the entry ban in the package targets ex-combatants. The exact wording will be known once the package is published.",
+"We are following the formal adoption of the package."
+]},
+"related": ["serbia-api-bank-eu-sanctions-22nd-package-december-2026", "serbia-bank-account-foreigners-2026", "serbia-cards-money-transfers-from-russia-2026", "serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026", "serbia-entry-rules-visa-free-by-citizenship-2026", "serbia-pausal-flat-rate-entrepreneur-tax-2026"],
+}
