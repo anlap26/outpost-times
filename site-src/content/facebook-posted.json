@@ -794,6 +794,12 @@
       "post_id": "122096107941579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-bunnings-second-data-breach-online-orders-phishing-warning-december-2026/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101782873579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-election-writ-returned-caretaker-government-december-2026/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1296,7 +1302,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
