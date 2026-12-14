@@ -524,6 +524,12 @@
       "post_id": "122100132909579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-tax-residency-irpf-carne-leao-2026/": {
+      "at": "2026-12-14T15:38:07Z",
+      "bucket": "backlog",
+      "post_id": "122102166999579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-vaccines-yellow-fever-travel-health-2026/": {
       "at": "2026-12-12T11:03:37Z",
       "bucket": "new",
@@ -1318,7 +1324,7 @@
       "news": 5
     },
     "2026-12-14": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0,
       "news": 14
     }
