@@ -110,6 +110,12 @@
       "post_id": "122095395507579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-ley-27831-private-property-law-evictions-expropriation-rural-land-foreigners-december-2026/": {
+      "at": "2026-12-14T16:43:12Z",
+      "bucket": "news",
+      "post_id": "122102230035579274",
+      "status": "sent"
+    },
     "/ru/argentina/argentina-milei-mercosur-will-not-break-up-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1332,7 +1338,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
