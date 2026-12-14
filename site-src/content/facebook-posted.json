@@ -170,6 +170,12 @@
       "post_id": "122095401903579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-local-elections-13-december-masis-abovyan-nairi-nor-hachn-results/": {
+      "at": "2026-12-14T07:32:52Z",
+      "bucket": "news",
+      "post_id": "122101771827579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-microbusiness-threshold-50-million-tax-code-amendments-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1272,7 +1278,7 @@
     "2026-12-14": {
       "backlog": 0,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
