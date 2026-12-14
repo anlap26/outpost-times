@@ -218,6 +218,12 @@
       "post_id": "122099049015579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-yerevan-gyumri-highway-talin-nine-crashes-28-vehicles-black-ice-december-2026/": {
+      "at": "2026-12-14T16:43:12Z",
+      "bucket": "news",
+      "post_id": "122102231643579274",
+      "status": "sent"
+    },
     "/ru/belize/belize-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1338,7 +1344,7 @@
     "2026-12-14": {
       "backlog": 2,
       "new": 0,
-      "news": 16
+      "news": 17
     }
   }
 }
