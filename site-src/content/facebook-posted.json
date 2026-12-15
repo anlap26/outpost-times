@@ -224,6 +224,12 @@
       "post_id": "122102231643579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-yerevan-power-outages-ena-limit-high-power-appliances-december-2026/": {
+      "at": "2026-12-15T05:26:39Z",
+      "bucket": "news",
+      "post_id": "122102717247579274",
+      "status": "sent"
+    },
     "/ru/belize/belize-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1375,6 +1381,11 @@
       "backlog": 3,
       "new": 0,
       "news": 21
+    },
+    "2026-12-15": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
