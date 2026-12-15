@@ -687,15 +687,16 @@ def build_home(l):
     pic = [a for a in news if _hm_img(a)]  # lead and latest strip need a photo
     lead = pic[0] if pic else None
     latest = [a for a in pic if a is not lead][:8]
-    shown = {a["slug"] for a in ([lead] if lead else []) + latest}
     # country blocks: world first, then the rest by the date of their newest news item
     def newest(c): return max([a["date"] for a in news if a["country"] == c] or ["0"])
     order = ["world"] + sorted([c for c in COUNTRIES if c != "world"], key=lambda c: newest(c), reverse=True)
     sections = []
     ld_items = ([lead] if lead else []) + latest
     for c in order:
-        pool = [a for a in arts if a["country"] == c and a["type"] in ("news", "guide") and a["slug"] not in shown]
-        pool = [a for a in pool if a["type"] == "news"] + [a for a in pool if a["type"] == "guide"]
+        # each block lists the country's newest items first (date desc; within a date ARTS order =
+        # news before guides, later additions first), even if they already appear in the latest strip
+        pool = [a for a in arts if a["country"] == c and a["type"] in ("news", "guide")]
+        pool.sort(key=lambda a: a["date"], reverse=True)
         pick = pool[:4]
         if not pick: continue
         ld_items += pick
