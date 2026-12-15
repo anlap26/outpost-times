@@ -1,5 +1,6 @@
 """Hero and in-body photos for the Serbia section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "rs-baric-church": ("Церковь Святого архангела Михаила в Бариче (архивное фото)", "The Church of St Michael the Archangel in Barič (library photo)"),
  "rs-belgrade-fair": ("Зал 1 Белградской ярмарки (архивное фото)", "Hall 1 of the Belgrade Fair (library photo)"),
  "rs-obrenovac": ("Главный перекрёсток улиц Любе Ненадовича и Воеводы Мишича в Обреновце", "The main crossroads of Ljube Nenadovića and Vojvode Mišića streets in Obrenovac"),
  "rs-belgrade": ("Крепость Калемегдан в Белграде", "Kalemegdan fortress in Belgrade"),

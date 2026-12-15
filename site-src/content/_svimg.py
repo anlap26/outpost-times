@@ -1,5 +1,6 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-panamericana": ("Панамериканское шоссе в Сан-Мартине, Сальвадор (архивное фото)", "The Pan-American Highway in San Martín, El Salvador (library photo)"),
  "sv-sunzal": ("Пальмы и волна на пляже Эль-Сунсаль у Пуэрто-де-Ла-Либертад", "Palms and a breaking wave at El Sunzal beach near Puerto de La Libertad"),
  "sv-hospital": ("Улица и машина скорой помощи у Национальной больницы Сан-Бартоло, Сальвадор", "Street with an ambulance outside San Bartolo National Hospital, El Salvador"),
  "sv-rosales": ("Фасад больницы Росалес в Сан-Сальвадоре", "The facade of Hospital Rosales in San Salvador"),
@@ -30,6 +31,7 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027": ("sv-panamericana", "sv-libertad", "sv-santaana"),
  "aguinaldo-deadline-20-december-2026-labour-ministry": ("sv-dollars", "sv-antiguo", "sv-escalon"),
  "strong-waves-rip-currents-14-16-december-2026-marn": ("sv-sunzal", "sv-tunco", "sv-libertad"),
  "entry-rules-visa-free-by-citizenship-2026": ("sv-airport", "sv-palacio", "sv-teatro"),

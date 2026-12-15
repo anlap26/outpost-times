@@ -723,3 +723,5 @@ from ._dec14 import BRAZIL as _BR14
 ARTICLES.insert(0, _BR14)
 from ._dec14_midday import BRAZIL as _BR14M
 ARTICLES.insert(0, _BR14M)
+from ._dec15 import BRAZIL as _BR15
+ARTICLES.insert(0, _BR15)

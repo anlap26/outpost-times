@@ -2926,5 +2926,53 @@
   "artist": "Jusujon1980",
   "page": "https://commons.wikimedia.org/wiki/File:Ruppur_Nuclear_Power_Plant_2024.jpg",
   "query": "Rooppur Nuclear Power Plant"
+ },
+ "ge-kutaisi-wizz": {
+  "file": "Kutaisi International Airport & Wizz Air Aircraft.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Giorgi Balakhadze",
+  "page": "https://commons.wikimedia.org/wiki/File:Kutaisi_International_Airport_&_Wizz_Air_Aircraft.jpg",
+  "query": "Wizz Air Kutaisi"
+ },
+ "am-hrazdan-gorge": {
+  "file": "Hrazdan gorge, Yerevan 12.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Violmsyan",
+  "page": "https://commons.wikimedia.org/wiki/File:Hrazdan_gorge,_Yerevan_12.jpg",
+  "query": "Hrazdan gorge Yerevan"
+ },
+ "rs-baric-church": {
+  "file": "Barič, Crkva svetog arhangela Mihaila, 15.JPG",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Mickey Mystique",
+  "page": "https://commons.wikimedia.org/wiki/File:Barič,_Crkva_svetog_arhangela_Mihaila,_15.JPG",
+  "query": "Baric Obrenovac"
+ },
+ "sv-panamericana": {
+  "file": "Carretera Panamericana El Salvador San Martin.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Ll1324",
+  "page": "https://commons.wikimedia.org/wiki/File:Carretera_Panamericana_El_Salvador_San_Martin.jpg",
+  "query": "Carretera Panamericana El Salvador"
+ },
+ "br-raoni": {
+  "file": "Raoni Metuktire in April 2015.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Senado Federal",
+  "page": "https://commons.wikimedia.org/wiki/File:Raoni_Metuktire_in_April_2015.jpg",
+  "query": "Raoni Metuktire"
+ },
+ "nz-eyrewell": {
+  "file": "Eyrewell Forest native forest restoration.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Mike Dickison (@adzebill)",
+  "page": "https://commons.wikimedia.org/wiki/File:Eyrewell_Forest_native_forest_restoration.jpg",
+  "query": "Eyrewell Forest"
  }
 }

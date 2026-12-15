@@ -496,3 +496,7 @@ IMG[_AM14["slug"]] = "am-abovyan"
 from ._dec14_eve import ARMENIA as _AM14E
 ARTICLES.insert(0, _AM14E)
 IMG[_AM14E["slug"]] = "am-winter-road"
+
+from ._dec15 import ARMENIA as _AM15
+ARTICLES.insert(0, _AM15)
+IMG[_AM15["slug"]] = "am-hrazdan-gorge"
