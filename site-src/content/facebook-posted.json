@@ -596,6 +596,12 @@
       "post_id": "122103048603579274",
       "status": "sent"
     },
+    "/ru/brazil/sao-paulo-living-guide-neighbourhoods-2026/": {
+      "at": "2026-12-15T15:25:49Z",
+      "bucket": "backlog",
+      "post_id": "122103205923579274",
+      "status": "sent"
+    },
     "/ru/cambodia/cambodia-air-cambodia-vladivostok-phnom-penh-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1437,7 +1443,7 @@
       "news": 21
     },
     "2026-12-15": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 7
     }
