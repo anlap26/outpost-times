@@ -626,6 +626,12 @@
       "post_id": "122096227755579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027/": {
+      "at": "2026-12-15T05:26:39Z",
+      "bucket": "news",
+      "post_id": "122102725335579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-idb-100-million-loan-new-300-bed-adult-hospital-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -1391,7 +1397,7 @@
     "2026-12-15": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
