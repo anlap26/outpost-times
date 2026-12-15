@@ -3,6 +3,7 @@ import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
  "ge-kutaisi-wizz": ("Самолёт Wizz Air в международном аэропорту Кутаиси (архивное фото)", "A Wizz Air aircraft at Kutaisi International Airport (library photo)"),
+ "am-central-bank": ("Здание Центрального банка Армении на улице Вазгена Саргсяна в Ереване", "The Central Bank of Armenia building on Vazgen Sargsyan Street in Yerevan"),
  "am-hrazdan-gorge": ("Разданское ущелье в Ереване, где находится Ереванская ГЭС (архивное фото)", "The Hrazdan Gorge in Yerevan, home to the Yerevan hydropower plant (library photo)"),
  "br-raoni": ("Касик Раони Метуктире в Сенате Бразилии, апрель 2015 года", "Chief Raoni Metuktire at the Brazilian Senate, April 2015"),
  "br-tramandai": ("Побережье Трамандаи в штате Риу-Гранди-ду-Сул (архивное фото)", "The coast at Tramandaí, Rio Grande do Sul (library photo)"),
