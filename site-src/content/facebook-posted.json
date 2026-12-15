@@ -860,6 +860,12 @@
       "post_id": "122101782873579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-canterbury-restricted-fire-season-eyrewell-forest-fire-december-2026/": {
+      "at": "2026-12-15T05:26:39Z",
+      "bucket": "news",
+      "post_id": "122102730447579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-election-writ-returned-caretaker-government-december-2026/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1403,7 +1409,7 @@
     "2026-12-15": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
