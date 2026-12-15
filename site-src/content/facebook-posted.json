@@ -578,6 +578,12 @@
       "post_id": "122102832009579274",
       "status": "sent"
     },
+    "/ru/brazil/florianopolis-living-guide-2026/": {
+      "at": "2026-12-15T08:52:55Z",
+      "bucket": "backlog",
+      "post_id": "122102880087579274",
+      "status": "sent"
+    },
     "/ru/cambodia/cambodia-air-cambodia-vladivostok-phnom-penh-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1419,7 +1425,7 @@
       "news": 21
     },
     "2026-12-15": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0,
       "news": 6
     }
