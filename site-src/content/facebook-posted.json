@@ -146,6 +146,12 @@
       "post_id": "122099349657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-central-bank-refinancing-rate-7-25-percent-december-2026/": {
+      "at": "2026-12-15T10:08:43Z",
+      "bucket": "news",
+      "post_id": "122102943633579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-child-car-seat-fine-40000-drams-parking-fines-december-2026/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "news",
@@ -1427,7 +1433,7 @@
     "2026-12-15": {
       "backlog": 2,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
