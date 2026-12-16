@@ -656,6 +656,12 @@
       "post_id": "122098285113579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-money-cards-russians-mir-unionpay-vtb-qr-2026/": {
+      "at": "2026-12-16T18:44:51Z",
+      "bucket": "backlog",
+      "post_id": "122104400775579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-visa-fee-33-dollars-digital-qr-airports-2027/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1508,7 +1514,7 @@
       "news": 7
     },
     "2026-12-16": {
-      "backlog": 4,
+      "backlog": 5,
       "new": 0,
       "news": 6
     }
