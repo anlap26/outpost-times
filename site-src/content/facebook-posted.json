@@ -746,6 +746,12 @@
       "post_id": "122100133341579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-crypto-exchange-unregistered-tbilisi-batumi-three-detained-december-2026/": {
+      "at": "2026-12-16T04:03:53Z",
+      "bucket": "news",
+      "post_id": "122103722559579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1474,7 +1480,7 @@
     "2026-12-16": {
       "backlog": 1,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
