@@ -1088,6 +1088,12 @@
       "post_id": "122100213735579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-electricity-price-increase-21-8-percent-eps-request-minister-against-december-2026/": {
+      "at": "2026-12-16T04:03:53Z",
+      "bucket": "news",
+      "post_id": "122103725445579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-explosion-baric-death-toll-11-kragujevac-fire-december-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1486,7 +1492,7 @@
     "2026-12-16": {
       "backlog": 1,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
