@@ -614,6 +614,12 @@
       "post_id": "122098204017579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-citizenship-investment-naturalisation-2026/": {
+      "at": "2026-12-16T03:44:52Z",
+      "bucket": "backlog",
+      "post_id": "122103706137579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-landing-fee-exemption-extended-2028-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1446,6 +1452,10 @@
       "backlog": 4,
       "new": 0,
       "news": 7
+    },
+    "2026-12-16": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
