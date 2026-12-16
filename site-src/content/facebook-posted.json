@@ -638,6 +638,12 @@
       "post_id": "122103816591579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-embassies-visa-moscow-kyiv-how-to-apply-2026/": {
+      "at": "2026-12-16T07:42:10Z",
+      "bucket": "backlog",
+      "post_id": "122103860157579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-landing-fee-exemption-extended-2028-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1496,7 +1502,7 @@
       "news": 7
     },
     "2026-12-16": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 6
     }
