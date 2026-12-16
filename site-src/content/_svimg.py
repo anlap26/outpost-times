@@ -1,5 +1,6 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-army-patrol": ("Патруль армии Сальвадора на шоссе в Санта-Текле (архивное фото, 2022)", "A Salvadoran Army patrol on a highway in Santa Tecla (library photo, 2022)"),
  "sv-panamericana": ("Панамериканское шоссе в Сан-Мартине, Сальвадор (архивное фото)", "The Pan-American Highway in San Martín, El Salvador (library photo)"),
  "sv-sunzal": ("Пальмы и волна на пляже Эль-Сунсаль у Пуэрто-де-Ла-Либертад", "Palms and a breaking wave at El Sunzal beach near Puerto de La Libertad"),
  "sv-hospital": ("Улица и машина скорой помощи у Национальной больницы Сан-Бартоло, Сальвадор", "Street with an ambulance outside San Bartolo National Hospital, El Salvador"),
@@ -31,6 +32,7 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "three-soldiers-killed-haiti-gang-clash-december-2026": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
  "free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027": ("sv-panamericana", "sv-libertad", "sv-santaana"),
  "aguinaldo-deadline-20-december-2026-labour-ministry": ("sv-dollars", "sv-antiguo", "sv-escalon"),
  "strong-waves-rip-currents-14-16-december-2026-marn": ("sv-sunzal", "sv-tunco", "sv-libertad"),

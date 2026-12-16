@@ -504,3 +504,7 @@ IMG[_AM15["slug"]] = "am-hrazdan-gorge"
 from ._dec15_midday import ARMENIA as _AM15M
 ARTICLES.insert(0, _AM15M)
 IMG[_AM15M["slug"]] = "am-central-bank"
+
+from ._dec16 import ARMENIA as _AM16
+ARTICLES.insert(0, _AM16)
+IMG[_AM16["slug"]] = "am-meghri"

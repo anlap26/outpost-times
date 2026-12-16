@@ -447,5 +447,8 @@ ARTICLES.insert(0, _SV14)
 from ._dec15 import EL_SALVADOR as _SV15
 ARTICLES.insert(0, _SV15)
 
+from ._dec16 import EL_SALVADOR as _SV16
+ARTICLES.insert(0, _SV16)
+
 from content import _svimg
 IMG = _svimg.wire(ARTICLES)

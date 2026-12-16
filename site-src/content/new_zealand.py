@@ -588,3 +588,7 @@ IMG[_NZ14E["slug"]] = "nz-fire-engine"
 from ._dec15 import NZ as _NZ15
 ARTICLES.insert(0, _NZ15)
 IMG[_NZ15["slug"]] = "nz-eyrewell"
+
+from ._dec16 import NZ as _NZ16
+ARTICLES.insert(0, _NZ16)
+IMG[_NZ16["slug"]] = "nz-pike-river-road"

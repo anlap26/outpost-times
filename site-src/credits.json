@@ -2982,5 +2982,45 @@
   "artist": "Armenian World",
   "page": "https://commons.wikimedia.org/wiki/File:Central_bank_of_Armenia,_Vazgen_Sargsyan_6.jpg",
   "query": "Central Bank of Armenia"
+ },
+ "ge-crypto-atm": {
+  "file": "Bitcoin ATM Prague.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Perituss",
+  "page": "https://commons.wikimedia.org/wiki/File:Bitcoin_ATM_Prague.jpg",
+  "query": "Bitcoin ATM"
+ },
+ "am-meghri": {
+  "file": "Meghri.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "unbdaveable",
+  "page": "https://commons.wikimedia.org/wiki/File:Meghri.jpg",
+  "query": "Meghri"
+ },
+ "sv-army-patrol": {
+  "file": "Salvadoran Army patrol in Santa Tecla, El Salvador (July 2022).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "PizzaKing13",
+  "page": "https://commons.wikimedia.org/wiki/File:Salvadoran_Army_patrol_in_Santa_Tecla,_El_Salvador_(July_2022).jpg",
+  "query": "Salvadoran Army"
+ },
+ "nz-pike-river-road": {
+  "file": "Stand With Pike campaign occupation on the access road to Pike River Mine October 2016.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tony Sutorius",
+  "page": "https://commons.wikimedia.org/wiki/File:Stand_With_Pike_campaign_occupation_on_the_access_road_to_Pike_River_Mine_October_2016.jpg",
+  "query": "Pike River mine"
+ },
+ "rs-eps-sign": {
+  "file": "The Electricity Power Company's sign \"Elektroprivreda Srbije\" in the town hal house at village of Pecenjevce (Pečenjevce) in Serbia 2010-06-30 - panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Gagarinone",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Electricity_Power_Company's_sign_\"Elektroprivreda_Srbije\"_in_the_town_hal_house_at_village_of_Pecenjevce_(Pečenjevce)_in_Serbia_2010-06-30_-_panoramio.jpg",
+  "query": "Elektroprivreda Srbije"
  }
 }

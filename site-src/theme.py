@@ -2,6 +2,8 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "ge-crypto-atm": ("Криптовалютный банкомат (иллюстрация, архивное фото)", "A cryptocurrency ATM (illustration, library photo)"),
+ "am-meghri": ("Мегри в Сюникской области Армении (архивное фото)", "Meghri in Armenia's Syunik province (library photo)"),
  "ge-kutaisi-wizz": ("Самолёт Wizz Air в международном аэропорту Кутаиси (архивное фото)", "A Wizz Air aircraft at Kutaisi International Airport (library photo)"),
  "am-central-bank": ("Здание Центрального банка Армении на улице Вазгена Саргсяна в Ереване", "The Central Bank of Armenia building on Vazgen Sargsyan Street in Yerevan"),
  "am-hrazdan-gorge": ("Разданское ущелье в Ереване, где находится Ереванская ГЭС (архивное фото)", "The Hrazdan Gorge in Yerevan, home to the Yerevan hydropower plant (library photo)"),
@@ -94,6 +96,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-5x2-work-schedule-starts-16-december-42-hour-week-stf-rules-2026": "br-metro-rush",
  "brazil-raoni-dies-94-three-days-official-mourning-december-2026": "br-raoni",
  "brazil-shipwreck-alalunga-v-15-fishermen-missing-tramandai-december-2026": "br-tramandai",
  "brazil-sao-paulo-25-de-marco-fire-seven-storey-commercial-building-december-2026": "br-25-marco",
