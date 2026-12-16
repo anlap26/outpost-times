@@ -272,6 +272,12 @@
       "post_id": "122101754349579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-5x2-work-schedule-starts-16-december-42-hour-week-stf-rules-2026/": {
+      "at": "2026-12-16T04:03:53Z",
+      "bucket": "news",
+      "post_id": "122103717519579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-amazon-fires-smoke-santarem-emergency-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -1462,7 +1468,7 @@
     "2026-12-16": {
       "backlog": 1,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
