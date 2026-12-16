@@ -974,6 +974,12 @@
       "post_id": "122095421265579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-pike-river-29-manslaughter-charges-man-arrested-overseas-december-2026/": {
+      "at": "2026-12-16T04:03:53Z",
+      "bucket": "news",
+      "post_id": "122103724029579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-public-holidays-2027-dates-annual-leave/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1480,7 +1486,7 @@
     "2026-12-16": {
       "backlog": 1,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
