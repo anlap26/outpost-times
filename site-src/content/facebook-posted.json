@@ -218,6 +218,12 @@
       "post_id": "122095404327579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-tripp-route-declaration-miami-turkey-joins-syunik-december-2026/": {
+      "at": "2026-12-16T04:03:53Z",
+      "bucket": "news",
+      "post_id": "122103716553579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-universal-health-insurance-expansion-family-2027/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1455,7 +1461,8 @@
     },
     "2026-12-16": {
       "backlog": 1,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
