@@ -20,6 +20,8 @@ from content import guides_dec11_za, guides_dec11_br, guides_dec11_ar, links_dec
 GUIDE_MODS += [guides_dec11_za, guides_dec11_br, guides_dec11_ar]
 from content import guides_dec12_ot, links_dec12  # search-demand guides, 12 Dec 2026 (Nedbank, Standard Bank, Serbia digital nomad)
 GUIDE_MODS += [guides_dec12_ot]
+from content import guides_dec17_ot  # practical guides, 17 Dec 2026 (El Salvador pharmacies and driving licence, NZ pharmacies)
+GUIDE_MODS += [guides_dec17_ot]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
