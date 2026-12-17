@@ -746,6 +746,12 @@
       "post_id": "122099365491579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-rentista-residency-90-day-rule-guide/": {
+      "at": "2026-12-17T08:59:56Z",
+      "bucket": "backlog",
+      "post_id": "122105000871579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-strong-waves-rip-currents-14-16-december-2026-marn/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1543,7 +1549,7 @@
       "news": 6
     },
     "2026-12-17": {
-      "backlog": 4,
+      "backlog": 5,
       "new": 0
     }
   }
