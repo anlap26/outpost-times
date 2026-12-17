@@ -674,6 +674,12 @@
       "post_id": "122104664733579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-safety-best-places-hurghada-sharm-cairo-2026/": {
+      "at": "2026-12-17T02:54:16Z",
+      "bucket": "backlog",
+      "post_id": "122104733391579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-visa-fee-33-dollars-digital-qr-airports-2027/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1531,7 +1537,7 @@
       "news": 6
     },
     "2026-12-17": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0
     }
   }
