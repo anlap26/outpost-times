@@ -680,6 +680,12 @@
       "post_id": "122104733391579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-supermarkets-cairo-hurghada-carrefour-delivery-2026/": {
+      "at": "2026-12-17T07:17:27Z",
+      "bucket": "backlog",
+      "post_id": "122104926405579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-visa-fee-33-dollars-digital-qr-airports-2027/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1537,7 +1543,7 @@
       "news": 6
     },
     "2026-12-17": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0
     }
   }
