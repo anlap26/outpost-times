@@ -170,6 +170,12 @@
       "post_id": "122096117445579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-france-recognizes-new-biometric-passports-visa-applications-december-2026/": {
+      "at": "2026-12-17T18:26:52Z",
+      "bucket": "news",
+      "post_id": "122105518293579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-imei-phone-registration-bill-first-reading-july-2027/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1568,7 +1574,8 @@
     },
     "2026-12-17": {
       "backlog": 5,
-      "new": 3
+      "new": 3,
+      "news": 1
     }
   }
 }
