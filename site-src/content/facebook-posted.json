@@ -1040,6 +1040,12 @@
       "post_id": "122095421265579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-pharmacies-prescription-costs-after-hours-2026/": {
+      "at": "2026-12-17T17:49:43Z",
+      "bucket": "new",
+      "post_id": "122105493579579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-pike-river-29-manslaughter-charges-man-arrested-overseas-december-2026/": {
       "at": "2026-12-16T04:03:53Z",
       "bucket": "news",
@@ -1562,7 +1568,7 @@
     },
     "2026-12-17": {
       "backlog": 5,
-      "new": 2
+      "new": 3
     }
   }
 }
