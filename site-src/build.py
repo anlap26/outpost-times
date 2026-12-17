@@ -678,6 +678,7 @@ def hm_telegram(l):
     h = "Telegram-каналы Outpost Times" if l == "ru" else "Outpost Times on Telegram"
     return f'<aside class="hm-tg" aria-label="Telegram"><h2>{h}</h2><ul>{"".join(items)}</ul></aside>'
 
+import noindex_cleanup
 def build_home(l):
     t = T[l]; path = f"/{l}/"
     intro = ("Главные мировые новости: коротко, по делу и всегда с источниками. Отдельные разделы — ЮАР и Африка с фокусом на Кейптауне, а также Бразилия, Сальвадор и Сербия."
@@ -711,7 +712,7 @@ def build_home(l):
     latest_html = (f'<section class="hm-sec" aria-label="{t["latest"]}"><div class="hm-h"><h2>{t["latest"]}</h2><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></div>'
                    f'<div class="hm-g hm-latest">{"".join(hm_card(a, l) for a in latest)}</div></section>') if latest else ""
     body = (f'<div class="hm"><h1 class="sr">{E(home_title)} — {E(brand(l))}</h1>{hm_lead(lead, l) if lead else ""}{latest_html}'
-            f'{"".join(sections[:2])}{special_block(l)}{"".join(sections[2:])}{hm_telegram(l)}{qa_html}</div>')
+            f'{"".join(sections[:2])}{special_block(l)}{"".join(sections[2:])}{hm_telegram(l)}{qa_html}{noindex_cleanup.home_core_guides_block(sys.modules[__name__], l)}</div>')
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
           "publisher": {"@id": url("/#org")}, "description": intro},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(ld_items)]}]
@@ -1411,6 +1412,10 @@ def main():
         write(f'/sitemap-{s_}.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in cp) + '</urlset>')
     rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\n" + "".join(f"Sitemap: {url(f'/sitemap-{s_}.xml')}\n" for s_ in sec)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)
+    # 17 Dec 2026 cleanup: noindex weak mass-generated pages and keep every noindex page out of all sitemaps.
+    import noindex_cleanup
+    noindex_cleanup.apply_noindex(OUT)
+    noindex_cleanup.drop_noindex_from_sitemaps(OUT)
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))
 
