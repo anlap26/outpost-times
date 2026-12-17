@@ -722,6 +722,12 @@
       "post_id": "122096227755579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-foreign-driving-licence-90-days-homologation-2026/": {
+      "at": "2026-12-17T17:49:43Z",
+      "bucket": "new",
+      "post_id": "122105488101579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027/": {
       "at": "2026-12-15T05:26:39Z",
       "bucket": "news",
@@ -1550,7 +1556,7 @@
     },
     "2026-12-17": {
       "backlog": 5,
-      "new": 0
+      "new": 1
     }
   }
 }
