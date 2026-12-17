@@ -746,6 +746,12 @@
       "post_id": "122098008969579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-pharmacies-prescriptions-24-hour-delivery-2026/": {
+      "at": "2026-12-17T17:49:43Z",
+      "bucket": "new",
+      "post_id": "122105491479579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-presidential-candidates-2027-five-tickets-registered-tse/": {
       "at": "2026-12-11T07:11:06Z",
       "bucket": "news",
@@ -1556,7 +1562,7 @@
     },
     "2026-12-17": {
       "backlog": 5,
-      "new": 1
+      "new": 2
     }
   }
 }
