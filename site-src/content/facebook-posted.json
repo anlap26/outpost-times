@@ -1244,6 +1244,12 @@
       "post_id": "122098077927579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-obrenovac-tap-water-safe-again-baric-eu-60-million-who-advice-december-2026/": {
+      "at": "2026-12-17T19:44:53Z",
+      "bucket": "news",
+      "post_id": "122105569983579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-presidential-candidates-deadline-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1605,7 +1611,7 @@
     "2026-12-17": {
       "backlog": 5,
       "new": 3,
-      "news": 6
+      "news": 7
     }
   }
 }
