@@ -668,6 +668,12 @@
       "post_id": "122104586067579274",
       "status": "sent"
     },
+    "/ru/egypt/egypt-residence-permit-property-work-how-to-stay-2026/": {
+      "at": "2026-12-17T00:56:32Z",
+      "bucket": "backlog",
+      "post_id": "122104664733579274",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-visa-fee-33-dollars-digital-qr-airports-2027/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -1525,7 +1531,7 @@
       "news": 6
     },
     "2026-12-17": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
