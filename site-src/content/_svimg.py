@@ -32,6 +32,7 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "bukele-one-million-fund-families-soldiers-killed-haiti-december-2026": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
  "three-soldiers-killed-haiti-gang-clash-december-2026": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
  "free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027": ("sv-panamericana", "sv-libertad", "sv-santaana"),
  "aguinaldo-deadline-20-december-2026-labour-ministry": ("sv-dollars", "sv-antiguo", "sv-escalon"),

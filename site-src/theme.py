@@ -96,6 +96,7 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-alalunga-v-shipwreck-search-15-missing-suspended-navy-december-2026": "br-tramandai",
  "brazil-5x2-work-schedule-starts-16-december-42-hour-week-stf-rules-2026": "br-metro-rush",
  "brazil-raoni-dies-94-three-days-official-mourning-december-2026": "br-raoni",
  "brazil-shipwreck-alalunga-v-15-fishermen-missing-tramandai-december-2026": "br-tramandai",

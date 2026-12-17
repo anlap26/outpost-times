@@ -3022,5 +3022,21 @@
   "artist": "Gagarinone",
   "page": "https://commons.wikimedia.org/wiki/File:The_Electricity_Power_Company's_sign_\"Elektroprivreda_Srbije\"_in_the_town_hal_house_at_village_of_Pecenjevce_(Pečenjevce)_in_Serbia_2010-06-30_-_panoramio.jpg",
   "query": "Elektroprivreda Srbije"
+ },
+ "nz-maunganui-mount": {
+  "file": "Mount Maunganui 25.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Schwede66",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Maunganui_25.jpg",
+  "query": "Mount Maunganui"
+ },
+ "rs-baric-street": {
+  "file": "Barič, Ulica, 02.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dungodung",
+  "page": "https://commons.wikimedia.org/wiki/File:Barič,_Ulica,_02.jpg",
+  "query": "Barič street"
  }
 }
