@@ -1244,6 +1244,12 @@
       "post_id": "122096118663579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-api-bank-eu-22nd-sanctions-effective-18-december-transition-7-january-2027/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105941071579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-api-bank-eu-sanctions-22nd-package-december-2026/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "news",
@@ -1706,7 +1712,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
