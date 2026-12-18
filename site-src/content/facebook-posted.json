@@ -200,6 +200,12 @@
       "post_id": "122101771827579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-lpg-gas-market-risks-russia-export-ban-iran-imports-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105935701579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-microbusiness-threshold-50-million-tax-code-amendments-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1688,7 +1694,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
