@@ -1058,6 +1058,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-gdp-grows-0-3-percent-september-quarter-2026/": {
+      "at": "2026-12-18T03:35:43Z",
+      "bucket": "news",
+      "post_id": "122105922147579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-hamilton-glenview-house-fire-child-two-adults-killed-kainga-ora-december-2026/": {
       "at": "2026-12-14T16:43:12Z",
       "bucket": "news",
@@ -1646,7 +1652,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
