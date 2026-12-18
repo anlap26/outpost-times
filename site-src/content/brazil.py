@@ -729,3 +729,151 @@ from ._dec16 import BRAZIL as _BR16
 ARTICLES.insert(0, _BR16)
 from ._dec17 import BRAZIL as _BR17
 ARTICLES.insert(0, _BR17)
+
+ARTICLES[0:0] = [
+{
+"slug": "brazil-central-bank-2027-gdp-0-7-inflation-above-target-december-2026",
+"country": "brazil", "type": "news", "date": "2026-12-18",
+"sources": [
+    ("Agência Brasil: BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027 (17 Dec 2026)", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"),
+],
+"ru": {
+"title": "Прогноз ЦБ Бразилии на 2027 год: рост ВВП урезан вдвое до 0,7%, инфляция выше цели до 2028-го",
+"desc": "Центральный банк Бразилии снизил прогноз роста ВВП на 2027 год с 1,4% до 0,7% и ждёт инфляцию IPCA 5,5% в 2026-м и 5,1% в 2027-м. Что это значит для цен, кредитов и доходов в Бразилии.",
+"keywords": "прогноз ЦБ Бразилии 2027, экономика Бразилии 2027, инфляция в Бразилии IPCA 2026 2027, курс доллара к реалу Бразилия, Banco Central Relatório de Política Monetária, цены в Бразилии 2027, новости Бразилии",
+"body": [
+"Центральный банк Бразилии (Banco Central) в четверг, 17 декабря, опубликовал последний в году Отчёт о денежно-кредитной политике (Relatório de Política Monetária) и вдвое снизил прогноз роста экономики на 2027 год — с 1,4% до 0,7%. Оценка роста ВВП за 2026 год также пересмотрена вниз, с 1,8% до 1,7%, после того как в третьем квартале экономика сократилась на 0,4% (в первом квартале рост составлял 1%, во втором — 0,3%).",
+"## Замедление по всем основным секторам",
+"По данным Agência Brasil, регулятор ухудшил ожидания для всех трёх ключевых секторов экономики в 2027 году. Прогноз по промышленности снижен с 1,3% до 0,9%, по сфере услуг — с 1,5% до 0,8%, а в сельском хозяйстве вместо роста на 0,5% теперь ожидается стагнация. Прогноз роста потребления домохозяйств также урезан вдвое — с 1,4% до 0,7%, а по инвестициям — с 1,5% до 0,5%. В ЦБ объясняют это высокими процентными ставками, сдержанным кредитованием и слабым финишем 2026 года, который снижает стартовую базу следующего года.",
+"## Инфляция выше 4,5% ещё больше года",
+"Несмотря на замедление экономики, ЦБ повысил прогноз инфляции (индекс IPCA): в базовом сценарии цены вырастут на 5,5% по итогам 2026 года и на 5,1% в 2027-м. Оба показателя выше верхней границы целевого коридора Национального валютного совета (CMN) — цель составляет 3% с допуском от 1,5% до 4,5%. По расчётам регулятора, инфляция вернётся в целевой коридор только в первом квартале 2028 года, а прогноз на второй квартал 2028-го повышен с 3,1% до 3,6%.",
+"Уже в ноябре годовая инфляция IPCA достигла 4,82%, оказавшись выше потолка третий месяц подряд — в первую очередь из-за удорожания продуктов питания. При непрерывном режиме таргетирования, действующем с января 2025 года, нарушение цели фиксируется после шести месяцев подряд вне коридора. Среди главных факторов ценового давления ЦБ называет ослабление реала (расчётный курс доллара в отчёте вырос с R$5,15 в сентябре до R$5,70 в декабре), ухудшение инфляционных ожиданий, возможные последствия Эль-Ниньо и сокращение рабочей недели.",
+"## Что это значит для живущих в Бразилии",
+"Для повседневного бюджета прогноз ЦБ означает два практических последствия. Во-первых, быстрое снижение цен на продукты, аренду и услуги в 2027 году маловероятно: инфляция выше 5% будет напрямую закладываться в ежегодную индексацию договоров аренды и медицинских страховок, а дорогой доллар продолжит давить на стоимость импортной техники, лекарств и авиабилетов. Во-вторых, высокие процентные ставки сохранятся дольше: кредиты, рассрочка по картам и ипотека останутся дорогими, зато доходность консервативных инструментов вроде Tesouro Selic и банковских CDB с привязкой к CDI продолжит обгонять инфляцию. Тем, кто получает доход в долларах или евро, курс около R$5,70 частично компенсирует рост цен в реалах, но при планировании расходов на 2027 год лучше закладывать запас не меньше 5–6%."
+]},
+"en": {
+"title": "Brazil Central Bank cuts 2027 GDP forecast to 0.7%, sees inflation above 5% through 2027",
+"desc": "Brazil's Central Bank halved its 2027 GDP growth forecast to 0.7% and projects IPCA inflation at 5.5% in 2026 and 5.1% in 2027. What higher rates and a weaker real mean for living costs in Brazil.",
+"keywords": "Brazil Central Bank 2027 forecast, Brazil inflation IPCA 2026 2027, Brazil GDP growth 2027, Brazilian real dollar exchange rate, Banco Central Monetary Policy Report, cost of living Brazil 2027",
+"body": [
+"Brazil's Central Bank (Banco Central) published its final Monetary Policy Report of the year on Thursday, 17 December, halving its 2027 GDP growth forecast from 1.4% to 0.7%. The institution also trimmed its 2026 expansion estimate from 1.8% to 1.7% after the economy contracted 0.4% in the third quarter, following growth of 1% in the first quarter and 0.3% in the second.",
+"## Slower growth across industry, services and consumption",
+"According to Agência Brasil, the Central Bank lowered its 2027 outlook for all three major sectors. Industry growth was cut from 1.3% to 0.9%, services from 1.5% to 0.8%, and agriculture from 0.5% expansion to flat. Household consumption growth for 2027 was also halved from 1.4% to 0.7%, while investment growth dropped from 1.5% to 0.5%. Policymakers cited restrictive financial conditions, slower credit expansion and weaker economic momentum in the second half of 2026, which leaves a lower statistical carryover entering next year.",
+"## Inflation above the 4.5% ceiling until 2028",
+"Even with softer growth, the Central Bank raised its inflation projections. In its reference scenario, the official IPCA consumer price index is forecast to end 2026 at 5.5% and 2027 at 5.1% — both above the 4.5% upper tolerance limit set by the National Monetary Council (3% target with a 1.5 percentage-point band). The bank now expects inflation to return inside the tolerance range only in the first quarter of 2028, and lifted its forecast for the second quarter of 2028 from 3.1% to 3.6%.",
+"In November, 12-month IPCA inflation reached 4.82%, sitting above the 4.5% ceiling for a third straight month, pushed mainly by food prices. Under the continuous target framework in place since January 2025, six consecutive months outside the band constitute a formal breach. The bank attributed the higher outlook to a weaker real — its reference dollar rate rose from R$5.15 in September's report to R$5.70 in December — higher inflation expectations, potential El Niño weather effects and the shorter workweek.",
+"## What it means for people living in Brazil",
+"For residents managing day-to-day costs in Brazil, the report signals sticky prices and high interest rates well into 2027. Inflation above 5% feeds directly into annual rent adjustments, private health plan renewals and supermarket bills, while a dollar near R$5.70 keeps imported electronics, flights and certain medicines expensive. Borrowing through mortgages, car loans or credit-card instalments will remain costly, whereas conservative local savings such as Tesouro Selic or CDI-linked bank CDBs continue to pay strong real yields. Residents earning in dollars or euros get a partial buffer from the exchange rate, but anyone budgeting in reais for 2027 should build in at least a 5–6% price cushion."
+]},
+"related": ["brazil-cost-of-living-rent-by-city-2026", "brazil-supermarkets-feiras-food-prices-2026", "brazil-money-transfers-cards-cash-iof-2026", "brazil-banks-for-foreigners-nubank-inter-c6-2026", "brazil-tax-residency-irpf-carne-leao-2026"]
+},
+{
+"slug": "brazil-sao-paulo-viamobilidade-intervention-lines-8-9-180-days-2026",
+"country": "brazil", "type": "news", "date": "2026-12-18",
+"sources": [
+    ("g1 SP: Entenda o que acontece com as linhas 8-Diamante e 9-Esmeralda após intervenção do governo de SP (18 Dec 2026)", "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/entenda-o-que-acontece-com-as-linhas-8-diamante-e-9-esmeralda-apos-intervencao-do-governo-de-sp.ghtml"),
+],
+"ru": {
+"title": "Линии 8-Diamante и 9-Esmeralda в Сан-Паулу: власти штата ввели госуправление в ViaMobilidade на 180 дней",
+"desc": "Правительство штата Сан-Паулу отстранило руководство ViaMobilidade на срок до 180 дней после серии сбоев на линиях 8 и 9. Как будут ходить поезда и может ли CPTM вернуть ветки.",
+"keywords": "линия 8 Diamante Сан-Паулу, линия 9 Esmeralda Сан-Паулу, ViaMobilidade интервенция, транспорт Сан-Паулу 2026, CPTM Сан-Паулу поезда, сбои поездов Сан-Паулу, новости Бразилии",
+"body": [
+"Правительство штата Сан-Паулу официально ввело временное государственное управление в компании ViaMobilidade, обслуживающей пригородные железнодорожные линии 8-Diamante и 9-Esmeralda. Указ губернатора Тарсизиу ди Фрейтаса был опубликован в среду, 16 декабря, и рассчитан на срок до 180 дней без возможности продления, сообщает g1.",
+"## Что меняется в управлении и финансах компании",
+"Указ отстраняет действующую дирекцию и совет директоров концессионера и передаёт управление представителю штата. Интервентором назначен президент государственной компании CPTM Мишел Сотелу Серкейра. На время интервенции он получает полный контроль над банковскими счетами, тарифной выручкой, контрактами и персоналом ViaMobilidade, чтобы направлять доступные ресурсы на устранение неисправностей.",
+"Одновременно компании запрещено распределять дивиденды, проценты на собственный капитал и любые другие выплаты акционерам. При этом, как уточняет g1, CPTM не забирает движение поездов немедленно: повседневная эксплуатация линий 8 и 9 на протяжении 180 дней остаётся за персоналом ViaMobilidade под внешним руководством штата. По итогам полугода интервентор представит отчёт с рекомендацией — вернуть управление концессионеру или запустить процедуру расторжения контракта, после чего обе ветки вернутся в CPTM.",
+"## Почему власти пошли на крайнюю меру",
+"Поводом для вмешательства стали два дня подряд крупных сбоев — в понедельник, 14 декабря, и во вторник, 15 декабря. Остановки составов привели к переполненным платформам, многочасовому ожиданию и стихийным протестам пассажиров. По данным транспортного регулятора штата Artesp, только за 2026 год в адрес ViaMobilidade было выписано 108 официальных уведомлений о нарушениях.",
+"## Что это значит для живущих в Бразилии",
+"Для жителей Сан-Паулу, особенно тех, кто ездит по западной и южной части города через станции Пиньейрус, Вила-Олимпия, Беррини, Морумби, Санту-Амару или Озаску, линии 8 и 9 остаются критически важной связкой с метро. В ближайшие месяцы поезда продолжат ходить по обычному расписанию и с прежними тарифами, пересадки на метро не меняются. Однако мгновенного исчезновения задержек ждать не стоит: внешний управляющий займётся аудитом техники, энергоснабжения и контрактов на обслуживание. Если у вас важная встреча или рейс в Конгоньяс, разумно закладывать дополнительное время и проверять статус линий 8 и 9 в приложениях перед выходом, держа в запасе альтернативный маршрут на метро или такси."
+]},
+"en": {
+"title": "São Paulo intervenes in ViaMobilidade rail Lines 8-Diamante and 9-Esmeralda for up to 180 days",
+"desc": "São Paulo state removed ViaMobilidade's board for up to 180 days after repeated train failures on Lines 8 and 9. What happens to daily rail service and whether CPTM could take back the lines.",
+"keywords": "São Paulo Line 8 Diamante, Line 9 Esmeralda São Paulo, ViaMobilidade intervention 2026, CPTM São Paulo trains, São Paulo commuter rail delays, public transport São Paulo",
+"body": [
+"The São Paulo state government has formally intervened in ViaMobilidade, the private concessionaire operating commuter rail Lines 8-Diamante and 9-Esmeralda. Signed by Governor Tarcísio de Freitas and published on Wednesday, 16 December, the decree imposes state administration for up to 180 days with no extension allowed, according to g1.",
+"## Board removed, dividends frozen, trains keep running",
+"The decree suspends ViaMobilidade's executive directors and Board of Directors and hands temporary management to a state-appointed interventor: Michael Sotelo Cerqueira, president of state rail operator CPTM. He now has authority over the concessionaire's bank accounts, fare revenues, supplier contracts and staff, with a mandate to direct available funds toward operational fixes.",
+"During the intervention, ViaMobilidade is barred from paying dividends, interest on equity or any other shareholder payouts. State officials stressed that CPTM is not immediately taking over train operations: ViaMobilidade's workforce continues running daily service on Lines 8 and 9 under the interventor's oversight. At the end of the 180-day period, the interventor will submit a report recommending either returning control to ViaMobilidade or opening proceedings to terminate the concession contract, which would hand both lines back to CPTM.",
+"## 108 regulator notices in 2026",
+"The intervention was announced on Tuesday, 15 December, after back-to-back breakdowns on Monday and Tuesday left platforms dangerously crowded, caused hours-long waits and sparked passenger protests. State transport regulator Artesp has already issued 108 formal violation notices against ViaMobilidade in 2026 alone.",
+"## What it means for people living in Brazil",
+"Lines 8 and 9 are vital corridors for São Paulo residents commuting through Pinheiros, Vila Olímpia, Berrini, Morumbi, Santo Amaro and Osasco, with key transfers to the metro. Fares, tickets and regular timetables remain unchanged while the intervention runs, so commuters do not need new cards or apps. Still, reliability is unlikely to improve overnight while maintenance contracts and electrical systems are audited. Anyone heading to work, business districts along Marginal Pinheiros or Congonhas Airport should check live service alerts before leaving home and keep a metro or ride-hailing backup ready during peak hours."
+]},
+"related": ["sao-paulo-living-guide-neighbourhoods-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-cost-of-living-rent-by-city-2026", "brazil-safety-scams-emergency-numbers-2026", "brazil-public-holidays-carnival-2026-2027"]
+},
+{
+"slug": "brazil-13th-salary-second-installment-deadline-ir-exemption-december-2026",
+"country": "brazil", "type": "news", "date": "2026-12-18",
+"sources": [
+    ("g1 Trabalho e Carreira: 13º salário: prazo para pagamento da 2ª parcela termina hoje (18 Dec 2026)", "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml"),
+],
+"ru": {
+"title": "13-я зарплата в Бразилии: 18 декабря истекает срок второй выплаты, налог IRRF отменен для доходов до R$5 000",
+"desc": "В пятницу, 18 декабря 2026 года, компании в Бразилии должны перечислить вторую часть 13º salário. Из-за новой льготы по подоходному налогу до R$5 000 многие сотрудники получат на руки больше, чем год назад.",
+"keywords": "13 зарплата в Бразилии 2026, 13o salario вторая часть, срок выплаты 13 зарплаты Бразилия, налог IRRF Бразилия 5000 реалов, работа по CLT в Бразилии, INSS 13 salario, новости Бразилии",
+"body": [
+"В пятницу, 18 декабря 2026 года, истекает установленный срок перечисления второй части тринадцатой зарплаты (13º salário) для всех сотрудников в Бразилии, оформленных по трудовому контракту CLT (com carteira assinada). Поскольку календарное 20 декабря в этом году выпадает на воскресенье, работодатели обязаны закрыть расчёт в последний предшествующий рабочий день, напоминает g1.",
+"## Как рассчитывается выплата и какие идут удержания",
+"Первая часть 13º salário — либо полная сумма для тех, кто получил выплату одним платежом — должна была поступить ещё до 30 ноября. Именно на вторую часть приходятся все обязательные удержания: взнос в систему социального страхования INSS и подоходный налог у источника (Imposto de Renda). В итоге декабрьский перевод почти всегда заметно меньше ноябрьского.",
+"Размер 13-й зарплаты пропорционален отработанному времени: за каждый отработанный месяц в 2026 году начисляется 1/12 часть оклада. Полную выплату получают те, кто проработал весь год; нанятые в течение года получают пропорциональную сумму. По разъяснению трудового юриста Луиса Густаву Николи, в расчётную базу входят не только базовый оклад, но и регулярные надбавки (за ночные смены, вредность, опасные условия), а также средние сверхурочные и комиссии. Напротив, компенсационные выплаты вроде транспортного (vale-transporte) и продуктового (vale-alimentação) пособий в расчёт не включаются.",
+"## Почему в 2026 году сумма на руки может оказаться выше",
+"Миллионы работников в этом декабре получат более крупную вторую часть 13º salário, чем в прошлые годы. Причина — вступившие в силу новые правила подоходного налога: доходы до R$5 000 в месяц полностью освобождены от Imposto de Renda, а для части получателей чуть выше этого порога нагрузка снижена. Поскольку налог удерживается именно со второй части, изменение заметно сразу в декабрьской расчётной ведомости.",
+"## Что это значит для живущих в Бразилии",
+"Если вы работаете в бразильской компании по контракту CLT (в том числе по рабочей визе VITEM V или с постоянным ВНЖ), проверьте банковский счёт и расчётный лист (holerite) до конца дня 18 декабря. Убедитесь, что при окладе до R$5 000 бухгалтерия не удержала подоходный налог с 13-й зарплаты и корректно учла регулярные бонусы или сверхурочные. Тем, кто оформлен как индивидуальный предприниматель (MEI или PJ), 13º salário по закону не полагается, если иное не прописано в договоре. Наконец, традиционный декабрьский приток денег на рынок подстёгивает спрос в магазинах и на курортах перед Рождеством и Новым годом, поэтому билеты и жильё на праздники дорожают особенно быстро."
+]},
+"en": {
+"title": "Brazil 13th salary second installment due 18 December 2026: higher net pay under R$5,000 IR exemption",
+"desc": "Employers in Brazil must pay the second installment of the 13º salário by Friday, 18 December 2026. With the new R$5,000 income tax exemption in force, millions of CLT workers take home more.",
+"keywords": "Brazil 13th salary 2026, 13o salario second installment deadline, Brazil CLT employment benefits, Brazil income tax exemption 5000 reais, INSS deduction 13th salary, working in Brazil",
+"body": [
+"Friday, 18 December 2026 is the final deadline for employers in Brazil to deposit the second installment of the mandatory 13th salary (13º salário) for workers hired under formal CLT contracts. Because the standard 20 December statutory cutoff falls on a Sunday this year, companies must settle the payment by the last preceding business day, g1 reports.",
+"## How the second payment and deductions work",
+"The first installment — or the full lump sum for employers who paid it at once — was due by 30 November. While the first half is paid gross, the second installment absorbs all mandatory deductions, including social security contributions (INSS) and withholding income tax (Imposto de Renda). As a result, the December deposit is normally smaller than the November payment.",
+"The bonus is calculated as one-twelfth of annual pay for each month worked in 2026. Employees who worked all 12 months receive the full amount, while those hired during the year receive a pro-rata share. Labour lawyer Luís Gustavo Nicoli told g1 that regular salary-linked earnings — including night-shift, hazard and hardship allowances, plus average overtime and commissions — must be included in the calculation base. Reimbursements and benefits such as transport vouchers (vale-transporte), meal cards (vale-alimentação) and childcare allowances are excluded.",
+"## Higher net payout under the R$5,000 tax rule",
+"Millions of workers are set to receive a larger net second installment than in previous years. Under Brazil's updated income tax rules, monthly earnings up to R$5,000 are exempt from Imposto de Renda, with partial reductions for earners above that threshold. Because income tax on the 13th salary is withheld in December, eligible employees see the savings immediately on their year-end payslip.",
+"## What it means for people living in Brazil",
+"Foreign residents employed on local CLT contracts — whether on a VITEM V work visa or permanent residency — should check both their bank account and December payslip (holerite) by the end of Friday. Verify that no income tax was withheld if your gross pay is R$5,000 or less, and that regular commissions or overtime were factored in. Freelancers and contractors billing through a company (PJ or MEI) are not legally entitled to the 13th salary unless their contract provides for one. Across Brazil, the nationwide payout also triggers a sharp surge in pre-Christmas retail and holiday travel demand, making late bookings noticeably pricier."
+]},
+"related": ["brazil-work-visa-vitem-v-2026", "brazil-ctps-sus-card-documents-2026", "brazil-tax-residency-irpf-carne-leao-2026", "brazil-banks-for-foreigners-nubank-inter-c6-2026", "brazil-cost-of-living-rent-by-city-2026"]
+},
+{
+"slug": "brazil-reveillon-avenida-paulista-2026-2027-schedule-free-shows",
+"country": "brazil", "type": "news", "date": "2026-12-18",
+"sources": [
+    ("Agência Brasil: Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão (17 Dec 2026)", "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao"),
+    ("CNN Brasil: Réveillon da Paulista terá 14h de shows e 16 minutos de fogos silenciosos (17 Dec 2026)", "https://www.cnnbrasil.com.br/pop/reveillon-da-paulista-tera-14h-de-shows-e-16-minutos-de-fogos-silenciosos/"),
+],
+"ru": {
+"title": "Новый год 2027 на Авенида Паулиста в Сан-Паулу: 14 часов бесплатных концертов, расписание и тихий салют",
+"desc": "Мэрия Сан-Паулу объявила программу Réveillon da Paulista 2026/2027: концерты с 7 утра 31 декабря, Péricles на обратном отсчёте, Alcione, Joelma, Jão и 16 минут тихого фейерверка.",
+"keywords": "Новый год в Сан-Паулу 2027, Réveillon da Paulista 2027 расписание, Авенида Паулиста 31 декабря, бесплатные концерты Сан-Паулу Новый год, тихий салют Сан-Паулу, Corrida de São Silvestre, праздники в Бразилии",
+"body": [
+"Мэрия Сан-Паулу представила программу главного городского празднования Нового года — Réveillon da Avenida Paulista. Как сообщают Agência Brasil и CNN Brasil, 31 декабря гостей ждут 14 часов бесплатных концертов под открытым небом и около 16 минут тихого фейерверка (fogos silenciosos) без громких хлопков в полночь.",
+"## Расписание концертов 31 декабря",
+"Музыкальная программа откроется рано утром — в 7:00 выступит диджейский дуэт Dubdogz, который сопроводит старт традиционного 101-го международного забега Corrida Internacional de São Silvestre. Дневной блок с 13:00 отведён религиозным исполнителям: на сцену выйдут Flavio Vitor Jr. (13:00), Frei Gilson (14:30) и Padre Marcelo Rossi (15:45).",
+"Ближе к вечеру начнутся главные популярные шоу: в 17:20 выступит Lauana Prado, в 18:40 — Joelma, в 20:00 — поп-певец Jão, а в 22:00 — легенда самбы Alcione. Обратный отсчёт до 2027 года проведёт Péricles в специальном шоу пагоди 90-х вместе с Márcio Art, Salgadinho и Netinho de Paula (начало в 23:20). Закроет программу Baby do Brasil, её выход запланирован на 1:40 уже 1 января.",
+"## Масштаб праздника",
+"По оценке фонда Fundação Getúlio Vargas (FGV), прошлый Réveillon на Паулисте собрал 2,1 миллиона человек и принёс городской экономике R$1,4 млрд. Около 40% зрителей составили гости из других городов и штатов.",
+"## Что это значит для живущих в Бразилии",
+"Если вы встречаете 2027 год в Сан-Паулу, учтите, что 31 декабря Авенида Паулиста и соседние улицы будут перекрыты с раннего утра сначала под забег São Silvestre, а затем под вечерний концерт. Добираться лучше на метро — такси и поездки по приложениям в районе Паулисты, Жардинс и Консоласан вечером будут сильно дорожать и стоять в объездах. При многомиллионной толпе действуют базовые правила безопасности Сан-Паулу: не держите телефон в открытой руке на краю толпы, носите документы и карту во внутреннем кармане или поясной сумке и заранее договоритесь с друзьями о точке встречи на случай перегрузки мобильной связи около полуночи. Тем, кто живёт рядом с Паулистой с животными или маленькими детьми, тихий салют — хорошая новость: шума в полночь будет заметно меньше."
+]},
+"en": {
+"title": "São Paulo New Year's Eve 2027 on Avenida Paulista: 14 hours of free shows, lineup and silent fireworks",
+"desc": "São Paulo announced the Réveillon da Paulista 2026/2027 lineup: 14 hours of free concerts starting 7 a.m. on 31 December, Péricles leading the countdown, Alcione, Joelma, Jão and 16 minutes of silent fireworks.",
+"keywords": "São Paulo New Year 2027, Réveillon da Paulista 2027 schedule, Avenida Paulista 31 December, free concerts São Paulo New Year, silent fireworks São Paulo, São Silvestre race",
+"body": [
+"São Paulo city hall has unveiled the programme for Réveillon da Avenida Paulista, the city's flagship New Year's Eve celebration. According to Agência Brasil and CNN Brasil, 31 December will feature 14 hours of free outdoor concerts and around 16 minutes of low-noise silent fireworks (fogos silenciosos) at midnight.",
+"## Full 31 December concert timetable",
+"Festivities begin early at 7:00 a.m. with DJ duo Dubdogz performing during the 101st Corrida Internacional de São Silvestre, Brazil's traditional New Year's Eve road race. The afternoon block shifts to religious music, featuring Flavio Vitor Jr. at 1:00 p.m., Frei Gilson at 2:30 p.m. and Padre Marcelo Rossi at 3:45 p.m.",
+"Headline pop, sertanejo and samba acts take over from late afternoon: Lauana Prado at 5:20 p.m., Joelma at 6:40 p.m., Jão at 8:00 p.m. and samba icon Alcione at 10:00 p.m. Singer Péricles will lead the midnight countdown into 2027 during a 1990s pagode special starting at 11:20 p.m. alongside Márcio Art, Salgadinho and Netinho de Paula. Baby do Brasil closes the night with a set scheduled for 1:40 a.m. on 1 January.",
+"## One of Brazil's largest street gatherings",
+"According to Fundação Getúlio Vargas (FGV), the previous edition of Réveillon da Paulista drew 2.1 million spectators and injected R$1.4 billion into the local economy, with roughly 40% of attendees travelling from outside São Paulo.",
+"## What it means for people living in Brazil",
+"Anyone spending New Year's Eve in São Paulo should plan around major road closures along Avenida Paulista and surrounding avenues from early morning for the São Silvestre race through the late-night concerts. The metro is the most reliable way in and out, as ride-hailing fares surge and cars face heavy detours around Paulista, Jardins and Consolação. With crowds exceeding two million, standard street-safety habits matter: keep your phone out of sight when not in use, carry only a card and ID in a zipped inside pocket, and pick a clear meeting point in case mobile networks slow down near midnight. For nearby residents with pets or young children, the 16-minute silent fireworks display means far less midnight noise than traditional shows."
+]},
+"related": ["sao-paulo-living-guide-neighbourhoods-2026", "brazil-public-holidays-carnival-2026-2027", "brazil-safety-scams-emergency-numbers-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026"]
+},
+]

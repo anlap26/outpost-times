@@ -96,6 +96,10 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-central-bank-2027-gdp-0-7-inflation-above-target-december-2026": "br-esplanada",
+ "brazil-sao-paulo-viamobilidade-intervention-lines-8-9-180-days-2026": "br-metro-rush",
+ "brazil-13th-salary-second-installment-deadline-ir-exemption-december-2026": "br-banknote-20",
+ "brazil-reveillon-avenida-paulista-2026-2027-schedule-free-shows": "br-saopaulo",
  "brazil-alalunga-v-shipwreck-search-15-missing-suspended-navy-december-2026": "br-tramandai",
  "brazil-5x2-work-schedule-starts-16-december-42-hour-week-stf-rules-2026": "br-metro-rush",
  "brazil-raoni-dies-94-three-days-official-mourning-december-2026": "br-raoni",
