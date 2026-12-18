@@ -170,6 +170,12 @@
       "post_id": "122096117445579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-flyarystan-resumes-direct-flights-aktau-yerevan-twice-weekly-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105933127579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-france-recognizes-new-biometric-passports-visa-applications-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -1682,7 +1688,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
