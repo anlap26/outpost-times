@@ -543,3 +543,11 @@ IMG[_RS16["slug"]] = "rs-eps-sign"
 from ._dec17 import SERBIA as _RS17
 ARTICLES.insert(0, _RS17)
 IMG[_RS17["slug"]] = "rs-baric-street"
+
+from ._dec18_rs import SERBIA_1 as _RS18_1, SERBIA_2 as _RS18_2, SERBIA_3 as _RS18_3
+ARTICLES.insert(0, _RS18_3)
+ARTICLES.insert(0, _RS18_2)
+ARTICLES.insert(0, _RS18_1)
+IMG[_RS18_1["slug"]] = "rs-bank-building"
+IMG[_RS18_2["slug"]] = "rs-obrenovac"
+IMG[_RS18_3["slug"]] = "rs-prokop"
