@@ -866,6 +866,12 @@
       "post_id": "122103722559579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-drug-crackdown-10000-charged-in-2026-foreigners-among-arrested-december-2026/": {
+      "at": "2026-12-18T03:54:46Z",
+      "bucket": "news",
+      "post_id": "122105932119579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-election-code-appeal-limits-third-reading-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1670,7 +1676,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
