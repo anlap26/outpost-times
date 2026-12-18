@@ -2,6 +2,8 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "ge-tbilisi-dog-street": ("Бездомная собака на улице в Тбилиси (архивное фото)", "A street dog in Tbilisi, Georgia (library photo)"),
+ "ge-police-patrol": ("Патрульный автомобиль полиции Грузии в Тбилиси (архивное фото)", "A Georgian police patrol car in Tbilisi (library photo)"),
  "ge-crypto-atm": ("Криптовалютный банкомат (иллюстрация, архивное фото)", "A cryptocurrency ATM (illustration, library photo)"),
  "am-meghri": ("Мегри в Сюникской области Армении (архивное фото)", "Meghri in Armenia's Syunik province (library photo)"),
  "ge-kutaisi-wizz": ("Самолёт Wizz Air в международном аэропорту Кутаиси (архивное фото)", "A Wizz Air aircraft at Kutaisi International Airport (library photo)"),

@@ -3046,5 +3046,21 @@
   "artist": "Floyd Wilde",
   "page": "https://commons.wikimedia.org/wiki/File:Waikato_hills.jpg",
   "query": "Waikato hills New Zealand"
+ },
+ "ge-tbilisi-dog-street": {
+  "file": "2022-10-28 Dog on a mattress at Iunkerta Street.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Yuri Samoylov",
+  "page": "https://commons.wikimedia.org/wiki/File:2022-10-28_Dog_on_a_mattress_at_Iunkerta_Street.jpg",
+  "query": "Tbilisi street dog"
+ },
+ "ge-police-patrol": {
+  "file": "Tbilisi, Georgia — Georgian Police's new patrol car (2).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Giorgi Balakhadze",
+  "page": "https://commons.wikimedia.org/wiki/File:Tbilisi,_Georgia_%E2%80%94_Georgian_Police%27s_new_patrol_car_(2).jpg",
+  "query": "Tbilisi police patrol car Georgia"
  }
 }
