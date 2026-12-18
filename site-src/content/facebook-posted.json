@@ -758,6 +758,12 @@
       "post_id": "122095438611579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-barrio-18-mass-trial-563-leaders-closing-arguments-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105939619579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-bukele-one-million-fund-families-soldiers-killed-haiti-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -1700,7 +1706,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
