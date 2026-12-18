@@ -914,6 +914,12 @@
       "post_id": "122105526789579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-stray-animal-law-protests-tbilisi-raids-december-2026/": {
+      "at": "2026-12-18T03:54:46Z",
+      "bucket": "news",
+      "post_id": "122105932965579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-stray-dogs-law-adopted-fines-caretakers-december-2026/": {
       "at": "2026-12-11T06:30:06Z",
       "bucket": "news",
@@ -1676,7 +1682,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
