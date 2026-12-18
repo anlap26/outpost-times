@@ -908,6 +908,12 @@
       "post_id": "122095414065579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-gas-tariffs-socar-20-year-deal-gnerc-review-december-2026/": {
+      "at": "2026-12-18T10:15:55Z",
+      "bucket": "news",
+      "post_id": "122106212343579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-giga-avaliani-murder-case-giorgi-malania-sentenced-six-years-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -1724,7 +1730,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 18
+      "news": 19
     }
   }
 }
