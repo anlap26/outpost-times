@@ -1130,6 +1130,12 @@
       "post_id": "122096111283579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-rents-flat-0-1-percent-annual-growth-auckland-vacancies-december-2026/": {
+      "at": "2026-12-18T03:35:43Z",
+      "bucket": "news",
+      "post_id": "122105923785579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-second-bank-account-reserve-bank-cyber-attacks-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1652,7 +1658,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
