@@ -1094,6 +1094,12 @@
       "post_id": "122102730447579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-cruise-ship-passenger-overboard-mahia-azamara-pursuit-december-2026/": {
+      "at": "2026-12-18T10:15:55Z",
+      "bucket": "news",
+      "post_id": "122106213627579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-el-nino-summer-record-low-rainfall-drought-risk-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -1730,7 +1736,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 19
+      "news": 20
     }
   }
 }
