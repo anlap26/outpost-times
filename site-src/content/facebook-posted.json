@@ -1160,6 +1160,12 @@
       "post_id": "122099354787579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-woolworths-empty-shelves-doordash-no-fix-until-2027-december-2026/": {
+      "at": "2026-12-18T03:35:43Z",
+      "bucket": "news",
+      "post_id": "122105925765579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-woolworths-online-shopping-down-cyber-attack-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1658,7 +1664,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
