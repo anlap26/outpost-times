@@ -848,6 +848,12 @@
       "post_id": "122099344857579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-charity-fraud-sick-children-donations-three-arrested-december-2026/": {
+      "at": "2026-12-18T03:54:46Z",
+      "bucket": "news",
+      "post_id": "122105931495579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-crypto-exchange-batumi-illegal-nbg-permit-arrest-december-2026/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "news",
@@ -1664,7 +1670,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
