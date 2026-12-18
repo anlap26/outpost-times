@@ -1046,6 +1046,12 @@
       "post_id": "122102730447579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-el-nino-summer-record-low-rainfall-drought-risk-december-2026/": {
+      "at": "2026-12-18T03:35:43Z",
+      "bucket": "news",
+      "post_id": "122105918529579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-election-writ-returned-caretaker-government-december-2026/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1640,7 +1646,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
