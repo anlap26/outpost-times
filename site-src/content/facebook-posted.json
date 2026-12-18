@@ -740,6 +740,12 @@
       "post_id": "122098285995579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-2027-state-budget-12-42-billion-approved-education-health-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105937981579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-aguinaldo-deadline-20-december-2026-labour-ministry/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1694,7 +1700,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
