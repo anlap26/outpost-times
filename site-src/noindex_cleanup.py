@@ -175,6 +175,15 @@ NOINDEX_PATHS = {
     "/ru/uruguay/uruguay-healthcare-mutualista-insurance-2026/",
     "/ru/uruguay/uruguay-renting-apartment-montevideo-2026/",
     "/ru/uruguay/uruguay-where-to-live-montevideo-cities-2026/",
+    # Phase 1, 18 Dec 2026. Search Console 18 Sep–17 Dec: 0 impressions in both languages.
+    # Holiday news duplicates the evergreen calendar guide, which stays indexed.
+    # The petrol notice is the same short-lived fuel class as the 17 Dec cleanup.
+    "/en/argentina/argentina-2027-public-holidays-calendar-published/",
+    "/en/brazil/brazil-petrol-ethanol-tax-relief-extended-31-december-2026/",
+    "/en/paraguay/paraguay-2027-public-holidays-calendar-long-weekends/",
+    "/ru/argentina/argentina-2027-public-holidays-calendar-published/",
+    "/ru/brazil/brazil-petrol-ethanol-tax-relief-extended-31-december-2026/",
+    "/ru/paraguay/paraguay-2027-public-holidays-calendar-long-weekends/",
 }
 
 

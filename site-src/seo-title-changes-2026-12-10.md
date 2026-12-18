@@ -280,3 +280,17 @@ GSC top queries: “регистрация компании в сербии” (
 - New `<title>`: Регистрация компании в Сербии (d.o.o.) для иностранца: налоги и ВНЖ | Outpost Times
 - Old meta description: Чем сербское ООО (d.o.o.) отличается от ИП, сколько стоит регистрация, капитал 100 динаров, 15% налог на прибыль и 15% на дивиденды, зарплата директора и ВНЖ через свою компанию.
 - New meta description: Регистрация компании в Сербии: чем d.o.o. отличается от ИП, сколько стоит регистрация, капитал 100 динаров, 15% налог на прибыль и 15% на дивиденды, зарплата директора и ВНЖ через свою компанию.
+
+## Phase 1, 18 December 2026
+
+Search Console property https://outposttimes.com/, 18 Sep – 17 Dec 2026. Same mechanism: `site-src/seo_titles.py`, visible H1 unchanged. Query at the start of `<title>`. No mention of the site language.
+
+- `/en/serbia/serbia-presidential-election-27-december-2026/` — 136 impr., 0.74% CTR. Primary queries `2026 serbian presidential election` (10), `serbia presidential elections 2026` (18). New title starts with “2026 Serbian presidential election”.
+- `/en/` — 53 impr., 0% CTR. Title was “World news”; the meta description was cut off mid-sentence. New title “World news: South Africa, Brazil, Serbia and relocation guides” and a complete description. Homepage layout and country order unchanged.
+- `/ru/brazil/living-in-brazil-pros-and-cons/` — 36 impr., 5.56% CTR. Query `жизнь в бразилии плюсы и минусы`. Title now starts with “Жизнь в Бразилии: плюсы и минусы”.
+- `/en/argentina/argentina-sim-card-esim-mobile-internet-2026/` — 25 impr., 0% CTR. Query `argentina sim card`.
+- `/en/egypt/hurghada-weather-sea-temperature-by-month/` — 24 impr., 4.17% CTR. Title now starts with “Hurghada sea temperature”.
+- `/en/kenya/kenya-permanent-residence-citizenship-2026/` — 20 impr., 15% CTR. Query `permanent residence in kenya`.
+- `/en/south-africa/south-africa-permanent-residence-citizenship-2026/` — 19 impr., 5.26% CTR. Query `south africa permanent residence`. The query `south africa digital nomad visa income` belongs to the remote-work visa page, which was retitled separately.
+- `/en/argentina/argentina-public-holidays-2027/` — 18 impr., 0% CTR.
+- Also retitled, same window, 0% CTR evergreen guides: Serbia visa run (97 impr.), Serbia visa-free entry (79), South Africa visa for Russians (59; query `do russians need a visa for south africa`), Brazil digital nomad requirements (32), Brazil e-Visa cost (28), Pix for foreigners (21), Buenos Aires cost of living (13), Armenian public holidays (14), South Africa digital nomad visa (17 impr., including the income query).

@@ -79,6 +79,12 @@ pillars.TRAVEL_SLUGS.update(x["slug"] for m in (travel_b1, travel_b2) for x in m
 SECTION_GROUPS["brazil"] = [(("С чего начать", "Getting started"), ["moving-to-brazil-step-by-step-plan", "living-in-brazil-pros-and-cons"])] + [
     (g, sl + (["rio-new-year-reveillon-2027-copacabana", "rio-carnival-2027-dates-sambadrome-tickets"] if g[1] == "Travel" else [])) for g, sl in SECTION_GROUPS["brazil"]]
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
+ROBOTS_INDEX = "index,follow,max-image-preview:large,max-snippet:-1"
+
+def latest_date(articles, fallback=None):
+    """Newest content date on a hub. Stable until an article is added or updated."""
+    ds = [a["date"] for a in articles if a.get("date")]
+    return max(ds) if ds else (fallback or NOW)
 TZ = "+02:00"
 E = html.escape
 
@@ -376,7 +382,7 @@ def page(l, path, title, desc, keywords, body, ld, alt_path=None, og_type="websi
     alt_locale = T[alt_l]["locale"]
     return f"""<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(full_title)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
-{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'}
+{'<meta name="robots" content="noindex,follow">' if noindex else f'<meta name="robots" content="{ROBOTS_INDEX}">'}
 <link rel="canonical" href="{url(path)}"><link rel="alternate" hreflang="{l}" href="{url(path)}"><link rel="alternate" hreflang="{alt_l}" href="{url(alt_path)}"><link rel="alternate" hreflang="x-default" href="{url(path if l=='en' else alt_path)}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))}" href="{url(f'/{l}/rss.xml')}">
 <link rel="alternate" type="application/rss+xml" title="{E(brand(l))} news" href="{url(f'/{l}/news.xml')}">
@@ -415,6 +421,9 @@ def inline(text):
     t = E(text)
     def rep(m):
         label, kind, href = m.group(1), m.group(2), m.group(3)
+        # Armenia Sacra is a paid partner (Kelli, 17 Dec 2026): every link is sponsored.
+        if "armenia-sacra.com" in href:
+            kind = "sponsored:"
         if kind == "follow:":
             return f'<a href="{href}">{label}</a>'
         if kind == "sponsored:":
@@ -494,7 +503,7 @@ def pick_related(a, l, n=6):
     cands = [x for x in ARTS if x is not a]
     if a.get('related'):
         by = {x['slug']: x for x in ARTS}
-        return [by[s] for s in a['related'] if s in by][:n]
+        return _with_country_guides(a, [by[s] for s in a['related'] if s in by], l, n)
     scored = sorted(cands, key=lambda x: (related_score(a, x, l), x["date"]), reverse=True)
     picked = []
     if a["type"] in ("guide", "qa"):
@@ -524,7 +533,28 @@ def pick_related(a, l, n=6):
                 break
             if x not in picked:
                 picked.append(x)
-    return picked[:n]
+    return _with_country_guides(a, picked, l, n)
+
+def _with_country_guides(a, picked, l, n):
+    """Country news should also link to that country's evergreen guides."""
+    if a.get("type") != "news":
+        return picked[:n]
+    have = {x["slug"] for x in picked}
+    need = 2 - sum(1 for x in picked if x.get("type") == "guide")
+    if need <= 0:
+        return picked[:n]
+    pool = [x for x in ARTS if x.get("type") == "guide" and x.get("country") == a.get("country") and x["slug"] not in have]
+    pool.sort(key=lambda x: (related_score(a, x, l), x["date"]), reverse=True)
+    add = pool[:need]
+    if not add:
+        return picked[:n]
+    trimmed = list(picked)
+    while len(trimmed) + len(add) > n:
+        drop = next((i for i in range(len(trimmed) - 1, -1, -1) if trimmed[i].get("type") != "guide"), None)
+        if drop is None:
+            break
+        trimmed.pop(drop)
+    return (trimmed + add)[:n]
 
 def related_html(a, l):
     items = pick_related(a, l)
@@ -709,16 +739,20 @@ def build_home(l):
                         f'<a href="{href(f"/{l}/{c}/")}">{t["more"]} →</a></div><div class="hm-g">{"".join(hm_card(a, l) for a in pick)}</div></section>')
     qa_html = (f'<section class="hm-sec"><div class="hm-h"><h2>{t["qa"]}</h2></div><div class="hm-g">{"".join(hm_card(a, l) for a in qas[:4])}</div></section>') if qas else ""
     home_title = CFG["tagline"][l]
+    # Complete sentence. intro[:158] used to cut the English description mid-phrase.
+    home_desc = ("Главные мировые новости с источниками: ЮАР и Кейптаун, Бразилия, Сербия, Аргентина и Сальвадор, плюс гайды по визам, ВНЖ и стоимости жизни."
+                 if l == "ru" else
+                 "World news with sources: South Africa and Cape Town, Brazil, Serbia, Argentina and El Salvador, plus visas, residence and the cost of living.")
     latest_html = (f'<section class="hm-sec" aria-label="{t["latest"]}"><div class="hm-h"><h2>{t["latest"]}</h2><a href="{href(f"/{l}/world/")}">{t["more"]} →</a></div>'
                    f'<div class="hm-g hm-latest">{"".join(hm_card(a, l) for a in latest)}</div></section>') if latest else ""
     body = (f'<div class="hm"><h1 class="sr">{E(home_title)} — {E(brand(l))}</h1>{hm_lead(lead, l) if lead else ""}{latest_html}'
             f'{"".join(sections[:2])}{special_block(l)}{"".join(sections[2:])}{hm_telegram(l)}{qa_html}{noindex_cleanup.home_core_guides_block(sys.modules[__name__], l)}</div>')
     ld = [org_ld(l), {"@type": "WebSite", "@id": url(f"/{l}/#website"), "name": brand(l), "url": url(path), "inLanguage": l,
-          "publisher": {"@id": url("/#org")}, "description": intro},
+          "publisher": {"@id": url("/#org")}, "description": home_desc, "dateModified": latest_date(arts)},
           {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": url(art_path(a, l))} for i, a in enumerate(ld_items)]}]
     kw = ("мировые новости, новости мира, международные новости, ЮАР и Африка, Кейптаун, Outpost Times"
           if l == "ru" else "world news, international news, South Africa news, Cape Town, Outpost Times")
-    write(path, page(l, path, home_title, intro[:158], kw, body, ld, extra_head=f"<style>{HOME_CSS}</style>"))
+    write(path, page(l, path, home_title, home_desc, kw, body, ld, extra_head=f"<style>{HOME_CSS}</style>"))
 
 AFRICA_NEW = ["kenya", "egypt", "morocco", "tanzania", "madagascar"]
 CT_EXISTING = ["cape-town-cost-of-living-and-rent-2026", "cape-town-safety-districts-and-places-2026", "cape-town-weather-by-month-2026",
@@ -789,7 +823,7 @@ def build_ct_hub(l):
     body += rel
     items = new + news + old
     ld = [org_ld(l), crumbs_ld(crumbs),
-          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": NOW,
+          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": latest_date(items),
            "about": {"@type": "City", "name": "Cape Town", "containedInPlace": {"@type": "Country", "name": "South Africa"}},
            "isPartOf": {"@id": url(f"/{l}/#website")}},
           {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items),
@@ -868,7 +902,7 @@ def build_city_hub(l, key):
     body += city_related_html(l, [a["slug"] for a in new[:2]] + [a["slug"] for a in other["mod"].ARTICLES[:2]] + ["cape-town-where-to-live-districts-rent-safety-2026", "south-africa-visa-entry-rules-for-russians-2026"])
     items = new + news + more
     ld = [org_ld(l), crumbs_ld(crumbs),
-          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": NOW,
+          {"@type": "CollectionPage", "name": x["title"], "url": url(path), "inLanguage": l, "dateModified": latest_date(items),
            "about": {"@type": "City", "name": c["en_name"], "containedInPlace": {"@type": "Country", "name": "South Africa"}},
            "isPartOf": {"@id": url(f"/{l}/#website")}},
           {"@type": "ItemList", "name": x["title"], "numberOfItems": len(items),
@@ -919,6 +953,7 @@ def build_country(slug, l):
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{regions.region_link(sys.modules[__name__], slug, l)}{hub_fig}
 {dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
+          "dateModified": latest_date(arts),
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
           "hasPart": [{"@type": "NewsArticle" if a["type"]=="news" else "Article", "headline": a[l]["title"], "url": url(art_path(a, l))} for a in arts]}]
     kw = ", ".join(sorted({k.strip() for a in arts for k in a[l]["keywords"].split(",")})[:14])
@@ -1280,7 +1315,7 @@ def root_pages():
     ogimg = url("/assets/og.png")
     write("/index.html", f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(b)}</title><meta name="description" content="{E(desc)}"><meta name="keywords" content="{E(keywords)}">{verif_meta()}
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{ROBOTS_INDEX}">
 <link rel="canonical" href="{url("/")}">
 <link rel="alternate" hreflang="ru" href="{url("/ru/")}">
 <link rel="alternate" hreflang="en" href="{url("/en/")}">
@@ -1367,6 +1402,26 @@ def publish_brand_assets():
         json.dumps(man, ensure_ascii=False, indent=2)
     )
 
+def _check_sponsored_partner_links(out_dir):
+    """Every Armenia Sacra <a> must carry rel=sponsored (Kelli, 17 Dec 2026)."""
+    bad = []
+    tag_re = re.compile(r"<a\b[^>]*>", re.I)
+    for root, dirs, files in os.walk(out_dir):
+        if "scores" in dirs:
+            dirs.remove("scores")
+        for fn in files:
+            if not fn.endswith((".html", ".xml")):
+                continue
+            fp = os.path.join(root, fn)
+            text = open(fp, encoding="utf-8", errors="replace").read()
+            if "armenia-sacra.com" not in text:
+                continue
+            for tag in tag_re.findall(text):
+                if "armenia-sacra.com" in tag and "sponsored" not in tag.lower():
+                    bad.append(fp + " :: " + tag[:180])
+    if bad:
+        raise SystemExit("Armenia Sacra link missing rel=sponsored:\n" + "\n".join(bad[:20]))
+
 def main():
 
     directory.B = sys.modules[__name__]
@@ -1416,6 +1471,7 @@ def main():
     import noindex_cleanup
     noindex_cleanup.apply_noindex(OUT)
     noindex_cleanup.drop_noindex_from_sitemaps(OUT)
+    _check_sponsored_partner_links(OUT)
     print(f"built {len(paths)} pages into {OUT}")
     for a in ARTS: print(a["slug"], wordcount(a, "ru"), wordcount(a, "en"))
 
