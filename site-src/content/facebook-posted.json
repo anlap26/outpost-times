@@ -548,6 +548,12 @@
       "post_id": "122101774551579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-sao-paulo-viamobilidade-intervention-lines-8-9-180-days-2026/": {
+      "at": "2026-12-18T03:18:49Z",
+      "bucket": "news",
+      "post_id": "122105913723579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "new",
@@ -1634,7 +1640,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
