@@ -456,3 +456,9 @@ ARTICLES.insert(0, _SV17)
 from content import _svimg
 IMG = _svimg.wire(ARTICLES)
 
+
+from ._dec18_sv import EL_SALVADOR_1 as _SV18_1, EL_SALVADOR_2 as _SV18_2
+ARTICLES.insert(0, _SV18_2)
+ARTICLES.insert(0, _SV18_1)
+IMG[_SV18_1["slug"]] = "sv-palacio"
+IMG[_SV18_2["slug"]] = "sv-army-patrol"
