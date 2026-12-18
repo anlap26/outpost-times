@@ -524,6 +524,12 @@
       "post_id": "122099323437579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-reveillon-avenida-paulista-2026-2027-schedule-free-shows/": {
+      "at": "2026-12-18T03:18:49Z",
+      "bucket": "news",
+      "post_id": "122105911599579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
       "at": "2026-12-11T05:37:01Z",
       "bucket": "news",
@@ -1628,7 +1634,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
