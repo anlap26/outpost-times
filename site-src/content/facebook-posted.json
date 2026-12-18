@@ -266,6 +266,12 @@
       "post_id": "122095437555579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-13th-salary-second-installment-deadline-ir-exemption-december-2026/": {
+      "at": "2026-12-18T03:18:49Z",
+      "bucket": "news",
+      "post_id": "122105907945579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1612,6 +1618,11 @@
       "backlog": 5,
       "new": 3,
       "news": 7
+    },
+    "2026-12-18": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
