@@ -314,6 +314,12 @@
       "post_id": "122099319963579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-central-bank-2027-gdp-0-7-inflation-above-target-december-2026/": {
+      "at": "2026-12-18T03:18:49Z",
+      "bucket": "news",
+      "post_id": "122105909637579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-childbirth-child-born-citizenship-family-residence-2026/": {
       "at": "2026-12-06T05:35:30Z",
       "bucket": "new",
@@ -1622,7 +1628,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
