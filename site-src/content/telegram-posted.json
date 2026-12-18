@@ -1,6 +1,11 @@
 {
   "note": "Paths already handled for the regional Telegram channels @outposttimes_africa, @outposttimes_serbia, @outposttimes_brazil, @outposttimes_nz and the Paraguay channel (Russian pages only). An entry means do not post again.",
   "posted": {
+    "/ru/brazil/brazil-13th-salary-second-installment-deadline-ir-exemption-december-2026/": {
+      "at": "2026-12-18T03:18:50Z",
+      "message_id": "23",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
