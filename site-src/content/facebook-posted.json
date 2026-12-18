@@ -1316,6 +1316,12 @@
       "post_id": "122100219525579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-firefighters-sirens-tribute-vladimir-garic-baric-18-more-patients-vma-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105944467579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-fuel-prices-petrol-down-diesel-unchanged-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1718,7 +1724,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
