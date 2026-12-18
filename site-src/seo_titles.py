@@ -28,16 +28,16 @@ OVERRIDES = {
         "desc": "Brazil vaccinations for travellers: no certificate is required on entry, but the Ministry of Health recommends the yellow fever vaccine at least 10 days before the trip. Dengue, chikungunya and mosquito protection.",
     },
     "/en/argentina/argentina-sim-card-esim-mobile-internet-2026/": {
-        "title": "Argentina SIM card 2026: Personal, Claro, Movistar and eSIM",
-        "desc": "Argentina SIM card with a foreign passport: Personal at Ezeiza airport, Claro and Movistar, eSIM, registration and data prices (Movistar 3 GB for about ARS 7,000 for 30 days).",
+        "title": "Argentina SIM card: Personal, Claro, Movistar and eSIM for 2026",
+        "desc": "Argentina SIM card on a foreign passport: Personal at Ezeiza airport, Claro and Movistar in the city, eSIM, and a Movistar 3 GB plan for about ARS 7,000.",
     },
     "/en/south-africa/spravochnik/banki/": {
         "title": "Nedbank account opening requirements for foreigners: Standard Bank, FNB, Capitec",
         "desc": "Nedbank account opening requirements for foreigners: open in a branch with a passport and a permit. Standard Bank, FNB, Capitec, Absa and Discovery rules for non-residents and temporary residents.",
     },
     "/en/serbia/serbia-presidential-election-27-december-2026/": {
-        "title": "Serbia presidential elections 2026: 27 December, key dates and a possible runoff",
-        "desc": "Serbia presidential elections 2026 take place on Sunday, 27 December. Key campaign dates, the final candidate list due on 11 December and a possible runoff on 10 January 2027.",
+        "title": "2026 Serbian presidential election: 27 December vote and runoff",
+        "desc": "The 2026 Serbian presidential election is on Sunday 27 December, with a possible runoff on 10 January 2027. Candidate deadline, key dates and what the vote decides.",
     },
     "/en/serbia/serbia-presidential-candidates-deadline-december-2026/": {
         "title": "Serbia presidential election 2026 candidates: who is running for president",
@@ -49,8 +49,8 @@ OVERRIDES = {
         "desc": "New Zealand north vs south island: volcanoes, geysers, beaches and Māori culture in the north; mountains, fiords, glaciers and lakes in the south, and how to choose if time is short.",
     },
     "/en/brazil/brazil-digital-nomad-visa-guide-2026/": {
-        "title": "Digital nomad visa Brazil 2026: requirements, documents and where to apply",
-        "desc": "Digital nomad visa Brazil requirements 2026: at least US$1,500 a month in foreign income or US$18,000 in savings, one year renewable, required documents and where to apply.",
+        "title": "Digital nomad visa Brazil requirements 2026: income, documents and where to apply",
+        "desc": "Digital nomad visa Brazil requirements: at least US$1,500 a month from abroad or US$18,000 in savings, valid one year and renewable. Documents and where to apply.",
     },
     "/en/belize/belize-state-of-emergency-ended-30-november-2026-what-changes/": {
         "title": "Belize state of emergency 2026: ended on 30 November, what changes",
@@ -65,16 +65,16 @@ OVERRIDES = {
         "desc": "Уровень преступности в Уругвае: в 2025 году 10,3 убийства на 100 тысяч жителей, грабежи снизились на 10%. Спокойные районы Монтевидео, уличные кражи и номер 911.",
     },
     "/en/egypt/hurghada-weather-sea-temperature-by-month/": {
-        "title": "Hurghada weather by month and sea temperature: January to December",
-        "desc": "Hurghada weather by month: average day and night air temperatures and sea temperature from January to December, from long-term normals. When to swim, when it is windy or hot, and what to pack.",
+        "title": "Hurghada sea temperature and weather by month: January to December",
+        "desc": "Hurghada sea temperature is about 23°C in January and 29°C in August. Month-by-month air and water temperatures, when to swim, and what to pack.",
     },
     "/en/brazil/brazil-cpf-how-to-get-abroad-2026/": {
         "title": "How to get a CPF in Brazil: what it is, and how foreigners apply from abroad",
         "desc": "How to get a CPF in Brazil for free through Receita Federal and a Brazilian consulate, or after arrival. You need a CPF for a bank account, phone line, lease and online shopping.",
     },
     "/en/south-africa/south-africa-permanent-residence-citizenship-2026/": {
-        "title": "South Africa permanent residence 2026: how many years and citizenship",
-        "desc": "South Africa permanent residence: after five years on a work visa, through retirement income, R12 million net worth or marriage, and when you can apply for citizenship.",
+        "title": "South Africa permanent residence: five years, retirement income and citizenship",
+        "desc": "South Africa permanent residence after five years on a work visa, or sooner with R37,000 a month in retirement income or R12 million in net assets. Citizenship takes five more years.",
     },
     "/en/el-salvador/el-salvador-economy-growth-imf-4-5-percent/": {
         "title": "El Salvador economy 2026: IMF sees 4.5% growth, faster than its neighbours",
@@ -85,8 +85,8 @@ OVERRIDES = {
         "desc": "Виза в Кению для украинцев: с января 2024 года вместо визы оформляют электронное разрешение eTA онлайн, правила такие же, как для граждан других стран. Пошагово: как подать, сколько стоит и когда нужно посольство.",
     },
     "/ru/brazil/living-in-brazil-pros-and-cons/": {
-        "title": "Плюсы и минусы жизни в Бразилии для тех, кто думает о переезде",
-        "desc": "Плюсы и минусы жизни в Бразилии: климат, безвиз и понятные визы, Pix и цифровые банки, бесплатная медицина SUS — и уличная преступность, бюрократия, налоги, португальский язык и цены в крупных городах.",
+        "title": "Жизнь в Бразилии: плюсы и минусы переезда, цены и безопасность",
+        "desc": "Жизнь в Бразилии — плюсы и минусы: безвиз, виза кочевника от $1500, Pix и бесплатная SUS, и уличная преступность, бюрократия, португальский и аренда в Сан-Паулу около 3300 реалов.",
     },
     "/en/brazil/brazil-cost-of-living-rent-by-city-2026/": {
         "title": "How much is rent in Brazil in 2026? Cost of living by city",
@@ -135,5 +135,50 @@ OVERRIDES = {
     "/ru/serbia/serbia-company-doo-registration-taxes-2026/": {
         "title": "Регистрация компании в Сербии (d.o.o.) для иностранца: налоги и ВНЖ",
         "desc": "Регистрация компании в Сербии: чем d.o.o. отличается от ИП, сколько стоит регистрация, капитал 100 динаров, 15% налог на прибыль и 15% на дивиденды, зарплата директора и ВНЖ через свою компанию.",
+    },
+    # ---------- Phase 1, 18 Dec 2026: query-first titles from live Search Console ----------
+    "/en/": {
+        "title": "World news: South Africa, Brazil, Serbia and relocation guides",
+        "desc": "World news with sources: South Africa and Cape Town, Brazil, Serbia, Argentina and El Salvador, plus visas, residence and the cost of living.",
+    },
+    "/en/kenya/kenya-permanent-residence-citizenship-2026/": {
+        "title": "Permanent residence in Kenya: seven years on a work permit, then citizenship",
+        "desc": "Permanent residence in Kenya after seven years on work permits and three years of continuous stay. Citizenship after seven years of residence or marriage, and dual citizenship since 2010.",
+    },
+    "/en/argentina/argentina-public-holidays-2027/": {
+        "title": "Argentina public holidays 2027: Carnival, long weekends and the full calendar",
+        "desc": "Argentina public holidays 2027: Carnival on 8–9 February, Good Friday on 26 March and Independence Day on 9 July. Which dates move to Monday under Law 27.399.",
+    },
+    "/en/serbia/serbia-visa-runs-what-changed-2026/": {
+        "title": "Serbia visa run 2026: why border runs no longer work",
+        "desc": "A Serbia visa run no longer resets a stay. Russian citizens get 30 visa-free days, and since 2026 police add up the days and fine people living on same-day exits.",
+    },
+    "/en/serbia/serbia-entry-rules-visa-free-by-citizenship-2026/": {
+        "title": "Serbia visa-free entry 2026: how many days by passport",
+        "desc": "Serbia visa-free entry in 2026: 30 days for Russian, Belarusian and Kazakh passports, 90 days for Ukrainian, EU, US and UK passports. What border officers check.",
+    },
+    "/en/south-africa/south-africa-visa-entry-rules-for-russians-2026/": {
+        "title": "Do Russians need a visa for South Africa in 2026?",
+        "desc": "No advance visa for a short trip: Home Affairs exempts Russian passports for up to 90 days. Documents for the border, when an ETA is optional, and when you still need a visa.",
+    },
+    "/en/south-africa/south-africa-remote-work-visa-digital-nomad-2026/": {
+        "title": "South Africa digital nomad visa: income requirement, documents and duration",
+        "desc": "South Africa digital nomad visa income: at least R650,796 a year in gross foreign income (the gazette also prints R650,976). Remote-work visitor visa from three months up to three years.",
+    },
+    "/en/brazil/brazil-pix-how-it-works-2026/": {
+        "title": "How to use Pix in Brazil as a foreigner: keys, QR codes and limits",
+        "desc": "How to use Pix in Brazil as a foreigner: free Central Bank transfers, Pix keys, QR codes and the R$1,000 night limit. Full use needs a local account.",
+    },
+    "/en/brazil/brazil-e-visa-usa-canada-australia-2026/": {
+        "title": "Brazil visa cost in 2026: the US$80.90 e-Visa for the US, Canada and Australia",
+        "desc": "Brazil visa cost: since 10 April 2025, US, Canadian and Australian citizens need an e-Visa. The fee is US$80.90. How long it lasts, which documents to upload and common mistakes.",
+    },
+    "/en/argentina/argentina-cost-of-living-buenos-aires-2026/": {
+        "title": "Cost of living in Buenos Aires, Argentina: rent, food and transport in 2026",
+        "desc": "Cost of living in Buenos Aires: studio rent from ARS 795,000 and the INDEC basket for a family of four at ARS 1.69 million in late 2026, plus bus fares and healthcare.",
+    },
+    "/en/armenia/armenia-public-holidays-2026-2027/": {
+        "title": "Armenian public holidays 2026 and 2027: 13 non-working days",
+        "desc": "Armenian public holidays under the law as amended on 24 July 2026: 13 non-working days, the 2026 and 2027 weekdays, what closes and how museums work.",
     },
 }
