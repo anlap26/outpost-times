@@ -3062,5 +3062,29 @@
   "artist": "Giorgi Balakhadze",
   "page": "https://commons.wikimedia.org/wiki/File:Tbilisi,_Georgia_%E2%80%94_Georgian_Police%27s_new_patrol_car_(2).jpg",
   "query": "Tbilisi police patrol car Georgia"
+ },
+ "nz-mahia": {
+  "file": "Mahia Peninsula from near Waikokopu.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Felipe Skroski from Wellington, New Zealand",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahia_Peninsula_from_near_Waikokopu.jpg",
+  "query": "Mahia Peninsula"
+ },
+ "rs-avala": {
+  "file": "Jutro iznad Avale.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ivanbuki",
+  "page": "https://commons.wikimedia.org/wiki/File:Jutro_iznad_Avale.jpg",
+  "query": "Avala mountain Belgrade"
+ },
+ "ge-gas-stove": {
+  "file": "Natural gas burning on a gas stove.jpg",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "WrS.tm.pl",
+  "page": "https://commons.wikimedia.org/wiki/File:Natural_gas_burning_on_a_gas_stove.jpg",
+  "query": "natural gas stove flame"
  }
 }

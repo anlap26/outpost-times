@@ -1,5 +1,6 @@
 """New Zealand section: photo alt texts (credits live in credits.json) and hub structure."""
 ALT = {
+ 'nz-mahia': ('Вид на полуостров Махиа со стороны Ваикокопу (архивное фото)', 'Māhia Peninsula seen from near Waikokopu (library photo)'),
  'nz-waikato-hills': ('Холмы в регионе Уаикато на Северном острове Новой Зеландии (архивное фото)', 'Hills in the Waikato region of New Zealand\'s North Island (library photo)'),
  'nz-maunganui-mount': ('Вид с горы Мауао (Маунт-Маунгануи) на пляж, океан и гавань Тауранги (архивное фото)', 'View from Mauao (Mount Maunganui) over the beach, the ocean and Tauranga harbour (library photo)'),
  'nz-pike-river-road': ('Участники кампании Stand With Pike на подъездной дороге к шахте Pike River, октябрь 2016 года (архивное фото)', 'Stand With Pike campaigners on the Pike River mine access road, October 2016 (library photo)'),

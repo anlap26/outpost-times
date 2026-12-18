@@ -551,3 +551,7 @@ ARTICLES.insert(0, _RS18_1)
 IMG[_RS18_1["slug"]] = "rs-bank-building"
 IMG[_RS18_2["slug"]] = "rs-obrenovac"
 IMG[_RS18_3["slug"]] = "rs-prokop"
+
+from ._dec18_midday import SERBIA_MID as _RS18_MID
+ARTICLES.insert(0, _RS18_MID)
+IMG[_RS18_MID["slug"]] = "rs-avala"

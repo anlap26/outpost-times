@@ -600,3 +600,7 @@ IMG[_NZ17["slug"]] = "nz-maunganui-mount"
 from ._dec18_nz import NZ18 as _NZ18, NZ18_IMG as _NZ18_IMG
 ARTICLES[0:0] = _NZ18
 IMG.update(_NZ18_IMG)
+
+from ._dec18_midday import NZ_MID as _NZ18_MID
+ARTICLES.insert(0, _NZ18_MID)
+IMG[_NZ18_MID["slug"]] = "nz-mahia"

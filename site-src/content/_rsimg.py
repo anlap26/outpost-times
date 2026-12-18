@@ -1,5 +1,6 @@
 """Hero and in-body photos for the Serbia section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "rs-avala": ("Памятник Неизвестному герою на вершине Авалы зимой (архивное фото)", "The Monument to the Unknown Hero on top of Mount Avala in winter (library photo)"),
  "rs-baric-street": ("Улица с магазинами в посёлке Барич, община Обреновац (архивное фото)", "A street with shops in the settlement of Barič, Obrenovac municipality (library photo)"),
  "rs-eps-sign": ("Табличка Elektroprivreda Srbije на здании в селе Печеневце (архивное фото)", "An Elektroprivreda Srbije sign on a building in the village of Pečenjevce (library photo)"),
  "rs-baric-church": ("Церковь Святого архангела Михаила в Бариче (архивное фото)", "The Church of St Michael the Archangel in Barič (library photo)"),
