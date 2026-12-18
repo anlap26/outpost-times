@@ -1280,6 +1280,12 @@
       "post_id": "122102733213579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-belgrade-budapest-high-speed-railway-week-long-tests-etcs-software-december-2026/": {
+      "at": "2026-12-18T04:01:13Z",
+      "bucket": "news",
+      "post_id": "122105942475579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1712,7 +1718,7 @@
     "2026-12-18": {
       "backlog": 0,
       "new": 0,
-      "news": 16
+      "news": 17
     }
   }
 }
