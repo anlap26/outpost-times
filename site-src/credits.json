@@ -3038,5 +3038,13 @@
   "artist": "Dungodung",
   "page": "https://commons.wikimedia.org/wiki/File:Barič,_Ulica,_02.jpg",
   "query": "Barič street"
+ },
+ "nz-waikato-hills": {
+  "file": "Waikato hills.jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Floyd Wilde",
+  "page": "https://commons.wikimedia.org/wiki/File:Waikato_hills.jpg",
+  "query": "Waikato hills New Zealand"
  }
 }
