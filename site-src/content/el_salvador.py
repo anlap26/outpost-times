@@ -462,3 +462,7 @@ ARTICLES.insert(0, _SV18_2)
 ARTICLES.insert(0, _SV18_1)
 IMG[_SV18_1["slug"]] = "sv-palacio"
 IMG[_SV18_2["slug"]] = "sv-army-patrol"
+
+from ._dec19_sv import EL_SALVADOR_1 as _SV19_1
+ARTICLES.insert(0, _SV19_1)
+IMG[_SV19_1["slug"]] = "sv-dollars"
