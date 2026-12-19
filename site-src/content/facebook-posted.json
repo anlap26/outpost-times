@@ -350,6 +350,12 @@
       "post_id": "122095364733579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-covid-srag-cases-rising-fiocruz-infogripe-december-2026/": {
+      "at": "2026-12-19T03:30:16Z",
+      "bucket": "news",
+      "post_id": "122106977751579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-cpf-how-to-get-abroad-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "new",
@@ -1743,6 +1749,11 @@
       "backlog": 0,
       "new": 0,
       "news": 21
+    },
+    "2026-12-19": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
