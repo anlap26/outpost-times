@@ -604,3 +604,7 @@ IMG.update(_NZ18_IMG)
 from ._dec18_midday import NZ_MID as _NZ18_MID
 ARTICLES.insert(0, _NZ18_MID)
 IMG[_NZ18_MID["slug"]] = "nz-mahia"
+
+from ._dec19_nz import NZ19 as _NZ19, NZ19_IMG as _NZ19_IMG
+ARTICLES[0:0] = _NZ19
+IMG.update(_NZ19_IMG)

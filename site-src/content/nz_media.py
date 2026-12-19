@@ -42,6 +42,7 @@ ALT = {
  'nz-auckland-uni': ('Часовая башня Оклендского университета', 'The University of Auckland Clock Tower'),
  'nz-wanaka': ('Знаменитое дерево в озере Ванака', 'The famous willow in Lake Wanaka'),
  'nz-punakaiki': ('Скалы Панкейк-Рокс в Пунакаики', 'Pancake Rocks at Punakaiki'),
+ 'nz-paihia': ('Набережная Пайхии в заливе Бей-оф-Айлендс', 'Paihia waterfront in the Bay of Islands'),
  'nz-kaikoura': ('Побережье Кайкоуры', 'The Kaikoura coast'),
  'nz-dunedin': ('Вокзал Данидина', 'Dunedin Railway Station'),
  'nz-ponsonby': ('Перекрёсток Карангахапе-роуд и Понсонби-роуд в Окленде', 'Karangahape Road and Ponsonby Road intersection, Auckland'),
