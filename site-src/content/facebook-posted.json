@@ -818,6 +818,12 @@
       "post_id": "122095440051579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-dengue-epidemic-transmission-paho-december-2026/": {
+      "at": "2026-12-19T10:08:57Z",
+      "bucket": "news",
+      "post_id": "122107237557579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-economy-growth-imf-4-5-percent/": {
       "at": "2026-12-06T09:49:28Z",
       "bucket": "backlog",
@@ -1825,7 +1831,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
