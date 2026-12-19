@@ -1454,6 +1454,12 @@
       "post_id": "122095571625579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-road-deaths-2026-438-holiday-driving-warning-abs-december-2026/": {
+      "at": "2026-12-19T03:51:09Z",
+      "bucket": "news",
+      "post_id": "122106996933579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-russian-gas-contract-extended-january-2027-one-month/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1813,7 +1819,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
