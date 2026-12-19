@@ -938,6 +938,12 @@
       "post_id": "122106212343579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-gdp-growth-q3-2026-6-6-percent-geostat-december-2026/": {
+      "at": "2026-12-19T03:48:06Z",
+      "bucket": "news",
+      "post_id": "122106992367579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-giga-avaliani-murder-case-giorgi-malania-sentenced-six-years-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -1795,7 +1801,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
