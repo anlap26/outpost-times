@@ -1244,6 +1244,12 @@
       "post_id": "122095423575579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-ukrainian-refugees-no-quota-places-family-appeal-mps-december-2026/": {
+      "at": "2026-12-19T03:39:32Z",
+      "bucket": "news",
+      "post_id": "122106988803579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-us-visa-waiver-esta-ebsp-deadline-31-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1783,7 +1789,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
