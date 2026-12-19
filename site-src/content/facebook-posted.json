@@ -458,6 +458,12 @@
       "post_id": "122095407591579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-oil-spill-paraiba-pitimbu-beaches-december-2026/": {
+      "at": "2026-12-19T03:30:16Z",
+      "bucket": "news",
+      "post_id": "122106978915579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-online-betting-ban-lula-survey-mp-1394/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -1753,7 +1759,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
