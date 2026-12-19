@@ -602,6 +602,12 @@
       "post_id": "122100136269579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-stf-tax-reform-cbs-ibs-start-january-2027-ruling/": {
+      "at": "2026-12-19T03:30:16Z",
+      "bucket": "news",
+      "post_id": "122106981675579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-stj-guarulhos-airport-refugee-requests/": {
       "at": "2026-12-06T08:14:01Z",
       "bucket": "backlog",
@@ -1765,7 +1771,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
