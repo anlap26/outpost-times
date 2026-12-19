@@ -407,3 +407,7 @@ IMG[_GE18_3["slug"]] = "ge-police-patrol"
 from ._dec18_midday import GEORGIA_MID as _GE18_MID
 ARTICLES.insert(0, _GE18_MID)
 IMG[_GE18_MID["slug"]] = "ge-gas-stove"
+
+from ._dec19_ge import GEORGIA_1 as _GE19_1
+ARTICLES.insert(0, _GE19_1)
+IMG[_GE19_1["slug"]] = "ge-tbilisi"
