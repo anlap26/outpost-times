@@ -242,6 +242,12 @@
       "post_id": "122103716553579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-turkey-border-opening-roadmap-agreed-margara-checkpoint-december-2026/": {
+      "at": "2026-12-19T03:51:09Z",
+      "bucket": "news",
+      "post_id": "122106993363579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-universal-health-insurance-expansion-family-2027/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -1801,7 +1807,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
