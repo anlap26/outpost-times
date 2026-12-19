@@ -729,6 +729,7 @@ from ._dec16 import BRAZIL as _BR16
 ARTICLES.insert(0, _BR16)
 from ._dec17 import BRAZIL as _BR17
 ARTICLES.insert(0, _BR17)
+from ._dec19_br import BRAZIL as _BR19, IMG, ALT
 
 ARTICLES[0:0] = [
 {
@@ -877,3 +878,5 @@ ARTICLES[0:0] = [
 "related": ["sao-paulo-living-guide-neighbourhoods-2026", "brazil-public-holidays-carnival-2026-2027", "brazil-safety-scams-emergency-numbers-2026", "brazil-transport-metro-uber-flights-driving-licence-2026", "brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026"]
 },
 ]
+
+ARTICLES[0:0] = _BR19

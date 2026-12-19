@@ -2,6 +2,8 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "br-pitimbu-beach": ("Пляж Питимбу на юге побережья штата Параиба", "Pitimbu beach on the southern coast of Paraíba state"),
+ "br-vaccination": ("Вакцинация от covid-19 в пункте drive-thru в Олинде, Пернамбуку", "Drive-through covid-19 vaccination in Olinda, Pernambuco"),
  "ge-gas-stove": ("Пламя газовой конфорки (иллюстрация, архивное фото)", "A gas stove burner flame (illustration, library photo)"),
  "ge-tbilisi-dog-street": ("Бездомная собака на улице в Тбилиси (архивное фото)", "A street dog in Tbilisi, Georgia (library photo)"),
  "ge-police-patrol": ("Патрульный автомобиль полиции Грузии в Тбилиси (архивное фото)", "A Georgian police patrol car in Tbilisi (library photo)"),
@@ -99,6 +101,10 @@ ALT = {
  "br-maracana": ("Стадион Маракана в Рио-де-Жанейро с высоты", "Aerial view of the Maracanã stadium, Rio de Janeiro"),
 }
 ART_IMG = {
+ "brazil-pix-night-weekend-limit-7000-reais-central-bank-march-2027": "br-smartphone",
+ "brazil-oil-spill-paraiba-pitimbu-beaches-december-2026": "br-pitimbu-beach",
+ "brazil-covid-srag-cases-rising-fiocruz-infogripe-december-2026": "br-vaccination",
+ "brazil-stf-tax-reform-cbs-ibs-start-january-2027-ruling": "br-stf",
  "brazil-central-bank-2027-gdp-0-7-inflation-above-target-december-2026": "br-esplanada",
  "brazil-sao-paulo-viamobilidade-intervention-lines-8-9-180-days-2026": "br-metro-rush",
  "brazil-13th-salary-second-installment-deadline-ir-exemption-december-2026": "br-banknote-20",

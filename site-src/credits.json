@@ -3086,5 +3086,21 @@
   "artist": "WrS.tm.pl",
   "page": "https://commons.wikimedia.org/wiki/File:Natural_gas_burning_on_a_gas_stove.jpg",
   "query": "natural gas stove flame"
+ },
+ "br-pitimbu-beach": {
+  "file": "Pitimbu - panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "ismaelsantos",
+  "page": "https://commons.wikimedia.org/wiki/File:Pitimbu_-_panoramio.jpg",
+  "query": "Pitimbu beach"
+ },
+ "br-vaccination": {
+  "file": "16.06.21 Vacina Shopping Patteo (51250653627).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Prefeitura de Olinda",
+  "page": "https://commons.wikimedia.org/wiki/File:16.06.21_Vacina_Shopping_Patteo_(51250653627).jpg",
+  "query": "covid vaccination Brazil"
  }
 }
