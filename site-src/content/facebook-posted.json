@@ -1184,6 +1184,12 @@
       "post_id": "122101765713579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-northland-bay-of-islands-visitor-spending-down-20-percent-december-2026/": {
+      "at": "2026-12-19T03:39:32Z",
+      "bucket": "news",
+      "post_id": "122106984621579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-ocr-raised-to-3-percent-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1777,7 +1783,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
