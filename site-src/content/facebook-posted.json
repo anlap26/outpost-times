@@ -776,6 +776,12 @@
       "post_id": "122105937981579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-aguinaldo-2026-deadline-20-december-inspections-fines-quincena-25-december-2026/": {
+      "at": "2026-12-19T03:51:09Z",
+      "bucket": "news",
+      "post_id": "122106995049579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-aguinaldo-deadline-20-december-2026-labour-ministry/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1807,7 +1813,7 @@
     "2026-12-19": {
       "backlog": 0,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
