@@ -968,6 +968,12 @@
       "post_id": "122098205241579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-ergneti-detention-tskhinvali-citizen-released-occupation-line-december-2026/": {
+      "at": "2026-12-20T03:45:53Z",
+      "bucket": "news",
+      "post_id": "122107602693579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-fuel-prices-fall-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -1872,7 +1878,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
