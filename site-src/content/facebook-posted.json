@@ -1262,6 +1262,12 @@
       "post_id": "122095421265579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-petrol-prices-fall-onions-150-percent-food-prices-november-2026/": {
+      "at": "2026-12-20T03:36:09Z",
+      "bucket": "news",
+      "post_id": "122107600905579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-pharmacies-prescription-costs-after-hours-2026/": {
       "at": "2026-12-17T17:49:43Z",
       "bucket": "new",
@@ -1866,7 +1872,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
