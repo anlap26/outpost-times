@@ -1532,6 +1532,12 @@
       "post_id": "122099357793579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-srbijagas-heating-season-gas-supply-guarantee-belgrade-district-heating-december-2026/": {
+      "at": "2026-12-20T03:47:59Z",
+      "bucket": "news",
+      "post_id": "122107604361579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-students-nominate-jugoslav-gasic-prime-minister-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -1890,7 +1896,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
