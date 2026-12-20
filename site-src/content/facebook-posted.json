@@ -662,6 +662,12 @@
       "post_id": "122100132909579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-tax-reform-test-period-extended-1-march-2027-fazenda-stf-deal/": {
+      "at": "2026-12-20T03:17:22Z",
+      "bucket": "news",
+      "post_id": "122107597167579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-tax-residency-irpf-carne-leao-2026/": {
       "at": "2026-12-14T15:38:07Z",
       "bucket": "backlog",
@@ -1848,7 +1854,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
