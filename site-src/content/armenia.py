@@ -530,3 +530,7 @@ IMG[_AM19_MID["slug"]] = "am-gum"
 from ._dec20_am import ARMENIA_1 as _AM20_1
 ARTICLES.insert(0, _AM20_1)
 IMG[_AM20_1["slug"]] = "am-zvartnots"
+
+from ._dec20_am_mid import ARMENIA_MID as _AM20_MID
+ARTICLES.insert(0, _AM20_MID)
+IMG[_AM20_MID["slug"]] = "am-yerevan"
