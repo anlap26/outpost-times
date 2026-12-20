@@ -1418,6 +1418,12 @@
       "post_id": "122101785471579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-explosion-international-investigation-eurojust-fbi-16-dead-december-2026/": {
+      "at": "2026-12-20T03:47:59Z",
+      "bucket": "news",
+      "post_id": "122107603563579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-baric-natural-disaster-declared-eu-civil-protection-help-december-2026/": {
       "at": "2026-12-15T05:26:39Z",
       "bucket": "news",
@@ -1884,7 +1890,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
