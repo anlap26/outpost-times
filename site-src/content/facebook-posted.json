@@ -452,6 +452,12 @@
       "post_id": "122097080169579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-malaria-lowest-cases-48-years-2026-elimination-2035/": {
+      "at": "2026-12-20T03:17:22Z",
+      "bucket": "news",
+      "post_id": "122107596231579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-money-transfers-cards-cash-iof-2026/": {
       "at": "2026-12-09T09:00:43Z",
       "bucket": "new",
@@ -1832,6 +1838,11 @@
       "backlog": 0,
       "new": 0,
       "news": 14
+    },
+    "2026-12-20": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
