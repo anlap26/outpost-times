@@ -278,6 +278,12 @@
       "post_id": "122102717247579274",
       "status": "sent"
     },
+    "/ru/armenia/earthquake-van-turkey-felt-in-yerevan-armenia-december-2026/": {
+      "at": "2026-12-20T10:00:18Z",
+      "bucket": "news",
+      "post_id": "122107713639579274",
+      "status": "sent"
+    },
     "/ru/belize/belize-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1896,7 +1902,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
