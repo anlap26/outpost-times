@@ -1214,6 +1214,12 @@
       "post_id": "122099352471579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-health-insurance-disputes-double-premiums-17-percent-december-2026/": {
+      "at": "2026-12-20T03:36:09Z",
+      "bucket": "news",
+      "post_id": "122107600179579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-house-prices-qv-november-2026-fourth-annual-fall/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -1860,7 +1866,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
