@@ -638,6 +638,12 @@
       "post_id": "122095412319579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-storm-orange-alert-parana-sao-paulo-rio-heat-level-3-december-2026/": {
+      "at": "2026-12-20T03:17:22Z",
+      "bucket": "news",
+      "post_id": "122107596819579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-student-visa-vitem-iv-2026/": {
       "at": "2026-12-12T10:15:54Z",
       "bucket": "new",
@@ -1842,7 +1848,7 @@
     "2026-12-20": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
