@@ -501,6 +501,11 @@
       "message_id": "20",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-christmas-day-weather-2026-metservice-forecast-wind-watch/": {
+      "at": "2026-12-20T03:36:19Z",
+      "message_id": "33",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-cities-compared-auckland-wellington-christchurch-2026/": {
       "at": "2026-12-06T13:44:37Z",
       "status": "skipped-old"
