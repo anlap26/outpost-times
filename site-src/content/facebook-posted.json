@@ -602,6 +602,12 @@
       "post_id": "122105911599579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-storms-45-severe-alerts-heat-level-3-summer-forecast-december-2026/": {
+      "at": "2026-12-21T03:21:01Z",
+      "bucket": "news",
+      "post_id": "122108003121579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-tourist-tax-20-reais-per-night-council-approves/": {
       "at": "2026-12-11T05:37:01Z",
       "bucket": "news",
@@ -1919,7 +1925,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
