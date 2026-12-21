@@ -290,6 +290,12 @@
       "post_id": "122107713639579274",
       "status": "sent"
     },
+    "/ru/armenia/yerevan-electric-cars-free-parking-ends-january-2027-mtpl-accident-app-june-2027/": {
+      "at": "2026-12-21T07:58:01Z",
+      "bucket": "news",
+      "post_id": "122108076933579274",
+      "status": "sent"
+    },
     "/ru/belize/belize-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -1973,7 +1979,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
