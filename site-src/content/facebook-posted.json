@@ -938,6 +938,12 @@
       "post_id": "122105000871579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-road-deaths-1450-pedestrians-killed-san-martin-comalapa-december-2026/": {
+      "at": "2026-12-21T07:58:01Z",
+      "bucket": "news",
+      "post_id": "122108077653579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-strong-waves-rip-currents-14-16-december-2026-marn/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1979,7 +1985,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
