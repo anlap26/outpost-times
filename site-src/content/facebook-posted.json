@@ -1364,6 +1364,12 @@
       "post_id": "122106988803579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-unapproved-peptides-seized-border-6-million-medsafe-december-2026/": {
+      "at": "2026-12-21T03:38:00Z",
+      "bucket": "news",
+      "post_id": "122108006367579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-us-visa-waiver-esta-ebsp-deadline-31-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -1937,7 +1943,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
