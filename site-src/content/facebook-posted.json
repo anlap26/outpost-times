@@ -932,6 +932,12 @@
       "post_id": "122101758693579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-temporary-residents-90-days-a-year-proposal-migration-law-december-2026/": {
+      "at": "2026-12-21T03:54:43Z",
+      "bucket": "news",
+      "post_id": "122108008455579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-three-soldiers-killed-haiti-gang-clash-december-2026/": {
       "at": "2026-12-16T04:03:53Z",
       "bucket": "news",
@@ -1502,6 +1508,12 @@
       "post_id": "122095425087579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-border-queues-holidays-sremska-raca-storm-wind-warning-december-2026/": {
+      "at": "2026-12-21T03:54:43Z",
+      "bucket": "news",
+      "post_id": "122108009553579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-digital-nomad-visa-2026-no-visa-which-permit-to-use/": {
       "at": "2026-12-12T11:03:13Z",
       "bucket": "new",
@@ -1961,7 +1973,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
