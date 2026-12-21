@@ -1478,6 +1478,12 @@
       "post_id": "122107603563579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-formaldehyde-mislodjin-batut-warning-damage-claims-december-2026/": {
+      "at": "2026-12-21T03:54:43Z",
+      "bucket": "news",
+      "post_id": "122108008833579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-baric-natural-disaster-declared-eu-civil-protection-help-december-2026/": {
       "at": "2026-12-15T05:26:39Z",
       "bucket": "news",
@@ -1955,7 +1961,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
