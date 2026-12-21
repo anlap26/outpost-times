@@ -494,6 +494,12 @@
       "post_id": "122095407591579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-mpox-cases-3090-2026-nearly-triple-five-deaths/": {
+      "at": "2026-12-21T03:21:01Z",
+      "bucket": "news",
+      "post_id": "122108002221579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-oil-spill-paraiba-pitimbu-beaches-december-2026/": {
       "at": "2026-12-19T03:30:16Z",
       "bucket": "news",
@@ -1913,7 +1919,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
