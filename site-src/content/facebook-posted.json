@@ -200,6 +200,12 @@
       "post_id": "122095401903579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-kocharyan-hospitalised-erebuni-detention-court-ruling-december-2026/": {
+      "at": "2026-12-21T07:58:01Z",
+      "bucket": "news",
+      "post_id": "122108076273579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-local-elections-13-december-masis-abovyan-nairi-nor-hachn-results/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -1967,7 +1973,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
