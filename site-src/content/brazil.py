@@ -883,3 +883,7 @@ ARTICLES[0:0] = [
 ]
 
 ARTICLES[0:0] = _BR19
+
+from ._dec21_br import BRAZIL as _BR21, IMG as _IMG21
+ARTICLES[0:0] = _BR21
+IMG.update(_IMG21)
