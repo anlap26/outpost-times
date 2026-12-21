@@ -326,6 +326,12 @@
       "post_id": "122103717519579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-airports-8-5-million-passengers-holidays-until-5-january-2027/": {
+      "at": "2026-12-21T03:21:01Z",
+      "bucket": "news",
+      "post_id": "122108001771579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-alalunga-v-shipwreck-search-15-missing-suspended-navy-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -1903,6 +1909,11 @@
       "backlog": 0,
       "new": 0,
       "news": 11
+    },
+    "2026-12-21": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
