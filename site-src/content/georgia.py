@@ -415,3 +415,9 @@ IMG[_GE19_1["slug"]] = "ge-tbilisi"
 from ._dec20_ge import GEORGIA_1 as _GE20_1
 ARTICLES.insert(0, _GE20_1)
 IMG[_GE20_1["slug"]] = "ge-police-patrol"
+
+from ._dec21_ge import GEORGIA_1 as _GE21_1, GEORGIA_2 as _GE21_2
+ARTICLES.insert(0, _GE21_2)
+ARTICLES.insert(0, _GE21_1)
+IMG[_GE21_1["slug"]] = "ge-stray-dog"
+IMG[_GE21_2["slug"]] = "ge-batumi"
