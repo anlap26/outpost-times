@@ -1058,6 +1058,12 @@
       "post_id": "122105526789579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-stray-animal-law-march-tbilisi-thousands-20-december-2026/": {
+      "at": "2026-12-21T03:50:54Z",
+      "bucket": "news",
+      "post_id": "122108008155579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-stray-animal-law-protests-tbilisi-raids-december-2026/": {
       "at": "2026-12-18T03:54:46Z",
       "bucket": "news",
@@ -1949,7 +1955,7 @@
     "2026-12-21": {
       "backlog": 0,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
