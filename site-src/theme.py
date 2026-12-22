@@ -85,6 +85,7 @@ ALT = {
  "morocco": ("Площадь Джема-эль-Фна в Марракеше", "Jemaa el-Fnaa square, Marrakech"), "zanzibar": ("Пляж Нунгви на Занзибаре", "Nungwi Beach, Zanzibar"),
  "br-rio": ("Рио-де-Жанейро и статуя Христа-Искупителя, вид с Сахарной головы", "Rio de Janeiro and Christ the Redeemer seen from Sugarloaf Mountain"),
  "br-copacabana": ("Пляж Копакабана в Рио-де-Жанейро", "Copacabana beach, Rio de Janeiro"),
+ "br-juiz-de-fora": ("Жуис-ди-Фора, штат Минас-Жерайс", "Juiz de Fora, Minas Gerais"),
  "br-saopaulo": ("Парк Ибирапуэра и Авенида Паулиста в Сан-Паулу", "Ibirapuera Park and Avenida Paulista, São Paulo"),
  "br-floripa": ("Мост Эрсилиу Луз во Флорианополисе", "Hercílio Luz Bridge, Florianópolis"),
  "br-iguacu": ("Водопады Игуасу с бразильской стороны", "Iguaçu Falls from the Brazilian side"),

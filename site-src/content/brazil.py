@@ -892,3 +892,7 @@ ARTICLES[0:0] = _BR21
 IMG.update(_IMG21)
 
 IMG.update({'brazil-rio-reveillon-2027-metro-passport-online-only-15-80': 'br-copacabana', 'brazil-tax-reform-delay-1-march-2027-toffoli-homologates-stf-plenary': 'br-stf', 'brazil-pix-record-331-million-transactions-new-fraud-rules-march-2027': 'br-smartphone'})
+
+from ._dec22_br_mid import BRAZIL as _BR22M, IMG as _IMG22M
+ARTICLES[0:0] = _BR22M
+IMG.update(_IMG22M)
