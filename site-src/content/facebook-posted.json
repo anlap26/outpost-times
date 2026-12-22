@@ -1556,6 +1556,12 @@
       "post_id": "122102733213579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-residents-return-volunteers-rebuild-roofs-december-2026/": {
+      "at": "2026-12-22T03:49:20Z",
+      "bucket": "news",
+      "post_id": "122108420067579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-belgrade-budapest-high-speed-railway-week-long-tests-etcs-software-december-2026/": {
       "at": "2026-12-18T04:01:13Z",
       "bucket": "news",
@@ -2038,7 +2044,7 @@
     "2026-12-22": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
