@@ -230,6 +230,12 @@
       "post_id": "122107236657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-reservist-military-training-camps-2027-six-phases-dates/": {
+      "at": "2026-12-22T03:49:20Z",
+      "bucket": "news",
+      "post_id": "122108418915579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-residence-application-internal-passport-mcs-permits-december-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -2026,7 +2032,7 @@
     "2026-12-22": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
