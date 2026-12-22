@@ -1430,6 +1430,12 @@
       "post_id": "122099354787579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-wildfire-reviews-fenz-lessons-el-nino-fire-bans-december-2026/": {
+      "at": "2026-12-22T03:38:07Z",
+      "bucket": "news",
+      "post_id": "122108416563579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-woolworths-empty-shelves-doordash-no-fix-until-2027-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -2014,7 +2020,7 @@
     "2026-12-22": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
