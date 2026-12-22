@@ -1292,6 +1292,12 @@
       "post_id": "122105922147579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-great-walks-kepler-routeburn-milford-reopen-after-storm-december-2026/": {
+      "at": "2026-12-22T03:38:07Z",
+      "bucket": "news",
+      "post_id": "122108416143579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-hamilton-glenview-house-fire-child-two-adults-killed-kainga-ora-december-2026/": {
       "at": "2026-12-14T16:43:12Z",
       "bucket": "news",
@@ -2008,7 +2014,7 @@
     "2026-12-22": {
       "backlog": 0,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
