@@ -1454,6 +1454,12 @@
       "post_id": "122099355795579274",
       "status": "sent"
     },
+    "/ru/new-zealand/wellington-city-mission-christmas-toy-store-full-cost-of-living-december-2026/": {
+      "at": "2026-12-22T03:38:07Z",
+      "bucket": "news",
+      "post_id": "122108417661579274",
+      "status": "sent"
+    },
     "/ru/paraguay/paraguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -2020,7 +2026,7 @@
     "2026-12-22": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
