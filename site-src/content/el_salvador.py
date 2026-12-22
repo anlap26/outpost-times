@@ -474,3 +474,7 @@ IMG[_SV19_MID["slug"]] = "sv-rosales"
 from ._dec21_sv import EL_SALVADOR_1 as _SV21_1
 ARTICLES.insert(0, _SV21_1)
 IMG[_SV21_1["slug"]] = "sv-panamericana"
+
+from ._dec22_sv import EL_SALVADOR_1 as _SV22_1
+ARTICLES.insert(0, _SV22_1)
+IMG[_SV22_1["slug"]] = "sv-libertad"
