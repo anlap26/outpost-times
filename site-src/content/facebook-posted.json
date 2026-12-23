@@ -644,6 +644,12 @@
       "post_id": "122105911599579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-heat-level-4-40-degrees-sao-paulo-record-34-9-december-2026/": {
+      "at": "2026-12-23T03:23:21Z",
+      "bucket": "news",
+      "post_id": "122108819757579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-reveillon-2027-metro-passport-online-only-15-80/": {
       "at": "2026-12-22T03:30:55Z",
       "bucket": "news",
@@ -2067,7 +2073,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
