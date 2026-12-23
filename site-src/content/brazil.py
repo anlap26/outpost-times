@@ -896,3 +896,7 @@ IMG.update({'brazil-rio-reveillon-2027-metro-passport-online-only-15-80': 'br-co
 from ._dec22_br_mid import BRAZIL as _BR22M, IMG as _IMG22M
 ARTICLES[0:0] = _BR22M
 IMG.update(_IMG22M)
+
+from ._dec23_br import BRAZIL as _BR23, IMG as _IMG23
+ARTICLES[0:0] = _BR23
+IMG.update(_IMG23)
