@@ -1598,6 +1598,12 @@
       "post_id": "122101785471579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-explosion-death-toll-20-red-cross-aid-december-2026/": {
+      "at": "2026-12-23T03:53:59Z",
+      "bucket": "news",
+      "post_id": "122108826039579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-baric-explosion-international-investigation-eurojust-fbi-16-dead-december-2026/": {
       "at": "2026-12-20T03:47:59Z",
       "bucket": "news",
@@ -2109,7 +2115,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
