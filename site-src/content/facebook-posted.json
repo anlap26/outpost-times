@@ -1334,6 +1334,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-fmg-insurer-cyber-attack-13000-files-ncsc-warning-december-2026/": {
+      "at": "2026-12-23T03:39:39Z",
+      "bucket": "news",
+      "post_id": "122108822691579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-gdp-grows-0-3-percent-september-quarter-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -2085,7 +2091,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
