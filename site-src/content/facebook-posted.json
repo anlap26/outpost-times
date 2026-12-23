@@ -1304,6 +1304,12 @@
       "post_id": "122102730447579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-christmas-day-2026-what-is-open-shops-alcohol-transport/": {
+      "at": "2026-12-23T03:39:39Z",
+      "bucket": "news",
+      "post_id": "122108822109579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-christmas-day-weather-2026-metservice-forecast-wind-watch/": {
       "at": "2026-12-20T03:36:09Z",
       "bucket": "news",
@@ -2079,7 +2085,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
