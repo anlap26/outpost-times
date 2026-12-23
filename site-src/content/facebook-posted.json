@@ -362,6 +362,12 @@
       "post_id": "122096088735579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-anac-inspectors-19-airports-holiday-passenger-rights-6-january-2027/": {
+      "at": "2026-12-23T03:23:21Z",
+      "bucket": "news",
+      "post_id": "122108818911579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -2051,6 +2057,11 @@
       "backlog": 0,
       "new": 0,
       "news": 10
+    },
+    "2026-12-23": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
