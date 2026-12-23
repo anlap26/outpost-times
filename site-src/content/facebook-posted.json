@@ -590,6 +590,12 @@
       "post_id": "122098864869579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-pix-neon-data-exposure-471-thousand-keys-december-2026/": {
+      "at": "2026-12-23T03:23:21Z",
+      "bucket": "news",
+      "post_id": "122108819301579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pix-night-weekend-limit-7000-reais-central-bank-march-2027/": {
       "at": "2026-12-19T03:30:16Z",
       "bucket": "news",
@@ -2061,7 +2067,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
