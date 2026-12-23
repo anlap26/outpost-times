@@ -914,6 +914,12 @@
       "post_id": "122095438611579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-airport-5-million-passengers-2026-holiday-travel-tips/": {
+      "at": "2026-12-23T03:53:59Z",
+      "bucket": "news",
+      "post_id": "122108825355579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-barrio-18-mass-trial-563-leaders-closing-arguments-december-2026/": {
       "at": "2026-12-18T04:01:13Z",
       "bucket": "news",
@@ -2103,7 +2109,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
