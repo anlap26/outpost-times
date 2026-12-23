@@ -164,6 +164,12 @@
       "post_id": "122099044707579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-eaeu-referendum-deadline-1-december-2027-eaeu-summit/": {
+      "at": "2026-12-23T03:53:59Z",
+      "bucket": "news",
+      "post_id": "122108824629579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-egate-biometric-passport-icao-pkd-border-control-december-2026/": {
       "at": "2026-12-20T03:47:59Z",
       "bucket": "news",
@@ -2097,7 +2103,7 @@
     "2026-12-23": {
       "backlog": 0,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
