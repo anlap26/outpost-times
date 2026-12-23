@@ -478,3 +478,7 @@ IMG[_SV21_1["slug"]] = "sv-panamericana"
 from ._dec22_sv import EL_SALVADOR_1 as _SV22_1
 ARTICLES.insert(0, _SV22_1)
 IMG[_SV22_1["slug"]] = "sv-libertad"
+
+from ._dec23_sv import EL_SALVADOR_1 as _SV23_1
+ARTICLES.insert(0, _SV23_1)
+IMG[_SV23_1["slug"]] = "sv-airport"
