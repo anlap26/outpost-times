@@ -63,7 +63,7 @@ LANGS = ["ru", "en"]
 COUNTRIES = {c["slug"]: c for c in CFG["countries"]}
 SA_EXTRA = [sa_guides_a.W, sa_guides_b.R, sa_guides_c.K, sa_guides_c.DL, sa_guides_d.C]
 ARTS = serbia.ARTICLES + brazil.ARTICLES + el_salvador.ARTICLES + south_africa.ARTICLES + SA_EXTRA + cape_town.ARTICLES + johannesburg.ARTICLES + pretoria.ARTICLES + kenya.ARTICLES + egypt.ARTICLES + morocco.ARTICLES + tanzania.ARTICLES + madagascar.ARTICLES + guides_mg.ARTICLES + world.ARTICLES + world_2027.ARTICLES + [a for m in SECTION_NEWS for a in m.ARTICLES] + [a for m in GUIDE_MODS for a in m.ARTICLES]
-for _m in GUIDE_MODS + SECTION_NEWS + [serbia, el_salvador, madagascar, guides_mg]:
+for _m in GUIDE_MODS + SECTION_NEWS + [serbia, brazil, el_salvador, madagascar, guides_mg]:  # brazil added 24 Dec: news images from 21 Dec were not applied
     theme.ART_IMG.update(getattr(_m, "IMG", {})); theme.ALT.update(getattr(_m, "ALT", {}))
 ARTS.sort(key=lambda a: (a["date"], a["type"] == "news"), reverse=True)
 popular_links.apply(ARTS)
