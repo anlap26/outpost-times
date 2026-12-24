@@ -1124,6 +1124,12 @@
       "post_id": "122107602693579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-eu-visa-free-diplomatic-passports-ordinary-passports-march-2027/": {
+      "at": "2026-12-24T18:12:07Z",
+      "bucket": "news",
+      "post_id": "122109373371579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-fuel-prices-fall-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2174,7 +2180,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
