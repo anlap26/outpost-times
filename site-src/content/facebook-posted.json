@@ -1400,6 +1400,12 @@
       "post_id": "122107600179579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-holiday-road-toll-period-starts-christmas-eve-police-2026/": {
+      "at": "2026-12-24T03:34:13Z",
+      "bucket": "news",
+      "post_id": "122109158169579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-house-prices-qv-november-2026-fourth-annual-fall/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -2132,7 +2138,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
