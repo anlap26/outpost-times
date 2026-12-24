@@ -626,6 +626,12 @@
       "post_id": "122108414895579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-prf-operacao-natal-24-27-december-2026-seatbelts-child-seats/": {
+      "at": "2026-12-24T18:12:07Z",
+      "bucket": "news",
+      "post_id": "122109371625579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-public-holidays-carnival-2026-2027/": {
       "at": "2026-12-10T15:33:07Z",
       "bucket": "new",
@@ -2156,7 +2162,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
