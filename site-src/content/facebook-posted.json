@@ -1034,6 +1034,12 @@
       "post_id": "122108077653579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-state-of-exception-58th-extension-20-january-2027/": {
+      "at": "2026-12-24T18:12:07Z",
+      "bucket": "news",
+      "post_id": "122109372825579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-strong-waves-rip-currents-14-16-december-2026-marn/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -2168,7 +2174,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
