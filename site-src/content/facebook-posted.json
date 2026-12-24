@@ -236,6 +236,12 @@
       "post_id": "122107236657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-real-estate-transactions-259-thousand-rent-contracts-december-2026/": {
+      "at": "2026-12-24T18:12:07Z",
+      "bucket": "news",
+      "post_id": "122109370095579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-reservist-military-training-camps-2027-six-phases-dates/": {
       "at": "2026-12-22T03:49:20Z",
       "bucket": "news",
@@ -2144,7 +2150,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
