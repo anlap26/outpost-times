@@ -380,6 +380,12 @@
       "post_id": "122108818911579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-aneel-green-tariff-flag-january-2027-no-extra-charge/": {
+      "at": "2026-12-24T18:12:07Z",
+      "bucket": "news",
+      "post_id": "122109370749579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -2150,7 +2156,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
