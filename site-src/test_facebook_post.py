@@ -543,5 +543,78 @@ class ParseGraphTests(unittest.TestCase):
         self.assertFalse(fb.page_name_ok("CyNews24"))
 
 
+class SeoTitleAndSkipTests(PlanAndQuotaTests):
+    KENYA = "/ru/kenya/kenya-embassies-visa-eta-moscow-kyiv-2026/"
+
+    def test_seo_title_and_merge_retitle_are_accepted(self):
+        import seo_titles
+        content = "Как получить визу в Кению: eTA, посольства и правила"
+        seo = seo_titles.OVERRIDES[self.KENYA]["title"]
+        body = page(seo, self.KENYA).replace(
+            f"<h1>{html.escape(seo, quote=True)}</h1>".encode(),
+            f"<h1>{content}</h1>".encode(),
+        )
+        self.assertIn(content.encode(), body)
+        self.assertTrue(fb.is_page_ready(body, self.KENYA, content))
+        self.assertTrue(fb.is_page_ready(page(content, self.KENYA), self.KENYA, content))
+        other = "/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/"
+        self.assertEqual(fb.page_mismatch(page("Совсем другой заголовок", other), other, "Аптеки"), "title")
+        cape = "/ru/south-africa/cape-town-where-to-live-districts-rent-safety-2026/"
+        import merges
+        retitle = merges.RETITLE["cape-town-where-to-live-districts-rent-safety-2026"][0]
+        self.assertTrue(fb.is_page_ready(page(retitle, cape), cape, "Где жить в Кейптауне в 2026 году"))
+        self.assertEqual(fb.page_mismatch(page(retitle, cape, noindex=True), cape, "Где жить"), "noindex")
+
+    def _run(self, pages, send=None):
+        logs, sent = [], []
+        clock = Clock()
+        state = fb.initial_state(self.existing)
+
+        def get(url):
+            if url.endswith(".jpg"):
+                return 200, jpeg()
+            for path, body in pages.items():
+                if path in url:
+                    return 200, body
+            return 404, b""
+
+        code = fb.execute(
+            self.existing, state,
+            today=self.today,
+            now=datetime.datetime(2026, 12, 24, 16, 0, tzinfo=datetime.timezone.utc),
+            token="EAA-secret-token", page_id="1571415209377819",
+            dry_run=False, mode="schedule", base="https://outposttimes.com",
+            max_wait=360, delay=0, skip_live_wait=False,
+            http_get=get, sleep=clock.sleep, monotonic=clock.monotonic,
+            send=send or (lambda payload: sent.append(payload) or (True, "222")),
+            probe=lambda: (True, "Outpost Times"), log=logs.append, save=lambda: None,
+        )
+        return code, state, sent, logs, clock
+
+    def test_failing_backlog_item_is_skipped_and_left_unmarked(self):
+        order = [a.item for a in fb.plan(self.existing, fb.initial_state(self.existing), self.today, "schedule")
+                 if a.bucket == "backlog"]
+        first, second = order[0], order[1]
+        pages = {i.key: page(i.title, i.key) for i in order}
+        pages[first.key] = page(first.title, first.key, noindex=True)
+        code, state, sent, logs, clock = self._run(pages)
+        self.assertEqual(code, 0)
+        self.assertEqual([p["link"] for p in sent], ["https://outposttimes.com" + second.key])
+        self.assertNotIn(first.key, state["posted"])
+        self.assertEqual(state["posted"][second.key]["bucket"], "backlog")
+        self.assertTrue(any("skipped this run and left unmarked" in line for line in logs))
+        self.assertLess(clock.now, 60, "a mismatched old page must not use up the wait budget")
+
+    def test_graph_error_does_not_walk_the_backlog(self):
+        order = [a.item for a in fb.plan(self.existing, fb.initial_state(self.existing), self.today, "schedule")
+                 if a.bucket == "backlog"]
+        pages = {i.key: page(i.title, i.key) for i in order}
+        calls = []
+        code, state, sent, logs, clock = self._run(
+            pages, send=lambda payload: calls.append(payload) or (False, "OAuthException; code=190"))
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(state["posted"], {})
+
+
 if __name__ == "__main__":
     unittest.main()

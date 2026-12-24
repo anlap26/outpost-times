@@ -631,6 +631,8 @@ def new_items(items: list[Item], state: dict) -> list[Item]:
 
 NEW_SINCE = datetime.date(2026, 12, 12)
 BACKLOG_MIN_GAP = datetime.timedelta(minutes=50)
+# How many later backlog items one run may try after earlier ones fail.
+BACKLOG_FALLBACKS = 60
 
 
 def is_new_guide(item: Item) -> bool:
@@ -758,8 +760,66 @@ def og_image_url(body: bytes) -> str:
     return html.unescape(match.group(1)).strip()
 
 
+def alternate_titles(path: str) -> list[str]:
+    """Other titles the live page may legitimately show instead of the content
+    title: the search title from seo_titles.py (replaces <title>/og:title, the
+    visible H1 keeps the content title) and a merge retitle from merges.py
+    (replaces both <title> and H1)."""
+    key = path if path.endswith("/") else path + "/"
+    slug = key.rstrip("/").rsplit("/", 1)[-1]
+    found: list[str] = []
+    try:
+        import seo_titles
+        override = (getattr(seo_titles, "OVERRIDES", {}) or {}).get(key) or {}
+        found.append(" ".join(str(override.get("title") or "").split()))
+    except Exception:
+        pass
+    try:
+        import merges
+        retitle = (getattr(merges, "RETITLE", {}) or {}).get(slug)
+        if retitle:
+            found.append(" ".join(str(retitle[0] or "").split()))
+    except Exception:
+        pass
+    return [t for t in dict.fromkeys(found) if t]
+
+
+def page_mismatch(body: bytes, path: str, title: str) -> str:
+    """Like telegram_post.page_mismatch, but the <title> and the H1 may each
+    carry the content title or one of the page's alternate titles."""
+    mismatch = telegram_page_mismatch(body, path, title)
+    if mismatch not in {"title", "h1"}:
+        return mismatch
+    from telegram_post import plain_fragment, canonical_path, _TITLE_RE, _H1_RE, _CANON_RE, _HREF_RE
+
+    text = body.decode("utf-8", errors="replace")
+    accepted = [" ".join((title or "").split())] + alternate_titles(path)
+    accepted = [t for t in dict.fromkeys(accepted) if t]
+    title_match = _TITLE_RE.search(text)
+    got = plain_fragment(title_match.group(1)) if title_match else ""
+    if not any(got == t or got == f"{t} | Outpost Times" for t in accepted):
+        return "title"
+    h1_match = _H1_RE.search(text)
+    h1_text = plain_fragment(h1_match.group(1)) if h1_match else ""
+    # Directory category pages prefix the h1 with a short emoji icon.
+    if not any(
+        h1_text == t or (h1_text.endswith(t) and len(h1_text) - len(t) <= 8)
+        for t in accepted
+    ):
+        return "h1"
+    canon = _CANON_RE.search(text)
+    href = _HREF_RE.search(canon.group(0)) if canon else None
+    if not href:
+        return "canonical"
+    got_path = canonical_path(href.group(1))
+    want = path if path.startswith("/") else "/" + path
+    if got_path != want and not got_path.endswith(want):
+        return "canonical"
+    return ""
+
+
 def is_page_ready(body: bytes, path: str, title: str) -> bool:
-    if telegram_page_mismatch(body, path, title):
+    if page_mismatch(body, path, title):
         return False
     text = body.decode("utf-8", errors="replace")
     for prop in ("og:title", "og:description", "og:image"):
@@ -914,7 +974,8 @@ def send_facebook(token: str, page_id: str, payload: dict, *, post, sleep, attem
     return False, last
 
 
-def wait_until_live(item: Item, base: str, *, get, sleep, monotonic, deadline, log) -> bool:
+def wait_until_live(item: Item, base: str, *, get, sleep, monotonic, deadline, log,
+                    give_up_on_mismatch: bool = False) -> bool:
     url = page_url(base, item.key)
     waits = (15, 30, 45, 60)
     attempt = 0
@@ -930,12 +991,14 @@ def wait_until_live(item: Item, base: str, *, get, sleep, monotonic, deadline, l
             return True
         detail = f"HTTP {status}"
         if status == 200:
-            mismatch = telegram_page_mismatch(body, item.key, item.title)
+            mismatch = page_mismatch(body, item.key, item.title)
             if mismatch:
                 detail = f"HTTP 200, {mismatch} does not match this article"
             elif not image:
                 detail = "HTTP 200, missing Open Graph image"
         log(f"waiting for {url} ({detail})")
+        if give_up_on_mismatch and status == 200 and page_mismatch(body, item.key, item.title):
+            return False
         remaining = deadline - monotonic()
         if remaining <= 0:
             return False
@@ -1113,28 +1176,69 @@ def execute(
         dirty = False
         return True
 
-    sendable = to_send
+    # Backlog: one planned item plus the deferred backlog items behind it as
+    # fallbacks. If a backlog item fails (page does not match or is not live),
+    # it is logged, left unmarked, and the next backlog
+    # item is tried, so one broken item cannot block the queue. At most one
+    # backlog item is posted per run.
+    backlog_fallbacks = [
+        action for action in deferred
+        if action.bucket == "backlog" and action.item.key not in {a.item.key for a in to_send}
+    ]
+    sendable: list[Action] = []
+    backlog_added = False
+    for action in to_send:
+        if action.bucket == "backlog":
+            if backlog_added:
+                continue
+            backlog_added = True
+            sendable.append(action)
+            sendable.extend(backlog_fallbacks[:BACKLOG_FALLBACKS])
+        else:
+            sendable.append(action)
+    backlog_done = False
+    backlog_skipped = 0
     for index, action in enumerate(sendable):
         item = action.item
+        is_backlog = action.bucket == "backlog"
+        if is_backlog and backlog_done:
+            continue
         if not flush():
             return 1
+        if is_backlog and not skip_live_wait and monotonic() >= deadline and index > 0:
+            # Give a fallback at least one look even if earlier items used the wait budget.
+            deadline = monotonic()
         if not skip_live_wait and not wait_until_live(
-            item, base, get=http_get, sleep=sleep, monotonic=monotonic, deadline=deadline, log=log
+            item, base, get=http_get, sleep=sleep, monotonic=monotonic, deadline=deadline, log=log,
+            give_up_on_mismatch=is_backlog,
         ):
             failures.append(f"{item.key}: page was not live in time")
             log(f"::warning title=Facebook::{failures[-1]}")
+            if is_backlog:
+                backlog_skipped += 1
+                log(f"::warning title=Facebook::backlog {item.key} skipped this run and left unmarked; trying the next backlog item")
             continue
         post = build_post(item, base)
         if mentions_language(post["message"]):
             failures.append(f"{item.key}: message still mentions language; not posted")
             log(f"::warning title=Facebook::{failures[-1]}")
+            if is_backlog:
+                backlog_skipped += 1
             continue
         ok, info = send(post)
         info = redact(info, token, page_id)
         if not ok:
             failures.append(f"{item.key}: {info}")
             log(f"::warning title=Facebook::{failures[-1]}")
+            if is_backlog:
+                backlog_skipped += 1
+                # A Graph API error (token, permissions, rate limit) would hit
+                # every item, so do not walk the queue; retry next run.
+                log(f"::warning title=Facebook::backlog {item.key} left unmarked; Facebook rejected the post, so no other backlog item is tried this run")
+                backlog_done = True
             continue
+        if is_backlog:
+            backlog_done = True
         mark(state, item.key, "sent", now, bucket=action.bucket, post_id=info)
         record_usage(state, today, action.bucket)
         dirty = True
