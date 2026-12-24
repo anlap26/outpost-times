@@ -1250,6 +1250,12 @@
       "post_id": "122109408483579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-healthcare-insurance-nairobi-hospitals-2026/": {
+      "at": "2026-12-24T21:58:55Z",
+      "bucket": "backlog",
+      "post_id": "122109417483579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2196,7 +2202,7 @@
       "news": 10
     },
     "2026-12-24": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 11
     }
