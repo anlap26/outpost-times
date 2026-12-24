@@ -73,6 +73,7 @@ _M = {
  "coast-el-tunco-el-zonte-surf-city-2026": ("sv-tunco", "sv-puntamango", "sv-libertad"),
  "santa-ana-ruta-de-las-flores-living-2026": ("sv-santaana", "sv-ataco", "sv-juayua"),
  "first-trip-what-to-see-2026": ("sv-volcano", "sv-suchitoto", "sv-ceren"),
+ "state-of-exception-58th-extension-20-january-2027": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
 }
 HERO = {P + k: v[0] for k, v in _M.items()}
 BODY = {P + k: list(v[1:]) for k, v in _M.items()}
