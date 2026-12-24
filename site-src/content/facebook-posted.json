@@ -1292,6 +1292,12 @@
       "post_id": "122108821287579274",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-the-warehouse-distribution-centre-strike-christmas-eve-december-2026/": {
+      "at": "2026-12-24T03:34:13Z",
+      "bucket": "news",
+      "post_id": "122109156825579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -2116,6 +2122,11 @@
       "backlog": 0,
       "new": 0,
       "news": 10
+    },
+    "2026-12-24": {
+      "backlog": 0,
+      "new": 0,
+      "news": 1
     }
   }
 }
