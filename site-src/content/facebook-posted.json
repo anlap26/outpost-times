@@ -1244,6 +1244,12 @@
       "post_id": "122109388899579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-eta-class-n-digital-nomad-permit-russians-2026/": {
+      "at": "2026-12-24T20:55:18Z",
+      "bucket": "backlog",
+      "post_id": "122109408483579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2190,7 +2196,7 @@
       "news": 10
     },
     "2026-12-24": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0,
       "news": 11
     }
