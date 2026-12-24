@@ -1238,6 +1238,12 @@
       "post_id": "122098296903579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-embassies-visa-eta-moscow-kyiv-2026/": {
+      "at": "2026-12-24T19:20:45Z",
+      "bucket": "backlog",
+      "post_id": "122109388899579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-jkia-festive-travel-jamhuri-airspace-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2184,7 +2190,7 @@
       "news": 10
     },
     "2026-12-24": {
-      "backlog": 0,
+      "backlog": 1,
       "new": 0,
       "news": 11
     }
