@@ -1262,6 +1262,12 @@
       "post_id": "122098298157579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-money-cards-transfers-russians-2026/": {
+      "at": "2026-12-24T23:44:31Z",
+      "bucket": "backlog",
+      "post_id": "122109433275579274",
+      "status": "sent"
+    },
     "/ru/laos/laos-khammuan-revenue-growth-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -2205,6 +2211,10 @@
       "backlog": 3,
       "new": 0,
       "news": 11
+    },
+    "2026-12-25": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
