@@ -1340,6 +1340,12 @@
       "post_id": "122107599459579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-civil-aviation-christmas-flights-packing-rules-batteries-power-banks-2026/": {
+      "at": "2026-12-24T03:34:13Z",
+      "bucket": "news",
+      "post_id": "122109157497579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-cruise-ship-passenger-overboard-mahia-azamara-pursuit-december-2026/": {
       "at": "2026-12-18T10:15:55Z",
       "bucket": "news",
@@ -2126,7 +2132,7 @@
     "2026-12-24": {
       "backlog": 0,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
