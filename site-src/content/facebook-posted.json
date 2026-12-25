@@ -1274,6 +1274,12 @@
       "post_id": "122109444603579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-pharmacies-nairobi-goodlife-prescriptions-2026/": {
+      "at": "2026-12-25T02:33:57Z",
+      "bucket": "backlog",
+      "post_id": "122109459969579274",
+      "status": "sent"
+    },
     "/ru/laos/laos-khammuan-revenue-growth-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -2219,7 +2225,7 @@
       "news": 11
     },
     "2026-12-25": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0
     }
   }
