@@ -1028,6 +1028,12 @@
       "post_id": "122102725335579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-house-fires-up-70-percent-fireworks-christmas-safety-plan-fin-de-ano-2026/": {
+      "at": "2026-12-25T03:53:37Z",
+      "bucket": "news",
+      "post_id": "122109479643579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-idb-100-million-loan-new-300-bed-adult-hospital-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -2287,7 +2293,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
