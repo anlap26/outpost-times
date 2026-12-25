@@ -1442,6 +1442,12 @@
       "post_id": "122109715887579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-money-cards-dirham-transfers-russians-2026/": {
+      "at": "2026-12-25T21:42:17Z",
+      "bucket": "backlog",
+      "post_id": "122109723483579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2351,7 +2357,7 @@
       "news": 11
     },
     "2026-12-25": {
-      "backlog": 10,
+      "backlog": 11,
       "new": 0,
       "news": 14
     }
