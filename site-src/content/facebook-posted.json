@@ -722,6 +722,12 @@
       "post_id": "122099322837579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-tourist-tax-law-sanctioned-holy-week-2027/": {
+      "at": "2026-12-25T03:32:44Z",
+      "bucket": "news",
+      "post_id": "122109477177579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-safety-scams-emergency-numbers-2026/": {
       "at": "2026-12-11T06:30:06Z",
       "bucket": "new",
@@ -2251,7 +2257,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
