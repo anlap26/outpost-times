@@ -1184,6 +1184,12 @@
       "post_id": "122106212343579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-gas-water-tariffs-january-2027-tiered-65-tetri-gnerc/": {
+      "at": "2026-12-25T10:12:06Z",
+      "bucket": "news",
+      "post_id": "122109564195579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-gdp-growth-q3-2026-6-6-percent-geostat-december-2026/": {
       "at": "2026-12-19T03:48:06Z",
       "bucket": "news",
@@ -2317,7 +2323,7 @@
     "2026-12-25": {
       "backlog": 5,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
