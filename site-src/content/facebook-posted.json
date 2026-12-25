@@ -542,6 +542,12 @@
       "post_id": "122107596231579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-minimum-wage-1743-reais-january-2027-decree/": {
+      "at": "2026-12-25T03:32:44Z",
+      "bucket": "news",
+      "post_id": "122109475821579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-money-transfers-cards-cash-iof-2026/": {
       "at": "2026-12-09T09:00:43Z",
       "bucket": "new",
@@ -2245,7 +2251,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
