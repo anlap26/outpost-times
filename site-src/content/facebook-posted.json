@@ -1448,6 +1448,12 @@
       "post_id": "122109723483579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-pharmacies-pharmacie-de-garde-prescriptions-2026/": {
+      "at": "2026-12-25T22:53:27Z",
+      "bucket": "backlog",
+      "post_id": "122109733311579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2360,6 +2366,10 @@
       "backlog": 11,
       "new": 0,
       "news": 14
+    },
+    "2026-12-26": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
