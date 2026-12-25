@@ -1412,6 +1412,12 @@
       "post_id": "122098207905579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-citizenship-residence-card-10-years-2026/": {
+      "at": "2026-12-25T16:02:04Z",
+      "bucket": "backlog",
+      "post_id": "122109654795579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-dirham-banknote-rates-9-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2333,7 +2339,7 @@
       "news": 11
     },
     "2026-12-25": {
-      "backlog": 7,
+      "backlog": 8,
       "new": 0,
       "news": 14
     }
