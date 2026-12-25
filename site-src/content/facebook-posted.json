@@ -1436,6 +1436,12 @@
       "post_id": "122098288209579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-embassies-visa-moscow-kyiv-how-to-apply-2026/": {
+      "at": "2026-12-25T20:49:48Z",
+      "bucket": "backlog",
+      "post_id": "122109715887579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2345,7 +2351,7 @@
       "news": 11
     },
     "2026-12-25": {
-      "backlog": 9,
+      "backlog": 10,
       "new": 0,
       "news": 14
     }
