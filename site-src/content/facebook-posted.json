@@ -1406,6 +1406,12 @@
       "post_id": "122109156825579274",
       "status": "sent"
     },
+    "/ru/new-zealand/christchurch-selwyn-state-of-emergency-west-melton-wildfire-homes-lost-december-2026/": {
+      "at": "2026-12-25T03:44:54Z",
+      "bucket": "news",
+      "post_id": "122109477909579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -2263,7 +2269,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
