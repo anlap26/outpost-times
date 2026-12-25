@@ -428,6 +428,12 @@
       "post_id": "122106977751579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-covid-vaccination-overdue-95-percent-elderly-pregnant-december-2026/": {
+      "at": "2026-12-25T03:32:44Z",
+      "bucket": "news",
+      "post_id": "122109474453579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-cpf-how-to-get-abroad-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "new",
@@ -2226,7 +2232,8 @@
     },
     "2026-12-25": {
       "backlog": 3,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
