@@ -1268,6 +1268,12 @@
       "post_id": "122109433275579274",
       "status": "sent"
     },
+    "/ru/kenya/kenya-permanent-residence-citizenship-2026/": {
+      "at": "2026-12-25T00:58:45Z",
+      "bucket": "backlog",
+      "post_id": "122109444603579274",
+      "status": "sent"
+    },
     "/ru/laos/laos-khammuan-revenue-growth-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -2213,7 +2219,7 @@
       "news": 11
     },
     "2026-12-25": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
