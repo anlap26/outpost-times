@@ -266,6 +266,12 @@
       "post_id": "122099350665579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-russia-import-restrictions-armenian-goods-rosselkhoznadzor-lpg-december-2026/": {
+      "at": "2026-12-25T03:53:37Z",
+      "bucket": "news",
+      "post_id": "122109479067579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-snow-roads-cold-snap-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2281,7 +2287,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
