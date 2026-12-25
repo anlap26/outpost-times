@@ -1394,6 +1394,12 @@
       "post_id": "122108821287579274",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-restricted-fire-season-tararua-total-fire-ban-december-2026/": {
+      "at": "2026-12-25T03:44:54Z",
+      "bucket": "news",
+      "post_id": "122109477465579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-the-warehouse-distribution-centre-strike-christmas-eve-december-2026/": {
       "at": "2026-12-24T03:34:13Z",
       "bucket": "news",
@@ -2257,7 +2263,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
