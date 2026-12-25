@@ -1874,6 +1874,12 @@
       "post_id": "122099356329579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-new-prime-minister-dejan-soskic-government-january-2027-presidential-election/": {
+      "at": "2026-12-25T03:53:37Z",
+      "bucket": "news",
+      "post_id": "122109480951579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-no-sanctions-on-russia-cupic-gas/": {
       "at": "2026-12-09T12:21:44Z",
       "bucket": "backlog",
@@ -2299,7 +2305,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
