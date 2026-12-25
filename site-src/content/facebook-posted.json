@@ -1538,6 +1538,12 @@
       "post_id": "122095420257579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-lifeguards-high-risk-surf-christmas-weekend-west-coast-beaches-2026/": {
+      "at": "2026-12-25T03:44:54Z",
+      "bucket": "news",
+      "post_id": "122109478881579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-mount-maunganui-landslide-tauranga-council-pleads-guilty-worksafe-december-2026/": {
       "at": "2026-12-17T18:26:52Z",
       "bucket": "news",
@@ -2275,7 +2281,7 @@
     "2026-12-25": {
       "backlog": 3,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
