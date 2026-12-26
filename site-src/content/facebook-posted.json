@@ -2138,6 +2138,12 @@
       "post_id": "122100136995579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-healthcare-medical-aid-private-hospitals-2026/": {
+      "at": "2026-12-26T15:51:36Z",
+      "bucket": "backlog",
+      "post_id": "122109949527579274",
+      "status": "sent"
+    },
     "/ru/south-africa/cape-town-level-1-water-restrictions-1-december-2026/": {
       "at": "2026-12-10T12:25:09Z",
       "bucket": "backlog",
@@ -2500,7 +2506,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 7,
+      "backlog": 8,
       "new": 0,
       "news": 16
     }
