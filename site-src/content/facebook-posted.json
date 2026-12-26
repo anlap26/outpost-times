@@ -1682,6 +1682,12 @@
       "post_id": "122107600179579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-hellofresh-cyber-attack-customer-information-foodstuffs-sites-down-december-2026/": {
+      "at": "2026-12-26T04:04:34Z",
+      "bucket": "news",
+      "post_id": "122109789465579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-holiday-road-toll-period-starts-christmas-eve-police-2026/": {
       "at": "2026-12-24T03:34:13Z",
       "bucket": "news",
@@ -2466,7 +2472,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
