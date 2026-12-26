@@ -566,6 +566,12 @@
       "post_id": "122109775983579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-mei-debt-forgiveness-automatic-1-january-2027-pgfn/": {
+      "at": "2026-12-26T03:17:50Z",
+      "bucket": "news",
+      "post_id": "122109776469579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-minimum-wage-1743-reais-january-2027-decree/": {
       "at": "2026-12-25T03:32:44Z",
       "bucket": "news",
@@ -2400,7 +2406,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
