@@ -2126,6 +2126,12 @@
       "post_id": "122098219083579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-cost-of-living-and-rent-2026/": {
+      "at": "2026-12-26T14:29:23Z",
+      "bucket": "backlog",
+      "post_id": "122109928671579274",
+      "status": "sent"
+    },
     "/ru/south-africa/cape-town-credit-card-scam-festive-season-warning/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "backlog",
@@ -2494,7 +2500,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 6,
+      "backlog": 7,
       "new": 0,
       "news": 16
     }
