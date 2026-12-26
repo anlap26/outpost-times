@@ -2114,6 +2114,12 @@
       "post_id": "122098755117579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-visa-runs-what-changed-2026/": {
+      "at": "2026-12-26T09:56:21Z",
+      "bucket": "backlog",
+      "post_id": "122109869967579274",
+      "status": "sent"
+    },
     "/ru/south-africa/bo-kaap-halts-external-tours-december-2026/": {
       "at": "2026-12-09T15:39:56Z",
       "bucket": "backlog",
@@ -2488,7 +2494,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0,
       "news": 16
     }
