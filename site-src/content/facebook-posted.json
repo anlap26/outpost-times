@@ -140,6 +140,12 @@
       "post_id": "122096115849579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-average-salary-348019-drams-registered-jobs-record-november-2026/": {
+      "at": "2026-12-26T03:50:58Z",
+      "bucket": "news",
+      "post_id": "122109784779579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-budget-2027-adopted-minimum-wage-75000-unchanged/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -2424,7 +2430,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
