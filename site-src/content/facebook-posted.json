@@ -236,6 +236,12 @@
       "post_id": "122099046195579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-missing-civilians-families-lump-sum-3-6-million-drams-assistance-ends-december-2026/": {
+      "at": "2026-12-26T03:50:58Z",
+      "bucket": "news",
+      "post_id": "122109785535579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-plastic-bag-ban-january-2027-fines-single-use-tableware/": {
       "at": "2026-12-19T10:08:57Z",
       "bucket": "news",
@@ -2430,7 +2436,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
