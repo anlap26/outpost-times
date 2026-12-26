@@ -1586,6 +1586,12 @@
       "post_id": "122108005347579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-boxing-day-sales-retailers-cautious-spending-christmas-eve-transactions-december-2026/": {
+      "at": "2026-12-26T04:04:34Z",
+      "bucket": "news",
+      "post_id": "122109788523579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-bunnings-second-data-breach-online-orders-phishing-warning-december-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -2460,7 +2466,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
