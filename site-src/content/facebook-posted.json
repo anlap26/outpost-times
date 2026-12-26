@@ -1454,6 +1454,12 @@
       "post_id": "122109733311579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-safety-best-cities-to-live-2026/": {
+      "at": "2026-12-26T01:40:01Z",
+      "bucket": "backlog",
+      "post_id": "122109757923579274",
+      "status": "sent"
+    },
     "/ru/morocco/morocco-spain-updates-90-day-stay-cash-rules-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2368,7 +2374,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
