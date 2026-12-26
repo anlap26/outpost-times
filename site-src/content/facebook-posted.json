@@ -1538,6 +1538,12 @@
       "post_id": "122109771093579274",
       "status": "sent"
     },
+    "/ru/morocco/morocco-visa-free-90-days-residence-card-russians-2026/": {
+      "at": "2026-12-26T07:52:34Z",
+      "bucket": "backlog",
+      "post_id": "122109841179579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2476,7 +2482,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 16
     }
