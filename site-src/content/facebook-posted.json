@@ -2168,6 +2168,12 @@
       "post_id": "122110018599579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-weather-by-month-2026/": {
+      "at": "2026-12-26T23:09:13Z",
+      "bucket": "backlog",
+      "post_id": "122110048575579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -2521,6 +2527,10 @@
       "backlog": 10,
       "new": 0,
       "news": 16
+    },
+    "2026-12-27": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
