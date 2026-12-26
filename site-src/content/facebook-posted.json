@@ -2162,6 +2162,12 @@
       "post_id": "122100183483579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-schools-admissions-international-school-fees-2026/": {
+      "at": "2026-12-26T20:21:24Z",
+      "bucket": "backlog",
+      "post_id": "122110018599579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -2512,7 +2518,7 @@
       "news": 14
     },
     "2026-12-26": {
-      "backlog": 9,
+      "backlog": 10,
       "new": 0,
       "news": 16
     }
