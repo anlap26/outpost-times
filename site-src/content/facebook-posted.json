@@ -1082,6 +1082,12 @@
       "post_id": "122096120319579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-los-chorros-park-rock-fall-injured-visitors-christmas-december-2026/": {
+      "at": "2026-12-26T03:50:58Z",
+      "bucket": "news",
+      "post_id": "122109786399579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-mass-trial-barrio-18/": {
       "at": "2026-12-09T10:43:22Z",
       "bucket": "backlog",
@@ -2436,7 +2442,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
