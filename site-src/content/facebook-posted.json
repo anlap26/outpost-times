@@ -656,6 +656,12 @@
       "post_id": "122098802871579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-pis-pasep-abono-263-million-unclaimed-deadline-30-december/": {
+      "at": "2026-12-26T03:17:50Z",
+      "bucket": "news",
+      "post_id": "122109777675579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pix-how-it-works-2026/": {
       "at": "2026-12-10T12:25:09Z",
       "bucket": "new",
@@ -2406,7 +2412,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
