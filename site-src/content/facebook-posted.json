@@ -2000,6 +2000,12 @@
       "post_id": "122095426335579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-holiday-traffic-weekend-peak-borders-hungary-croatia-queues-snow-ice-fog-december-2026/": {
+      "at": "2026-12-26T03:50:58Z",
+      "bucket": "news",
+      "post_id": "122109788319579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-ice-schools-closed-esdnevnik-eid-thaw-forecast-december-2026/": {
       "at": "2026-12-07T06:49:35Z",
       "bucket": "news",
@@ -2454,7 +2460,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
