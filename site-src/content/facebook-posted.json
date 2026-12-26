@@ -1250,6 +1250,12 @@
       "post_id": "122101780419579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-kukushka-borjomi-bakuriani-train-reopened-schedule-ticket-prices-december-2026/": {
+      "at": "2026-12-26T03:47:01Z",
+      "bucket": "news",
+      "post_id": "122109782601579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-kulevi-refinery-eu-sanctions-lifted-22nd-package-december-2026/": {
       "at": "2026-12-21T03:50:54Z",
       "bucket": "news",
@@ -2412,7 +2418,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
