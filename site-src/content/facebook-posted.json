@@ -1274,6 +1274,12 @@
       "post_id": "122105526789579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-new-year-holidays-2027-public-sector-days-off-january-4-5-6-8/": {
+      "at": "2026-12-26T03:47:01Z",
+      "bucket": "news",
+      "post_id": "122109784689579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-stray-animal-law-march-tbilisi-thousands-20-december-2026/": {
       "at": "2026-12-21T03:50:54Z",
       "bucket": "news",
@@ -2418,7 +2424,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
