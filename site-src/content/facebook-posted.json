@@ -1100,6 +1100,12 @@
       "post_id": "122105491479579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-plan-fin-de-ano-107-dead-1208-injured-traffic-accidents-fires-december-2026/": {
+      "at": "2026-12-26T03:50:58Z",
+      "bucket": "news",
+      "post_id": "122109787071579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-plan-fin-de-ano-2026-beach-lifeguards-airport-holiday-safety/": {
       "at": "2026-12-22T03:49:20Z",
       "bucket": "news",
@@ -2442,7 +2448,7 @@
     "2026-12-26": {
       "backlog": 3,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
