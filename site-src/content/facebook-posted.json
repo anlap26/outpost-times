@@ -254,6 +254,12 @@
       "post_id": "122107236657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-public-service-number-mandatory-january-1-2027-population-register-ombudsman/": {
+      "at": "2026-12-27T04:04:16Z",
+      "bucket": "news",
+      "post_id": "122110096905579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-real-estate-transactions-259-thousand-rent-contracts-december-2026/": {
       "at": "2026-12-24T18:12:07Z",
       "bucket": "news",
@@ -2591,7 +2597,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
