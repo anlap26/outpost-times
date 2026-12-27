@@ -758,6 +758,12 @@
       "post_id": "122105911599579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-grande-do-sul-storms-two-dead-60-thousand-without-power-december-2026/": {
+      "at": "2026-12-27T03:32:46Z",
+      "bucket": "news",
+      "post_id": "122110091373579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-heat-level-4-40-degrees-sao-paulo-record-34-9-december-2026/": {
       "at": "2026-12-23T03:23:21Z",
       "bucket": "news",
@@ -2561,7 +2567,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
