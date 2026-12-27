@@ -1802,6 +1802,12 @@
       "post_id": "122103724029579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-police-intelligence-system-hacked-riod-information-retrieved-december-2026/": {
+      "at": "2026-12-27T03:54:52Z",
+      "bucket": "news",
+      "post_id": "122110094961579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-public-holidays-2027-dates-annual-leave/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -2573,7 +2579,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
