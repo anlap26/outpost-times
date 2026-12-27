@@ -1868,6 +1868,12 @@
       "post_id": "122109790023579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-west-melton-fire-residents-escorted-home-power-outage-waimakariri-closed-december-2026/": {
+      "at": "2026-12-27T03:54:52Z",
+      "bucket": "news",
+      "post_id": "122110095357579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-wildfire-reviews-fenz-lessons-el-nino-fire-bans-december-2026/": {
       "at": "2026-12-22T03:38:07Z",
       "bucket": "news",
@@ -2579,7 +2585,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
