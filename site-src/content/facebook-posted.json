@@ -2312,6 +2312,12 @@
       "post_id": "122110299729579274",
       "status": "sent"
     },
+    "/ru/south-africa/pretoria-embassies-home-affairs-vfs-visa-offices-2026/": {
+      "at": "2026-12-27T21:08:23Z",
+      "bucket": "backlog",
+      "post_id": "122110327887579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2673,7 +2679,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 8,
+      "backlog": 9,
       "new": 2,
       "news": 15
     }
