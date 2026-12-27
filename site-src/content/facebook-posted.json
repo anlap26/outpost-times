@@ -2282,6 +2282,12 @@
       "post_id": "122096390613579274",
       "status": "sent"
     },
+    "/ru/south-africa/johannesburg-healthcare-hospitals-medical-aid-2026/": {
+      "at": "2026-12-27T06:25:34Z",
+      "bucket": "backlog",
+      "post_id": "122110125003579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2631,7 +2637,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 15
     }
