@@ -542,6 +542,12 @@
       "post_id": "122099321175579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-heat-wave-sao-paulo-42-degrees-until-31-december-rio-heat-level-5-2026/": {
+      "at": "2026-12-27T03:32:46Z",
+      "bucket": "news",
+      "post_id": "122110090167579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -2542,7 +2548,8 @@
     },
     "2026-12-27": {
       "backlog": 3,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
