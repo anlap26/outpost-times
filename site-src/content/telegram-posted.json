@@ -600,6 +600,11 @@
       "message_id": "42",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-airport-security-incident-air-nz-flight-cancelled-diverted-flights-december-2026/": {
+      "at": "2026-12-27T03:54:50Z",
+      "message_id": "56",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
       "at": "2026-12-06T13:44:37Z",
       "status": "skipped-old"
