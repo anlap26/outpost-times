@@ -2288,6 +2288,12 @@
       "post_id": "122110125003579274",
       "status": "sent"
     },
+    "/ru/south-africa/johannesburg-rent-cost-of-living-2026/": {
+      "at": "2026-12-27T09:40:40Z",
+      "bucket": "backlog",
+      "post_id": "122110163409579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2637,7 +2643,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 4,
+      "backlog": 5,
       "new": 0,
       "news": 15
     }
