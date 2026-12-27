@@ -1406,6 +1406,12 @@
       "post_id": "122095417425579274",
       "status": "sent"
     },
+    "/ru/georgia/tbilisi-zeche-bar-knife-fight-five-injured-police-officer-attacked-december-2026/": {
+      "at": "2026-12-27T04:04:16Z",
+      "bucket": "news",
+      "post_id": "122110098645579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -2615,7 +2621,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
