@@ -710,6 +710,12 @@
       "post_id": "122108414895579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-porto-belo-nursing-home-fire-14-dead-santa-catarina-december-2026/": {
+      "at": "2026-12-27T03:32:46Z",
+      "bucket": "news",
+      "post_id": "122110090761579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-prf-operacao-natal-24-27-december-2026-seatbelts-child-seats/": {
       "at": "2026-12-24T18:12:07Z",
       "bucket": "news",
@@ -2555,7 +2561,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
