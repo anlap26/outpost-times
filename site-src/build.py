@@ -22,6 +22,8 @@ from content import guides_dec12_ot, links_dec12  # search-demand guides, 12 Dec
 GUIDE_MODS += [guides_dec12_ot]
 from content import guides_dec17_ot  # practical guides, 17 Dec 2026 (El Salvador pharmacies and driving licence, NZ pharmacies)
 GUIDE_MODS += [guides_dec17_ot]
+from content import guides_easystaff_ot  # world guide, 27 Dec 2026 (getting paid by foreign clients without a company)
+GUIDE_MODS += [guides_easystaff_ot]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -427,7 +429,9 @@ def inline(text):
         if kind == "follow:":
             return f'<a href="{href}">{label}</a>'
         if kind == "sponsored:":
-            return f'<a href="{href}" rel="sponsored noopener" target="_blank">{label}</a>'
+            # EasyStaff partner link (27 Dec 2026) also carries noreferrer.
+            extra = " noreferrer" if href.startswith("https://easystaff.io/?ref=") else ""
+            return f'<a href="{href}" rel="sponsored noopener{extra}" target="_blank">{label}</a>'
         return f'<a href="{href}" rel="nofollow noopener" target="_blank">{label}</a>'
     t = _LINK_RE.sub(rep, t)
     # internal links: [label](/ru/country/slug/) -> plain same-site link (no nofollow, same tab)
