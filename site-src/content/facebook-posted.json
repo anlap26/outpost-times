@@ -2294,6 +2294,12 @@
       "post_id": "122110163409579274",
       "status": "sent"
     },
+    "/ru/south-africa/johannesburg-transport-gautrain-safety-2026/": {
+      "at": "2026-12-27T13:54:01Z",
+      "bucket": "backlog",
+      "post_id": "122110230639579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2643,7 +2649,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0,
       "news": 15
     }
