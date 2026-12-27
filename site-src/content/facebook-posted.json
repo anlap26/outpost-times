@@ -1220,6 +1220,12 @@
       "post_id": "122108824533579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-aragvi-bridge-new-tbilisi-gori-direction-opened-traffic-december-2026/": {
+      "at": "2026-12-27T04:04:16Z",
+      "bucket": "news",
+      "post_id": "122110098237579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-average-salary-business-sector-q3-2026-geostat/": {
       "at": "2026-12-07T06:40:41Z",
       "bucket": "news",
@@ -2609,7 +2615,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
