@@ -1568,6 +1568,12 @@
       "post_id": "122109841179579274",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-airport-security-incident-air-nz-flight-cancelled-diverted-flights-december-2026/": {
+      "at": "2026-12-27T03:54:52Z",
+      "bucket": "news",
+      "post_id": "122110094613579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-city-rail-link-five-million-trips-motu-move-christchurch/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2567,7 +2573,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
