@@ -1994,6 +1994,12 @@
       "post_id": "122096278197579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-asbestos-batut-recommendations-do-not-remove-yourself-december-2026/": {
+      "at": "2026-12-27T04:04:16Z",
+      "bucket": "news",
+      "post_id": "122110099113579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-baric-damage-assessment-compensation-avala-relocation-december-2026/": {
       "at": "2026-12-18T10:15:55Z",
       "bucket": "news",
@@ -2621,7 +2627,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
