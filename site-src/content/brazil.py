@@ -912,3 +912,7 @@ IMG.update(_IMG25)
 from ._dec26_br import BRAZIL as _BR26, IMG as _IMG26
 ARTICLES[0:0] = _BR26
 IMG.update(_IMG26)
+
+from ._dec27_br import BRAZIL as _BR27, IMG as _IMG27
+ARTICLES[0:0] = _BR27
+IMG.update(_IMG27)
