@@ -2318,6 +2318,12 @@
       "post_id": "122110327887579274",
       "status": "sent"
     },
+    "/ru/south-africa/pretoria-rent-cost-of-living-2026/": {
+      "at": "2026-12-27T23:12:46Z",
+      "bucket": "backlog",
+      "post_id": "122110351185579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2682,6 +2688,10 @@
       "backlog": 9,
       "new": 2,
       "news": 15
+    },
+    "2026-12-28": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
