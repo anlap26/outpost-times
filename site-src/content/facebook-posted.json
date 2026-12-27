@@ -2180,6 +2180,12 @@
       "post_id": "122110064367579274",
       "status": "sent"
     },
+    "/ru/south-africa/dengi-karty-i-banki-v-yuar/": {
+      "at": "2026-12-27T02:55:25Z",
+      "bucket": "backlog",
+      "post_id": "122110083387579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -2535,7 +2541,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0
     }
   }
