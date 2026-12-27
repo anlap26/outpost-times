@@ -24,6 +24,8 @@ from content import guides_dec17_ot  # practical guides, 17 Dec 2026 (El Salvado
 GUIDE_MODS += [guides_dec17_ot]
 from content import guides_easystaff_ot  # world guide, 27 Dec 2026 (getting paid by foreign clients without a company)
 GUIDE_MODS += [guides_easystaff_ot]
+from content import guides_sendnow_ot  # world guide, 27 Dec 2026 (expat money transfers)
+GUIDE_MODS += [guides_sendnow_ot]
 import importlib
 # Country sections with grouped guide hubs, daily news, own sitemap and RSS.
 # country slug -> (news module or None, [guide modules]); a guide module may define GROUPS.
@@ -429,6 +431,8 @@ def inline(text):
         if kind == "follow:":
             return f'<a href="{href}">{label}</a>'
         if kind == "sponsored:":
+            if href.startswith("https://sendnow.money/app/login?ref="):
+                return f'<a href="{href}" rel="sponsored noopener noreferrer" target="_blank">{label}</a>'
             # EasyStaff partner link (27 Dec 2026) also carries noreferrer.
             extra = " noreferrer" if href.startswith("https://easystaff.io/?ref=") else ""
             return f'<a href="{href}" rel="sponsored noopener{extra}" target="_blank">{label}</a>'

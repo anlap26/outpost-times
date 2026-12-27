@@ -746,6 +746,11 @@ def page_url(base: str, path: str) -> str:
 
 
 def build_post(item: Item, base: str) -> dict:
+    if item.slug == 'expat-remote-worker-money-transfers-russia-cis-2026-2027':
+        return {
+            'message': "When you move to another country, your money often ends up scattered. You get paid in one currency, pay rent in another, and still need to send something home to your family.\n\nWe wrote down what we found about sending money between Europe, Russia and the CIS, whether you're in Serbia, Georgia, Turkey, Thailand or somewhere else: https://outposttimes.com/en/world/expat-remote-worker-money-transfers-russia-cis-2026-2027/\n\nIf you'd rather not arrange an exchange with strangers in a chat, SendNOW is one online option. You can use it in a browser or on your phone, and you see the rate and fee before confirming. SendNOW (referral link): https://sendnow.money/app/login?ref=9veGJcrW\n\nWhat has been working for you where you live?",
+            'link': 'https://outposttimes.com/en/world/expat-remote-worker-money-transfers-russia-cis-2026-2027/',
+        }
     return {
         "message": render_message(item.title, item.lede, hashtags(item)),
         "link": page_url(base, item.key),
