@@ -1070,6 +1070,12 @@
       "post_id": "122105521641579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-comasagua-poza-drowning-young-nicaraguan-san-mauricio-farm-december-2026/": {
+      "at": "2026-12-27T04:04:16Z",
+      "bucket": "news",
+      "post_id": "122110097403579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-construction-boom-cranes-opamss-8000-million-december-2026/": {
       "at": "2026-12-06T07:52:46Z",
       "bucket": "news",
@@ -2597,7 +2603,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
