@@ -2468,6 +2468,12 @@
       "post_id": "122096969901579274",
       "status": "sent"
     },
+    "/ru/world/expat-remote-worker-money-transfers-russia-cis-2026-2027/": {
+      "at": "2026-12-27T14:37:08Z",
+      "bucket": "new",
+      "post_id": "122110241175579274",
+      "status": "sent"
+    },
     "/ru/world/gaza-stabilization-force-500-troops-within-60-days-december-2026/": {
       "at": "2026-12-08T10:04:28Z",
       "bucket": "backlog",
@@ -2656,7 +2662,7 @@
     },
     "2026-12-27": {
       "backlog": 6,
-      "new": 1,
+      "new": 2,
       "news": 15
     }
   }
