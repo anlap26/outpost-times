@@ -572,6 +572,12 @@
       "post_id": "122108503173579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-lula-cabinet-kassab-cities-fatima-bezerra-women-december-2026/": {
+      "at": "2026-12-27T03:32:46Z",
+      "bucket": "news",
+      "post_id": "122110090515579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-malaria-lowest-cases-48-years-2026-elimination-2035/": {
       "at": "2026-12-20T03:17:22Z",
       "bucket": "news",
@@ -2549,7 +2555,7 @@
     "2026-12-27": {
       "backlog": 3,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
