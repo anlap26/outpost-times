@@ -2174,6 +2174,12 @@
       "post_id": "122110048575579274",
       "status": "sent"
     },
+    "/ru/south-africa/cape-town-where-to-live-districts-rent-safety-2026/": {
+      "at": "2026-12-27T00:45:56Z",
+      "bucket": "backlog",
+      "post_id": "122110064367579274",
+      "status": "sent"
+    },
     "/ru/south-africa/eskom-567-days-without-load-shedding-december-2026/": {
       "at": "2026-12-07T14:55:04Z",
       "bucket": "backlog",
@@ -2529,7 +2535,7 @@
       "news": 16
     },
     "2026-12-27": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
