@@ -2498,6 +2498,12 @@
       "post_id": "122097082245579274",
       "status": "sent"
     },
+    "/ru/world/remote-workers-expats-get-paid-foreign-clients-without-company-2026/": {
+      "at": "2026-12-27T14:25:23Z",
+      "bucket": "new",
+      "post_id": "122110238571579274",
+      "status": "sent"
+    },
     "/ru/world/rooppur-npp-three-russian-engineers-died-11-days-green-city-rosatom-cause-december-2026/": {
       "at": "2026-12-14T18:16:40Z",
       "bucket": "news",
@@ -2650,7 +2656,7 @@
     },
     "2026-12-27": {
       "backlog": 6,
-      "new": 0,
+      "new": 1,
       "news": 15
     }
   }
