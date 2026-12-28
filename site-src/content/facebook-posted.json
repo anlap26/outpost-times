@@ -1448,6 +1448,12 @@
       "post_id": "122095417425579274",
       "status": "sent"
     },
+    "/ru/georgia/tbilisi-stray-animals-march-stop-killing-animals-27-december-next-protest-10-january-2027/": {
+      "at": "2026-12-28T03:49:45Z",
+      "bucket": "news",
+      "post_id": "122110401603579274",
+      "status": "sent"
+    },
     "/ru/georgia/tbilisi-zeche-bar-knife-fight-five-injured-police-officer-attacked-december-2026/": {
       "at": "2026-12-27T04:04:16Z",
       "bucket": "news",
@@ -2770,7 +2776,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
