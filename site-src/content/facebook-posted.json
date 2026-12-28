@@ -2288,6 +2288,12 @@
       "post_id": "122095571625579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-presidential-election-radomir-saicic-wins-first-round-83-7-percent-december-2026/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110405497579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-residence-permit-russians-2026-guide/": {
       "at": "2026-12-26T08:59:28Z",
       "bucket": "backlog",
@@ -2824,7 +2830,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 20
+      "news": 21
     }
   }
 }
