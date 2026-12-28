@@ -2462,6 +2462,12 @@
       "post_id": "122110392609579274",
       "status": "sent"
     },
+    "/ru/south-africa/sim-internet-transport-i-load-shedding-v-keptaune/": {
+      "at": "2026-12-28T06:28:19Z",
+      "bucket": "backlog",
+      "post_id": "122110428177579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2828,7 +2834,7 @@
       "news": 15
     },
     "2026-12-28": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 21
     }
