@@ -2498,6 +2498,12 @@
       "post_id": "122098804167579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-is-it-safe-tourists-scams-emergency-2026/": {
+      "at": "2026-12-28T19:31:49Z",
+      "bucket": "backlog",
+      "post_id": "122110626555579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-january-2027-fuel-price-outlook-diesel-petrol-rand/": {
       "at": "2026-12-11T07:11:06Z",
       "bucket": "news",
@@ -2858,7 +2864,7 @@
       "news": 15
     },
     "2026-12-28": {
-      "backlog": 7,
+      "backlog": 8,
       "new": 0,
       "news": 22
     }
