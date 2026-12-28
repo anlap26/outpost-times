@@ -806,6 +806,12 @@
       "post_id": "122109372141579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-light-power-cuts-heat-court-order-december-2026/": {
+      "at": "2026-12-28T03:24:23Z",
+      "bucket": "news",
+      "post_id": "122110397883579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-reveillon-2027-metro-passport-online-only-15-80/": {
       "at": "2026-12-22T03:30:55Z",
       "bucket": "news",
@@ -2722,7 +2728,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
