@@ -2330,6 +2330,12 @@
       "post_id": "122110374147579274",
       "status": "sent"
     },
+    "/ru/south-africa/russian-consulate-cape-town-embassy-pretoria-contacts/": {
+      "at": "2026-12-28T03:13:41Z",
+      "bucket": "backlog",
+      "post_id": "122110392609579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2696,7 +2702,7 @@
       "news": 15
     },
     "2026-12-28": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0
     }
   }
