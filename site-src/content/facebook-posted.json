@@ -1274,6 +1274,12 @@
       "post_id": "122110404213579274",
       "status": "sent"
     },
+    "/ru/el-salvador/san-pablo-tacachico-staff-bus-crash-power-poles-ten-injured-december-2026/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110404453579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-abkhazia-war-missing-13-remains-returned-families-december-2026/": {
       "at": "2026-12-23T03:49:57Z",
       "bucket": "news",
@@ -2806,7 +2812,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
