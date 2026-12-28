@@ -428,6 +428,12 @@
       "post_id": "122095338765579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-campo-de-marte-commercial-flights-azul-angra-dos-reis-december-2026/": {
+      "at": "2026-12-28T03:24:23Z",
+      "bucket": "news",
+      "post_id": "122110396227579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-cbs-tax-rate-10-5-percent-2027-senate-approves/": {
       "at": "2026-12-11T05:37:01Z",
       "bucket": "news",
@@ -2710,7 +2716,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
