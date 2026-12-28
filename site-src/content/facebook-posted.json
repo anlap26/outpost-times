@@ -1982,6 +1982,12 @@
       "post_id": "122099355795579274",
       "status": "sent"
     },
+    "/ru/new-zealand/oamaru-boil-water-notice-e-coli-waitaki-district-december-2026/": {
+      "at": "2026-12-28T03:37:43Z",
+      "bucket": "news",
+      "post_id": "122110400097579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/wellington-city-mission-christmas-toy-store-full-cost-of-living-december-2026/": {
       "at": "2026-12-22T03:38:07Z",
       "bucket": "news",
@@ -2752,7 +2758,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
