@@ -416,6 +416,12 @@
       "post_id": "122109370749579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-baixada-santista-water-supply-cubatao-sabesp-crisis-december-2026/": {
+      "at": "2026-12-28T03:24:23Z",
+      "bucket": "news",
+      "post_id": "122110395363579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-banks-for-foreigners-nubank-inter-c6-2026/": {
       "at": "2026-12-06T04:54:23Z",
       "bucket": "new",
@@ -2703,7 +2709,8 @@
     },
     "2026-12-28": {
       "backlog": 3,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
