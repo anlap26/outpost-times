@@ -1208,6 +1208,12 @@
       "post_id": "122099365491579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-remittances-9289-million-january-november-2026-central-reserve-bank/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110403919579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-rentista-residency-90-day-rule-guide/": {
       "at": "2026-12-17T08:59:56Z",
       "bucket": "backlog",
@@ -2794,7 +2800,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
