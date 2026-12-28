@@ -464,6 +464,12 @@
       "post_id": "122095362123579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-cnpj-tecnico-self-employed-deadline-1-march-2027-tax-reform/": {
+      "at": "2026-12-28T03:24:23Z",
+      "bucket": "news",
+      "post_id": "122110397019579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-cost-of-living-rent-by-city-2026/": {
       "at": "2026-12-06T05:46:31Z",
       "bucket": "new",
@@ -2716,7 +2722,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
