@@ -2246,6 +2246,12 @@
       "post_id": "122101768935579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-mup-do-not-buy-children-firecrackers-half-injured-minors-new-year-2026/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110405173579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -2818,7 +2824,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 19
+      "news": 20
     }
   }
 }
