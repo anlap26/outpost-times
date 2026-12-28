@@ -1760,6 +1760,12 @@
       "post_id": "122105922147579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-gold-clam-lake-tarawera-te-arawa-lakes-boat-restrictions-december-2026/": {
+      "at": "2026-12-28T03:37:43Z",
+      "bucket": "news",
+      "post_id": "122110399059579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-great-walks-kepler-routeburn-milford-reopen-after-storm-december-2026/": {
       "at": "2026-12-22T03:38:07Z",
       "bucket": "news",
@@ -2734,7 +2740,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
