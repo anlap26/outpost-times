@@ -830,6 +830,12 @@
       "post_id": "122110397883579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-meier-store-fire-two-firefighters-killed-december-2026/": {
+      "at": "2026-12-28T10:04:14Z",
+      "bucket": "news",
+      "post_id": "122110478853579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-reveillon-2027-metro-passport-online-only-15-80/": {
       "at": "2026-12-22T03:30:55Z",
       "bucket": "news",
@@ -2842,7 +2848,7 @@
     "2026-12-28": {
       "backlog": 5,
       "new": 0,
-      "news": 21
+      "news": 22
     }
   }
 }
