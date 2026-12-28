@@ -248,6 +248,12 @@
       "post_id": "122109785535579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-new-year-christmas-holidays-2027-days-off-31-december-3-january-6-january/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110401711579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-plastic-bag-ban-january-2027-fines-single-use-tableware/": {
       "at": "2026-12-19T10:08:57Z",
       "bucket": "news",
@@ -2776,7 +2782,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
