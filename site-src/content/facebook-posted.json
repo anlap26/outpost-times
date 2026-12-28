@@ -854,6 +854,12 @@
       "post_id": "122105913723579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-sao-paulo-vila-curuca-nursing-home-fire-no-avcb-december-2026/": {
+      "at": "2026-12-28T03:24:23Z",
+      "bucket": "news",
+      "post_id": "122110398477579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-schools-kindergartens-learning-portuguese-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "new",
@@ -2728,7 +2734,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
