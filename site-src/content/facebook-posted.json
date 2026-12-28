@@ -1832,6 +1832,12 @@
       "post_id": "122101765713579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-new-year-weather-forecast-heat-rain-severe-gales-december-2026/": {
+      "at": "2026-12-28T03:37:43Z",
+      "bucket": "news",
+      "post_id": "122110399425579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-northland-bay-of-islands-visitor-spending-down-20-percent-december-2026/": {
       "at": "2026-12-19T03:39:32Z",
       "bucket": "news",
@@ -2740,7 +2746,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
