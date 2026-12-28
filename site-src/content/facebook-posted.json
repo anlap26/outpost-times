@@ -308,6 +308,12 @@
       "post_id": "122110402263579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-snow-ice-rescuers-freed-46-vehicles-helped-71-people-23-27-december-2026/": {
+      "at": "2026-12-28T03:56:13Z",
+      "bucket": "news",
+      "post_id": "122110403295579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-snow-roads-cold-snap-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2788,7 +2794,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
