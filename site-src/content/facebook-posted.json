@@ -2480,6 +2480,12 @@
       "post_id": "122110462047579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-bank-account-for-newcomers-fica-2026/": {
+      "at": "2026-12-28T12:19:49Z",
+      "bucket": "backlog",
+      "post_id": "122110514313579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-eta-evisa-portal-changes-2026/": {
       "at": "2026-12-10T10:43:15Z",
       "bucket": "backlog",
@@ -2846,7 +2852,7 @@
       "news": 15
     },
     "2026-12-28": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0,
       "news": 22
     }
