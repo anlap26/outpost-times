@@ -1430,6 +1430,12 @@
       "post_id": "122110400667579274",
       "status": "sent"
     },
+    "/ru/georgia/kvareli-crash-grandmother-eight-year-old-girl-killed-tractor-chelti-bridge-december-2026/": {
+      "at": "2026-12-28T03:49:45Z",
+      "bucket": "news",
+      "post_id": "122110401279579274",
+      "status": "sent"
+    },
     "/ru/georgia/tbilisi-new-year-village-christmas-tree-december-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -2764,7 +2770,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
