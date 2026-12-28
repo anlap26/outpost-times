@@ -618,12 +618,14 @@ def build_article(a, l):
     d, t, c = a[l], T[l], COUNTRIES[a["country"]]
     path = art_path(a, l)
     pub = f"{a['date']}T09:00:00{TZ}"
+    mod_day = a.get("modified") or a["date"]
+    mod = f"{mod_day}T12:41:00{TZ}" if a.get("modified") else pub
     crumbs = [(brand(l), f"/{l}/"), (c[l], f"/{l}/{a['country']}/"), (d["title"], path)]
     srcs = "".join((f'<li><a href="{E(u)}" rel="nofollow noopener" target="_blank">{E(n)}</a></li>' if u else f'<li>{E(n)}</li>') for n, u in a["sources"])
     faq_html = ""
     ld = [org_ld(l), crumbs_ld(crumbs)]
     art_ld = {"@type": "NewsArticle" if a["type"] == "news" else "Article", "headline": d["title"][:110], "description": d["desc"],
-              "datePublished": pub, "dateModified": pub, "inLanguage": l, "mainEntityOfPage": url(path),
+              "datePublished": pub, "dateModified": mod, "inLanguage": l, "mainEntityOfPage": url(path),
               "image": [url(f"/assets/img/{theme.ART_IMG[a['slug']]}-og.jpg") if a["slug"] in theme.ART_IMG else url("/assets/og.png")], "keywords": d["keywords"],
               "author": guest_author_ld(a) or {"@type": "Organization", "name": f"{brand(l)} — {t['team']}", "url": url(f"/{l}/about/")},
               "publisher": {"@id": url("/#org")}, "articleSection": c[l],
@@ -641,11 +643,11 @@ def build_article(a, l):
     if a.get('special'):
         art_fig = special_cover(l, d['title'])
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › <a href="{href(f'/{l}/{a['country']}/')}">{E(c[l])}</a></div>
-<article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time> · {guest_byline(a, l) or f'<a href="{href(f"/{l}/about/")}">{E(brand(l))} — {t["team"]}</a>'}</div>
+<article><h1>{E(d['title'])}</h1><div class="meta">{t['published']}: <time datetime="{pub}">{fmt_date(a['date'], l)}</time>{f' · {t["updated"]}: <time datetime="{mod}">{fmt_date(mod_day, l)}</time>' if a.get("modified") else ''} · {guest_byline(a, l) or f'<a href="{href(f"/{l}/about/")}">{E(brand(l))} — {t["team"]}</a>'}</div>
 <p class="lead">{E(d['desc'])}</p>{art_fig}{render_body(d['body'])}{faq_html}
 {src_block(a, l, srcs, t)}</article>{chat_block(a['country'], l)}{rel_html}"""
     extra = (f'<meta property="article:published_time" content="{pub}">'
-             f'<meta property="article:modified_time" content="{pub}">'
+             f'<meta property="article:modified_time" content="{mod}">'
              f'<meta property="article:section" content="{E(c[l])}">'
              f'<meta property="article:author" content="{E(a["guest"]["org"] if a.get("guest") else brand(l) + " — " + t["team"])}">')
     write(path, page(l, path, d["title"], d["desc"], d["keywords"], body, ld, og_type="article", extra_head=extra, img=ik))
