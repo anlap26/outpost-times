@@ -1910,6 +1910,12 @@
       "post_id": "122095422657579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-spark-data-breach-85000-customers-personal-information-december-2026/": {
+      "at": "2026-12-28T03:37:43Z",
+      "bucket": "news",
+      "post_id": "122110399803579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-tourism-record-visitor-spend-14-4-billion-summer-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2746,7 +2752,7 @@
     "2026-12-28": {
       "backlog": 3,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
