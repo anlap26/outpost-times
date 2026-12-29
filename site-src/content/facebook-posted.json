@@ -1502,6 +1502,12 @@
       "post_id": "122102726541579274",
       "status": "sent"
     },
+    "/ru/georgia/gudauri-kobi-road-closed-trucks-snow-upper-lars-28-december-2026/": {
+      "at": "2026-12-29T04:03:41Z",
+      "bucket": "news",
+      "post_id": "122110709601579274",
+      "status": "sent"
+    },
     "/ru/georgia/kobuleti-bypass-road-crash-four-killed-eight-injured-minibus-december-2026/": {
       "at": "2026-12-28T03:49:45Z",
       "bucket": "news",
@@ -2943,7 +2949,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
