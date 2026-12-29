@@ -2738,6 +2738,12 @@
       "post_id": "122110718553579274",
       "status": "sent"
     },
+    "/ru/south-africa/spravochnik/banki/": {
+      "at": "2026-12-29T09:33:17Z",
+      "bucket": "backlog",
+      "post_id": "122110780629579274",
+      "status": "sent"
+    },
     "/ru/south-africa/spravochnik/magaziny/": {
       "at": "2026-12-05T20:00:03Z",
       "bucket": "backlog",
@@ -3013,7 +3019,7 @@
       "news": 22
     },
     "2026-12-29": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 21
     }
