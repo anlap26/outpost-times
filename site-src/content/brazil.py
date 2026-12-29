@@ -925,3 +925,7 @@ from ._dec28_br_mid import BRAZIL as _BR28M, IMG as _IMG28M, ALT as _ALT28M
 ARTICLES[0:0] = _BR28M
 IMG.update(_IMG28M)
 ALT.update(_ALT28M)
+
+from ._dec29_br import BRAZIL as _BR29, IMG as _IMG29
+ARTICLES[0:0] = _BR29
+IMG.update(_IMG29)
