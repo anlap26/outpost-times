@@ -962,6 +962,12 @@
       "post_id": "122100132909579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-tax-incentives-547-billion-periodic-evaluation-proposal-december-2026/": {
+      "at": "2026-12-29T03:20:04Z",
+      "bucket": "news",
+      "post_id": "122110703061579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-tax-reform-delay-1-march-2027-toffoli-homologates-stf-plenary/": {
       "at": "2026-12-22T03:30:55Z",
       "bucket": "news",
@@ -2901,7 +2907,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
