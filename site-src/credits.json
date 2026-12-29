@@ -3126,5 +3126,37 @@
   "artist": "Junius",
   "page": "https://commons.wikimedia.org/wiki/File:Rua_Dias_da_Cruz.JPG",
   "query": "Rua Dias da Cruz Méier Rio de Janeiro"
+ },
+ "ge-varketili-buildings-2912": {
+  "file": "Gebäude in Außenbezirken von Tiflis 06.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Giftzwerg 88",
+  "page": "https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_in_Au%C3%9Fenbezirken_von_Tiflis_06.jpg",
+  "query": "Varketili Tbilisi"
+ },
+ "ge-gudauri-227-2912": {
+  "file": "227 Gudauri (1540643501).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "DAVID HOLT from London, England",
+  "page": "https://commons.wikimedia.org/wiki/File:227_Gudauri_%281540643501%29.jpg",
+  "query": "Gudauri"
+ },
+ "ge-mtskheta-bridge-2912": {
+  "file": "Bridge in Mtskheta, Georgia.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Thomas Depenbusch from Waldbröl, Germany",
+  "page": "https://commons.wikimedia.org/wiki/File:Bridge_in_Mtskheta%2C_Georgia.jpg",
+  "query": "Mtskheta"
+ },
+ "ge-cng-station-2912": {
+  "file": "CNG Station 2009.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Faizul Latif Chowdhury (আলাপ)",
+  "page": "https://commons.wikimedia.org/wiki/File:CNG_Station_2009.jpg",
+  "query": "CNG station"
  }
 }

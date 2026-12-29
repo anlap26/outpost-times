@@ -457,3 +457,35 @@ ARTICLES.insert(0, _GE28_1)
 IMG[_GE28_1["slug"]] = "ge-batumi"
 IMG[_GE28_2["slug"]] = "ge-kazbegi"
 IMG[_GE28_3["slug"]] = "ge-stray-dog"
+
+from ._dec29_ge import GEORGIA_1 as _GE29_1, GEORGIA_2 as _GE29_2, GEORGIA_3 as _GE29_3, GEORGIA_4 as _GE29_4
+ARTICLES.insert(0, _GE29_4)
+ARTICLES.insert(0, _GE29_3)
+ARTICLES.insert(0, _GE29_2)
+ARTICLES.insert(0, _GE29_1)
+IMG[_GE29_1['slug']] = 'ge-varketili-buildings-2912'
+IMG[_GE29_2['slug']] = 'ge-gudauri-227-2912'
+IMG[_GE29_3['slug']] = 'ge-mtskheta-bridge-2912'
+IMG[_GE29_4['slug']] = 'ge-cng-station-2912'
+
+# Photo captions and Wikimedia Commons links, 29 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-varketili-buildings-2912': {'ru': 'Жилые дома в Варкетили, Тбилиси (архивное фото)',
+                                 'en': 'Apartment buildings in Varketili, Tbilisi (library photo)',
+                                 'page': 'https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_in_Au%C3%9Fenbezirken_von_Tiflis_06.jpg',
+                                 'artist': 'Giftzwerg 88',
+                                 'lic': 'CC BY-SA 4.0'},
+ 'ge-gudauri-227-2912': {'ru': 'Дома и горы в Гудаури (архивное фото)',
+                         'en': 'Houses and mountains in Gudauri (library photo)',
+                         'page': 'https://commons.wikimedia.org/wiki/File:227_Gudauri_%281540643501%29.jpg',
+                         'artist': 'DAVID HOLT from London, England',
+                         'lic': 'CC BY-SA 2.0'},
+ 'ge-mtskheta-bridge-2912': {'ru': 'Мост во Мцхете, Грузия (архивное фото)',
+                             'en': 'A bridge in Mtskheta, Georgia (library photo)',
+                             'page': 'https://commons.wikimedia.org/wiki/File:Bridge_in_Mtskheta%2C_Georgia.jpg',
+                             'artist': 'Thomas Depenbusch from Waldbröl, Germany',
+                             'lic': 'CC BY 2.0'},
+ 'ge-cng-station-2912': {'ru': 'Автомобиль на газовой заправке CNG (иллюстрация, архивное фото)',
+                         'en': 'A car at a CNG filling station (illustration, library photo)',
+                         'page': 'https://commons.wikimedia.org/wiki/File:CNG_Station_2009.jpg',
+                         'artist': 'Faizul Latif Chowdhury (আলাপ)',
+                         'lic': 'CC BY-SA 3.0'}})

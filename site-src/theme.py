@@ -2,6 +2,10 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ "ge-varketili-buildings-2912": ("Жилые дома в Варкетили, Тбилиси (архивное фото)", "Apartment buildings in Varketili, Tbilisi (library photo)"),
+ "ge-gudauri-227-2912": ("Дома и горы в Гудаури (архивное фото)", "Houses and mountains in Gudauri (library photo)"),
+ "ge-mtskheta-bridge-2912": ("Мост во Мцхете, Грузия (архивное фото)", "A bridge in Mtskheta, Georgia (library photo)"),
+ "ge-cng-station-2912": ("Автомобиль на газовой заправке CNG (иллюстрация, архивное фото)", "A car at a CNG filling station (illustration, library photo)"),
  "br-pitimbu-beach": ("Пляж Питимбу на юге побережья штата Параиба", "Pitimbu beach on the southern coast of Paraíba state"),
  "br-vaccination": ("Вакцинация от covid-19 в пункте drive-thru в Олинде, Пернамбуку", "Drive-through covid-19 vaccination in Olinda, Pernambuco"),
  "ge-gas-stove": ("Пламя газовой конфорки (иллюстрация, архивное фото)", "A gas stove burner flame (illustration, library photo)"),
