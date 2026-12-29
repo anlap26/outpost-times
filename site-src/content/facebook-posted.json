@@ -2732,6 +2732,12 @@
       "post_id": "122095090029579274",
       "status": "sent"
     },
+    "/ru/south-africa/spravochnik/arenda/": {
+      "at": "2026-12-29T04:53:45Z",
+      "bucket": "backlog",
+      "post_id": "122110718553579274",
+      "status": "sent"
+    },
     "/ru/south-africa/spravochnik/magaziny/": {
       "at": "2026-12-05T20:00:03Z",
       "bucket": "backlog",
@@ -3007,7 +3013,7 @@
       "news": 22
     },
     "2026-12-29": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 21
     }
