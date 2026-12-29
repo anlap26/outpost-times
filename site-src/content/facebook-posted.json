@@ -1814,6 +1814,12 @@
       "post_id": "122106213627579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-cuba-do-not-travel-warning-havana-strikes-december-2026/": {
+      "at": "2026-12-29T03:46:55Z",
+      "bucket": "news",
+      "post_id": "122110706235579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-el-nino-summer-record-low-rainfall-drought-risk-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -2907,7 +2913,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
