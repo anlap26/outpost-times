@@ -576,3 +576,28 @@ ARTICLES.insert(0, _AM28_1)
 IMG[_AM28_1["slug"]] = "am-yerevan"
 IMG[_AM28_2["slug"]] = "am-winter-road"
 IMG[_AM28_3["slug"]] = "am-republic"
+
+from ._dec29_am import ARMENIA_1 as _AM29_1, ARMENIA_2 as _AM29_2, ARMENIA_3 as _AM29_3
+ARTICLES.insert(0, _AM29_3)
+ARTICLES.insert(0, _AM29_2)
+ARTICLES.insert(0, _AM29_1)
+IMG[_AM29_1['slug']] = 'am-dinamo-yerevan-2912'
+IMG[_AM29_2['slug']] = 'am-dzoraget-substation-2912'
+IMG[_AM29_3['slug']] = 'am-zvartnots-ararat-2912'
+
+# Photo captions and Wikimedia Commons links, 29 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-dinamo-yerevan-2912': {'ru': 'Спортивный комплекс «Динамо» в Ереване (архивное фото)',
+                            'en': 'Dinamo sports complex in Yerevan (library photo)',
+                            'page': 'https://commons.wikimedia.org/wiki/File:Dinamo_sport_complex%2C_Yerevan_02.jpg',
+                            'artist': '23artashes',
+                            'lic': 'CC BY-SA 4.0'},
+ 'am-dzoraget-substation-2912': {'ru': 'Электрическая подстанция в Дебедском ущелье у Дзорагета, Армения (архивное фото)',
+                                 'en': 'Electrical substation in the Debed gorge near Dzoraget, Armenia (library photo)',
+                                 'page': 'https://commons.wikimedia.org/wiki/File:Umspannwerk_in_der_Debed-Schlucht_bei_Dzoraget%2C_Armenien.jpg',
+                                 'artist': 'GerritR',
+                                 'lic': 'CC BY-SA 4.0'},
+ 'am-zvartnots-ararat-2912': {'ru': 'Терминал аэропорта Звартноц на фоне Арарата (архивное фото, 2023)',
+                              'en': 'Zvartnots Airport terminal with Mount Ararat behind it (library photo, 2023)',
+                              'page': 'https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg',
+                              'artist': 'Benoît Prieur',
+                              'lic': 'CC0'}})

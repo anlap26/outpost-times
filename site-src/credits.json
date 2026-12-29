@@ -3158,5 +3158,29 @@
   "artist": "Faizul Latif Chowdhury (আলাপ)",
   "page": "https://commons.wikimedia.org/wiki/File:CNG_Station_2009.jpg",
   "query": "CNG station"
+ },
+ "am-dinamo-yerevan-2912": {
+  "file": "Dinamo sport complex, Yerevan 02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "23artashes",
+  "page": "https://commons.wikimedia.org/wiki/File:Dinamo_sport_complex%2C_Yerevan_02.jpg",
+  "query": "Dinamo sport complex Yerevan"
+ },
+ "am-dzoraget-substation-2912": {
+  "file": "Umspannwerk in der Debed-Schlucht bei Dzoraget, Armenien.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "GerritR",
+  "page": "https://commons.wikimedia.org/wiki/File:Umspannwerk_in_der_Debed-Schlucht_bei_Dzoraget%2C_Armenien.jpg",
+  "query": "Dzoraget Armenia substation"
+ },
+ "am-zvartnots-ararat-2912": {
+  "file": "Airport building & view of Ararat (Zvartnots) June 2023.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Benoît Prieur",
+  "page": "https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg",
+  "query": "Zvartnots Airport"
  }
 }
