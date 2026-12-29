@@ -75,3 +75,20 @@ def wire(arts):
     img = {}
     _bodyimg.apply(arts, img, body=BODY, hero=HERO, alt=ALT)
     return img
+
+# Photo captions and Wikimedia Commons links, 29 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-sremska-mitrovica-2912': {'ru': 'Сремска-Митровица, Сербия (архивное фото)',
+                               'en': 'Sremska Mitrovica, Serbia (library photo)',
+                               'page': 'https://commons.wikimedia.org/wiki/File:Crkva_sv_Trojice_-_centralni_ulaz.jpg',
+                               'artist': 'Sunce Niš',
+                               'lic': 'CC BY-SA 4.0'},
+ 'rs-kragujevac-2912': {'ru': 'Крагуевац, Сербия (архивное фото)',
+                        'en': 'Kragujevac, Serbia (library photo)',
+                        'page': 'https://commons.wikimedia.org/wiki/File:Kragujevac_001.jpg',
+                        'artist': 'BrankaVV',
+                        'lic': 'CC BY-SA 4.0'},
+ 'rs-nbs-building-2912': {'ru': 'Здание Народного банка Сербии в Белграде (архивное фото)',
+                          'en': 'National Bank of Serbia building in Belgrade (library photo)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:National_Bank_of_Serbia_building.jpg',
+                          'artist': 'LukaP',
+                          'lic': 'CC BY-SA 3.0'}})

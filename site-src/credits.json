@@ -3182,5 +3182,29 @@
   "artist": "Benoît Prieur",
   "page": "https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg",
   "query": "Zvartnots Airport"
+ },
+ "rs-sremska-mitrovica-2912": {
+  "file": "Crkva sv Trojice - centralni ulaz.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Sunce Niš",
+  "page": "https://commons.wikimedia.org/wiki/File:Crkva_sv_Trojice_-_centralni_ulaz.jpg",
+  "query": "Sremska Mitrovica"
+ },
+ "rs-kragujevac-2912": {
+  "file": "Kragujevac 001.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "BrankaVV",
+  "page": "https://commons.wikimedia.org/wiki/File:Kragujevac_001.jpg",
+  "query": "Kragujevac"
+ },
+ "rs-nbs-building-2912": {
+  "file": "National Bank of Serbia building.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "LukaP",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Serbia_building.jpg",
+  "query": "National Bank of Serbia"
  }
 }
