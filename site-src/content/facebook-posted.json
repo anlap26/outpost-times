@@ -2354,6 +2354,12 @@
       "post_id": "122096119263579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-kragujevac-boy-15-seriously-injured-fall-private-clinic-construction-site-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110713645579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-mourning-13-15-december-obrenovac-water-ban-baric-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -2991,7 +2997,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 18
+      "news": 19
     }
   }
 }
