@@ -1340,6 +1340,12 @@
       "post_id": "122105931495579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-cng-autogas-price-increase-january-2027-filling-stations/": {
+      "at": "2026-12-29T04:03:41Z",
+      "bucket": "news",
+      "post_id": "122110708953579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-crypto-exchange-batumi-illegal-nbg-permit-arrest-december-2026/": {
       "at": "2026-12-12T08:42:18Z",
       "bucket": "news",
@@ -2931,7 +2937,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
