@@ -2288,6 +2288,12 @@
       "post_id": "122102733213579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-baric-red-cross-aid-payment-242840-dinars-post-office-29-december-2026/": {
+      "at": "2026-12-29T10:12:27Z",
+      "bucket": "news",
+      "post_id": "122110794747579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-baric-red-zone-686-damage-claims-283-foreigners-december-2026/": {
       "at": "2026-12-24T18:12:07Z",
       "bucket": "news",
@@ -3045,7 +3051,7 @@
     "2026-12-29": {
       "backlog": 4,
       "new": 0,
-      "news": 25
+      "news": 26
     }
   }
 }
