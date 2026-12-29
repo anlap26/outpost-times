@@ -2570,6 +2570,12 @@
       "post_id": "122099430861579274",
       "status": "sent"
     },
+    "/ru/south-africa/south-africa-sim-esim-rica-vodacom-mtn-2026/": {
+      "at": "2026-12-29T01:53:23Z",
+      "bucket": "backlog",
+      "post_id": "122110691061579274",
+      "status": "sent"
+    },
     "/ru/south-africa/south-africa-standard-bank-temporary-resident-account-requirements-2026/": {
       "at": "2026-12-12T11:02:49Z",
       "bucket": "new",
@@ -2875,7 +2881,7 @@
       "news": 22
     },
     "2026-12-29": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
