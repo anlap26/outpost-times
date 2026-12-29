@@ -2804,6 +2804,12 @@
       "post_id": "122098299939579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-citizenship-naturalisation-requirements-2026/": {
+      "at": "2026-12-29T23:36:27Z",
+      "bucket": "backlog",
+      "post_id": "122110970427579274",
+      "status": "sent"
+    },
     "/ru/tanzania/tanzania-international-passengers-down-spring-2026-december-report/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3070,6 +3076,10 @@
       "backlog": 7,
       "new": 0,
       "news": 26
+    },
+    "2026-12-30": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
