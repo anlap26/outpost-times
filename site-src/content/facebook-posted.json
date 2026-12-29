@@ -1292,6 +1292,12 @@
       "post_id": "122110097997579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-santa-ana-volcano-crater-restricted-sunrise-tours-suspended-28-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110713393579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-state-of-exception-58th-extension-20-january-2027/": {
       "at": "2026-12-24T18:12:07Z",
       "bucket": "news",
@@ -2985,7 +2991,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
