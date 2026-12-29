@@ -182,6 +182,12 @@
       "post_id": "122107603155579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-electricity-tariffs-2027-unchanged-gas-tariffs-august-2027/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110710093579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-eu-or-eaeu-choice-2027-referendum-peskov-pashinyan/": {
       "at": "2026-12-07T06:49:35Z",
       "bucket": "news",
@@ -2955,7 +2961,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
