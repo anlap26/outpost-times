@@ -2018,6 +2018,12 @@
       "post_id": "122110399803579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-term-deposits-2026-one-year-rates-4-percent-savings-december-2026/": {
+      "at": "2026-12-29T03:46:55Z",
+      "bucket": "news",
+      "post_id": "122110707693579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-tourism-record-visitor-spend-14-4-billion-summer-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2925,7 +2931,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
