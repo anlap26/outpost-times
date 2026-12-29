@@ -1154,6 +1154,12 @@
       "post_id": "122108825355579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-bank-holidays-new-year-2027-transfer365-31-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110712253579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-barrio-18-mass-trial-563-leaders-closing-arguments-december-2026/": {
       "at": "2026-12-18T04:01:13Z",
       "bucket": "news",
@@ -2973,7 +2979,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
