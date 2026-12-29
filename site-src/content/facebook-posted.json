@@ -332,6 +332,12 @@
       "post_id": "122095404327579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-st-petersburg-yerevan-flights-new-year-2027-up-to-10-weekly/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110711959579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-tripp-route-declaration-miami-turkey-joins-syunik-december-2026/": {
       "at": "2026-12-16T04:03:53Z",
       "bucket": "news",
@@ -2967,7 +2973,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
