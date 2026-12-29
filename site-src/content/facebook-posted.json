@@ -1484,6 +1484,12 @@
       "post_id": "122099347467579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-tour-guide-fines-2027-unregistered-travel-agencies-500-gel/": {
+      "at": "2026-12-29T04:03:41Z",
+      "bucket": "news",
+      "post_id": "122110709403579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-ukrainian-protesters-migration-detention-deportation-december-2026/": {
       "at": "2026-12-07T06:40:41Z",
       "bucket": "news",
@@ -2937,7 +2943,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
