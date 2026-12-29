@@ -464,6 +464,12 @@
       "post_id": "122105909637579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-central-bank-pix-loans-24-hour-rules-july-2027/": {
+      "at": "2026-12-29T03:20:04Z",
+      "bucket": "news",
+      "post_id": "122110701699579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-childbirth-child-born-citizenship-family-residence-2026/": {
       "at": "2026-12-06T05:35:30Z",
       "bucket": "new",
@@ -2882,7 +2888,8 @@
     },
     "2026-12-29": {
       "backlog": 2,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
