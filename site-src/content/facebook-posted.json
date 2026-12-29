@@ -848,6 +848,12 @@
       "post_id": "122110478853579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-rio-reveillon-2027-copacabana-drones-fireworks-concert-schedule/": {
+      "at": "2026-12-29T03:20:04Z",
+      "bucket": "news",
+      "post_id": "122110702557579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-rio-reveillon-2027-metro-passport-online-only-15-80/": {
       "at": "2026-12-22T03:30:55Z",
       "bucket": "news",
@@ -2895,7 +2901,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
