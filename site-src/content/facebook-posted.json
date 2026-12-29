@@ -2372,6 +2372,12 @@
       "post_id": "122110405173579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-national-bank-measures-seven-banks-consumer-protection-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110714317579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-nbs-key-rate-6-percent-unchanged-inflation-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -2997,7 +3003,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 19
+      "news": 20
     }
   }
 }
