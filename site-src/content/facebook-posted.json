@@ -590,6 +590,12 @@
       "post_id": "122096120103579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-federal-highway-christmas-deaths-66-killed-946-injured-prf-december-2026/": {
+      "at": "2026-12-29T10:12:27Z",
+      "bucket": "news",
+      "post_id": "122110792077579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-federal-police-registration-crnm-2026/": {
       "at": "2026-12-08T05:40:17Z",
       "bucket": "new",
@@ -3027,7 +3033,7 @@
     "2026-12-29": {
       "backlog": 4,
       "new": 0,
-      "news": 22
+      "news": 23
     }
   }
 }
