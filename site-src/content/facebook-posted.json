@@ -536,6 +536,12 @@
       "post_id": "122101884969579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-dollar-5-679-28-december-2026-final-focus-survey/": {
+      "at": "2026-12-29T03:20:04Z",
+      "bucket": "news",
+      "post_id": "122110702101579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-dollar-above-5-70-fiscal-package-monday/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2889,7 +2895,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
