@@ -1898,6 +1898,12 @@
       "post_id": "122096110197579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-housing-market-2027-outlook-house-prices-mortgages-december-2026/": {
+      "at": "2026-12-29T03:46:55Z",
+      "bucket": "news",
+      "post_id": "122110706859579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-inflation-forecast-4-3-percent-ocr-hike-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -2913,7 +2919,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
