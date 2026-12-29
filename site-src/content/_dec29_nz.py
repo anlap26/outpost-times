@@ -1,0 +1,187 @@
+"""New Zealand daily news of 29 Dec 2026 (ru + en). Inserted at the top of new_zealand.py."""
+
+D29 = "2026-12-29"
+
+HOUSING = {
+"slug": "new-zealand-housing-market-2027-outlook-house-prices-mortgages-december-2026",
+"country": "new-zealand", "type": "news", "date": D29,
+"sources": [("1News / RNZ: What's ahead for the housing market in 2027? (28 December 2026)", "https://www.1news.co.nz/2026/12/28/whats-ahead-for-the-housing-market-in-2027/")],
+"related": ["new-zealand-renting-tenancy-rules-2026", "new-zealand-cost-of-living-by-city-2026",
+            "new-zealand-cities-compared-auckland-wellington-christchurch-2026",
+            "new-zealand-bank-account-2026", "new-zealand-residence-permanent-resident-citizenship-2026"],
+"ru": {
+"title": "Жильё в Новой Зеландии в 2027 году: рост цен ожидается не раньше конца года и вряд ли обгонит инфляцию",
+"desc": "Экономисты допускают небольшой рост цен на жильё в Новой Зеландии к концу 2027 года. Восстановление рынка зависит от занятости, ипотечных ставок и миграции, а почти 40 000 выставленных на продажу домов по-прежнему сдерживают цены.",
+"keywords": "Новая Зеландия, рынок жилья, цены на дома, недвижимость 2027, ипотека, Окленд, миграция, REINZ, новости Новой Зеландии",
+"body": [
+"Цены на жильё в Новой Зеландии несколько лет практически не растут. Согласно прогнозам, о которых 28 декабря опубликовала 1News, к концу 2027 года они могут немного подняться, но, вероятно, не сильнее инфляции. Для этого должно совпасть сразу несколько условий.",
+"## Работа и различия между регионами",
+"Многое зависит от рынка труда: люди охотнее покупают первый дом или переезжают, когда уверены в своей работе и в том, что смогут найти новую. Главный экономист Cotality Кельвин Дэвидсон считает, что при такой уверенности и росте зарплат заёмщикам будет легче справляться с более высокими ипотечными ставками.",
+"Главный экономист Simplicity Шамубил Икуб говорит, что наём работников в последние месяцы оживился, но часть этого была связана с выборами, а по регионам ситуация очень разная. Там, где развито сельское хозяйство, рынок труда сильнее. В таких местах, как Инверкаргилл, жильё за год подорожало, тогда как в крупнейших центрах цены снизились.",
+"## Миграция и ипотека",
+"Давление на рынок жилья уменьшилось ещё и потому, что население растёт за счёт миграции медленнее. По данным Stats NZ, чистая миграция в 2025 году составила примерно пятую часть от уровня предыдущего года. Окленд часто становится первым городом, куда приезжают мигранты, поэтому сокращение их числа называют одной из причин более заметного падения цен в этом городе. Дэвидсон предупреждает, что миграция переменчива и чистый прирост может резко увеличиться, даже если людей просто станет меньше уезжать.",
+"Ипотечные ставки, как ожидается, будут расти, но, по мнению Дэвидсона, вряд ли дойдут до послепандемийного уровня. Даже без дальнейшего повышения многие заёмщики уже платят больше: у них заканчиваются прежние периоды фиксированной ставки, например на полгода или год. Из-за этого часть владельцев откладывает переезд. Икуб считает, что рынок уже ведёт себя так, как обычно бывает при значительно более высоких ставках, и при их дальнейшем росте, скорее всего, станет ещё спокойнее.",
+"## Предложение и планы правительства",
+"По декабрьским данным Института недвижимости (Real Estate Institute), в ноябре на продажу было выставлено почти 40 000 домов. Медианное число дней до продажи стало самым высоким для ноября с 2001 года в Окленде и самым высоким с 2008 года по стране в целом. Значительно реже стали переезжать и те, кто продаёт один свой дом и покупает другой.",
+"Дэвидсон полагает, что улучшение экономики и рост занятости вернут часть этих покупателей. Сначала это, скорее всего, увеличит число сделок, а не цены, поскольку каждый такой человек одновременно покупает один дом и продаёт другой. Новое правительство может изменить жилищную политику, но Дэвидсон не ожидает новых налогов на недвижимость и считает, что внимание по-прежнему будет уделяться строительству жилья, которое в последнее время помогало сдерживать цены.",
+"## Что это значит для живущих в Новой Зеландии",
+"У покупателей сейчас большой выбор, и дома продаются дольше, поэтому можно спокойно сравнить несколько вариантов и обсудить цену с продавцом. Тем, кто собирается продавать жильё, стоит заложить больше времени на поиск покупателя. Если у вас заканчивается фиксированный срок ипотеки, заранее уточните в банке новые платежи.",
+"Семьям, которые только переезжают в страну, в том числе гражданам России, Украины и Беларуси, полезно учитывать разницу между регионами: цены в Окленде и в сельскохозяйственных районах движутся по-разному. Прежде чем решать, снимать жильё или покупать, сравните расходы на жильё, транспорт и дорогу до работы в конкретном городе.",
+]},
+"en": {
+"title": "New Zealand housing in 2027: prices may rise late in the year, but probably no faster than inflation",
+"desc": "Economists see modest growth in New Zealand house prices possible towards the end of 2027. Any recovery depends on jobs, mortgage rates and migration, while nearly 40,000 homes for sale continue to hold prices back.",
+"keywords": "New Zealand, housing market, house prices, property 2027, mortgages, Auckland, migration, Real Estate Institute, New Zealand news",
+"body": [
+"New Zealand house prices have been largely flat for several years. Forecasts reported by 1News on 28 December point to some growth towards the end of 2027, but probably no more than inflation. Several factors would need to fall into place first.",
+"## Jobs and regional differences",
+"Employment is a major driver: people are more willing to buy a first home or move when they feel secure in their jobs and confident they could find another. Kelvin Davidson, chief property economist at Cotality, said that confidence, together with wage increases, would also make it easier for households to cope with higher mortgage rates.",
+"Shamubeel Eaqub, chief economist at Simplicity, said hiring had picked up in recent months, although some of that increase was related to the election and it varied a great deal between regions. The labour market is stronger in areas with more farming. Places such as Invercargill have seen house prices rise over the year, while the biggest centres have recorded falls.",
+"## Migration and mortgages",
+"Slower population growth through migration has also eased pressure on the housing market. According to Stats NZ, net migration in 2025 was about a fifth of the previous year's level. Auckland is often the first destination for migrants, and their reduced numbers are frequently cited as one reason prices there have fallen by more. Davidson cautioned that migration is volatile and that the net figure could rise sharply simply because fewer people leave.",
+"Home loan rates are expected to rise, although Davidson considers it unlikely that they will reach post-pandemic levels. Even if rates go no further, many borrowers are already paying more as older fixed terms, such as six-month or one-year fixes, come to an end. That is leading some owners to postpone moving. Eaqub said the market is already behaving as it normally would under significantly higher interest rates and is likely to become quieter still if they rise further.",
+"## Supply and government policy",
+"According to the Real Estate Institute's December update, nearly 40,000 homes were on the market in November. The median number of days to sell was the highest for a November since 2001 in Auckland, and the highest since 2008 nationwide. Owners moving from one home they own to another have also become much less active.",
+"Davidson expects an improving economy and job growth to bring some of these buyers back. Initially, this would more likely increase the number of sales than prices, because each such household both buys one home and sells another. A new government could change housing policy, but Davidson does not expect new property taxes and thinks the focus will remain on housing supply, which has recently helped moderate prices.",
+"## What it means for people living in New Zealand",
+"Buyers currently have plenty of choice, and homes are taking longer to sell, so there is time to compare several properties and negotiate with the seller. Anyone planning to sell should allow more time to find a buyer. If your fixed mortgage term is about to end, ask your bank in advance what the new repayments will be.",
+"Families who are just moving to New Zealand, including citizens of Russia, Ukraine and Belarus, should bear in mind that regions differ: prices in Auckland and in farming areas are moving in different directions. Before deciding whether to rent or buy, compare the costs of housing, transport and commuting in the particular city.",
+]},
+}
+
+FIREWORKS = {
+"slug": "new-zealand-private-fireworks-ban-expanded-canterbury-total-fire-ban-29-december-2026",
+"country": "new-zealand", "type": "news", "date": D29,
+"sources": [
+("Fire and Emergency NZ via Scoop: Changes to fire seasons and extra restrictions on private fireworks come into effect tomorrow (28 December 2026)", "https://auckland.scoop.co.nz/2026/12/changes-to-fire-seasons-and-extra-restrictions-on-private-fireworks-come-into-effect-tomorrow/"),
+("Chris Lynch Media: Total fire ban and private fireworks ban now in force across Canterbury (29 December 2026)", "https://www.chrislynchmedia.com/news-items/total-fire-ban-and-private-fireworks-ban-now-in-force-across-canterbury/"),
+("Fire and Emergency NZ: Check It's Alright", "https://checkitsalright.nz/")],
+"related": ["new-zealand-earthquakes-natural-hazards-safety-2026", "new-zealand-campervan-freedom-camping-2026",
+            "new-zealand-when-to-go-seasons-2026", "new-zealand-climate-weather-by-region-2026",
+            "new-zealand-west-melton-fire-residents-escorted-home-power-outage-waimakariri-closed-december-2026"],
+"ru": {
+"title": "С 29 декабря запрет на частные фейерверки расширен перед Новым годом, в Кентербери введён полный запрет на огонь",
+"desc": "Пожарная служба Новой Зеландии распространила временный запрет на частные фейерверки на новые районы страны. В Кентербери с 8:00 29 декабря запрещены и другие виды огня на открытом воздухе.",
+"keywords": "Новая Зеландия, фейерверки, запрет фейерверков, Новый год 2027, Кентербери, Окленд, пожарная служба FENZ, лесные пожары, новости Новой Зеландии",
+"body": [
+"Пожарно-спасательная служба Новой Зеландии (Fire and Emergency New Zealand, FENZ) расширила временный запрет на частные фейерверки перед встречей Нового года. Служба объявила об этом 28 декабря, а новые ограничения начали действовать в 8:00 во вторник, 29 декабря. Запрет продлится до дальнейшего уведомления.",
+"## Где теперь нельзя запускать фейерверки",
+"Запрет распространяется на Нортленд, Окленд вместе с островами залива Хаураки, полуостров Коромандел, Таиравити, Хокс-Бей, Вайрарапу, Нельсон-Тасман, Мальборо, Кентербери, а также часть Мид-Саут-Кентербери и часть Отаго. Ограничения введены на основании статьи 52 закона о пожарно-спасательной службе в дополнение к уже действовавшим запретам.",
+"Кентербери одновременно перешёл от ограниченного пожарного сезона к запретительному. Как сообщает Chris Lynch Media, теперь в регионе нельзя разводить огонь на открытом воздухе без специального разрешения FENZ, а ранее выданные разрешения приостановлены. По данным издания, костры, жаровни и сжигание мусора на улице запрещены, тогда как газовые грили остаются допустимыми при соблюдении определённых условий безопасности.",
+"## Почему ввели ограничения",
+"Национальный командир FENZ Меган Стиффлер напомнила о крупных пожарах, уничтоживших дома, предприятия и природные территории, включая пожар в Уэст-Мелтоне в Кентербери, где сгорели 16 домов. По её словам, 98% природных пожаров в Новой Зеландии происходят по вине людей. Каждое лето пожарных вызывают тушить возгорания из-за фейерверков, которые люди сохранили с Ночи Гая Фокса.",
+"FENZ просит отказаться от фейерверков в новогоднюю ночь даже в тех районах, где запрета нет. Особенно проблемной была эта ночь в 2023 году: пожарные имели дело с 15 происшествиями одновременно, и из некоторых домов людей эвакуировали среди ночи. За последние дни жители также сообщали о фейерверках в Роллестоне в то время, когда пожарные пытались спасти дома в соседнем Уэст-Мелтоне.",
+"## Что это значит для живущих в Новой Зеландии",
+"Если вы планировали запустить фейерверки 31 декабря, сначала проверьте правила для своего адреса на сайте FENZ checkitsalright.nz: там указаны ограничения и на фейерверки, и на другие виды открытого огня. Это касается и туристов, которые переезжают между районами, в том числе на автодомах: в соседнем районе могут действовать другие правила.",
+"Министр по чрезвычайным ситуациям Марк Митчелл попросил сообщать о тех, кто запускает фейерверки в условиях высокой пожарной опасности. Он также напомнил, что пожар может начаться не только от фейерверка: горячий глушитель автомобиля способен поджечь высокую сухую траву, поэтому там не стоит парковаться. Осторожность нужна и при любых работах, от которых летят искры. Если вы увидели огонь, который вышел из-под контроля, сразу звоните по номеру 111.",
+]},
+"en": {
+"title": "Private fireworks ban expands from 29 December ahead of New Year, and Canterbury enters total fire ban",
+"desc": "Fire and Emergency New Zealand has extended its temporary ban on private fireworks to more parts of the country. In Canterbury, other outdoor fires have also been prohibited since 8am on 29 December.",
+"keywords": "New Zealand, fireworks, fireworks ban, New Year 2027, Canterbury, Auckland, Fire and Emergency NZ, wildfires, New Zealand news",
+"body": [
+"Fire and Emergency New Zealand (FENZ) has extended its temporary ban on private fireworks ahead of New Year. The agency announced the change on 28 December, and the new restrictions took effect at 8am on Tuesday 29 December. The ban remains in place until further notice.",
+"## Where fireworks are now banned",
+"The ban covers Northland, Auckland including the Hauraki Gulf Islands, the Coromandel Peninsula, Tairāwhiti, Hawke's Bay, Wairarapa, Nelson-Tasman, Marlborough and Canterbury, as well as parts of Mid-South Canterbury and parts of Otago. The restrictions were made under section 52 of the Fire and Emergency New Zealand Act and are in addition to bans already in place.",
+"At the same time, Canterbury moved from a restricted to a prohibited fire season. Chris Lynch Media reports that outdoor fires in the region are now banned unless specifically authorised by FENZ, and existing fire permits have been suspended. According to the publication, campfires, bonfires, braziers and outdoor rubbish fires are prohibited, while gas barbecues remain allowed under specific safety conditions.",
+"## Why the restrictions were introduced",
+"FENZ National Commander Megan Stiffler referred to major wildfires that have destroyed homes, businesses and the environment, including the West Melton fire in Canterbury, where 16 homes were destroyed. She said 98% of wildfires in New Zealand are caused by human activity. Every summer, firefighters are called to put out fires caused by people setting off fireworks they saved from Guy Fawkes.",
+"FENZ is asking people not to let off fireworks on New Year's Eve even in areas where there is no ban. That night was particularly problematic in 2023, when firefighters were dealing with 15 incidents at once and some homes were evacuated in the middle of the night. In recent days, residents also reported fireworks in Rolleston while firefighters were battling to save homes in neighbouring West Melton.",
+"## What it means for people living in New Zealand",
+"If you planned to set off fireworks on 31 December, first check the rules for your location on the FENZ website checkitsalright.nz, which lists restrictions on both fireworks and other outdoor fires. The same applies to visitors travelling between regions, including in campervans, because a neighbouring area may have different rules.",
+"Emergency Management Minister Mark Mitchell asked residents to report anyone setting off fireworks in dangerously dry conditions. He also pointed out that fireworks are not the only risk: a car's hot muffler can start a fire in long, dry grass, so cars should not be parked there, and care is needed with anything else that creates sparks. If you see an uncontrolled fire, call 111 immediately.",
+]},
+}
+
+DEPOSITS = {
+"slug": "new-zealand-term-deposits-2026-one-year-rates-4-percent-savings-december-2026",
+"country": "new-zealand", "type": "news", "date": D29,
+"sources": [("interest.co.nz: A year-end review of term deposits, ending on a rising note (29 December 2026)", "https://www.interest.co.nz/personal-finance/141616/after-full-year-away-term-deposit-growth-2026-resumed-its-rising-attraction")],
+"related": ["new-zealand-bank-account-2026", "new-zealand-tax-ird-number-kiwisaver-2026",
+            "new-zealand-cost-of-living-by-city-2026", "new-zealand-first-weeks-checklist-2026",
+            "new-zealand-ocr-raised-to-3-percent-december-2026"],
+"ru": {
+"title": "Срочные вклады в Новой Зеландии выросли на 12,4 млрд долларов: крупные банки дают около 4% на год",
+"desc": "За первые 11 месяцев 2026 года объём срочных вкладов в Новой Зеландии увеличился на 5,4%. К концу года годовые вклады в ANZ, ASB, BNZ, Kiwibank и Westpac приносят от 4% до 4,20% до налога.",
+"keywords": "Новая Зеландия, срочные вклады, term deposits, сбережения, банки, Kiwibank, процентные ставки, PIE, новости Новой Зеландии",
+"body": [
+"Жители Новой Зеландии в 2026 году снова стали чаще размещать деньги на срочных вкладах. Как пишет 29 декабря interest.co.nz, за первые 11 месяцев года сумма таких вкладов выросла на 12,4 млрд новозеландских долларов, или на 5,4%. В 2025 году она практически не изменилась, а в 2024 году увеличилась на 15,1 млрд долларов, или на 7,1%.",
+"## Какие ставки предлагают крупные банки",
+"В 2025 году процентные ставки заметно снижались, а в 2026 году начали расти, хотя и не вернулись к уровню конца 2024 года. Сильнее всего выросли ставки по годовым вкладам. В начале года средняя ставка пяти крупных банков по вкладу на один год составляла 3,51%, а к концу года — 4,05%.",
+"По данным издания, сейчас за годовой вклад ANZ, ASB и Westpac предлагают 4%, BNZ — 4,05%, Kiwibank — 4,20%. Трёхмесячные вклады почти не изменились: средняя ставка составляет 2,94% против 2,96% в начале года. Средняя ставка на полгода выросла с 3,47% до 3,57%, на девять месяцев — с 3,44% до 3,70%.",
+"Автор обзора объясняет сдержанный рост ставок слабым спросом на кредиты, в том числе из-за застоя на рынке жилья: банкам не было необходимости активно привлекать деньги вкладчиков. По его оценке, ещё одним вероятным фактором стали сборы, связанные с системой компенсации вкладчикам (Depositor Compensation Scheme). Вклады длиннее 18 месяцев становятся привлекательнее, и ставки в 5% снова появились, но лишь в отдельных предложениях.",
+"## На что обратить внимание при выборе",
+"Interest.co.nz советует проверять, как начисляются проценты: при более частой капитализации итоговая сумма может заметно отличаться. Некоторые банки указывают ставку, по которой проценты выплачиваются в конце срока, отдельно от ставки с капитализацией. Таким образом поступают, например, Kiwibank и Rabobank.",
+"Часть банков предлагает вклады в форме PIE — такие условия могут быть выгоднее после уплаты налогов для некоторых вкладчиков с более высокими налоговыми ставками. Издание также рекомендует попросить у банка ставку выше объявленной: сотрудники часто могут немного её повысить, а специальные предложения встречаются в банковских приложениях.",
+"## Что это значит для живущих в Новой Зеландии",
+"Все указанные ставки приведены до налога. При ставке 4% вклад 25 000 долларов на год принесёт 1000 долларов до вычета налога, а при 4,20% — 1050 долларов, если считать простой процент. Поэтому сравнивайте предложения банков на одинаковый срок и смотрите на сумму, которая останется после налога.",
+"Прежде чем размещать деньги надолго, решите, не понадобятся ли они в ближайшие месяцы: срочный вклад рассчитан на то, что деньги лежат в банке до окончания срока. Тем, кто недавно переехал, стоит оставить часть сбережений на обычном счёте для аренды, залога за жильё и непредвиденных расходов. Также убедитесь, что выбранная организация участвует в Depositor Compensation Scheme.",
+]},
+"en": {
+"title": "New Zealand term deposits rise by $12.4 billion as major banks offer around 4% for one year",
+"desc": "Term deposits in New Zealand grew by 5.4% in the first 11 months of 2026. At year's end, one-year deposits at ANZ, ASB, BNZ, Kiwibank and Westpac pay between 4% and 4.20% before tax.",
+"keywords": "New Zealand, term deposits, savings, banks, Kiwibank, interest rates, PIE, New Zealand news",
+"body": [
+"Savers in New Zealand put more money into term deposits again in 2026. Interest.co.nz reported on 29 December that the amount held in these deposits rose by NZ$12.4 billion, or 5.4%, in the first 11 months of the year. The total was almost unchanged in 2025, while in 2024 it grew by $15.1 billion, or 7.1%.",
+"## What the major banks are offering",
+"Interest rates fell sharply in 2025 and rose in 2026, although they have not returned to their levels of late 2024. The biggest increase was in one-year deposits. At the start of the year, the average one-year rate across the five big banks was 3.51%; by the end of the year it was 4.05%.",
+"According to the publication, ANZ, ASB and Westpac now offer 4% on a one-year deposit, BNZ offers 4.05% and Kiwibank 4.20%. Three-month deposits have barely changed: the average rate is 2.94%, compared with 2.96% at the beginning of the year. The average six-month rate rose from 3.47% to 3.57%, and the nine-month rate from 3.44% to 3.70%.",
+"The review attributes the modest rise to weak demand for loans, partly because of the weak housing market, which meant banks did not need to compete hard for savers' money. It says fees for the Depositor Compensation Scheme likely also diverted some of the interest that could have gone to savers. Deposits longer than 18 months are becoming more attractive, and 5% rates have reappeared, but only in a few offers.",
+"## What to check when choosing",
+"Interest.co.nz advises savers to check how interest is calculated, because more frequent compounding can make a meaningful difference to the final amount. Some banks advertise their interest-at-maturity rates separately from their compounding rates. Kiwibank and Rabobank, for example, do this.",
+"Some banks offer deposits structured as PIEs, which can give better after-tax returns for certain savers on higher tax rates. The publication also suggests asking a bank for a better rate than the advertised one: staff often have discretion to offer a little more, and enhanced offers can appear in banking apps.",
+"## What it means for people living in New Zealand",
+"All the rates above are before tax. Calculated as simple interest, a $25,000 deposit for one year would earn $1,000 before tax at 4%, and $1,050 at 4.20%. Compare banks' offers for the same term and look at the amount you would keep after tax.",
+"Before locking money away for a long period, consider whether you might need it in the coming months, since a term deposit is designed to stay with the bank until it matures. People who have recently moved should keep part of their savings in an everyday account for rent, a rental bond and unexpected expenses. Also check that the institution you choose is covered by the Depositor Compensation Scheme.",
+]},
+}
+
+CUBA = {
+"slug": "new-zealand-cuba-do-not-travel-warning-havana-strikes-december-2026",
+"country": "new-zealand", "type": "news", "date": D29,
+"sources": [
+("RNZ: NZ 'concerned' by strikes, warns against travel to Cuba (29 December 2026)", "https://www.rnz.co.nz/news/political/3379277/nz-concerned-by-strikes-warns-against-travel-to-cuba"),
+("SafeTravel, New Zealand Ministry of Foreign Affairs and Trade: Cuba travel advice (29 December 2026)", "https://www.safetravel.govt.nz/cuba")],
+"related": ["new-zealand-flights-from-europe-cyprus-arrival-2026", "new-zealand-healthcare-gp-enrolment-2026",
+            "new-zealand-travel-budget-2026", "new-zealand-residence-permanent-resident-citizenship-2026",
+            "new-zealand-earthquakes-natural-hazards-safety-2026"],
+"ru": {
+"title": "Новая Зеландия призывает не ездить на Кубу после удара США по Гаване",
+"desc": "МИД Новой Зеландии установил для Кубы высший уровень предупреждения «Не ездить». Тем, кто находится на Кубе, советуют уехать, если это безопасно; возможны отмены рейсов и закрытие воздушного пространства.",
+"keywords": "Новая Зеландия, Куба, Гавана, SafeTravel, предупреждение для путешественников, Уинстон Питерс, консульская помощь, новости Новой Зеландии",
+"body": [
+"Министерство иностранных дел и торговли Новой Зеландии (MFAT) повысило уровень предупреждения для поездок на Кубу до «Не ездить» — самого высокого — после удара США по Гаване. Об этом 29 декабря сообщила RNZ. Официальная страница правительственного сервиса SafeTravel была обновлена в тот же день.",
+"## Что произошло",
+"Президент США Дональд Трамп заявил, что американские силы нанесли «точный удар» по военным объектам в Гаване, назвав Кубу прямой угрозой для США. По его словам, целью были беспилотники и другое оружие. Кубинские власти сообщили, что атака повредила военный объект, вызвала кратковременный пожар и привела к ранению одного человека. Куба отрицает, что планировала нападение на США. SafeTravel пишет, что удары 28 декабря 2026 года затронули порт Гаваны и что дальнейшие удары могут произойти без предупреждения.",
+"Исполняющий обязанности министра иностранных дел Уинстон Питерс утром 29 декабря, примерно через 12 часов после атаки, заявил, что Новая Зеландия обеспокоена развитием событий на Кубе и риском дальнейшей эскалации. Он призвал к сдержанности, защите гражданского населения и диалогу.",
+"## Что советует SafeTravel",
+"MFAT рекомендует отложить запланированные поездки на Кубу. Тем, кто уже находится там, советуют уехать, если это безопасно сделать. Обстановка может ухудшиться без предупреждения, а рейсы могут отменить или закрыть воздушное пространство в короткий срок. Если уехать небезопасно, следует оставаться в укрытии.",
+"Путешественникам также рекомендуют держаться подальше от военных объектов, протестов и больших скоплений людей, следить за местными и международными новостями и выполнять указания местных властей. Кубинские власти могут без предупреждения заблокировать интернет. В стране не хватает топлива, часто отключают электричество, что влияет на транспорт и государственные службы. Из-за нехватки лекарств и медицинских материалов некоторые больницы откладывают плановое лечение и оказывают только неотложную помощь.",
+"MFAT сообщило, что связалось с небольшим числом новозеландцев на Кубе, но на момент публикации RNZ запросов о консульской помощи не получало. Министерство предупреждает, что возможности оказать такую помощь могут быть ограничены. Ближайшее новозеландское посольство находится в Мехико.",
+"## Что это значит для живущих в Новой Зеландии",
+"Если у вас куплены билеты на Кубу или вы собирались лететь туда через другие страны, свяжитесь с авиакомпанией и проверьте условия изменения или отмены бронирования. Уточните у страховой компании, действует ли полис при высшем уровне предупреждения. Для въезда на Кубу новозеландцам по местному закону нужна действующая туристическая страховка, включающая медицинское покрытие.",
+"Жители Новой Зеландии, которые являются гражданами России, Украины, Беларуси или других стран, должны также проверить рекомендации министерств иностранных дел стран своего гражданства и выяснить, какое посольство сможет им помочь.",
+"Путешественники могут зарегистрировать свои планы и контакты на SafeTravel, чтобы получать обновления. Если ваши близкие находятся на Кубе и им срочно нужна консульская помощь Новой Зеландии, можно позвонить на круглосуточную линию: 0800 30 10 30 из Новой Зеландии или +64 99 20 20 20 из-за рубежа.",
+]},
+"en": {
+"title": "New Zealand tells travellers not to go to Cuba after US strike on Havana",
+"desc": "New Zealand's Ministry of Foreign Affairs and Trade has raised its advice for Cuba to Do not travel, the highest level. People on the island are advised to leave if safe, as flights may be cancelled and airspace closed.",
+"keywords": "New Zealand, Cuba, Havana, SafeTravel, travel warning, Winston Peters, consular assistance, New Zealand news",
+"body": [
+"New Zealand's Ministry of Foreign Affairs and Trade (MFAT) has raised its travel advice for Cuba to Do not travel, its highest level, following a US strike on Havana. RNZ reported the change on 29 December, and the official SafeTravel page was updated the same day.",
+"## What happened",
+"US President Donald Trump said American forces carried out a “precision strike” on military facilities in Havana, describing Cuba as a direct threat to the United States. He said the targets were drones and other weapons. Cuban authorities said the attack damaged a military facility, caused a brief fire and injured one person. Cuba denies planning to attack the US. SafeTravel says the strikes on 28 December 2026 affected the Port of Havana and that further strikes may occur without warning.",
+"On the morning of 29 December, about 12 hours after the attack, caretaker Foreign Minister Winston Peters said New Zealand was concerned by developments in Cuba and the risk of further escalation. He called for restraint, the protection of civilians and dialogue.",
+"## What SafeTravel advises",
+"MFAT advises people to postpone planned travel to Cuba. Those already there should leave if it is safe to do so. The security situation could deteriorate without warning, and flights may be cancelled or airspace closed at short notice. If it is unsafe to leave, people should shelter in place.",
+"Travellers are also advised to avoid military installations, protests and large gatherings, monitor local and international media and follow the instructions of local authorities. Cuban authorities may block internet access without notice. The country has a fuel shortage and frequent power outages, which affect transport and government services. Because of shortages of medicines and medical supplies, some hospitals are postponing routine treatment and providing only urgent care.",
+"MFAT said it had been in contact with a small number of New Zealanders in Cuba but, at the time of RNZ's report, had not received requests for consular assistance. The ministry warns that its ability to provide such assistance may be limited. The nearest New Zealand embassy is in Mexico City.",
+"## What it means for people living in New Zealand",
+"If you have booked travel to Cuba, or planned a trip involving Cuba, contact your airline and check the conditions for changing or cancelling your booking. Ask your insurer whether your policy still applies now that the highest warning level is in force. Under Cuban law, New Zealanders entering the country must have a valid travel insurance policy that includes medical coverage.",
+"New Zealand residents who are citizens of Russia, Ukraine, Belarus or other countries should also check the advice of their own country of citizenship's foreign ministry and find out which embassy could help them.",
+"Travellers can register their plans and contact details with SafeTravel to receive updates. If relatives or friends in Cuba urgently need New Zealand consular assistance, the 24-hour line is 0800 30 10 30 within New Zealand and +64 99 20 20 20 from overseas.",
+]},
+}
+
+NZ29 = [HOUSING, FIREWORKS, DEPOSITS, CUBA]
+NZ29_IMG = {HOUSING["slug"]: "nz-auckland-houses", FIREWORKS["slug"]: "nz-fire-engine", DEPOSITS["slug"]: "nz-reserve-bank", CUBA["slug"]: "nz-beehive"}
