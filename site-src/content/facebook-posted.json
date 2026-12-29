@@ -1190,6 +1190,12 @@
       "post_id": "122107237557579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-earthquake-magnitude-5-4-sonsonate-los-cobanos-28-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110712775579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-economy-growth-imf-4-5-percent/": {
       "at": "2026-12-06T09:49:28Z",
       "bucket": "backlog",
@@ -2979,7 +2985,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 16
+      "news": 17
     }
   }
 }
