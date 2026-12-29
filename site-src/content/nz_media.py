@@ -51,3 +51,11 @@ ALT = {
  'nz-reserve-bank': ('Здание Резервного банка Новой Зеландии на улице Те-Террас в Веллингтоне', 'The Reserve Bank of New Zealand building on The Terrace, Wellington'),
  'nz-fire-engine': ('Пожарная машина пожарной службы Новой Зеландии', 'A New Zealand Fire Service fire engine'),
 }
+
+ALT.update({'nz-aro-valley-wellington-2912m': ('Жилой район Аро-Вэлли в Веллингтоне (архивное фото)', 'The residential area of Aro Valley in Wellington (library photo)')})
+# Photo captions and Wikimedia Commons links, 29 Dec 2026 midday
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'nz-aro-valley-wellington-2912m': {'ru': 'Жилой район Аро-Вэлли в Веллингтоне (архивное фото)',
+                                    'en': 'The residential area of Aro Valley in Wellington (library photo)',
+                                    'page': 'https://commons.wikimedia.org/wiki/File:Aro_Valley_cityscape.jpeg',
+                                    'artist': 'Ballofstring',
+                                    'lic': 'CC BY-SA 3.0'}})

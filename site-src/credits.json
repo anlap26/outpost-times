@@ -3230,5 +3230,45 @@
   "artist": "Emberlifi",
   "page": "https://commons.wikimedia.org/wiki/File:Crat%C3%A8re_du_Volcan_de_Santa_Ana%2C_Salvador.jpg",
   "query": "Santa Ana volcano crater"
+ },
+ "ge-pet-tbilisi-2912m": {
+  "file": "Chipped dogs in Tbilisi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Vaija",
+  "page": "https://commons.wikimedia.org/wiki/File:Chipped_dogs_in_Tbilisi.jpg",
+  "query": "dogs Tbilisi"
+ },
+ "rs-sava-baric-2912m": {
+  "file": "Sava by Barič IMG 0801.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Bjoertvedt",
+  "page": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0801.jpg",
+  "query": "Sava Barič"
+ },
+ "br-br381-2912m": {
+  "file": "Divisa SP-MG, BR-381 (Rodovia Fernão Dias).jpg",
+  "lic": "CC BY 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Fasouzafreitas",
+  "page": "https://commons.wikimedia.org/wiki/File:Divisa_SP-MG%2C_BR-381_(Rodovia_Fern%C3%A3o_Dias).jpg",
+  "query": "BR-381 Brazil"
+ },
+ "am-yerevan-cascade-view-2912m": {
+  "file": "Yerevan-Cascade-28-Stadtblick-2019-gje.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Gerd Eichmann",
+  "page": "https://commons.wikimedia.org/wiki/File:Yerevan-Cascade-28-Stadtblick-2019-gje.jpg",
+  "query": "Yerevan view from Cascade"
+ },
+ "nz-aro-valley-wellington-2912m": {
+  "file": "Aro Valley cityscape.jpeg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Ballofstring",
+  "page": "https://commons.wikimedia.org/wiki/File:Aro_Valley_cityscape.jpeg",
+  "query": "Aro Valley Wellington houses"
  }
 }

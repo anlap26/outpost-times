@@ -615,3 +615,106 @@ ARTICLES.insert(0, _RS29_1)
 IMG[_RS29_1['slug']] = 'rs-sremska-mitrovica-2912'
 IMG[_RS29_2['slug']] = 'rs-kragujevac-2912'
 IMG[_RS29_3['slug']] = 'rs-nbs-building-2912'
+
+# Midday news, 29 Dec 2026
+ARTICLES.insert(0, {'slug': 'serbia-baric-red-cross-aid-payment-242840-dinars-post-office-29-december-2026',
+ 'country': 'serbia',
+ 'type': 'news',
+ 'date': '2026-12-29',
+ 'sources': [('RTS: Почиње исплата помоћи житељима Барича – сваки четврти прегледани објекат неупотребљив (29 Dec '
+              '2026)',
+              'https://www.rts.rs/vesti/drustvo/6116766/eksplozija-prva-iskra-baric.html'),
+             ('Direktno / Beta: Serbia Post announces Red Cross aid payments for Barič, Mala Moštanica and Mislođin '
+              '(28 Dec 2026)',
+              'https://direktno.rs/vesti/drustvo-i-ekonomija/763251/isplata-pomoci-baric-mala-mostanica-242840.html')],
+ 'related': ['serbia-bank-account-foreigners-2026',
+             'serbia-cards-money-transfers-from-russia-2026',
+             'serbia-safety-emergency-numbers-2026',
+             'serbia-renting-apartment-belgrade-2026',
+             'serbia-cost-of-living-2026',
+             'serbia-public-holidays-2027'],
+ 'ru': {'title': 'Помощь жителям Барича: с 29 декабря 2026 года можно получить 242 840 динаров на почте',
+        'desc': 'Помощь жителям Барича, Мала-Моштаницы и Мислоджина: Красный Крест начал выплачивать по 242 840 '
+                'динаров на домохозяйство с повреждённым жильём. Рассказываем, как получить деньги.',
+        'keywords': 'помощь жителям Барича, Красный Крест Сербии выплата, 242 840 динаров, Почта Сербии, '
+                    'Мала-Моштаница, Мислоджин',
+        'body': ['Помощь жителям Барича, а также Мала-Моштаницы и Мислоджина начала выплачиваться 29 декабря 2026 '
+                 'года. Красный Крест Сербии выдаёт по 242 840 динаров домохозяйствам, чьи жилые дома пострадали при '
+                 'взрыве на фабрике «Прва искра». Получить деньги можно через Почту Сербии, сообщила телерадиокомпании '
+                 'RTS представитель почтовой службы Миряна Остоич.',
+                 '## Как получить деньги',
+                 'Выплаты идут постепенно. Сначала получателю приходит SMS от Красного Креста Сербии, затем — '
+                 'сообщение от Почты Сербии с номером почтового перевода. В отделение нужно взять действующее '
+                 'удостоверение личности и номер перевода из SMS.',
+                 'Почтовая служба просит дождаться обоих сообщений, прежде чем отправляться за деньгами, чтобы не '
+                 'стоять в очередях и не создавать толпу. Забрать помощь можно в любом почтовом отделении Сербии, где '
+                 'бы сейчас ни находился человек, если государственные органы подтвердили его право на выплату. По '
+                 'сообщению Почты Сербии, которое передало агентство Beta, деньги получает глава домохозяйства или '
+                 'член семьи, подавший заявление.',
+                 'На получение денег даётся 30 дней с момента, когда пришло SMS с номером перевода. Остоич допустила, '
+                 'что срок могут продлить ещё на 30 дней, и пообещала заранее сообщить об этом. Почта участвует в '
+                 'выплатах бесплатно.',
+                 '## Почему именно такая сумма',
+                 '242 840 динаров — это средние расходы одного домохозяйства Белградского региона за два месяца по '
+                 'расчётам Республиканского статистического управления. Почта Сербии уточнила, что это лишь первая '
+                 'часть финансовой поддержки. Следующий этап начнётся после того, как комиссии Белграда завершат '
+                 'оценку ущерба.',
+                 'Тех, кто ещё не сообщил о себе, Красный Крест призвал сделать это как можно скорее: написать на '
+                 'nvhp@redcross.org.rs или позвонить по номеру 062/8801 500.',
+                 '## Что происходит в пострадавших посёлках',
+                 'По предварительным оценкам, приведённым RTS, из 4 200 обследованных объектов в Бариче около четверти '
+                 'непригодны для использования. Электричество восстановили 1 850 из 2 464 потребителей, оставшихся без '
+                 'света после взрыва. Доступ в красную зону по-прежнему ограничен.',
+                 'В части домов снова появилась вода. Секретарь городского секретариата по вопросам обороны и '
+                 'чрезвычайных ситуаций Дарко Главаш предупредил, что в первые 24 часа после подачи воду нельзя '
+                 'считать питьевой, пока сеть не промоют.',
+                 '## Что это значит для живущих в Сербии',
+                 'Пострадавшим семьям стоит сохранить оба SMS и следить за сроком получения денег. Если помощи ещё '
+                 'нет, это может означать, что проверка данных продолжается: власти и Красный Крест проводят выплаты '
+                 'по мере подтверждения сведений о проживании и ущербе.',
+                 'Соседям и тем, кто снимает жильё в этих посёлках или помогает пострадавшим родственникам, полезно '
+                 'помнить об оставшихся ограничениях. Не заходите в красную зону и уточняйте у местных служб, можно ли '
+                 'пить воду по конкретному адресу.']},
+ 'en': {'title': 'Barič aid payments: 242,840 dinars per household available at post offices from 29 December 2026',
+        'desc': 'Barič aid payments began on 29 December 2026: the Red Cross is paying 242,840 dinars to households in '
+                "Barič, Mala Moštanica and Mislođin whose homes were damaged. Here's how to collect the money.",
+        'keywords': 'Barič aid payments, Serbian Red Cross cash assistance, 242,840 dinars, Serbia Post, Mala '
+                    'Moštanica, Mislođin',
+        'body': ['Barič aid payments began on 29 December 2026, with households in Mala Moštanica and Mislođin also '
+                 'receiving money. The Serbian Red Cross is paying 242,840 dinars to each household whose home was '
+                 'damaged in the explosion at the Prva Iskra factory. The money is being distributed through Serbia '
+                 'Post, Mirjana Ostojić of the postal service told public broadcaster RTS.',
+                 '## How to collect the money',
+                 'Payments are being made in stages. Recipients first get an SMS from the Serbian Red Cross, followed '
+                 'by a message from Serbia Post containing a postal money order number. They need to take a valid ID '
+                 'card and the money order number from the SMS to the counter.',
+                 'Serbia Post asked people to wait for both messages before going to collect the money, to avoid '
+                 'unnecessary waiting and crowds. It can be collected at any post office in Serbia, wherever the '
+                 'recipient is currently staying, provided the authorities have verified their eligibility. According '
+                 "to Serbia Post's statement reported by the Beta agency, the payment goes to the head of the "
+                 'household or the family member who submitted the application.',
+                 'Recipients have 30 days from receiving the SMS with the money order number. Ostojić said the '
+                 'deadline would probably be extended by another 30 days and that people would be informed in good '
+                 'time. Serbia Post is handling the payments free of charge.',
+                 '## How the amount was calculated',
+                 'The sum of 242,840 dinars equals two months of average spending by a household in the Belgrade '
+                 'region, according to the Republic Statistical Office. Serbia Post said this is only the first part '
+                 'of the financial support. The next stage will follow once Belgrade city commissions finish assessing '
+                 'the damage.',
+                 'The Red Cross urged people who have not yet reported their situation to do so immediately by '
+                 'emailing nvhp@redcross.org.rs or calling 062/8801 500.',
+                 '## The situation in the affected settlements',
+                 'Initial estimates reported by RTS indicate that about a quarter of the 4,200 buildings inspected in '
+                 'Barič are unusable. Electricity has been restored to 1,850 of the 2,464 customers who lost power '
+                 'after the explosion. Access to the red zone remains restricted.',
+                 'Water has returned to some homes. Darko Glavaš, secretary of the Belgrade city secretariat for '
+                 'defence and emergency situations, warned that the water should not be treated as drinking water '
+                 'during the first 24 hours after supply is restored, until the network has been flushed.',
+                 '## What it means for people living in Serbia',
+                 'Affected families should keep both text messages and keep track of the collection deadline. If a '
+                 "message has not arrived yet, the household's details may still be under review: payments continue as "
+                 'residence and damage are verified.',
+                 'Neighbours, people renting homes in these settlements and anyone helping affected relatives should '
+                 'also remember the remaining restrictions. Stay out of the red zone, and check with local services '
+                 'whether the water at a particular address is safe to drink.']}})
+IMG['serbia-baric-red-cross-aid-payment-242840-dinars-post-office-29-december-2026'] = 'rs-sava-baric-2912m'

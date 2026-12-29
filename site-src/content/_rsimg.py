@@ -92,3 +92,11 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-sremska-mitrovica-2912': 
                           'page': 'https://commons.wikimedia.org/wiki/File:National_Bank_of_Serbia_building.jpg',
                           'artist': 'LukaP',
                           'lic': 'CC BY-SA 3.0'}})
+
+ALT.update({'rs-sava-baric-2912m': ('Река Сава у посёлка Барич, община Обреновац (архивное фото)', 'The Sava River by Barič, Obrenovac municipality (library photo)')})
+# Photo captions and Wikimedia Commons links, 29 Dec 2026 midday
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-sava-baric-2912m': {'ru': 'Река Сава у посёлка Барич, община Обреновац (архивное фото)',
+                         'en': 'The Sava River by Barič, Obrenovac municipality (library photo)',
+                         'page': 'https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0801.jpg',
+                         'artist': 'Bjoertvedt',
+                         'lic': 'CC BY-SA 4.0'}})

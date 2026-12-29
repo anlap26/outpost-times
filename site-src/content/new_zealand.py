@@ -648,3 +648,95 @@ IMG.update(_NZ28_IMG)
 from ._dec29_nz import NZ29 as _NZ29, NZ29_IMG as _NZ29_IMG
 ARTICLES[0:0] = _NZ29
 IMG.update(_NZ29_IMG)
+
+# Midday news, 29 Dec 2026
+ARTICLES.insert(0, {'slug': 'new-zealand-renti-data-breach-15558-users-rent-payments-december-2026',
+ 'country': 'new-zealand',
+ 'type': 'news',
+ 'date': '2026-12-29',
+ 'sources': [("1News: Kiwi tenants' payments targeted in rental platform cyber-attack (29 Dec 2026)",
+              'https://www.1news.co.nz/2026/12/29/kiwi-tenants-payments-targeted-in-rental-platform-cyber-attack/'),
+             ('Skykiwi: Renti data breach exposes information of more than 15,000 users (29 Dec 2026)',
+              'https://news.skykiwi.com/na/zh/2026-12-29/557710.shtml')],
+ 'related': ['new-zealand-renting-tenancy-rules-2026',
+             'new-zealand-bank-account-2026',
+             'new-zealand-cost-of-living-by-city-2026',
+             'new-zealand-first-weeks-checklist-2026',
+             'new-zealand-sim-card-mobile-internet-2026'],
+ 'ru': {'title': 'Утечка данных Renti в Новой Зеландии: затронуты 15 558 пользователей, арендные платежи пытались '
+                 'изменить',
+        'desc': 'Утечка данных Renti в Новой Зеландии затронула 15 558 пользователей арендной платформы. У 56 человек '
+                'пытались вмешаться в оплату аренды; компания сообщила, что отменила эти транзакции.',
+        'keywords': 'утечка данных Renti, Renti Новая Зеландия, оплата аренды Новая Зеландия, кибератака арендная '
+                    'платформа, персональные данные арендаторов',
+        'body': ['Утечка данных Renti в Новой Зеландии затронула 15 558 пользователей этой онлайн-платформы для аренды '
+                 'жилья. Кроме того, неизвестные попытались вмешаться в арендные платежи 56 пользователей. Об этом 29 '
+                 'декабря 2026 года сообщила телекомпания 1News, получившая заявление соосновательницы Renti Клаудии '
+                 'Смит.',
+                 '## Что произошло с платежами',
+                 'Смит сообщила, что компания обнаружила утечку 28 декабря и быстро локализовала её. По её словам, '
+                 'подозрительные транзакции заметили сразу и аннулировали до того, как они были обработаны. С '
+                 'пострадавшими пользователями Renti связывается напрямую, чтобы урегулировать их платежи.',
+                 'Компания не уточнила, каким именно способом пытались вмешаться в платежи, и не назвала суммы. 1News '
+                 'задала вопрос о возможной пропаже денег после сообщений в социальных сетях от людей, '
+                 'представлявшихся пользователями Renti.',
+                 '## Какие сведения стали доступны',
+                 'У 8 865 пользователей получили доступ к имени, адресу электронной почты, номеру мобильного телефона '
+                 'и сведениям о домашних животных. Ещё у 6 693 человек, помимо этого, стали доступны дата рождения, '
+                 'текущий адрес и состав домохозяйства.',
+                 'По утверждению Renti, злоумышленники не получили данные кредитных и дебетовых карт или другую '
+                 'финансовую информацию. Официальные документы, удостоверяющие личность, рекомендации и результаты '
+                 'проверки кредитной истории также не были затронуты.',
+                 'Компания заявила, что уведомила всех пострадавших пользователей и соответствующие ведомства. '
+                 'Уязвимость закрыта, но перед полным восстановлением сервиса Renti проводит дополнительные проверки. '
+                 'Извиняясь перед пользователями, Смит добавила, что учётные записи более чем миллиона остальных '
+                 'клиентов платформы не пострадали.',
+                 '## Что это значит для живущих в Новой Зеландии',
+                 'Арендаторам, которые платят через Renti, стоит проверить в своём банковском приложении, прошла ли '
+                 'последняя оплата аренды, и при необходимости уточнить у арендодателя или управляющего, получил ли он '
+                 'деньги. Если платёж был приостановлен, сохраните переписку и подтверждения платежей.',
+                 'Даже без банковских данных имя, телефон и адрес можно использовать для убедительных мошеннических '
+                 'сообщений. Будьте осторожны, если вам придёт письмо или SMS якобы от Renti, арендодателя или банка с '
+                 'просьбой перейти по ссылке, сообщить код или перевести арендную плату на новый счёт. Любое изменение '
+                 'платёжных реквизитов лучше подтвердить по номеру телефона, который вы знали раньше.',
+                 'Этот случай произошёл в череде предновогодних киберинцидентов в Новой Зеландии: ранее о '
+                 'несанкционированном доступе к данным сообщали, в частности, телекоммуникационная компания Spark и '
+                 'поставщик пенсионных накоплений KiwiSaver — Booster.']},
+ 'en': {'title': 'Renti data breach in New Zealand: 15,558 users affected and rent payments targeted',
+        'desc': 'Renti data breach in New Zealand: personal information of 15,558 users of the rental platform was '
+                "accessed. The company says it cancelled attempts to interfere with 56 users' rent payments.",
+        'keywords': 'Renti data breach, Renti New Zealand, rent payments New Zealand, rental platform cyber attack, '
+                    'tenant personal information',
+        'body': ['The Renti data breach in New Zealand has affected 15,558 users of the online tenancy platform, whose '
+                 'personal information was accessed, and there was an attempt to interfere with the rent payments of '
+                 '56 users. 1News reported this on 29 December 2026 after receiving a statement from Renti co-founder '
+                 'Claudia Smith.',
+                 '## What happened to the payments',
+                 'Smith said the company detected the breach on 28 December and acted quickly to contain it. According '
+                 'to her, the suspicious transactions were spotted immediately and voided before they were processed. '
+                 'Renti is working directly with the affected users to sort out their payments.',
+                 'The company did not say exactly how the payments were targeted or disclose the amounts involved. '
+                 '1News had asked whether any money had been taken after social media posts from apparent Renti users '
+                 'about possible unauthorised transactions.',
+                 '## What information was accessed',
+                 'For 8,865 users, the information included their name, email address, mobile number and pet details. '
+                 'For another 6,693 users, it also included their date of birth, current address and household '
+                 'make-up.',
+                 'Renti said no credit or debit card details or other financial information were accessed. Official '
+                 'identity documents, references and credit checks were not accessed either.',
+                 'The company said it had notified all affected users and the relevant authorities. The initial '
+                 'vulnerability has been closed, but Renti is carrying out further checks before fully restoring its '
+                 'service. Apologising to users, Smith added that the accounts of more than a million other customers '
+                 'were not affected.',
+                 '## What it means for people living in New Zealand',
+                 'Tenants who pay rent through Renti should check their banking app to see whether their latest rent '
+                 'payment went through and, if necessary, ask their landlord or property manager whether it arrived. '
+                 'If a payment was paused, keep any correspondence and proof of payment.',
+                 'Even without bank details, a name, phone number and address can be used to write convincing scam '
+                 'messages. Be careful with any email or text that appears to come from Renti, a landlord or a bank '
+                 'and asks you to click a link, share a code or send rent to a new account. Confirm any change of '
+                 'payment details using a phone number you already knew.',
+                 'The incident is part of a series of cyber incidents in New Zealand over the holiday period. '
+                 'Telecommunications company Spark and KiwiSaver provider Booster had earlier reported unauthorised '
+                 'access to data.']}})
+IMG['new-zealand-renti-data-breach-15558-users-rent-payments-december-2026'] = 'nz-aro-valley-wellington-2912m'

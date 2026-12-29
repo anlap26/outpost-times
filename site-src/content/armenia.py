@@ -601,3 +601,103 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-dinamo-yerevan-2912': {'r
                               'page': 'https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg',
                               'artist': 'Benoît Prieur',
                               'lic': 'CC0'}})
+
+# Midday news, 29 Dec 2026
+ARTICLES.insert(0, {'slug': 'armenia-families-visit-two-prisoners-held-azerbaijan-28-december-2026',
+ 'country': 'armenia',
+ 'type': 'news',
+ 'date': '2026-12-29',
+ 'sources': [('Armenpress: “An important humanitarian step”: Security Council Office on family visits to Armenian '
+              'detainees in Azerbaijan (29 Dec 2026)',
+              'https://armenpress.am/en/article/1269514'),
+             ('NEWS.am: 2 Armenian prisoners’ relatives visit them in Azerbaijan prison – but questions remain (29 Dec '
+              '2026)',
+              'https://news.am/en/news/1084123')],
+ 'related': ['armenia-safety-border-emergency-numbers-2026',
+             'armenia-family-residence-permanent-residence-2026',
+             'armenia-public-service-number-social-card-documents-2026',
+             'yerevan-living-guide-districts-2026',
+             'armenia-public-holidays-2026-2027'],
+ 'ru': {'title': 'Свидания с армянскими заключёнными в Азербайджане: родственники посетили двух заключённых 28 декабря '
+                 '2026 года',
+        'desc': 'Свидания с армянскими заключёнными в Азербайджане состоялись 28 декабря 2026 года: родственники '
+                'встретились с Гариком Мартиросяном и Меликсетом Пашаяном и передали им посылки, письма и фотографии.',
+        'keywords': 'свидания с армянскими заключёнными в Азербайджане, Гарик Мартиросян, Меликсет Пашаян, армянские '
+                    'пленные Баку, Совет безопасности Армении',
+        'body': ['Свидания с армянскими заключёнными в Азербайджане состоялись 28 декабря 2026 года: родственники '
+                 'смогли увидеть двух человек, которые находятся там в заключении. Об этом сообщил аппарат Совета '
+                 'безопасности Армении. Встречи прошли по договорённости, достигнутой между Арменией и Азербайджаном '
+                 'на высшем политическом уровне.',
+                 '## Кого посетили и что передали',
+                 'По сообщению азербайджанского агентства APA, которое цитирует Armenpress, свидания организовали с '
+                 'Меликсетом Пашаяном и Гариком Мартиросяном. APA ссылалось на аппарат омбудсмена Азербайджана. '
+                 'Armenpress отмечает, что Пашаян приговорён к 19 годам лишения свободы, а Мартиросян — к 18 годам.',
+                 'Как говорится в заявлении армянского Совета безопасности, двух членов семей сопровождали '
+                 'представители армянской стороны. Во встрече участвовала уполномоченный по правам человека '
+                 'Азербайджана Сабина Алиева. Родственники пообщались с заключёнными и передали им посылки, письма и '
+                 'фотографии.',
+                 '## Как оценили визит',
+                 'Совет безопасности Армении назвал визит важным гуманитарным шагом, направленным на сохранение '
+                 'семейных связей и укрепление взаимного доверия между двумя странами. Официальное заявление '
+                 'опубликовали и Armenpress, и NEWS.am.',
+                 'Несколькими днями ранее министр иностранных дел Армении Арарат Мирзоян в интервью Boon TV говорил, '
+                 'что в ближайшее время можно ожидать новых событий в вопросе армян, удерживаемых в Азербайджане.',
+                 '## Что пока неизвестно',
+                 'NEWS.am отмечает, что после публикации осталось много открытых вопросов. Из сообщений непонятно, по '
+                 'какому принципу выбрали именно эти семьи, участвовали ли в визите представители омбудсмена Армении и '
+                 'есть ли договорённость о встречах с родственниками других заключённых. Издание также задаётся '
+                 'вопросом, передавали ли письма и посылки от семей остальных заключённых. Armenpress пишет, что всего '
+                 'Азербайджан приговорил к различным срокам 19 армян.',
+                 '## Что это значит для живущих в Армении',
+                 'Для двух семей это возможность увидеть близких и передать им весточку перед Новым годом. Для '
+                 'родственников остальных заключённых пока нет подтверждения, что похожие свидания состоятся и когда '
+                 'это может произойти.',
+                 'В опубликованных заявлениях нет новых правил для поездок, пересечения границы или передачи посылок, '
+                 'и делать из одного визита вывод о таких изменениях не стоит. Семьям, которые хотят узнать о '
+                 'возможности следующих встреч, лучше опираться на сообщения Совета безопасности Армении и других '
+                 'официальных ведомств. Подробности о дальнейших контактах между семьями и заключёнными в заявлениях '
+                 'от 28–29 декабря не приводились.']},
+ 'en': {'title': 'Armenian prisoners in Azerbaijan: families visit two detainees on 28 December 2026',
+        'desc': 'Armenian prisoners in Azerbaijan: relatives visited Garik Martirosyan and Melikset Pashayan on 28 '
+                "December 2026 and delivered parcels, letters and photographs, Armenia's Security Council said.",
+        'keywords': 'Armenian prisoners in Azerbaijan, Garik Martirosyan, Melikset Pashayan, Armenian detainees Baku, '
+                    'Armenia Security Council, family visits',
+        'body': ['Armenian prisoners in Azerbaijan received family visits on 28 December 2026, when relatives were '
+                 "able to meet two of the men being held there. Armenia's Security Council Office announced the visits "
+                 'and said they took place under an agreement reached at the highest political level between Armenia '
+                 'and Azerbaijan.',
+                 '## Who was visited and what was delivered',
+                 "According to Azerbaijan's APA news agency, cited by Armenpress, the visits were arranged for "
+                 "Melikset Pashayan and Garik Martirosyan. APA cited the office of Azerbaijan's ombudsperson. "
+                 'Armenpress reports that Pashayan was sentenced to 19 years in prison and Martirosyan to 18 years.',
+                 'The Armenian Security Council said the two family members were accompanied by representatives of the '
+                 "Armenian side. Azerbaijan's Commissioner for Human Rights, Sabina Aliyeva, took part in the visit. "
+                 'The relatives were able to meet the prisoners and hand over parcels, letters and photographs.',
+                 '## How the visit was described',
+                 "Armenia's Security Council called the visit an important humanitarian step aimed at maintaining "
+                 'family ties and strengthening mutual trust between the two countries. Both Armenpress and NEWS.am '
+                 'published the official account.',
+                 "A few days earlier, Armenia's foreign minister, Ararat Mirzoyan, said in an interview with Boon TV "
+                 'that new developments concerning Armenians held in Azerbaijan could be expected in the near future.',
+                 '## What remains unknown',
+                 'NEWS.am noted that the reports left many questions unanswered. It is unclear on what basis these '
+                 "particular families were chosen, whether representatives of Armenia's ombudsperson took part, or "
+                 'whether there is an agreement to organise meetings for the relatives of other prisoners. The outlet '
+                 'also asked whether letters and parcels from other families had been passed on. Armenpress reports '
+                 'that Azerbaijan has sentenced 19 Armenians in total to prison terms of various lengths.',
+                 '## What it means for people living in Armenia',
+                 'For two families, the visit was a chance to see their loved ones and send them something from home '
+                 'before the New Year. For the relatives of the other prisoners, there is so far no confirmation that '
+                 'similar visits will take place or when.',
+                 'The published statements contain no new rules on travel, border crossings or sending parcels, and a '
+                 'single visit should not be read as a change in those areas. Families hoping to learn about further '
+                 "meetings should rely on announcements from Armenia's Security Council and other official bodies. The "
+                 'statements published on 28 and 29 December gave no details about further contact between families '
+                 'and detainees.']}})
+IMG['armenia-families-visit-two-prisoners-held-azerbaijan-28-december-2026'] = 'am-yerevan-cascade-view-2912m'
+# Photo captions and Wikimedia Commons links, 29 Dec 2026 midday
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-yerevan-cascade-view-2912m': {'ru': 'Вид на Ереван с Каскада (архивное фото, 2019)',
+                                   'en': 'View of Yerevan from the Cascade (library photo, 2019)',
+                                   'page': 'https://commons.wikimedia.org/wiki/File:Yerevan-Cascade-28-Stadtblick-2019-gje.jpg',
+                                   'artist': 'Gerd Eichmann',
+                                   'lic': 'CC BY-SA 4.0'}})

@@ -929,3 +929,102 @@ ALT.update(_ALT28M)
 from ._dec29_br import BRAZIL as _BR29, IMG as _IMG29
 ARTICLES[0:0] = _BR29
 IMG.update(_IMG29)
+
+# Midday news, 29 Dec 2026
+ARTICLES.insert(0, {'slug': 'brazil-federal-highway-christmas-deaths-66-killed-946-injured-prf-december-2026',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-29',
+ 'sources': [('CNN Brasil: Quase 70 mortes são registradas nas rodovias federais durante o Natal; mais de 900 pessoas '
+              'ficaram feridas (28 Dec 2026)',
+              'https://www.cnnbrasil.com.br/nacional/brasil/quase-70-mortes-sao-registradas-nas-rodovias-federais-durante-o-natal-mais-de-900-pessoas-ficaram-feridas/'),
+             ('Rádio Itatiaia: PRF registra 780 acidentes e 66 mortes em rodovias federais no feriado de Natal (28 Dec '
+              '2026)',
+              'https://www.itatiaia.com.br/brasil/brasil-geral/prf-registra-780-acidentes-e-66-mortes-em-rodovias-federais-no-feriado-de-natal/')],
+ 'related': ['brazil-transport-metro-uber-flights-driving-licence-2026',
+             'brazil-safety-scams-emergency-numbers-2026',
+             'brazil-public-holidays-carnival-2026-2027',
+             'brazil-healthcare-sus-private-health-plans-2026',
+             'brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026'],
+ 'ru': {'title': 'ДТП на федеральных трассах Бразилии: за рождественские праздники погибли 66 человек, 946 пострадали',
+        'desc': 'ДТП на федеральных трассах Бразилии с 24 по 27 декабря 2026 года унесли жизни 66 человек, ещё 946 '
+                'получили травмы. С 31 декабря начинается новогодняя операция дорожной полиции.',
+        'keywords': 'ДТП на федеральных трассах Бразилии, PRF операция Рождество 2026, операция Новый год Бразилия, '
+                    'безопасность на дорогах Бразилии',
+        'body': ['ДТП на федеральных трассах Бразилии за четыре дня рождественских праздников, с 24 по 27 декабря 2026 '
+                 'года, унесли жизни 66 человек. Ещё 946 человек получили травмы. Такие данные Федеральной дорожной '
+                 'полиции (PRF) по итогам операции «Рождество» приводят CNN Brasil и Rádio Itatiaia. Всего за этот '
+                 'период полиция зарегистрировала 780 аварий. Itatiaia называет эти сведения предварительными.',
+                 '## Где произошло больше всего аварий',
+                 'Больше всего происшествий было в штатах Минас-Жерайс, Санта-Катарина и Парана. В Минас-Жерайс '
+                 'произошло 115 аварий, погибли 12 человек и 150 получили травмы. В Санта-Катарине полиция насчитала '
+                 '98 аварий: три погибших и 149 раненых. В Паране случилось 76 аварий, в которых погибли 11 человек и '
+                 '107 получили травмы.',
+                 'За каждой из этих цифр — семьи, для которых рождественская поездка закончилась трагедией. Полиция '
+                 'объясняла, что главной целью усиленных проверок была защита людей, отправившихся в дорогу, чтобы '
+                 'отметить праздники.',
+                 '## Какие нарушения выявила полиция',
+                 'За время операции сотрудники PRF остановили для проверки 92 956 автомобилей и проверили 118 578 '
+                 'человек. Превышение скорости зафиксировали 22 713 раз. Ещё 957 случаев касались вождения в состоянии '
+                 'алкогольного опьянения.',
+                 'Полицейские выявили 1 135 водителей и 1 439 пассажиров без ремней безопасности. Кроме того, было '
+                 'составлено 562 уведомления о неправильной перевозке детей без подходящего автокресла или бустера. В '
+                 '328 случаях в автомобиле находилось больше людей, чем разрешено.',
+                 '## Что будет на Новый год',
+                 'Следующая операция, посвящённая Новому году, пройдёт с четверга, 31 декабря, по 3 января, сообщает '
+                 'CNN Brasil со ссылкой на PRF. После рождественских праздников полиция сосредоточится на новогодних '
+                 'поездках и на инаугурации президента, которая назначена на 5 января в Бразилиа.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Тем, кто планирует встретить Новый год в другом городе или поехать к морю на машине, стоит ожидать '
+                 'усиленных проверок с 31 декабря по 3 января. Это касается и арендованных автомобилей: правила '
+                 'одинаковы для всех водителей.',
+                 'Перед выездом проверьте, что ремнями пристёгнуты все пассажиры, а для детей установлено кресло, '
+                 'подходящее по возрасту, весу и росту. Не садитесь за руль после праздничного застолья и заранее '
+                 'решите, кто из компании повезёт остальных домой. Багаж и пассажиров размещайте так, чтобы не '
+                 'превышать допустимую вместимость машины.',
+                 'Если поездка дальняя, заложите время на остановки для отдыха. Полиция особенно следит за превышением '
+                 'скорости и обгонами в запрещённых местах, поэтому лучше прибыть немного позже, чем пытаться '
+                 'наверстать время на трассе.']},
+ 'en': {'title': 'Brazil federal highway crashes: 66 killed and 946 injured over the Christmas holiday',
+        'desc': 'Brazil federal highway crashes killed 66 people and injured 946 between 24 and 27 December 2026. The '
+                "federal highway police's New Year operation starts on 31 December.",
+        'keywords': 'Brazil federal highway crashes, PRF Christmas operation 2026, Brazil New Year road police, road '
+                    'safety Brazil',
+        'body': ['Brazil federal highway crashes killed 66 people during the four-day Christmas holiday from 24 to 27 '
+                 'December 2026. Another 946 people were injured. CNN Brasil and Rádio Itatiaia reported the figures, '
+                 'which come from the Federal Highway Police (PRF) at the end of its Christmas operation. Police '
+                 'recorded 780 crashes in total during that period. Itatiaia describes the data as preliminary.',
+                 '## Where most crashes happened',
+                 'Minas Gerais, Santa Catarina and Paraná recorded the most crashes. Minas Gerais had 115 crashes, '
+                 'leaving 12 people dead and 150 injured. Police counted 98 crashes in Santa Catarina, with three '
+                 'deaths and 149 injured. There were 76 crashes in Paraná, where 11 people died and 107 were injured.',
+                 'Behind these figures are families whose Christmas journey ended in tragedy. The police said the main '
+                 'purpose of the increased enforcement was to protect people travelling to celebrate the holidays.',
+                 '## Which violations police recorded',
+                 'During the operation, PRF officers stopped 92,956 vehicles and checked 118,578 people. They recorded '
+                 '22,713 cases of speeding and 957 cases of drink driving.',
+                 'Officers also found 1,135 drivers and 1,439 passengers not wearing seat belts. They issued 562 '
+                 'notices for children being carried without an appropriate child seat or booster. In 328 cases, '
+                 'vehicles were carrying more passengers than allowed.',
+                 '## What to expect at New Year',
+                 'The New Year operation will run from Thursday, 31 December, to 3 January, CNN Brasil reported, '
+                 'citing the PRF. After Christmas, police are turning their attention to New Year travel and to the '
+                 'presidential inauguration scheduled for 5 January in Brasília.',
+                 '## What it means for people living in Brazil',
+                 'Anyone planning to spend New Year in another city or drive to the coast should expect increased '
+                 'checks from 31 December to 3 January. This includes drivers in rental cars, as the same rules apply '
+                 'to everyone on the road.',
+                 'Before setting off, make sure every passenger is wearing a seat belt and that children are in a seat '
+                 'suitable for their age, weight and height. Do not drive after drinking at a holiday gathering, and '
+                 'decide in advance who will drive everyone home. Arrange luggage and passengers so that the vehicle '
+                 'stays within its permitted capacity.',
+                 'On a long journey, allow time for rest stops. Police pay particular attention to speeding and '
+                 'overtaking where it is prohibited, so it is better to arrive a little later than to try to make up '
+                 'time on the highway.']}})
+IMG['brazil-federal-highway-christmas-deaths-66-killed-946-injured-prf-december-2026'] = 'br-br381-2912m'
+# Photo captions and Wikimedia Commons links, 29 Dec 2026 midday
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-br381-2912m': {'ru': 'Федеральная трасса BR-381 на границе штатов Сан-Паулу и Минас-Жерайс (архивное фото)',
+                    'en': 'Federal highway BR-381 at the border of São Paulo and Minas Gerais (library photo)',
+                    'page': 'https://commons.wikimedia.org/wiki/File:Divisa_SP-MG%2C_BR-381_(Rodovia_Fern%C3%A3o_Dias).jpg',
+                    'artist': 'Fasouzafreitas',
+                    'lic': 'CC BY 3.0'}})

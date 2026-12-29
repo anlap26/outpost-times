@@ -489,3 +489,113 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-varketili-buildings-2912'
                          'page': 'https://commons.wikimedia.org/wiki/File:CNG_Station_2009.jpg',
                          'artist': 'Faizul Latif Chowdhury (আলাপ)',
                          'lic': 'CC BY-SA 3.0'}})
+
+# Midday news, 29 Dec 2026
+ARTICLES.insert(0, {'slug': 'georgia-pet-microchip-shortage-registration-deadline-1-january-2027',
+ 'country': 'georgia',
+ 'type': 'news',
+ 'date': '2026-12-29',
+ 'sources': [('Interpressnews: Some veterinary clinics have run out of microchips for registering dogs and cats (29 '
+              'Dec 2026)',
+              'https://interpressnews.ge/ka/article/888775-veterinaruli-klinikebis-nacilis-inpormaciit-zaglebisa-da-katebis-registraciistvis-sachiro-chipebis-raodenoba-amoecurat/'),
+             ('1TV: Animal Monitoring Agency issues notice on companion animal identification and registration (21 Dec '
+              '2026)',
+              'https://www.apsny.ge/politics/1797843696/'),
+             ('Georgia Today: Pet owners in Georgia must microchip and register dogs and cats by January 1 or face GEL '
+              '1,500 fine (28 Dec 2026)',
+              'https://georgiatoday.ge/?p=121100')],
+ 'related': ['georgia-moving-with-pets-2026',
+             'georgia-renting-apartment-tbilisi-batumi-2026',
+             'georgia-documents-tax-id-personal-number-apostille-2026',
+             'tbilisi-living-guide-neighbourhoods-2026',
+             'georgia-safety-scams-emergency-112-2026'],
+ 'ru': {'title': 'Чипирование собак и кошек в Грузии: в части ветклиник закончились чипы за три дня до 1 января 2027 '
+                 'года',
+        'desc': 'Чипирование собак и кошек в Грузии: 29 декабря 2026 года ряд ветклиник сообщил, что чипы закончились. '
+                'Зарегистрировать питомца нужно до 1 января 2027 года, иначе грозит штраф 1 500 лари.',
+        'keywords': 'чипирование собак и кошек в Грузии, регистрация домашних животных Грузия, штраф за отсутствие '
+                    'чипа, микрочипы Тбилиси, 1 января 2027',
+        'body': ['Чипирование собак и кошек в Грузии стало проблемой для части владельцев за три дня до установленного '
+                 'срока: 29 декабря 2026 года выяснилось, что в ряде ветеринарных клиник закончились микрочипы. Об '
+                 'этом написало агентство Interpressnews. Между тем по закону «О домашних животных» владельцы обязаны '
+                 'обеспечить идентификацию и регистрацию своих питомцев до 1 января 2027 года.',
+                 '## Где не хватает чипов',
+                 'О нехватке в социальных сетях сообщила клиника Vetex. То же самое происходит в ветеринарной клинике '
+                 'Закро Баджиашвили, передаёт Interpressnews. Некоторые другие клиники уточняют, что запасы чипов у '
+                 'них периодически пополняются.',
+                 'По словам части жителей, государственная программа чипирования домашних собак из-за отсутствия чипов '
+                 'приостановлена не только в Тбилиси, но и в отдельных регионах. Некоторые пользователи соцсетей также '
+                 'жалуются, что трудно дозвониться на горячую линию службы мониторинга. Речь идёт о сообщениях '
+                 'ветеринарных клиник и граждан: официального заявления о переносе срока в этой публикации нет.',
+                 '## Какие штрафы начнут действовать',
+                 'С 1 января 2027 года вступают в силу более строгие административные и уголовные меры за нарушение '
+                 'требований закона. Как пишет Georgia Today, за отсутствие чипа и регистрации предусмотрен штраф 1 '
+                 '500 лари, а если питомец не привит от бешенства — 500 лари. Нарушение требований обязательной '
+                 'стерилизации или кастрации также обойдётся в 1 500 лари.',
+                 '## Где ещё можно чипировать питомца',
+                 'Агентство по мониторингу животных 21 декабря разъяснило порядок регистрации, его сообщение '
+                 'опубликовало 1TV. В муниципальном приюте для животных чипирование стоит 19 лари, а регистрационную '
+                 'карточку выдают бесплатно. Договориться о визите можно по телефону 032 2 421 171. На дому процедура '
+                 'стоит 32 лари; для этого нужно обратиться на горячую линию агентства через 112.',
+                 'Регистрировать животных могут и другие уполномоченные организации: ветеринарные клиники, приюты и '
+                 'питомники. Агентство сообщило, что владельцу понадобится справка об отсутствии судимости, а '
+                 'владельцам собак повышенного риска, например американских питбультерьеров, кане-корсо и '
+                 'стаффордширских терьеров, — дополнительная справка о психическом состоянии.',
+                 '## Что это значит для живущих в Грузии',
+                 'Если ваша собака или кошка ещё не зарегистрирована, лучше сначала позвонить и узнать, есть ли чипы в '
+                 'наличии, и только потом ехать с животным. Если в одной клинике чипов нет, можно обратиться в '
+                 'муниципальный приют или другой приют.',
+                 'Тем, у кого питомцу уже установили чип, тоже стоит проверить, внесён ли он в единую базу. Georgia '
+                 'Today отмечает, что для этого нужно обратиться в уполномоченный орган регистрации. В базу также '
+                 'вносят сведения о проведённой стерилизации или кастрации.',
+                 'Успеть до 1 января важно ещё и по другой причине: животные, зарегистрированные до этой даты, '
+                 'освобождаются от обязательной стерилизации или кастрации при условии, что владельцы не занимаются их '
+                 'разведением без разрешения.']},
+ 'en': {'title': 'Pet microchipping in Georgia: some veterinary clinics run out of chips three days before 1 January '
+                 '2027',
+        'desc': 'Pet microchipping in Georgia: several veterinary clinics said on 29 December 2026 that they had run '
+                'out of chips. Dogs and cats must be registered before 1 January 2027 or owners face a 1,500 GEL fine.',
+        'keywords': 'pet microchipping in Georgia, dog and cat registration Georgia, microchip fine Georgia, Tbilisi '
+                    'veterinary clinics, 1 January 2027',
+        'body': ['Pet microchipping in Georgia has become a problem for some owners three days before the legal '
+                 'deadline, as several veterinary clinics have run out of microchips. Interpressnews reported the '
+                 'shortage on 29 December 2026. Under the law on companion animals, owners must have their pets '
+                 'identified and registered before 1 January 2027.',
+                 '## Where chips are running short',
+                 'The Vetex clinic posted on social media that it had no chips left. Interpressnews said the same was '
+                 "true of Zakro Badjiashvili's veterinary clinic. Some other clinics explained that their supplies are "
+                 'replenished from time to time.',
+                 'According to some residents, the state programme for microchipping owned dogs has also been '
+                 'suspended because of the shortage in certain regions outside Tbilisi. Some social media users have '
+                 "complained that it is difficult to get through to the monitoring service's hotline. These are "
+                 'reports from veterinary clinics and members of the public; the Interpressnews report mentions no '
+                 'official decision to postpone the deadline.',
+                 '## Which fines take effect',
+                 'Stricter administrative and criminal penalties for breaching the law come into force on 1 January '
+                 '2027. Georgia Today reports that failing to microchip and register a pet carries a fine of 1,500 '
+                 'GEL, while failing to vaccinate a pet against rabies carries a fine of 500 GEL. Violating the '
+                 'mandatory spaying or neutering requirements is also punishable by 1,500 GEL.',
+                 '## Where else pets can be microchipped',
+                 'The Animal Monitoring Agency explained the registration procedure on 21 December in a notice '
+                 'published by 1TV. At the municipal animal shelter, microchipping costs 19 GEL and the registration '
+                 'card is free. Owners can call 032 2 421 171 to arrange a visit. A home visit costs 32 GEL and can be '
+                 "arranged through the agency's hotline via 112.",
+                 'Other authorised bodies can also register animals, including veterinary clinics, shelters and '
+                 'kennels. The agency said owners need to submit a criminal record certificate. Owners of high-risk '
+                 'dog breeds, such as American pit bull terriers, Cane Corsos and Staffordshire terriers, also need a '
+                 'mental health certificate.',
+                 '## What it means for people living in Georgia',
+                 'If your dog or cat has not yet been registered, call ahead to ask whether chips are available before '
+                 'taking the animal with you. If one clinic has none, try the municipal shelter or another shelter.',
+                 'Owners whose pets already have a microchip should check that the animal has been entered in the '
+                 'unified database. Georgia Today says this requires contacting an authorised registration body. '
+                 'Previous spaying or neutering must also be recorded in the database.',
+                 'There is another reason to act before 1 January. Animals registered before that date are exempt from '
+                 'mandatory spaying or neutering, provided their owners do not breed them without authorisation.']}})
+IMG['georgia-pet-microchip-shortage-registration-deadline-1-january-2027'] = 'ge-pet-tbilisi-2912m'
+# Photo captions and Wikimedia Commons links, 29 Dec 2026 midday
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-pet-tbilisi-2912m': {'ru': 'Собаки с микрочипами в Тбилиси (архивное фото)',
+                          'en': 'Microchipped dogs in Tbilisi (library photo)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:Chipped_dogs_in_Tbilisi.jpg',
+                          'artist': 'Vaija',
+                          'lic': 'CC BY-SA 4.0'}})
