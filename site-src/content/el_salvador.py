@@ -510,3 +510,9 @@ ARTICLES.insert(0, _SV28_1)
 IMG[_SV28_1["slug"]] = "sv-volcano"
 IMG[_SV28_2["slug"]] = "sv-panamericana"
 IMG[_SV28_3["slug"]] = "sv-dollars"
+
+from ._dec29_sv import EL_SALVADOR_1 as _SV29_1, EL_SALVADOR_2 as _SV29_2, EL_SALVADOR_3 as _SV29_3
+ARTICLES.insert(0, _SV29_3)
+ARTICLES.insert(0, _SV29_2)
+ARTICLES.insert(0, _SV29_1)
+IMG.update(_svimg.wire(ARTICLES[:3]))

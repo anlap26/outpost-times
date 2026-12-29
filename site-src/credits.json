@@ -3206,5 +3206,29 @@
   "artist": "LukaP",
   "page": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Serbia_building.jpg",
   "query": "National Bank of Serbia"
+ },
+ "sv-los-cobanos-2912": {
+  "file": "Playa Los Cóbanos.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pollito03",
+  "page": "https://commons.wikimedia.org/wiki/File:Playa_Los_C%C3%B3banos.jpg",
+  "query": "Los Cobanos El Salvador"
+ },
+ "sv-centro-financiero-2912": {
+  "file": "Centro Financiero Gigante Alameda FDR.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Busition",
+  "page": "https://commons.wikimedia.org/wiki/File:Centro_Financiero_Gigante_Alameda_FDR.jpg",
+  "query": "San Salvador financial centre"
+ },
+ "sv-santa-ana-crater-2912": {
+  "file": "Cratère du Volcan de Santa Ana, Salvador.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Emberlifi",
+  "page": "https://commons.wikimedia.org/wiki/File:Crat%C3%A8re_du_Volcan_de_Santa_Ana%2C_Salvador.jpg",
+  "query": "Santa Ana volcano crater"
  }
 }

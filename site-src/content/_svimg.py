@@ -1,5 +1,8 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-los-cobanos-2912": ("Пляж Лос-Кобанос в департаменте Сонсонате, Сальвадор (архивное фото)", "Los Cóbanos beach in Sonsonate department, El Salvador (library photo)"),
+ "sv-santa-ana-crater-2912": ("Кратер вулкана Санта-Ана, Сальвадор (архивное фото)", "Crater of the Santa Ana volcano, El Salvador (library photo)"),
+ "sv-centro-financiero-2912": ("Финансовый центр в Сан-Сальвадоре (архивное фото)", "Financial district in San Salvador (library photo)"),
  "sv-army-patrol": ("Патруль армии Сальвадора на шоссе в Санта-Текле (архивное фото, 2022)", "A Salvadoran Army patrol on a highway in Santa Tecla (library photo, 2022)"),
  "sv-panamericana": ("Панамериканское шоссе в Сан-Мартине, Сальвадор (архивное фото)", "The Pan-American Highway in San Martín, El Salvador (library photo)"),
  "sv-sunzal": ("Пальмы и волна на пляже Эль-Сунсаль у Пуэрто-де-Ла-Либертад", "Palms and a breaking wave at El Sunzal beach near Puerto de La Libertad"),
@@ -32,6 +35,9 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "earthquake-magnitude-5-4-sonsonate-los-cobanos-28-december-2026": ('sv-los-cobanos-2912', 'sv-tunco', 'sv-santaana'),
+ "santa-ana-volcano-crater-restricted-sunrise-tours-suspended-28-december-2026": ('sv-santa-ana-crater-2912', 'sv-coatepeque', 'sv-santaana'),
+ "bank-holidays-new-year-2027-transfer365-31-december-2026": ('sv-centro-financiero-2912', 'sv-dollars', 'sv-antiguo'),
  "bukele-one-million-fund-families-soldiers-killed-haiti-december-2026": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
  "three-soldiers-killed-haiti-gang-clash-december-2026": ("sv-army-patrol", "sv-palacio", "sv-cathedral"),
  "free-tow-truck-mop-te-asiste-2510-0199-until-3-january-2027": ("sv-panamericana", "sv-libertad", "sv-santaana"),
@@ -83,3 +89,20 @@ def wire(arts):
     img = {}
     _bodyimg.apply(arts, img, body=BODY, hero=HERO, alt=ALT)
     return img
+
+# Photo captions and Wikimedia Commons links, 29 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'sv-los-cobanos-2912': {'ru': 'Пляж Лос-Кобанос в департаменте Сонсонате, Сальвадор (архивное фото)',
+                         'en': 'Los Cóbanos beach in Sonsonate department, El Salvador (library photo)',
+                         'page': 'https://commons.wikimedia.org/wiki/File:Playa_Los_C%C3%B3banos.jpg',
+                         'artist': 'Pollito03',
+                         'lic': 'CC BY-SA 4.0'},
+ 'sv-santa-ana-crater-2912': {'ru': 'Кратер вулкана Санта-Ана, Сальвадор (архивное фото)',
+                              'en': 'Crater of the Santa Ana volcano, El Salvador (library photo)',
+                              'page': 'https://commons.wikimedia.org/wiki/File:Crat%C3%A8re_du_Volcan_de_Santa_Ana%2C_Salvador.jpg',
+                              'artist': 'Emberlifi',
+                              'lic': 'CC BY-SA 4.0'},
+ 'sv-centro-financiero-2912': {'ru': 'Финансовый центр в Сан-Сальвадоре (архивное фото)',
+                               'en': 'Financial district in San Salvador (library photo)',
+                               'page': 'https://commons.wikimedia.org/wiki/File:Centro_Financiero_Gigante_Alameda_FDR.jpg',
+                               'artist': 'Busition',
+                               'lic': 'CC BY 4.0'}})
