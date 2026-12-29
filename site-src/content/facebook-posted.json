@@ -2072,6 +2072,12 @@
       "post_id": "122096111283579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-renti-data-breach-15558-users-rent-payments-december-2026/": {
+      "at": "2026-12-29T10:12:27Z",
+      "bucket": "news",
+      "post_id": "122110793745579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-rents-flat-0-1-percent-annual-growth-auckland-vacancies-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -3039,7 +3045,7 @@
     "2026-12-29": {
       "backlog": 4,
       "new": 0,
-      "news": 24
+      "news": 25
     }
   }
 }
