@@ -2402,6 +2402,12 @@
       "post_id": "122105569983579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-pecinci-crash-18-injured-van-seasonal-workers-28-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110714827579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-presidential-candidates-deadline-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3003,7 +3009,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 20
+      "news": 21
     }
   }
 }
