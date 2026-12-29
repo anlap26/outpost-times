@@ -2780,6 +2780,12 @@
       "post_id": "122095095219579274",
       "status": "sent"
     },
+    "/ru/south-africa/spravochnik/shkoly-detsady/": {
+      "at": "2026-12-29T13:54:22Z",
+      "bucket": "backlog",
+      "post_id": "122110849395579274",
+      "status": "sent"
+    },
     "/ru/tanzania/tanzania-british-airways-gatwick-kilimanjaro-zanzibar-2027/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3049,7 +3055,7 @@
       "news": 22
     },
     "2026-12-29": {
-      "backlog": 4,
+      "backlog": 5,
       "new": 0,
       "news": 26
     }
