@@ -230,6 +230,12 @@
       "post_id": "122108076273579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-levon-julfalakyan-dies-olympic-champion-wrestling-coach-december-2026/": {
+      "at": "2026-12-29T04:15:37Z",
+      "bucket": "news",
+      "post_id": "122110711479579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-local-elections-13-december-masis-abovyan-nairi-nor-hachn-results/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -2961,7 +2967,7 @@
     "2026-12-29": {
       "backlog": 2,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
