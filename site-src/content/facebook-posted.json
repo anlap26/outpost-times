@@ -2312,6 +2312,12 @@
       "post_id": "122095442787579274",
       "status": "sent"
     },
+    "/ru/serbia/belgrade-private-kindergartens-delayed-subsidies-closure-warning-december-2026/": {
+      "at": "2026-12-30T04:16:45Z",
+      "bucket": "news",
+      "post_id": "122111018655579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026/": {
       "at": "2026-12-07T06:49:35Z",
       "bucket": "news",
@@ -3188,7 +3194,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
