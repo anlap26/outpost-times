@@ -525,6 +525,11 @@
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
     },
+    "/ru/brazil/sao-paulo-metro-new-year-2027-special-hours-sao-silvestre/": {
+      "at": "2026-12-30T03:17:24Z",
+      "message_id": "76",
+      "status": "sent"
+    },
     "/ru/egypt/egypt-cost-of-living-hurghada-cairo-rent-2026/": {
       "at": "2026-12-05T17:00:00Z",
       "status": "deferred"
