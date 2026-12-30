@@ -326,6 +326,12 @@
       "post_id": "122110402263579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-snow-forecast-new-years-eve-31-december-2026/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111015655579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-snow-ice-rescuers-freed-46-vehicles-helped-71-people-23-27-december-2026/": {
       "at": "2026-12-28T03:56:13Z",
       "bucket": "news",
@@ -3140,7 +3146,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
