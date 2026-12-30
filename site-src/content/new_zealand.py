@@ -740,3 +740,7 @@ ARTICLES.insert(0, {'slug': 'new-zealand-renti-data-breach-15558-users-rent-paym
                  'Telecommunications company Spark and KiwiSaver provider Booster had earlier reported unauthorised '
                  'access to data.']}})
 IMG['new-zealand-renti-data-breach-15558-users-rent-payments-december-2026'] = 'nz-aro-valley-wellington-2912m'
+
+from ._dec30_nz import NZ30 as _NZ30, NZ30_IMG as _NZ30_IMG
+ARTICLES[0:0] = _NZ30
+IMG.update(_NZ30_IMG)
