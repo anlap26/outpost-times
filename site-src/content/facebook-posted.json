@@ -2504,6 +2504,12 @@
       "post_id": "122110713645579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-melenci-child-killed-truck-bicycle-zrenjanin-29-december-2026/": {
+      "at": "2026-12-30T04:16:45Z",
+      "bucket": "news",
+      "post_id": "122111019495579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-mourning-13-15-december-obrenovac-water-ban-baric-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -3200,7 +3206,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 19
+      "news": 20
     }
   }
 }
