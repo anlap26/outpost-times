@@ -718,3 +718,11 @@ ARTICLES.insert(0, {'slug': 'serbia-baric-red-cross-aid-payment-242840-dinars-po
                  'also remember the remaining restrictions. Stay out of the red zone, and check with local services '
                  'whether the water at a particular address is safe to drink.']}})
 IMG['serbia-baric-red-cross-aid-payment-242840-dinars-post-office-29-december-2026'] = 'rs-sava-baric-2912m'
+
+from ._dec30_rs import SERBIA_1 as _RS30_1, SERBIA_2 as _RS30_2, SERBIA_3 as _RS30_3
+ARTICLES.insert(0, _RS30_3)
+ARTICLES.insert(0, _RS30_2)
+ARTICLES.insert(0, _RS30_1)
+IMG[_RS30_1['slug']] = 'rs-melenci-3012'
+IMG[_RS30_2['slug']] = 'rs-belgrade-nursery-3012'
+IMG[_RS30_3['slug']] = 'rs-belgrade-market-3012'

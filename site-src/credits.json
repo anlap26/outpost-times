@@ -3358,5 +3358,29 @@
   "artist": "Benoît Prieur",
   "page": "https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg",
   "query": "Zvartnots"
+ },
+ "rs-melenci-3012": {
+  "file": "Melenci Rusanda-lake.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stebunik",
+  "page": "https://commons.wikimedia.org/wiki/File:Melenci_Rusanda-lake.jpg",
+  "query": "Melenci"
+ },
+ "rs-belgrade-nursery-3012": {
+  "file": "IPS International nursery and primary school 01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Nikolina Šepić",
+  "page": "https://commons.wikimedia.org/wiki/File:IPS_International_nursery_and_primary_school_01.jpg",
+  "query": "Belgrade nursery"
+ },
+ "rs-belgrade-market-3012": {
+  "file": "Produce Market - Belgrade - Serbia (15802038715).jpg",
+  "lic": "CC BY-SA 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Adam Jones from Kelowna, BC, Canada",
+  "page": "https://commons.wikimedia.org/wiki/File:Produce_Market_-_Belgrade_-_Serbia_%2815802038715%29.jpg",
+  "query": "Belgrade market"
  }
 }

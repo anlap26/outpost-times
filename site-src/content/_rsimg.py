@@ -100,3 +100,20 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-sava-baric-2912m': {'ru':
                          'page': 'https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0801.jpg',
                          'artist': 'Bjoertvedt',
                          'lic': 'CC BY-SA 4.0'}})
+
+# Photo captions and Wikimedia Commons links, 30 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-melenci-3012': {'ru': 'Озеро Русанда в Меленцах, Сербия (архивное фото)',
+                     'en': 'Lake Rusanda in Melenci, Serbia (archive photo)',
+                     'page': 'https://commons.wikimedia.org/wiki/File:Melenci_Rusanda-lake.jpg',
+                     'artist': 'Stebunik',
+                     'lic': 'CC BY-SA 3.0'},
+ 'rs-belgrade-nursery-3012': {'ru': 'Международный детский сад и начальная школа IPS в Белграде (архивное фото)',
+                              'en': 'IPS International nursery and primary school in Belgrade (archive photo)',
+                              'page': 'https://commons.wikimedia.org/wiki/File:IPS_International_nursery_and_primary_school_01.jpg',
+                              'artist': 'Nikolina Šepić',
+                              'lic': 'CC BY-SA 4.0'},
+ 'rs-belgrade-market-3012': {'ru': 'Продовольственный рынок в Белграде (архивное фото)',
+                             'en': 'A produce market in Belgrade (archive photo)',
+                             'page': 'https://commons.wikimedia.org/wiki/File:Produce_Market_-_Belgrade_-_Serbia_%2815802038715%29.jpg',
+                             'artist': 'Adam Jones from Kelowna, BC, Canada',
+                             'lic': 'CC BY-SA 2.0'}})
