@@ -599,3 +599,28 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-pet-tbilisi-2912m': {'ru'
                           'page': 'https://commons.wikimedia.org/wiki/File:Chipped_dogs_in_Tbilisi.jpg',
                           'artist': 'Vaija',
                           'lic': 'CC BY-SA 4.0'}})
+
+from ._dec30_ge import GEORGIA_1 as _GE30_1, GEORGIA_2 as _GE30_2, GEORGIA_3 as _GE30_3
+ARTICLES.insert(0, _GE30_3)
+ARTICLES.insert(0, _GE30_2)
+ARTICLES.insert(0, _GE30_1)
+IMG[_GE30_1['slug']] = 'ge-batumi-atv-3012'
+IMG[_GE30_2['slug']] = 'ge-azerbaijan-border-3012'
+IMG[_GE30_3['slug']] = 'ge-flu-iashvili-3012'
+
+# Photo captions and Wikimedia Commons links, 30 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-batumi-atv-3012': {'ru': 'Парк в Батуми (архивное фото)',
+                        'en': 'A park in Batumi (archive photo)',
+                        'page': 'https://commons.wikimedia.org/wiki/File:Batumi_2015_%284%29.jpg',
+                        'artist': 'Preacher lad',
+                        'lic': 'CC BY-SA 4.0'},
+ 'ge-azerbaijan-border-3012': {'ru': 'Пограничный пункт «Красный мост» со стороны Азербайджана (архивное фото)',
+                               'en': 'Red Bridge checkpoint on the Azerbaijani side (archive photo)',
+                               'page': 'https://commons.wikimedia.org/wiki/File:Red_Bridge_checkpoint_-_Azerbaijan_side.jpg',
+                               'artist': 'Dario Tortora',
+                               'lic': 'CC BY-SA 2.0'},
+ 'ge-flu-iashvili-3012': {'ru': 'Приёмное отделение детской больницы имени Иашвили в Тбилиси (архивное фото)',
+                          'en': "Emergency room at Iashvili Children's Hospital in Tbilisi (archive photo)",
+                          'page': 'https://commons.wikimedia.org/wiki/File:Pediatric_emergency_room_at_Iashvili_Children%27s_Hospital_in_Tbilisi%2C_Georgia.jpg',
+                          'artist': 'AIHA, USAID',
+                          'lic': 'Public domain'}})
