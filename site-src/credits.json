@@ -3382,5 +3382,21 @@
   "artist": "Adam Jones from Kelowna, BC, Canada",
   "page": "https://commons.wikimedia.org/wiki/File:Produce_Market_-_Belgrade_-_Serbia_%2815802038715%29.jpg",
   "query": "Belgrade market"
+ },
+ "sv-fireworks-3012": {
+  "file": "Festival Para el Buen Vivir (24203589469).jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Presidencia El Salvador from San Salvador, El Salvador, América Central",
+  "page": "https://commons.wikimedia.org/wiki/File:Festival_Para_el_Buen_Vivir_%2824203589469%29.jpg",
+  "query": "Fireworks El Salvador"
+ },
+ "sv-wind-boqueron-3012": {
+  "file": "Paisaje el Boqueron.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "AlonsoReyes45",
+  "page": "https://commons.wikimedia.org/wiki/File:Paisaje_el_Boqueron.jpg",
+  "query": "El Boquerón"
  }
 }

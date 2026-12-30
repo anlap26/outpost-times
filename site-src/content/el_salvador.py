@@ -515,4 +515,7 @@ from ._dec29_sv import EL_SALVADOR_1 as _SV29_1, EL_SALVADOR_2 as _SV29_2, EL_SA
 ARTICLES.insert(0, _SV29_3)
 ARTICLES.insert(0, _SV29_2)
 ARTICLES.insert(0, _SV29_1)
+from ._dec30_sv import EL_SALVADOR_1 as _SV30_1, EL_SALVADOR_2 as _SV30_2
+ARTICLES.insert(0, _SV30_2)
+ARTICLES.insert(0, _SV30_1)
 IMG.update(_svimg.wire(ARTICLES[:3]))

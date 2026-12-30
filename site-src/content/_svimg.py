@@ -1,5 +1,7 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ "sv-fireworks-3012": ("Фейерверк на фестивале в Сальвадоре (архивное фото)", "Fireworks at a festival in El Salvador (archive photo)"),
+ "sv-wind-boqueron-3012": ("Вид с вулкана Эль-Бокерон, Сальвадор (архивное фото)", "View from El Boquerón volcano, El Salvador (archive photo)"),
  "sv-los-cobanos-2912": ("Пляж Лос-Кобанос в департаменте Сонсонате, Сальвадор (архивное фото)", "Los Cóbanos beach in Sonsonate department, El Salvador (library photo)"),
  "sv-santa-ana-crater-2912": ("Кратер вулкана Санта-Ана, Сальвадор (архивное фото)", "Crater of the Santa Ana volcano, El Salvador (library photo)"),
  "sv-centro-financiero-2912": ("Финансовый центр в Сан-Сальвадоре (архивное фото)", "Financial district in San Salvador (library photo)"),
@@ -35,6 +37,8 @@ ALT = {
 }
 P = "el-salvador-"
 _M = {
+ "fireworks-burns-220-people-december-2026": ('sv-fireworks-3012', 'sv-rosales', 'sv-plaza-libertad'),
+ "northern-winds-forecast-until-2-january-2027": ('sv-wind-boqueron-3012', 'sv-volcano', 'sv-tunco'),
  "earthquake-magnitude-5-4-sonsonate-los-cobanos-28-december-2026": ('sv-los-cobanos-2912', 'sv-tunco', 'sv-santaana'),
  "santa-ana-volcano-crater-restricted-sunrise-tours-suspended-28-december-2026": ('sv-santa-ana-crater-2912', 'sv-coatepeque', 'sv-santaana'),
  "bank-holidays-new-year-2027-transfer365-31-december-2026": ('sv-centro-financiero-2912', 'sv-dollars', 'sv-antiguo'),
@@ -106,3 +110,15 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'sv-los-cobanos-2912': {'ru':
                                'page': 'https://commons.wikimedia.org/wiki/File:Centro_Financiero_Gigante_Alameda_FDR.jpg',
                                'artist': 'Busition',
                                'lic': 'CC BY 4.0'}})
+
+# Photo captions and Wikimedia Commons links, 30 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'sv-fireworks-3012': {'ru': 'Фейерверк на фестивале в Сальвадоре (архивное фото)',
+                       'en': 'Fireworks at a festival in El Salvador (archive photo)',
+                       'page': 'https://commons.wikimedia.org/wiki/File:Festival_Para_el_Buen_Vivir_%2824203589469%29.jpg',
+                       'artist': 'Presidencia El Salvador from San Salvador, El Salvador, América Central',
+                       'lic': 'CC0'},
+ 'sv-wind-boqueron-3012': {'ru': 'Вид с вулкана Эль-Бокерон, Сальвадор (архивное фото)',
+                           'en': 'View from El Boquerón volcano, El Salvador (archive photo)',
+                           'page': 'https://commons.wikimedia.org/wiki/File:Paisaje_el_Boqueron.jpg',
+                           'artist': 'AlonsoReyes45',
+                           'lic': 'CC BY-SA 4.0'}})
