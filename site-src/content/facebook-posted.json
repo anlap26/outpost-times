@@ -1268,6 +1268,12 @@
       "post_id": "122096227755579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-fireworks-burns-220-people-december-2026/": {
+      "at": "2026-12-30T04:16:45Z",
+      "bucket": "news",
+      "post_id": "122111017629579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-foreign-driving-licence-90-days-homologation-2026/": {
       "at": "2026-12-17T17:49:43Z",
       "bucket": "new",
@@ -3176,7 +3182,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
