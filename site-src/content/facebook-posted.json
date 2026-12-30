@@ -392,6 +392,12 @@
       "post_id": "122107713639579274",
       "status": "sent"
     },
+    "/ru/armenia/istanbul-yerevan-flights-turkish-airlines-28-weekly-may-2027/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111016393579274",
+      "status": "sent"
+    },
     "/ru/armenia/yerevan-electric-cars-free-parking-ends-january-2027-mtpl-accident-app-june-2027/": {
       "at": "2026-12-21T07:58:01Z",
       "bucket": "news",
@@ -3152,7 +3158,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
