@@ -614,6 +614,12 @@
       "post_id": "122096905857579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-federal-police-sismigra-extension-28-february-2027/": {
+      "at": "2026-12-30T03:17:26Z",
+      "bucket": "news",
+      "post_id": "122111006919579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026/": {
       "at": "2026-12-08T08:26:49Z",
       "bucket": "new",
@@ -3098,7 +3104,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 2
+      "news": 3
     }
   }
 }
