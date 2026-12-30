@@ -2114,6 +2114,12 @@
       "post_id": "122096111283579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-record-27-states-of-emergency-2026-floods-fires/": {
+      "at": "2026-12-30T03:45:16Z",
+      "bucket": "news",
+      "post_id": "122111011209579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-renti-data-breach-15558-users-rent-payments-december-2026/": {
       "at": "2026-12-29T10:12:27Z",
       "bucket": "news",
@@ -3128,7 +3134,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
