@@ -1838,6 +1838,12 @@
       "post_id": "122095419225579274",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-coromandel-ferry-daily-summer-service-fares-timetable-december-2026/": {
+      "at": "2026-12-30T03:45:16Z",
+      "bucket": "news",
+      "post_id": "122111010201579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-house-prices-median-below-1-million-cotality-december-2026/": {
       "at": "2026-12-23T03:39:39Z",
       "bucket": "news",
@@ -3116,7 +3122,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
