@@ -3026,6 +3026,12 @@
       "post_id": "122099273877579274",
       "status": "sent"
     },
+    "/ru/world/digital-nomad-visas-income-thresholds-2027-compared/": {
+      "at": "2026-12-30T23:57:41Z",
+      "bucket": "backlog",
+      "post_id": "122111293077579274",
+      "status": "sent"
+    },
     "/ru/world/el-nino-strongest-since-1950-wmo-december-2026/": {
       "at": "2026-12-08T08:26:49Z",
       "bucket": "backlog",
@@ -3243,6 +3249,10 @@
       "backlog": 8,
       "new": 0,
       "news": 20
+    },
+    "2026-12-31": {
+      "backlog": 1,
+      "new": 0
     }
   }
 }
