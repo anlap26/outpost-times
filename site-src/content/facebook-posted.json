@@ -410,6 +410,12 @@
       "post_id": "122105907945579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-2027-public-holidays-official-calendar-mgi-december-2026/": {
+      "at": "2026-12-30T03:17:26Z",
+      "bucket": "news",
+      "post_id": "122111006169579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-42-hour-week-16-december-special-regimes-ordinance/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3085,7 +3091,8 @@
     },
     "2026-12-30": {
       "backlog": 2,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
