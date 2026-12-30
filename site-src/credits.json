@@ -3334,5 +3334,29 @@
   "artist": "AIHA, USAID",
   "page": "https://commons.wikimedia.org/wiki/File:Pediatric_emergency_room_at_Iashvili_Children%27s_Hospital_in_Tbilisi%2C_Georgia.jpg",
   "query": "Iashvili Children's Hospital Tbilisi"
+ },
+ "am-winter-road-3012": {
+  "file": "Armenian roads in January 2020.jpeg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Robot8A",
+  "page": "https://commons.wikimedia.org/wiki/File:Armenian_roads_in_January_2020.jpeg",
+  "query": "Armenian roads winter"
+ },
+ "am-snow-abovyan-3012": {
+  "file": "Snow on Abovyan St, Yerevan.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Dor Shabashewitz",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow_on_Abovyan_St%2C_Yerevan.jpg",
+  "query": "Snow Yerevan"
+ },
+ "am-zvartnots-3012": {
+  "file": "Airport building & view of Ararat (Zvartnots) June 2023.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Benoît Prieur",
+  "page": "https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg",
+  "query": "Zvartnots"
  }
 }

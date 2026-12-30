@@ -701,3 +701,28 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-yerevan-cascade-view-2912
                                    'page': 'https://commons.wikimedia.org/wiki/File:Yerevan-Cascade-28-Stadtblick-2019-gje.jpg',
                                    'artist': 'Gerd Eichmann',
                                    'lic': 'CC BY-SA 4.0'}})
+
+from ._dec30_am import ARMENIA_1 as _AM30_1, ARMENIA_2 as _AM30_2, ARMENIA_3 as _AM30_3
+ARTICLES.insert(0, _AM30_3)
+ARTICLES.insert(0, _AM30_2)
+ARTICLES.insert(0, _AM30_1)
+IMG[_AM30_1['slug']] = 'am-winter-road-3012'
+IMG[_AM30_2['slug']] = 'am-snow-abovyan-3012'
+IMG[_AM30_3['slug']] = 'am-zvartnots-3012'
+
+# Photo captions and Wikimedia Commons links, 30 Dec 2026
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-winter-road-3012': {'ru': 'Зимний пейзаж в Армении (архивное фото)',
+                         'en': 'Winter landscape in Armenia (archive photo)',
+                         'page': 'https://commons.wikimedia.org/wiki/File:Armenian_roads_in_January_2020.jpeg',
+                         'artist': 'Robot8A',
+                         'lic': 'CC BY-SA 4.0'},
+ 'am-snow-abovyan-3012': {'ru': 'Снег на улице Абовяна в Ереване (архивное фото)',
+                          'en': 'Snow on Abovyan Street in Yerevan (archive photo)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:Snow_on_Abovyan_St%2C_Yerevan.jpg',
+                          'artist': 'Dor Shabashewitz',
+                          'lic': 'CC BY 4.0'},
+ 'am-zvartnots-3012': {'ru': 'Международный аэропорт Звартноц в Ереване (архивное фото)',
+                       'en': 'Zvartnots International Airport in Yerevan (archive photo)',
+                       'page': 'https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg',
+                       'artist': 'Benoît Prieur',
+                       'lic': 'CC0'}})
