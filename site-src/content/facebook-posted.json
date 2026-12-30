@@ -2966,6 +2966,12 @@
       "post_id": "122111116335579274",
       "status": "sent"
     },
+    "/ru/tanzania/zanzibar-money-cards-shillings-dollars-russians-2026/": {
+      "at": "2026-12-30T15:07:38Z",
+      "bucket": "backlog",
+      "post_id": "122111189607579274",
+      "status": "sent"
+    },
     "/ru/uruguay/uruguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3222,7 +3228,7 @@
       "news": 26
     },
     "2026-12-30": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0,
       "news": 20
     }
