@@ -1430,6 +1430,12 @@
       "post_id": "122096113917579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-azerbaijan-land-border-closed-until-1-july-2027/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111017053579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-borjomi-bakuriani-kukushka-train-returns-december-2026/": {
       "at": "2026-12-11T06:30:06Z",
       "bucket": "news",
@@ -3164,7 +3170,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
