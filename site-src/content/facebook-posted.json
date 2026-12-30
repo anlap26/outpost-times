@@ -2954,6 +2954,12 @@
       "post_id": "122111039757579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-zanzibar-residence-permits-class-a-b-c-2026/": {
+      "at": "2026-12-30T07:25:35Z",
+      "bucket": "backlog",
+      "post_id": "122111083263579274",
+      "status": "sent"
+    },
     "/ru/uruguay/uruguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3210,7 +3216,7 @@
       "news": 26
     },
     "2026-12-30": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0,
       "news": 20
     }
