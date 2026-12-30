@@ -1490,6 +1490,12 @@
       "post_id": "122109373371579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-flu-cases-rise-childrens-hospitals-december-2026/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111017539579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-fuel-prices-fall-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3170,7 +3176,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
