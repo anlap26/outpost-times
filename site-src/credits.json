@@ -3270,5 +3270,45 @@
   "artist": "Ballofstring",
   "page": "https://commons.wikimedia.org/wiki/File:Aro_Valley_cityscape.jpeg",
   "query": "Aro Valley Wellington houses"
+ },
+ "br-aedes-3012": {
+  "file": "Aedes Mosquito (25589765250).jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "NIAID",
+  "page": "https://commons.wikimedia.org/wiki/File:Aedes_Mosquito_(25589765250).jpg",
+  "query": "Aedes aegypti"
+ },
+ "br-esplanada-3012": {
+  "file": "Esplanada dos Ministérios em Brasília.JPG",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Joehawkins",
+  "page": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Minist%C3%A9rios_em_Bras%C3%ADlia.JPG",
+  "query": "Esplanada dos Ministérios Brasília"
+ },
+ "br-brigadeiro-3012": {
+  "file": "Brigadeiro metro station (Linha 2-Verde), SP, 2025-11-18 (13).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jcornelius",
+  "page": "https://commons.wikimedia.org/wiki/File:Brigadeiro_metro_station_(Linha_2-Verde),_SP,_2025-11-18_(13).jpg",
+  "query": "Brigadeiro metro station São Paulo"
+ },
+ "br-sp-apartment-3012": {
+  "file": "Modern white apartment block in Sao Paulo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "page": "https://commons.wikimedia.org/wiki/File:Modern_white_apartment_block_in_Sao_Paulo.jpg",
+  "query": "Apartment buildings in São Paulo"
+ },
+ "br-pf-porto-alegre-3012": {
+  "file": "Polícia Federal em Porto Alegre.JPG",
+  "lic": "CC BY-SA 3.0 br",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0/br/deed.en",
+  "artist": "Paulo rsmenezes",
+  "page": "https://commons.wikimedia.org/wiki/File:Pol%C3%ADcia_Federal_em_Porto_Alegre.JPG",
+  "query": "Federal Police of Brazil"
  }
 }

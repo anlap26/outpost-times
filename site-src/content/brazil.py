@@ -1028,3 +1028,479 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-br381-2912m': {'ru': 'Ф�
                     'page': 'https://commons.wikimedia.org/wiki/File:Divisa_SP-MG%2C_BR-381_(Rodovia_Fern%C3%A3o_Dias).jpg',
                     'artist': 'Fasouzafreitas',
                     'lic': 'CC BY 3.0'}})
+
+# Daily Brazil news, 30 Dec 2026
+ARTICLES.insert(0, {'slug': 'brazil-dengue-holiday-travel-empty-homes-2027-forecast-december-2026',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-30',
+ 'sources': [['Agência Brasil: Período de viagens e El Niño exigem cuidado extra no combate à dengue (28 Dec '
+              '2026)',
+              'https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-dengue'],
+             ['Fiocruz: Dengue em 2027: projeções estimam 866 mil casos, mas El Niño amplía a incerteza (18 '
+              'Nov 2026)',
+              'https://fiocruz.br/noticia/2026/11/dengue-em-2027-projecoes-estimam-866-mil-casos-mas-el-nino-amplia-incerteza']],
+ 'related': ['brazil-healthcare-sus-private-health-plans-2026',
+             'brazil-vaccines-yellow-fever-travel-health-2026',
+             'brazil-pharmacies-prescriptions-farmacia-popular-2026',
+             'brazil-moving-with-pets-2026',
+             'brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026'],
+ 'ru': {'title': 'Лихорадка денге в Бразилии: перед праздничными поездками жителей просят проверить дома',
+        'desc': 'Лихорадка денге в Бразилии: к началу декабря зарегистрировано более 533 тысяч вероятных '
+                'случаев. Перед отъездом на праздники советуют убрать стоячую воду.',
+        'keywords': 'лихорадка денге в Бразилии, денге 2027 прогноз, Aedes aegypti профилактика, Fiocruz '
+                    'денге, Бразилия новогодние поездки',
+        'body': ['Лихорадка денге в Бразилии остаётся в центре внимания органов здравоохранения перед '
+                 'новогодними поездками. 28 декабря 2026 года Agência Brasil сообщило, что к началу декабря '
+                 'Министерство здравоохранения зарегистрировало более 533 тысяч вероятных случаев '
+                 'заболевания. Закрытые на время отпуска дома могут стать местом размножения комаров Aedes '
+                 'aegypti, если там скапливается вода.',
+                 '## Чего ожидают в следующем сезоне',
+                 'Исследователи Fiocruz прогнозируют около 866 тысяч вероятных случаев в сезоне 2026–2027 '
+                 'годов. Разброс оценки составляет от 569 тысяч до 1,6 миллиона. Пик ожидается в апреле 2027 '
+                 'года. Fiocruz не ожидает эпидемии масштаба 2024 года.',
+                 'Самая высокая заболеваемость прогнозируется в Гоясе, далее идут Минас-Жерайс, Мату-Гросу, '
+                 'Мату-Гросу-ду-Сул и Токантинс. Основной прогноз не учитывает сильный Эль-Ниньо, который '
+                 'может изменить режим дождей и повысить температуру. Всемирная организация здравоохранения '
+                 'оценила глобальный риск для здоровья, связанный с вирусами денге, чикунгунья и Зика, как '
+                 'умеренный.',
+                 '## Где искать стоячую воду',
+                 'Для откладывания яиц комару хватает даже воды в крышке от бутылки. Перед отъездом '
+                 'рекомендуется проверить, плотно ли закрыт бак с водой, очистить поддоны кондиционера и '
+                 'внешний поддон холодильника, а в поддоны цветочных горшков насыпать песок.',
+                 'Миску домашнего животного нужно вымыть и убрать. Сливы следует закрыть, как и крышки '
+                 'унитазов. Мусор со двора советуют собрать в плотно закрытые контейнеры. Вёдра, канистры и '
+                 'лейки нужно перевернуть, а аквариумы и искусственные пруды накрыть крышкой или сеткой. '
+                 'Шины и бутылки лучше хранить перевёрнутыми или закрытыми, желательно под навесом.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Осмотрите дом или квартиру, включая балкон и двор, непосредственно перед уходом. Если вы '
+                 'уезжаете дольше чем на семь дней, попросите кого-нибудь заглянуть в жильё и убрать новые '
+                 'скопления воды. Комар способен пролететь до километра в день, поэтому один оставленный без '
+                 'внимания очаг может затронуть всю улицу.',
+                 'Те, кто возвращается домой после поездки, тоже могут найти воду, скопившуюся после дождя, '
+                 'так что короткий осмотр пригодится и по возвращении. Fiocruz советует обращаться за '
+                 'медицинской помощью при первых признаках заболевания: температуре, боли в теле или пятнах '
+                 'на коже.']},
+ 'en': {'title': 'Dengue fever in Brazil: residents urged to check homes before holiday trips',
+        'desc': 'Dengue fever in Brazil: more than 533,000 probable cases had been recorded by early '
+                'December. Residents are advised to remove standing water before leaving for the holidays.',
+        'keywords': 'dengue fever Brazil, dengue 2027 forecast, Aedes aegypti prevention, Fiocruz dengue, '
+                    'Brazil New Year travel',
+        'body': ['Dengue fever remains a concern for health authorities in Brazil ahead of the New Year '
+                 'travel period. On 28 December 2026, Agência Brasil reported that the Ministry of Health '
+                 'had recorded more than 533,000 probable cases by early December. Homes left closed during '
+                 'the holidays can become breeding grounds for Aedes aegypti mosquitoes if water collects '
+                 'there.',
+                 '## What is expected next season',
+                 'Fiocruz researchers forecast around 866,000 probable cases in the 2026–2027 season, with '
+                 'an estimated range of 569,000 to 1.6 million. The peak is expected in April 2027. Fiocruz '
+                 'does not expect an epidemic on the scale of 2024.',
+                 'The highest incidence is forecast for Goiás, followed by Minas Gerais, Mato Grosso, Mato '
+                 'Grosso do Sul and Tocantins. The main forecast does not account for a strong El Niño, '
+                 'which could change rainfall patterns and raise temperatures. The World Health Organization '
+                 'has rated the global health risk associated with dengue, chikungunya and Zika viruses as '
+                 'moderate.',
+                 '## Where to look for standing water',
+                 'Even water in a bottle cap is enough for a mosquito to lay eggs. Before leaving, residents '
+                 "are advised to check that the water tank is tightly closed, clean the air conditioner's "
+                 "drip tray and the refrigerator's external tray, and put sand in the saucers under plant "
+                 'pots.',
+                 'Pet bowls should be washed and put away. Drains should be covered and toilet lids closed. '
+                 'Rubbish in the yard should be collected in tightly closed containers. Buckets, water cans '
+                 'and watering cans should be turned upside down, and aquariums and artificial ponds covered '
+                 'or screened. Tyres and bottles are best stored upside down or covered, preferably under '
+                 'shelter.',
+                 '## What it means for people living in Brazil',
+                 'Inspect your house or flat, including the balcony and yard, just before you leave. If you '
+                 'are away for more than seven days, ask someone to check the property and remove any new '
+                 'collections of water. A mosquito can fly up to a kilometre a day, so a single neglected '
+                 'breeding site can affect an entire street.',
+                 'Water may also have collected after rain while you were away, so a quick check is useful '
+                 'when you get back. Fiocruz advises seeking medical care at the first signs of illness: '
+                 'fever, body aches or rashes.']}})
+IMG['brazil-dengue-holiday-travel-empty-homes-2027-forecast-december-2026'] = 'br-aedes-3012'
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-aedes-3012': {'ru': 'Комар Aedes aegypti, переносчик лихорадки денге (архивное фото)', 'en': 'Aedes aegypti mosquito, which transmits dengue (library photo)', 'page': 'https://commons.wikimedia.org/wiki/File:Aedes_Mosquito_(25589765250).jpg', 'artist': 'NIAID', 'lic': 'CC BY 2.0'}})
+ARTICLES.insert(0, {'slug': 'brazil-2027-public-holidays-official-calendar-mgi-december-2026',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-30',
+ 'sources': [['Ministério da Gestão e da Inovação em Serviços Públicos: Confira o calendário oficial de '
+              'feriados nacionais e pontos facultativos em 2027 (29 Dec 2026)',
+              'https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027'],
+             ['O Globo: Governo divulga calendário de feriados de 2027; veja lista completa (29 Dec 2026)',
+              'https://oglobo.globo.com/economia/noticia/2026/12/29/governo-divulga-calendario-de-feriados-de-2027-veja-lista-completa.ghtml']],
+ 'related': ['brazil-public-holidays-carnival-2026-2027',
+             'brazil-federal-police-registration-crnm-2026',
+             'brazil-first-trip-when-to-go-iguacu-amazon-beaches-2026',
+             'brazil-banks-for-foreigners-nubank-inter-c6-2026',
+             'brazil-transport-metro-uber-flights-driving-licence-2026'],
+ 'ru': {'title': 'Праздники в Бразилии в 2027 году: правительство опубликовало официальный календарь',
+        'desc': 'Праздники в Бразилии в 2027 году включают десять общенациональных дат. Семь из них выпадают '
+                'на будни, а три — на субботу.',
+        'keywords': 'праздники в Бразилии в 2027 году, календарь праздников Бразилии, карнавал 2027 '
+                    'Бразилия, ponto facultativo 2027, инаугурация 5 января',
+        'body': ['Праздники в Бразилии в 2027 году утверждены официально: 29 декабря 2026 года Министерство '
+                 'управления и инноваций в государственных услугах (MGI) опубликовало приказ № 10.334/2026. '
+                 'В календаре десять национальных праздников и десять дней, когда федеральные учреждения '
+                 'могут не работать (ponto facultativo).',
+                 '## Национальные праздники',
+                 'Первый праздник — пятница, 1 января. Затем следуют Страстная пятница 26 марта, День '
+                 'Тирадентиса 21 апреля (среда) и День труда 1 мая (суббота).',
+                 'Во второй половине года выходными станут 7 сентября, День независимости (вторник), и 12 '
+                 'октября, день Богоматери Апаресиды (вторник). В ноябре это 2 ноября, День поминовения '
+                 'усопших (вторник), 15 ноября, день провозглашения республики (понедельник), и 20 ноября, '
+                 'Национальный день Зумби и самосознания чернокожих (суббота). Рождество, 25 декабря, тоже '
+                 'выпадает на субботу.',
+                 'Таким образом, длинные выходные без дополнительных отгулов будут только вокруг 1 января, '
+                 '26 марта и 15 ноября.',
+                 '## Карнавал и другие необязательные выходные',
+                 '8 и 9 февраля, в понедельник и вторник карнавала, федеральным служащим объявлены '
+                 'факультативные выходные. В Пепельную среду, 10 февраля, они действуют до 14:00. На '
+                 'праздник Тела и Крови Христовых, 27 мая, и на следующий день, 28 мая, также приходятся '
+                 'факультативные выходные.',
+                 'Выходной ко Дню федерального служащего перенесён с 28 октября на понедельник, 1 ноября. В '
+                 'канун Рождества, 24 декабря, и в канун Нового года, 31 декабря, федеральные учреждения '
+                 'могут закончить работу в 13:00.',
+                 'Уже в начале января появятся местные исключения из-за инаугурации президента. 4 января '
+                 'факультативный выходной объявлен для федеральных административных подразделений на '
+                 'Эспланаде министерств в Бразилиа, а 5 января — для федеральных административных '
+                 'подразделений по всей столице.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Календарь обязателен для федеральных органов, но жизненно важные службы будут продолжать '
+                 'работать. Факультативный выходной не обязывает частные компании отпускать сотрудников: '
+                 'решает работодатель, если только местный закон не устанавливает на эту дату праздник. '
+                 'Например, в штате Рио-де-Жанейро вторник карнавала — региональный праздник.',
+                 'У штатов и городов есть и собственные праздничные дни, такие как 25 января, годовщина '
+                 'основания Сан-Паулу. Если вам нужно обратиться в федеральное ведомство, особенно в '
+                 'Бразилиа в начале января, проверьте расписание конкретного учреждения и оставьте запас '
+                 'времени до истечения срока подачи документов.']},
+ 'en': {'title': 'Brazil public holidays in 2027: government publishes official calendar',
+        'desc': "Brazil's public holidays in 2027 include ten national dates. Seven fall on weekdays and "
+                'three fall on a Saturday.',
+        'keywords': 'Brazil public holidays 2027, Brazil holiday calendar, Carnival 2027 Brazil, ponto '
+                    'facultativo 2027, inauguration 5 January',
+        'body': ["Brazil's public holidays for 2027 are now official: on 29 December 2026, the Ministry of "
+                 'Management and Innovation in Public Services (MGI) published Ordinance No. 10.334/2026. '
+                 'The calendar includes ten national holidays and ten optional days off for federal offices '
+                 '(ponto facultativo).',
+                 '## National holidays',
+                 'The first holiday is Friday, 1 January. It is followed by Good Friday on 26 March, '
+                 'Tiradentes Day on Wednesday, 21 April, and Labour Day on Saturday, 1 May.',
+                 'In the second half of the year, holidays fall on 7 September, Independence Day (Tuesday), '
+                 "and 12 October, Our Lady of Aparecida (Tuesday). November brings All Souls' Day on "
+                 'Tuesday, 2 November, Republic Proclamation Day on Monday, 15 November, and the National '
+                 'Day of Zumbi and Black Consciousness on Saturday, 20 November. Christmas Day, 25 December, '
+                 'also falls on a Saturday.',
+                 'As a result, only the holidays on 1 January, 26 March and 15 November create a long '
+                 'weekend without any additional time off.',
+                 '## Carnival and other optional days off',
+                 'Monday and Tuesday of Carnival, 8 and 9 February, are optional days off for federal '
+                 'employees. On Ash Wednesday, 10 February, the optional time off lasts until 14:00. Corpus '
+                 'Christi on 27 May and the following day, 28 May, are also optional days off.',
+                 "The day off for Federal Public Servants' Day has been moved from 28 October to Monday, 1 "
+                 "November. On Christmas Eve, 24 December, and New Year's Eve, 31 December, federal offices "
+                 'may stop work at 13:00.',
+                 'There will be local exceptions as early as the beginning of January because of the '
+                 'presidential inauguration. On 4 January, federal administrative units on the Esplanade of '
+                 'Ministries in Brasília have an optional day off. On 5 January, this applies to federal '
+                 'administrative units throughout the capital.',
+                 '## What it means for people living in Brazil',
+                 'The calendar is binding on federal bodies, but essential services will continue to '
+                 'operate. An optional day off does not oblige private companies to give employees the day '
+                 'off: the employer decides, unless local law makes the date a holiday. In the state of Rio '
+                 'de Janeiro, for example, Carnival Tuesday is a state holiday.',
+                 'States and cities also have their own holidays, such as 25 January, the anniversary of the '
+                 'founding of São Paulo. If you need to visit a federal office, particularly in Brasília in '
+                 "early January, check that office's schedule and allow extra time before any document "
+                 'submission deadline.']}})
+IMG['brazil-2027-public-holidays-official-calendar-mgi-december-2026'] = 'br-esplanada-3012'
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-esplanada-3012': {'ru': 'Эспланада министерств в Бразилиа (архивное фото)', 'en': 'Esplanade of Ministries in Brasília (library photo)', 'page': 'https://commons.wikimedia.org/wiki/File:Esplanada_dos_Minist%C3%A9rios_em_Bras%C3%ADlia.JPG', 'artist': 'Joehawkins', 'lic': 'CC BY-SA 4.0'}})
+ARTICLES.insert(0, {'slug': 'sao-paulo-metro-new-year-2027-special-hours-sao-silvestre',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-30',
+ 'sources': [['Agência SP: Metrô de SP terá operação especial no Réveillon com horário de funcionamento '
+              'estendido durante a madrugada (29 Dec 2026)',
+              'https://www.agenciasp.sp.gov.br/transporte-e-transito/metro-de-sp-tera-operacao-especial-no-reveillon-com-horario-de-funcionamento-estendido-durante-a-madrugada/'],
+             ['CNN Brasil: Metrô de São Paulo terá operação especial durante São Silvestre e Réveillon na '
+              'Avenida Paulista (Dec 2026)',
+              'https://www.cnnbrasil.com.br/nacional/sudeste/sp/metro-de-sao-paulo-tera-operacao-especial-durante-sao-silvestre-e-reveillon-na-avenida-paulista/']],
+ 'related': ['brazil-transport-metro-uber-flights-driving-licence-2026',
+             'sao-paulo-living-guide-neighbourhoods-2026',
+             'brazil-safety-scams-emergency-numbers-2026',
+             'brazil-public-holidays-carnival-2026-2027',
+             'brazil-reveillon-avenida-paulista-2026-2027-schedule-free-shows'],
+ 'ru': {'title': 'Метро Сан-Паулу в новогоднюю ночь: расписание на 31 декабря и 1 января',
+        'desc': 'Метро Сан-Паулу в новогоднюю ночь будет работать дольше обычного. 31 декабря все станции '
+                'откроются в 4:00, а Consolação и Trianon-Masp закроются раньше.',
+        'keywords': 'метро Сан-Паулу в новогоднюю ночь, метро Сан-Паулу 31 декабря 2026, Авенида Паулиста '
+                    'Новый год 2027, Сан-Силвестри, Brigadeiro Paraíso',
+        'body': ['Метро Сан-Паулу в новогоднюю ночь перейдёт на особое расписание. Служба метрополитена '
+                 'объявила о нём 29 декабря 2026 года: изменения коснутся 31 декабря и ночи на 1 января 2027 '
+                 'года, когда в городе пройдут забег Сан-Силвестри и праздничные мероприятия на Авениде '
+                 'Паулиста.',
+                 '## Утром откроют раньше, две станции закроют днём',
+                 'Из-за более раннего старта забега 31 декабря все станции откроются в 4:00 вместо обычных '
+                 '4:40. Поезда будут ходить с частотой рабочего дня. Ночью диспетчерский центр будет '
+                 'регулировать движение в зависимости от пассажиропотока, а при необходимости на линии '
+                 'выйдут резервные составы.',
+                 'На зелёной линии 2 две станции закроются досрочно. Consolação закроется в 10:00, а '
+                 'Trianon-Masp — в 15:00. Обе снова откроются в 4:40 1 января.',
+                 '## Как уехать после полуночи',
+                 'Станции Brigadeiro и Paraíso будут открыты всю ночь и на вход, и на выход. Метрополитен '
+                 'советует пользоваться ими тем, кто едет на Авениду Паулисту и возвращается оттуда домой.',
+                 'На остальных станциях входить и выходить можно будет до 2:00 1 января. С 2:00 до 4:40 они '
+                 'будут работать только на выход. В первый день нового года метро перейдёт на воскресное '
+                 'расписание. Линия 17-Золотая (Linha 17-Ouro) продолжит работу в своём обычном временном '
+                 'режиме.',
+                 '## Билеты и дополнительные сотрудники',
+                 'На станциях, особенно в самых загруженных местах, будет больше сотрудников, регулировщиков '
+                 'движения и охраны. Они будут помогать пассажирам и организовывать потоки на платформах.',
+                 'Чтобы не стоять в очереди, метрополитен рекомендует купить билет заранее. Разовый билет с '
+                 'QR-кодом продаётся в кассах, автоматах, приложении TOP, через WhatsApp и Google Wallet, а '
+                 'также у партнёров. На оборудованных турникетах можно оплатить проезд бесконтактной '
+                 'банковской картой, телефоном или умными часами.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Если вы встречаете Новый год на Авениде Паулиста, заранее постройте маршрут через '
+                 'Brigadeiro или Paraíso: Consolação и Trianon-Masp к вечеру уже будут закрыты. Подумайте и '
+                 'об обратной дороге. После 2:00 войти в метро, кроме этих двух станций, может не получиться '
+                 'до 4:40, поэтому домой лучше отправляться раньше или договориться о другом транспорте.',
+                 'Во время праздника следите за сумками и телефонами. Метрополитен также просит не бегать на '
+                 'станциях и сначала выпускать пассажиров из вагона. О происшествии можно сообщить по SMS на '
+                 'номер (11) 97333-2252 или через приложение Metrô Conecta. Справочная служба по номеру 0800 '
+                 '770 7722 работает ежедневно с 5:00 до полуночи.']},
+ 'en': {'title': "São Paulo metro on New Year's Eve: timetable for 31 December and 1 January",
+        'desc': "The São Paulo metro will run extended hours on New Year's Eve. All stations open at 4:00 on "
+                '31 December, while Consolação and Trianon-Masp close early.',
+        'keywords': "São Paulo metro New Year's Eve, São Paulo metro 31 December 2026, Avenida Paulista New "
+                    'Year 2027, São Silvestre, Brigadeiro Paraíso',
+        'body': ["The São Paulo metro will operate a special timetable on New Year's Eve. The metro operator "
+                 'announced the arrangements on 29 December 2026. They apply on 31 December and in the early '
+                 'hours of 1 January 2027, when the city hosts the São Silvestre race and celebrations on '
+                 'Avenida Paulista.',
+                 '## Earlier opening, and two stations closing during the day',
+                 'Because the race starts earlier, all stations will open at 4:00 on 31 December instead of '
+                 'the usual 4:40. Train frequency will be the same as on a working day. Overnight, the '
+                 'control centre will adjust services to passenger demand, with reserve trains available if '
+                 'needed.',
+                 'Two stations on Line 2-Green will close early. Consolação will close at 10:00 and '
+                 'Trianon-Masp at 15:00. Both will reopen at 4:40 on 1 January.',
+                 '## Getting home after midnight',
+                 'Brigadeiro and Paraíso will stay open all night for both boarding and leaving trains. The '
+                 'metro recommends these stations to people travelling to Avenida Paulista and returning '
+                 'home.',
+                 'Other stations will allow boarding and alighting until 2:00 on 1 January. From 2:00 to '
+                 '4:40, they will only allow passengers to leave trains. On the first day of the new year, '
+                 'the metro will switch to a Sunday timetable. Line 17-Gold will continue its usual '
+                 'transitional service.',
+                 '## Tickets and extra staff',
+                 'There will be more station, traffic and security staff, especially in the busiest places. '
+                 'They will guide passengers and manage crowds on platforms.',
+                 'To avoid queues, the metro recommends buying tickets in advance. Single QR code tickets '
+                 'are sold at ticket offices and machines, through the TOP app, WhatsApp and Google Wallet, '
+                 'and by authorised retailers. At enabled turnstiles, passengers can also pay by tapping a '
+                 'bank card, phone or smartwatch.',
+                 '## What it means for people living in Brazil',
+                 "If you are spending New Year's Eve on Avenida Paulista, plan your route via Brigadeiro or "
+                 'Paraíso, as Consolação and Trianon-Masp will already be closed by the evening. Think about '
+                 'the return journey too. After 2:00, you may not be able to board anywhere except those two '
+                 'stations until 4:40, so it is better to leave earlier or arrange another way home.',
+                 'Keep an eye on your bags and phone during the celebrations. The metro also asks passengers '
+                 'not to run in stations and to let people off the train before boarding. Incidents can be '
+                 'reported by text message to (11) 97333-2252 or through the Metrô Conecta app. The '
+                 'information line, 0800 770 7722, operates daily from 5:00 to midnight.']}})
+IMG['sao-paulo-metro-new-year-2027-special-hours-sao-silvestre'] = 'br-brigadeiro-3012'
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-brigadeiro-3012': {'ru': 'Вход на станцию метро Brigadeiro в Сан-Паулу (архивное фото, 2025)', 'en': 'Entrance to Brigadeiro metro station in São Paulo (library photo, 2025)', 'page': 'https://commons.wikimedia.org/wiki/File:Brigadeiro_metro_station_(Linha_2-Verde),_SP,_2025-11-18_(13).jpg', 'artist': 'Jcornelius', 'lic': 'CC BY-SA 4.0'}})
+ARTICLES.insert(0, {'slug': 'brazil-igp-m-2026-rent-index-6-73-percent-december',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-30',
+ 'sources': [['Agência Brasil: IGP-M desacelera para 0,43% em dezembro e fecha o ano em 6,73% (29 Dec 2026)',
+              'https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673'],
+             ['g1: IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir? (29 Dec 2026)',
+              'https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml']],
+ 'related': ['brazil-renting-apartment-fiador-seguro-fianca-caucao-2026',
+             'brazil-cost-of-living-rent-by-city-2026',
+             'brazil-supermarkets-feiras-food-prices-2026',
+             'sao-paulo-living-guide-neighbourhoods-2026',
+             'brazil-money-transfers-cards-cash-iof-2026'],
+ 'ru': {'title': 'Индекс аренды IGP-M в Бразилии вырос на 6,73% за 2026 год',
+        'desc': 'Индекс аренды IGP-M в Бразилии за 2026 год вырос на 6,73%, сообщил фонд FGV. В декабре рост '
+                'замедлился до 0,43%, а в 2025 году индекс снизился.',
+        'keywords': 'индекс аренды IGP-M в Бразилии, IGP-M 2026, повышение аренды Бразилия 2027, FGV декабрь '
+                    '2026, цены Бразилия',
+        'body': ['Индекс аренды IGP-M в Бразилии вырос на 6,73% за 2026 год. Такие данные 29 декабря '
+                 'опубликовал институт FGV IBRE, входящий в Fundação Getulio Vargas. В 2025 году этот '
+                 'показатель, наоборот, снизился на 1,05%. IGP-M используют для пересмотра арендной платы, '
+                 'поэтому его итоговое значение касается и жильцов, и владельцев квартир.',
+                 '## В декабре рост замедлился',
+                 'За декабрь индекс прибавил 0,43% после 1,24% в ноябре. По словам экономиста FGV IBRE Андре '
+                 'Браза, замедление в основном объясняется снижением цен на сырьё, прежде всего на свиней, '
+                 'сырое молоко и апельсины. Цены на сырые товары в составе индекса производителей '
+                 'уменьшились на 0,94%, хотя в ноябре выросли на 2,82%.',
+                 'При этом подешевело не всё. Цены на промежуточные товары, которые компании производят друг '
+                 'для друга, например электронные компоненты и автозапчасти, в декабре выросли на 1,77% '
+                 'против 0,85% месяцем ранее.',
+                 '## Потребительские цены ускорили рост',
+                 'IGP-M складывается из трёх показателей. Цены производителей (IPA), на которые приходится '
+                 '60%, в декабре выросли на 0,37%, а за год — на 7,23%. Именно они, по данным FGV, сильнее '
+                 'всего подталкивали общий индекс вверх в 2026 году.',
+                 'Потребительский индекс IPC, чей вес составляет 30%, в декабре увеличился на 0,74% после '
+                 '0,39% в ноябре. За год он вырос на 4,89%. Сильнее всего за год подорожали продукты питания '
+                 '(8,69%) и группа прочих расходов (8,47%). Жилищные расходы в декабре прибавили 1,31%.',
+                 'Третья составляющая, индекс стоимости строительства INCC с весом 10%, выросла на 0,22% за '
+                 'декабрь и на 6,78% за год. Строительный труд за год подорожал на 7,59%.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Повышение не будет автоматическим для всех арендаторов. Аренду обычно пересматривают раз в '
+                 'год по накопленному изменению за предыдущие 12 месяцев, и всё зависит от индекса и месяца, '
+                 'указанных в договоре. Как отмечает g1, многие договоры последних лет теперь привязаны к '
+                 'другому индексу — IPCA.',
+                 'Если в вашем договоре используется IGP-M за весь 2026 год, при аренде 2 000 реалов в месяц '
+                 'прибавка составит 134,60 реала, то есть новая плата будет 2 134,60 реала. Для договора с '
+                 'другим расчётным месяцем процент может отличаться. IGP-M применяется также в некоторых '
+                 'тарифах и договорах на услуги. Получив уведомление о повышении, сверьте индекс, расчётный '
+                 'период и саму сумму с текстом договора.']},
+ 'en': {'title': 'Brazil rent index IGP-M rose 6.73% in 2026',
+        'desc': "Brazil's rent index IGP-M rose 6.73% in 2026, according to FGV. Growth slowed to 0.43% in "
+                'December, while the index had fallen in 2025.',
+        'keywords': 'Brazil rent index IGP-M, IGP-M 2026, Brazil rent increase 2027, FGV December 2026, '
+                    'Brazil prices',
+        'body': ["Brazil's rent index IGP-M rose 6.73% in 2026, according to figures published on 29 "
+                 'December by FGV IBRE, part of the Fundação Getulio Vargas. In 2025, by contrast, the index '
+                 'fell by 1.05%. The IGP-M is used to adjust rents, so its full-year result matters to both '
+                 'tenants and property owners.',
+                 '## Growth slowed in December',
+                 'The index rose 0.43% in December, after 1.24% in November. André Braz, an economist at FGV '
+                 'IBRE, said the slowdown was mainly due to lower raw material prices, particularly for '
+                 'pigs, raw milk and oranges. Raw material prices within the producer index fell 0.94%, '
+                 'after rising 2.82% in November.',
+                 'Not everything became cheaper. Prices of intermediate goods, which companies produce for '
+                 'other companies, such as electronic components and car parts, rose 1.77% in December, '
+                 'compared with 0.85% a month earlier.',
+                 '## Consumer prices rose faster',
+                 'The IGP-M combines three indicators. Producer prices (IPA), which account for 60%, rose '
+                 '0.37% in December and 7.23% over the year. According to FGV, these were the main source of '
+                 'upward pressure on the overall index in 2026.',
+                 'The consumer index IPC, weighted at 30%, rose 0.74% in December after 0.39% in November. '
+                 'Over the year it increased by 4.89%. Food (8.69%) and miscellaneous expenses (8.47%) '
+                 'recorded the largest annual increases. Housing costs rose 1.31% in December.',
+                 'The third component, the construction cost index INCC, has a weight of 10%. It rose 0.22% '
+                 'in December and 6.78% over the year. Construction labour became 7.59% more expensive over '
+                 'the year.',
+                 '## What it means for people living in Brazil',
+                 'Not every tenant will automatically see an increase. Rents are usually adjusted once a '
+                 'year based on the cumulative change over the previous 12 months, and the result depends on '
+                 'the index and month specified in the contract. As g1 notes, many leases signed in recent '
+                 'years are now linked to a different index, the IPCA.',
+                 'If your contract uses the IGP-M for the whole of 2026, monthly rent of 2,000 reais would '
+                 'increase by 134.60 reais, to 2,134.60 reais. A contract with a different reference month '
+                 'may have a different percentage. The IGP-M is also used in some tariffs and service '
+                 'contracts. If you receive notice of an increase, check the index, the reference period and '
+                 'the amount against your contract.']}})
+IMG['brazil-igp-m-2026-rent-index-6-73-percent-december'] = 'br-sp-apartment-3012'
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-sp-apartment-3012': {'ru': 'Жилой дом в Сан-Паулу (архивное фото)', 'en': 'Apartment building in São Paulo (library photo)', 'page': 'https://commons.wikimedia.org/wiki/File:Modern_white_apartment_block_in_Sao_Paulo.jpg', 'artist': 'Wilfredo Rodríguez (Wilfredor)', 'lic': 'CC BY-SA 4.0'}})
+ARTICLES.insert(0, {'slug': 'brazil-federal-police-sismigra-extension-28-february-2027',
+ 'country': 'brazil',
+ 'type': 'news',
+ 'date': '2026-12-30',
+ 'sources': [['Diário Oficial da União: Portaria DPA/PF nº 48, de 21 de dezembro de 2026, Polícia Federal '
+              '(published 28 Dec 2026)',
+              'https://www.in.gov.br/en/web/dou/-/portaria-dpa/pf-n-48-de-21-de-dezembro-de-2026-752822434'],
+             ['MigraMundo: Processos afetados por indisponibilidade no Sismigra têm prazo prorrogado até 28 '
+              'de fevereiro de 2027 (29 Dec 2026)',
+              'https://migramundo.com/processos-afetados-por-indisponibilidade-no-sismigra-tem-prazo-prorrogado-ate-28-de-fevereiro-de-2027/']],
+ 'related': ['brazil-federal-police-registration-crnm-2026',
+             'brazil-digital-nomad-visa-guide-2026',
+             'brazil-work-visa-vitem-v-2026',
+             'brazil-permanent-residence-indefinite-term-2026',
+             'brazil-entry-rules-visa-free-by-citizenship-2026',
+             'brazil-pf-sismigra-gov-br-login-migration-appointments'],
+ 'ru': {'title': 'Продление сроков миграции в Бразилии до 28 февраля 2027 года: что решила Федеральная '
+                 'полиция',
+        'desc': 'Продление сроков миграции в Бразилии затрагивает процедуры, срок которых истёк с 1 октября '
+                'по 30 ноября 2026 года. Новый срок — 28 февраля 2027 года.',
+        'keywords': 'продление сроков миграции в Бразилии, SISMIGRA 28 февраля 2027, Федеральная полиция '
+                    'Бразилии, CRNM продление, регистрация временной визы',
+        'body': ['Продление сроков миграции в Бразилии до 28 февраля 2027 года объявила Федеральная полиция '
+                 '(Polícia Federal). Решение связано с перебоями в работе электронной системы SISMIGRA. '
+                 'Приказ DPA/PF № 48 датирован 21 декабря и опубликован 28 декабря 2026 года в '
+                 'дополнительном выпуске официального вестника Diário Oficial da União. С этой же даты он '
+                 'действует.',
+                 '## На какие процедуры распространяется новый срок',
+                 'Электронные формы Национальной системы регистрации мигрантов временно не работали по всей '
+                 'стране; их восстановили 30 ноября 2026 года. Продление касается получения, регистрации, '
+                 'продления и изменения вида разрешения на проживание, а также регистрации временной визы, '
+                 'если срок этих процедур истёк в период с 1 октября по 30 ноября 2026 года.',
+                 'Тем, кто урегулирует свой статус до новой даты, не грозит наказание за просроченную '
+                 'регистрацию или превышение срока пребывания в пределах предоставленной отсрочки. Отдельно '
+                 'доказывать, что человек пытался открыть форму во время сбоя, не нужно.',
+                 '## Если свободной записи у полиции не будет',
+                 'Защита от санкций сохраняется и в случае, когда заявитель заполнит электронную форму до 28 '
+                 'февраля 2027 года, но не сможет попасть на личный приём из-за отсутствия свободных мест '
+                 'или по другим причинам, зависящим от ведомства. Тогда нужно прийти в день, который '
+                 'назначит подразделение Федеральной полиции. Самим подразделениям предписано выделять '
+                 'столько мест для приёма, сколько требуется с учётом местного спроса.',
+                 '## Какие документы остаются действительными',
+                 'До 28 февраля 2027 года продлевается действие протоколов о приёме по вопросам легализации, '
+                 'карточек CRNM и временных документов DPRNM, если их срок истёк в октябре или ноябре, а '
+                 'обновить или заменить их помешал сбой SISMIGRA. Такие документы действуют и для въезда в '
+                 'страну при соблюдении остальных требований закона. Однако продление документа само по себе '
+                 'не означает выдачи нового разрешения на проживание.',
+                 'Тем, кто подпадает под решение и покинет Бразилию до 28 февраля 2027 года, не завершив '
+                 'оформление, не будут назначать предусмотренные приказом штрафы, если нарушение возникло '
+                 'из-за недоступности форм. Уже выписанные протоколы о нарушениях могут пересмотреть, в том '
+                 'числе по заявлению самого человека. На нарушения, совершённые до 1 октября 2026 года, эти '
+                 'меры не распространяются.',
+                 '## Что это значит для живущих в Бразилии',
+                 'Проверьте даты: исключение касается только процедур и документов, срок которых закончился '
+                 'в октябре или ноябре 2026 года. На процедуры со сроками в декабре или позднее этот приказ '
+                 'не распространяется.',
+                 'Не откладывайте заполнение формы на конец февраля. Сохраните подтверждение отправки: оно '
+                 'пригодится, если запись на личный приём дадут только на более позднюю дату. Если перед '
+                 'поездкой за границу вы планируете вернуться по просроченной карточке CRNM, убедитесь, что '
+                 'именно ваш документ подпадает под продление, и возьмите с собой копию приказа.']},
+ 'en': {'title': 'Brazil migration deadline extension to 28 February 2027: what the Federal Police decided',
+        'desc': "Brazil's migration deadline extension covers procedures whose deadlines expired between 1 "
+                'October and 30 November 2026. The new deadline is 28 February 2027.',
+        'keywords': 'Brazil migration deadline extension, SISMIGRA 28 February 2027, Brazilian Federal '
+                    'Police, CRNM extension, temporary visa registration',
+        'body': ["Brazil's Federal Police (Polícia Federal) has granted a migration deadline extension until "
+                 '28 February 2027 because of disruptions to the SISMIGRA online system. Ordinance DPA/PF '
+                 'No. 48 is dated 21 December and was published on 28 December 2026 in an extra edition of '
+                 'the official gazette, Diário Oficial da União. It took effect on the day of publication.',
+                 '## Which procedures the new deadline covers',
+                 'The electronic forms of the National Migration Registration System were temporarily '
+                 'unavailable nationwide and were restored on 30 November 2026. The extension applies to '
+                 'obtaining, registering, renewing or changing a residence permit, and to registering a '
+                 'temporary visa, where the deadline expired between 1 October and 30 November 2026.',
+                 'People who regularise their status by the new date will not be penalised for late '
+                 'registration or for the overstay covered by the extension. Applicants do not have to prove '
+                 'individually that they tried to access the forms during the outage.',
+                 '## If no police appointment is available',
+                 'Applicants are also protected from penalties if they complete the electronic form by 28 '
+                 'February 2027 but cannot attend in person before then because no appointments are '
+                 'available or for other reasons attributable to the authorities. They must then attend on '
+                 'the date provided by the Federal Police unit. Police units have been instructed to make '
+                 'enough appointments available to meet local demand.',
+                 '## Which documents remain valid',
+                 'The validity of attendance records for immigration procedures, CRNM cards and provisional '
+                 'DPRNM documents is extended to 28 February 2027, provided they expired in October or '
+                 'November and the SISMIGRA outage prevented their renewal or replacement. These documents '
+                 'are also valid for entering the country, subject to other legal requirements. Extending a '
+                 'document does not, in itself, grant a new residence permit or change the legal basis of '
+                 'residence.',
+                 'People covered by the decision who leave Brazil by 28 February 2027 without completing the '
+                 'process will not face the penalties specified in the ordinance where the violation '
+                 'resulted from the unavailability of the forms. Citations already issued can be reviewed, '
+                 "including at the person's request. The measures do not cover violations committed before 1 "
+                 'October 2026.',
+                 '## What it means for people living in Brazil',
+                 'Check your dates: the exception applies only to procedures and documents whose deadlines '
+                 'or validity ended in October or November 2026. This ordinance does not cover procedures '
+                 'with deadlines in December or later.',
+                 'Do not leave completing the form until the end of February. Keep proof that you submitted '
+                 'it, in case your in-person appointment is only available on a later date. If you are '
+                 'travelling abroad and intend to return using an expired CRNM card, make sure your document '
+                 'is covered by the extension and carry a copy of the ordinance.']}})
+IMG['brazil-federal-police-sismigra-extension-28-february-2027'] = 'br-pf-porto-alegre-3012'
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-pf-porto-alegre-3012': {'ru': 'Здание Федеральной полиции в Порту-Алегри (архивное фото)', 'en': 'Federal Police building in Porto Alegre (library photo)', 'page': 'https://commons.wikimedia.org/wiki/File:Pol%C3%ADcia_Federal_em_Porto_Alegre.JPG', 'artist': 'Paulo rsmenezes', 'lic': 'CC BY-SA 3.0 br'}})

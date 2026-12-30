@@ -2,6 +2,11 @@
 import json, os
 CREDITS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "credits.json"), encoding="utf-8"))
 ALT = {
+ 'br-pf-porto-alegre-3012': ('Здание Федеральной полиции в Порту-Алегри (архивное фото)', 'Federal Police building in Porto Alegre (library photo)'),
+ 'br-sp-apartment-3012': ('Жилой дом в Сан-Паулу (архивное фото)', 'Apartment building in São Paulo (library photo)'),
+ 'br-brigadeiro-3012': ('Вход на станцию метро Brigadeiro в Сан-Паулу (архивное фото, 2025)', 'Entrance to Brigadeiro metro station in São Paulo (library photo, 2025)'),
+ 'br-esplanada-3012': ('Эспланада министерств в Бразилиа (архивное фото)', 'Esplanade of Ministries in Brasília (library photo)'),
+ 'br-aedes-3012': ('Комар Aedes aegypti, переносчик лихорадки денге (архивное фото)', 'Aedes aegypti mosquito, which transmits dengue (library photo)'),
  'br-br381-2912m': ('Федеральная трасса BR-381 на границе штатов Сан-Паулу и Минас-Жерайс (архивное фото)', 'Federal highway BR-381 at the border of São Paulo and Minas Gerais (library photo)'),
  'am-yerevan-cascade-view-2912m': ('Вид на Ереван с Каскада (архивное фото, 2019)', 'View of Yerevan from the Cascade (library photo, 2019)'),
  'ge-pet-tbilisi-2912m': ('Собаки с микрочипами в Тбилиси (архивное фото)', 'Microchipped dogs in Tbilisi (library photo)'),
@@ -219,3 +224,8 @@ def thumb(key, l, B, link):
     return f'<a class="thumb" href="{link}" tabindex="-1"><img src="{img_url(key,600,B)}" srcset="{img_url(key,600,B)} 600w, {img_url(key,1200,B)} 1200w" sizes="(max-width:600px) 100vw, 300px" width="1600" height="900" alt="{B.E(alt)}" loading="lazy" decoding="async"></a>'
 
 ART_IMG['brazil-federal-highway-christmas-deaths-66-killed-946-injured-prf-december-2026'] = 'br-br381-2912m'
+ART_IMG['brazil-dengue-holiday-travel-empty-homes-2027-forecast-december-2026'] = 'br-aedes-3012'
+ART_IMG['brazil-2027-public-holidays-official-calendar-mgi-december-2026'] = 'br-esplanada-3012'
+ART_IMG['sao-paulo-metro-new-year-2027-special-hours-sao-silvestre'] = 'br-brigadeiro-3012'
+ART_IMG['brazil-igp-m-2026-rent-index-6-73-percent-december'] = 'br-sp-apartment-3012'
+ART_IMG['brazil-federal-police-sismigra-extension-28-february-2027'] = 'br-pf-porto-alegre-3012'
