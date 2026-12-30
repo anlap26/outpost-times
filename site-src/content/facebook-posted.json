@@ -374,6 +374,12 @@
       "post_id": "122102231643579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-yerevan-gyumri-road-multi-car-crash-agarak-29-december-2026/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111015913579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-yerevan-power-outages-ena-limit-high-power-appliances-december-2026/": {
       "at": "2026-12-15T05:26:39Z",
       "bucket": "news",
@@ -3146,7 +3152,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
