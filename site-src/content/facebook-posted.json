@@ -2186,6 +2186,12 @@
       "post_id": "122109158679579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-water-safety-83-drownings-el-nino-kayaking-lifejackets-december-2026/": {
+      "at": "2026-12-30T03:45:16Z",
+      "bucket": "news",
+      "post_id": "122111011575579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-west-melton-fire-16-homes-destroyed-evacuees-return-stages-december-2026/": {
       "at": "2026-12-26T04:04:34Z",
       "bucket": "news",
@@ -3134,7 +3140,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
