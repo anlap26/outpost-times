@@ -1082,6 +1082,12 @@
       "post_id": "122103205923579274",
       "status": "sent"
     },
+    "/ru/brazil/sao-paulo-metro-new-year-2027-special-hours-sao-silvestre/": {
+      "at": "2026-12-30T03:17:26Z",
+      "bucket": "news",
+      "post_id": "122111007651579274",
+      "status": "sent"
+    },
     "/ru/cambodia/cambodia-air-cambodia-vladivostok-phnom-penh-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -3110,7 +3116,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 4
+      "news": 5
     }
   }
 }
