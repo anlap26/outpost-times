@@ -1406,6 +1406,12 @@
       "post_id": "122110404453579274",
       "status": "sent"
     },
+    "/ru/georgia/batumi-atv-accident-israeli-tourist-killed-december-2026/": {
+      "at": "2026-12-30T04:00:29Z",
+      "bucket": "news",
+      "post_id": "122111016867579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-abkhazia-war-missing-13-remains-returned-families-december-2026/": {
       "at": "2026-12-23T03:49:57Z",
       "bucket": "news",
@@ -3158,7 +3164,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
