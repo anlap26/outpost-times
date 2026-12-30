@@ -2810,6 +2810,12 @@
       "post_id": "122110970427579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-embassies-visa-moscow-how-to-apply-2026/": {
+      "at": "2026-12-30T02:09:57Z",
+      "bucket": "backlog",
+      "post_id": "122110992675579274",
+      "status": "sent"
+    },
     "/ru/tanzania/tanzania-international-passengers-down-spring-2026-december-report/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3078,7 +3084,7 @@
       "news": 26
     },
     "2026-12-30": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
