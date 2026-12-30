@@ -1310,6 +1310,12 @@
       "post_id": "122098008969579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-northern-winds-forecast-until-2-january-2027/": {
+      "at": "2026-12-30T04:16:45Z",
+      "bucket": "news",
+      "post_id": "122111018193579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-pharmacies-prescriptions-24-hour-delivery-2026/": {
       "at": "2026-12-17T17:49:43Z",
       "bucket": "new",
@@ -3182,7 +3188,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 16
+      "news": 17
     }
   }
 }
