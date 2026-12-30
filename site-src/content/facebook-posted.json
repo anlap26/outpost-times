@@ -656,6 +656,12 @@
       "post_id": "122110090167579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-igp-m-2026-rent-index-6-73-percent-december/": {
+      "at": "2026-12-30T03:17:26Z",
+      "bucket": "news",
+      "post_id": "122111007219579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-inmet-storm-alert-monday-two-cyclones-december-2026/": {
       "at": "2026-12-07T05:40:46Z",
       "bucket": "news",
@@ -3104,7 +3110,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
