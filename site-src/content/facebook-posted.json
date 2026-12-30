@@ -1934,6 +1934,12 @@
       "post_id": "122110706235579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-doc-paid-parking-2-6-million-castle-hill-fees-december-2026/": {
+      "at": "2026-12-30T03:45:16Z",
+      "bucket": "news",
+      "post_id": "122111010807579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-el-nino-summer-record-low-rainfall-drought-risk-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -3122,7 +3128,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
