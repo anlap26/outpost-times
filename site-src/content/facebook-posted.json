@@ -2948,6 +2948,12 @@
       "post_id": "122098291113579274",
       "status": "sent"
     },
+    "/ru/tanzania/tanzania-zanzibar-pharmacies-supermarkets-markets-2026/": {
+      "at": "2026-12-30T06:22:29Z",
+      "bucket": "backlog",
+      "post_id": "122111039757579274",
+      "status": "sent"
+    },
     "/ru/uruguay/uruguay-2027-public-holidays-calendar-long-weekends/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3204,7 +3210,7 @@
       "news": 26
     },
     "2026-12-30": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 20
     }
