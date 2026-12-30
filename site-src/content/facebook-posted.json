@@ -2318,6 +2318,12 @@
       "post_id": "122111018655579274",
       "status": "sent"
     },
+    "/ru/serbia/belgrade-shops-opening-hours-new-year-christmas-2027/": {
+      "at": "2026-12-30T04:16:45Z",
+      "bucket": "news",
+      "post_id": "122111019063579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-alta-banka-deposit-payout-80-percent-bitola-auction-december-2026/": {
       "at": "2026-12-07T06:49:35Z",
       "bucket": "news",
@@ -3194,7 +3200,7 @@
     "2026-12-30": {
       "backlog": 2,
       "new": 0,
-      "news": 18
+      "news": 19
     }
   }
 }
