@@ -2516,6 +2516,12 @@
       "post_id": "122109787569579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-bird-flu-four-outbreaks-poultry-meat-eggs-safe-veterinary-inspection-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111352201579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-black-ice-red-alert-302-accidents-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3343,7 +3349,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
