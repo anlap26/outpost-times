@@ -2174,6 +2174,12 @@
       "post_id": "122110399425579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-new-years-eve-fireworks-wellington-christchurch-wind-rain-forecast-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111351337579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-northland-bay-of-islands-visitor-spending-down-20-percent-december-2026/": {
       "at": "2026-12-19T03:39:32Z",
       "bucket": "news",
@@ -3331,7 +3337,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
