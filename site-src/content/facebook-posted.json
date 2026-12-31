@@ -134,6 +134,12 @@
       "post_id": "122095400385579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-arca-2-percent-cashback-extended-2027-apple-pay-discussions-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111345067579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-arzni-crash-18-injured-frost-minus-11-yerevan-december-2026/": {
       "at": "2026-12-07T06:49:35Z",
       "bucket": "news",
@@ -3258,7 +3264,8 @@
     },
     "2026-12-31": {
       "backlog": 2,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
