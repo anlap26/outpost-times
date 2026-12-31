@@ -1436,6 +1436,12 @@
       "post_id": "122099367573579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-vehicle-checks-breath-tests-main-highways-new-year-holiday-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111348595579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-villa-navidena-historic-centre-road-closures-parking-december-2026/": {
       "at": "2026-12-07T07:00:23Z",
       "bucket": "news",
@@ -3301,7 +3307,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
