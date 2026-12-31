@@ -170,6 +170,12 @@
       "post_id": "122100131535579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-citizenship-fees-fivefold-increase-residency-requirement-ethnic-armenians-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111345373579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-closed-roads-lars-black-ice-snow-weekend-december-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -3265,7 +3271,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
