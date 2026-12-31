@@ -1982,6 +1982,12 @@
       "post_id": "122109477909579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-acc-new-year-eve-day-50000-injury-claims-100-million-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111350947579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-active-investor-plus-visa-sanctions-risk-test-build-to-rent/": {
       "at": "2026-12-07T06:27:09Z",
       "bucket": "news",
@@ -3325,7 +3331,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
