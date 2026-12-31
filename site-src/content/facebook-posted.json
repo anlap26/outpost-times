@@ -3200,6 +3200,12 @@
       "post_id": "122099032677579274",
       "status": "sent"
     },
+    "/ru/world/total-solar-eclipse-2-august-2027-where-to-watch-spain-morocco-egypt/": {
+      "at": "2026-12-31T07:12:25Z",
+      "bucket": "backlog",
+      "post_id": "122111361693579274",
+      "status": "sent"
+    },
     "/ru/world/uk-man-denies-spying-foreign-office-iran-december-2026/": {
       "at": "2026-12-09T15:00:17Z",
       "bucket": "news",
@@ -3359,7 +3365,7 @@
       "news": 20
     },
     "2026-12-31": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0,
       "news": 17
     }
