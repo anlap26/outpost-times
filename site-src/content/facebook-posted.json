@@ -1334,6 +1334,12 @@
       "post_id": "122096120319579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-land-borders-el-amatillo-la-hachadura-tourist-flow-new-year-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111348151579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-los-chorros-park-rock-fall-injured-visitors-christmas-december-2026/": {
       "at": "2026-12-26T03:50:58Z",
       "bucket": "news",
@@ -3295,7 +3301,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
