@@ -122,6 +122,12 @@
       "post_id": "122111405919579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-cost-of-living-buenos-aires-2026/": {
+      "at": "2026-12-31T15:40:56Z",
+      "bucket": "backlog",
+      "post_id": "122111477925579274",
+      "status": "sent"
+    },
     "/ru/argentina/argentina-ley-27831-private-property-law-evictions-expropriation-rural-land-foreigners-december-2026/": {
       "at": "2026-12-14T16:43:12Z",
       "bucket": "news",
@@ -3377,7 +3383,7 @@
       "news": 20
     },
     "2026-12-31": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0,
       "news": 17
     }
