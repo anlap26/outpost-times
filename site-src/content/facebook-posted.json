@@ -2228,6 +2228,12 @@
       "post_id": "122110094961579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-police-vetting-portal-offline-cyber-attack-christmas-eve-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111351925579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-private-fireworks-ban-expanded-canterbury-total-fire-ban-29-december-2026/": {
       "at": "2026-12-29T03:46:55Z",
       "bucket": "news",
@@ -3337,7 +3343,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
