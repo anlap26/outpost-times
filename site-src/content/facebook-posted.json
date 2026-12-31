@@ -2588,6 +2588,12 @@
       "post_id": "122096119263579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-janaf-nis-five-year-oil-transport-contract-2027-2031-ofac-licence-january-2027/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111352621579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-kragujevac-boy-15-seriously-injured-fall-private-clinic-construction-site-december-2026/": {
       "at": "2026-12-29T04:15:37Z",
       "bucket": "news",
@@ -3349,7 +3355,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 15
+      "news": 16
     }
   }
 }
