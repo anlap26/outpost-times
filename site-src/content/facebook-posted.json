@@ -722,6 +722,12 @@
       "post_id": "122108503173579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-lci-lca-cri-cra-5-percent-income-tax-from-1-january-2027/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111346243579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-lula-cabinet-kassab-cities-fatima-bezerra-women-december-2026/": {
       "at": "2026-12-27T03:32:46Z",
       "bucket": "news",
@@ -3277,7 +3283,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 3
+      "news": 4
     }
   }
 }
