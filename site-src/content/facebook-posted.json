@@ -3032,6 +3032,12 @@
       "post_id": "122111293077579274",
       "status": "sent"
     },
+    "/ru/world/ees-etias-2027-what-changes-for-travellers/": {
+      "at": "2026-12-31T01:59:56Z",
+      "bucket": "backlog",
+      "post_id": "122111310303579274",
+      "status": "sent"
+    },
     "/ru/world/el-nino-strongest-since-1950-wmo-december-2026/": {
       "at": "2026-12-08T08:26:49Z",
       "bucket": "backlog",
@@ -3251,7 +3257,7 @@
       "news": 20
     },
     "2026-12-31": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
