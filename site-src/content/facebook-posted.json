@@ -1118,6 +1118,12 @@
       "post_id": "122102880087579274",
       "status": "sent"
     },
+    "/ru/brazil/rio-de-janeiro-heat-10000-medical-attendances-national-sus-force-december-2026/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111347485579274",
+      "status": "sent"
+    },
     "/ru/brazil/rio-de-janeiro-living-guide-neighbourhoods-2026/": {
       "at": "2026-12-15T12:25:29Z",
       "bucket": "backlog",
@@ -3289,7 +3295,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
