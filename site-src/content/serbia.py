@@ -726,3 +726,11 @@ ARTICLES.insert(0, _RS30_1)
 IMG[_RS30_1['slug']] = 'rs-melenci-3012'
 IMG[_RS30_2['slug']] = 'rs-belgrade-nursery-3012'
 IMG[_RS30_3['slug']] = 'rs-belgrade-market-3012'
+
+from ._dec31_rs import SERBIA_1 as _RS31_1, SERBIA_2 as _RS31_2, SERBIA_3 as _RS31_3
+ARTICLES.insert(0, _RS31_3)
+ARTICLES.insert(0, _RS31_2)
+ARTICLES.insert(0, _RS31_1)
+IMG[_RS31_1['slug']] = 'rs-knez'
+IMG[_RS31_2['slug']] = 'rs-nbs'
+IMG[_RS31_3['slug']] = 'rs-kalenic'

@@ -726,3 +726,11 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-winter-road-3012': {'ru':
                        'page': 'https://commons.wikimedia.org/wiki/File:Airport_building_%26_view_of_Ararat_%28Zvartnots%29_June_2023.jpg',
                        'artist': 'Benoît Prieur',
                        'lic': 'CC0'}})
+
+from ._dec31_am import ARMENIA_1 as _AM31_1, ARMENIA_2 as _AM31_2, ARMENIA_3 as _AM31_3
+ARTICLES.insert(0, _AM31_3)
+ARTICLES.insert(0, _AM31_2)
+ARTICLES.insert(0, _AM31_1)
+IMG[_AM31_1['slug']] = 'am-parliament'
+IMG[_AM31_2['slug']] = 'am-central-bank'
+IMG[_AM31_3['slug']] = 'am-winter-road'

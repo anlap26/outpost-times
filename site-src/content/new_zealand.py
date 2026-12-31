@@ -744,3 +744,7 @@ IMG['new-zealand-renti-data-breach-15558-users-rent-payments-december-2026'] = '
 from ._dec30_nz import NZ30 as _NZ30, NZ30_IMG as _NZ30_IMG
 ARTICLES[0:0] = _NZ30
 IMG.update(_NZ30_IMG)
+
+from ._dec31_nz import NZ31 as _NZ31, NZ31_IMG as _NZ31_IMG
+ARTICLES[0:0] = _NZ31
+IMG.update(_NZ31_IMG)

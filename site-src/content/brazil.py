@@ -1504,3 +1504,10 @@ ARTICLES.insert(0, {'slug': 'brazil-federal-police-sismigra-extension-28-februar
                  'is covered by the extension and carry a copy of the ordinance.']}})
 IMG['brazil-federal-police-sismigra-extension-28-february-2027'] = 'br-pf-porto-alegre-3012'
 globals().setdefault('PHOTO_CAPTIONS', {}).update({'br-pf-porto-alegre-3012': {'ru': 'Здание Федеральной полиции в Порту-Алегри (архивное фото)', 'en': 'Federal Police building in Porto Alegre (library photo)', 'page': 'https://commons.wikimedia.org/wiki/File:Pol%C3%ADcia_Federal_em_Porto_Alegre.JPG', 'artist': 'Paulo rsmenezes', 'lic': 'CC BY-SA 3.0 br'}})
+
+from ._dec31_br import BRAZIL as _BR31
+for _a in reversed(_BR31):
+    ARTICLES.insert(0, _a)
+IMG[_BR31[0]['slug']] = 'br-banknote-20'
+IMG[_BR31[1]['slug']] = 'br-br381-2912m'
+IMG[_BR31[2]['slug']] = 'br-rio'

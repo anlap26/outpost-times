@@ -624,3 +624,11 @@ globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-batumi-atv-3012': {'ru': 
                           'page': 'https://commons.wikimedia.org/wiki/File:Pediatric_emergency_room_at_Iashvili_Children%27s_Hospital_in_Tbilisi%2C_Georgia.jpg',
                           'artist': 'AIHA, USAID',
                           'lic': 'Public domain'}})
+
+from ._dec31_ge import GEORGIA_1 as _GE31_1, GEORGIA_2 as _GE31_2, GEORGIA_3 as _GE31_3
+ARTICLES.insert(0, _GE31_3)
+ARTICLES.insert(0, _GE31_2)
+ARTICLES.insert(0, _GE31_1)
+IMG[_GE31_1['slug']] = 'ge-gas-stove'
+IMG[_GE31_2['slug']] = 'ge-gudauri-227-2912'
+IMG[_GE31_3['slug']] = 'ge-newyear-village'
