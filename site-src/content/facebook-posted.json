@@ -1718,6 +1718,12 @@
       "post_id": "122110709853579274",
       "status": "sent"
     },
+    "/ru/georgia/tbilisi-new-year-gala-concert-freedom-square-returns-public-format-2027/": {
+      "at": "2026-12-31T05:51:31Z",
+      "bucket": "news",
+      "post_id": "122111350485579274",
+      "status": "sent"
+    },
     "/ru/georgia/tbilisi-new-year-village-christmas-tree-december-2026/": {
       "at": "2026-12-14T07:32:52Z",
       "bucket": "news",
@@ -3319,7 +3325,7 @@
     "2026-12-31": {
       "backlog": 2,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
