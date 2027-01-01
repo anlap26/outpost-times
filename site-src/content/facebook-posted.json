@@ -182,6 +182,12 @@
       "post_id": "122111717763579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-sim-card-esim-mobile-internet-2026/": {
+      "at": "2027-01-01T16:46:25Z",
+      "bucket": "backlog",
+      "post_id": "122111782683579274",
+      "status": "sent"
+    },
     "/ru/argentina/buenos-aires-bus-subte-fares-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3640,7 +3646,7 @@
       "news": 17
     },
     "2027-01-01": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 13,
       "news": 22
     }
