@@ -2744,6 +2744,12 @@
       "post_id": "122095426335579274",
       "status": "sent"
     },
+    "/ru/serbia/serbia-highway-toll-prices-2027-belgrade-novi-sad-january/": {
+      "at": "2027-01-01T03:55:37Z",
+      "bucket": "news",
+      "post_id": "122111632851579274",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-holiday-traffic-weekend-peak-borders-hungary-croatia-queues-snow-ice-fog-december-2026/": {
       "at": "2026-12-26T03:50:58Z",
       "bucket": "news",
@@ -3540,7 +3546,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 20
+      "news": 21
     }
   }
 }
