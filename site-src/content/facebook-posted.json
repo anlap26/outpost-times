@@ -1418,6 +1418,12 @@
       "post_id": "122102725335579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-holiday-emergency-deaths-125-fires-increase-december-2026/": {
+      "at": "2027-01-01T03:55:37Z",
+      "bucket": "news",
+      "post_id": "122111631357579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-house-fires-up-70-percent-fireworks-christmas-safety-plan-fin-de-ano-2026/": {
       "at": "2026-12-25T03:53:37Z",
       "bucket": "news",
@@ -3516,7 +3522,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 16
+      "news": 17
     }
   }
 }
