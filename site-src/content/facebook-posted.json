@@ -2144,6 +2144,12 @@
       "post_id": "122111010807579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-economy-2027-jobs-inflation-interest-rates-forecast-january-2027/": {
+      "at": "2027-01-01T03:36:43Z",
+      "bucket": "news",
+      "post_id": "122111628807579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-el-nino-summer-record-low-rainfall-drought-risk-december-2026/": {
       "at": "2026-12-18T03:35:43Z",
       "bucket": "news",
@@ -3456,7 +3462,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 6
+      "news": 7
     }
   }
 }
