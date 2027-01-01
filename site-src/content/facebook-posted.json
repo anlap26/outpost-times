@@ -344,6 +344,12 @@
       "post_id": "122107236657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-power-outages-december-2026-snow-new-year-yerevan/": {
+      "at": "2027-01-01T03:55:37Z",
+      "bucket": "news",
+      "post_id": "122111630499579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-public-service-number-mandatory-january-1-2027-population-register-ombudsman/": {
       "at": "2026-12-27T04:04:16Z",
       "bucket": "news",
@@ -3504,7 +3510,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 14
+      "news": 15
     }
   }
 }
