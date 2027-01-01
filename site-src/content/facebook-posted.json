@@ -1484,6 +1484,12 @@
       "post_id": "122099365491579274",
       "status": "sent"
     },
+    "/ru/el-salvador/el-salvador-propane-gas-prices-january-2027-unchanged/": {
+      "at": "2027-01-01T03:55:37Z",
+      "bucket": "news",
+      "post_id": "122111631939579274",
+      "status": "sent"
+    },
     "/ru/el-salvador/el-salvador-remittances-9289-million-january-november-2026-central-reserve-bank/": {
       "at": "2026-12-28T03:56:13Z",
       "bucket": "news",
@@ -3522,7 +3528,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 17
+      "news": 18
     }
   }
 }
