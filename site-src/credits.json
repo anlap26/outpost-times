@@ -3438,5 +3438,29 @@
   "artist": "rugbyxm",
   "page": "https://commons.wikimedia.org/wiki/File:Apartment_Buildings_in_Tbilisi.jpg",
   "query": "Tbilisi apartment buildings"
+ },
+ "am-gyumri-winter-0101": {
+  "file": "Winter alley in Gyumri 2.jpg",
+  "lic": "CC0",
+  "lic_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Maximden",
+  "page": "https://commons.wikimedia.org/wiki/File:Winter_alley_in_Gyumri_2.jpg",
+  "query": "Gyumri winter"
+ },
+ "am-syunik-power-0101": {
+  "file": "2014 Prowincja Sjunik, Krajobraz widziany z drogi M2 pomiędzy Goris a Szaki (04).jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Marcin Konsek",
+  "page": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik%2C_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_%2804%29.jpg",
+  "query": "Electricity pylons in Armenia"
+ },
+ "am-yerevan-taxi-0101": {
+  "file": "Taksio Yandex Go en Erevano.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "RG72",
+  "page": "https://commons.wikimedia.org/wiki/File:Taksio_Yandex_Go_en_Erevano.jpg",
+  "query": "Taxis in Yerevan"
  }
 }

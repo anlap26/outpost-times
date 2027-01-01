@@ -734,3 +734,31 @@ ARTICLES.insert(0, _AM31_1)
 IMG[_AM31_1['slug']] = 'am-parliament'
 IMG[_AM31_2['slug']] = 'am-central-bank'
 IMG[_AM31_3['slug']] = 'am-winter-road'
+
+# 1 January 2027 daily news
+from ._jan01_2027_am import ARMENIA_1 as _JARMENIA_1, ARMENIA_2 as _JARMENIA_2, ARMENIA_3 as _JARMENIA_3
+ARTICLES.insert(0, _JARMENIA_3)
+ARTICLES.insert(0, _JARMENIA_2)
+ARTICLES.insert(0, _JARMENIA_1)
+IMG[_JARMENIA_1['slug']] = 'am-syunik-power-0101'
+IMG[_JARMENIA_2['slug']] = 'am-yerevan-taxi-0101'
+IMG[_JARMENIA_3['slug']] = 'am-gyumri-winter-0101'
+
+# Photo captions and Wikimedia Commons links, 1 Jan 2027
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'am-syunik-power-0101': {'ru': 'Ландшафт у дороги M2 между Горисом и Шаки в Сюнике, Армения '
+                                '(архивное фото, 2014)',
+                          'en': 'Landscape by the M2 road between Goris and Shaki in Syunik, '
+                                'Armenia (archive photo, 2014)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik%2C_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_%2804%29.jpg',
+                          'artist': 'Marcin Konsek',
+                          'lic': 'CC BY-SA 4.0'},
+ 'am-yerevan-taxi-0101': {'ru': 'Такси в Ереване (архивное фото)',
+                          'en': 'A taxi in Yerevan (archive photo)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:Taksio_Yandex_Go_en_Erevano.jpg',
+                          'artist': 'RG72',
+                          'lic': 'CC BY-SA 4.0'},
+ 'am-gyumri-winter-0101': {'ru': 'Заснеженная аллея среди деревьев в Гюмри (архивное фото)',
+                           'en': 'A snow-covered alley between trees in Gyumri (archive photo)',
+                           'page': 'https://commons.wikimedia.org/wiki/File:Winter_alley_in_Gyumri_2.jpg',
+                           'artist': 'Maximden',
+                           'lic': 'CC0'}})

@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "5d491af7ee967125"
+"h": "35fabb12ba2093cd"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -24,8 +24,20 @@
 "h": "1bb852e3e066b6bd"
 },
 "/en/armenia/": {
-"d": "2026-12-31",
-"h": "125cfd022f0e1aa1"
+"d": "2027-01-01",
+"h": "776c3fa266bd4d12"
+},
+"/en/armenia/armenia-autogas-lpg-price-increase-310-drams-december-2026/": {
+"d": "2027-01-01",
+"h": "257b7f3faf4c7faf"
+},
+"/en/armenia/armenia-power-outages-december-2026-snow-new-year-yerevan/": {
+"d": "2027-01-01",
+"h": "6566d8fd3162fda3"
+},
+"/en/armenia/armenia-weather-january-2027-colder-than-usual-frost-forecast/": {
+"d": "2027-01-01",
+"h": "19aca8a0f3d40482"
 },
 "/en/belize/": {
 "d": "2026-12-06",
@@ -193,7 +205,7 @@
 },
 "/ru/": {
 "d": "2027-01-01",
-"h": "ed8066e638e2d5c9"
+"h": "2621f80652bef309"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -212,8 +224,20 @@
 "h": "93425284957c4811"
 },
 "/ru/armenia/": {
-"d": "2026-12-31",
-"h": "7cfd2a472c37408b"
+"d": "2027-01-01",
+"h": "5e80c916cca0b726"
+},
+"/ru/armenia/armenia-autogas-lpg-price-increase-310-drams-december-2026/": {
+"d": "2027-01-01",
+"h": "2f328f2c5ecbb02e"
+},
+"/ru/armenia/armenia-power-outages-december-2026-snow-new-year-yerevan/": {
+"d": "2027-01-01",
+"h": "558ddbad0e867750"
+},
+"/ru/armenia/armenia-weather-january-2027-colder-than-usual-frost-forecast/": {
+"d": "2027-01-01",
+"h": "99d3f5d58357ca08"
 },
 "/ru/belize/": {
 "d": "2026-12-06",
