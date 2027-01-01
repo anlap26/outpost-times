@@ -219,6 +219,11 @@
       "message_id": "8",
       "status": "sent"
     },
+    "/ru/brazil/brazil-inss-retirement-rules-1-january-2027-age-points/": {
+      "at": "2027-01-01T03:24:02Z",
+      "message_id": "82",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-investor-visa-property-business-2026/": {
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
