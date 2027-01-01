@@ -560,6 +560,12 @@
       "post_id": "122095338765579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-biometrics-social-benefits-waiver-extended-30-june-2027-migrants/": {
+      "at": "2027-01-01T03:24:14Z",
+      "bucket": "news",
+      "post_id": "122111626731579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-campo-de-marte-commercial-flights-azul-angra-dos-reis-december-2026/": {
       "at": "2026-12-28T03:24:23Z",
       "bucket": "news",
@@ -3419,7 +3425,8 @@
     },
     "2027-01-01": {
       "backlog": 3,
-      "new": 0
+      "new": 0,
+      "news": 1
     }
   }
 }
