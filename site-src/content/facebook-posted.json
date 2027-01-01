@@ -194,6 +194,12 @@
       "post_id": "122096115849579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-autogas-lpg-price-increase-310-drams-december-2026/": {
+      "at": "2027-01-01T03:55:37Z",
+      "bucket": "news",
+      "post_id": "122111630313579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-average-salary-348019-drams-registered-jobs-record-november-2026/": {
       "at": "2026-12-26T03:50:58Z",
       "bucket": "news",
@@ -3498,7 +3504,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 13
+      "news": 14
     }
   }
 }
