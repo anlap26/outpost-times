@@ -1,11 +1,11 @@
 {
 "/": {
-"d": "2026-12-14",
-"h": "b89e43793850616b"
+"d": "2027-01-01",
+"h": "51ec912e3adda067"
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "f8132ef4b49dc65c"
+"h": "472fd8d43e1533b8"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -119,6 +119,34 @@
 "d": "2027-01-01",
 "h": "8f860ebd9ebaddc1"
 },
+"/en/japan/": {
+"d": "2027-01-01",
+"h": "39f9abe12e1d91ac"
+},
+"/en/japan/cost-of-living-tokyo-vs-osaka-2027/": {
+"d": "2027-01-01",
+"h": "233f7ccf736fa31c"
+},
+"/en/japan/japan-bank-account-sim-my-number-2027/": {
+"d": "2027-01-01",
+"h": "ac7a23bac9d36709"
+},
+"/en/japan/japan-residence-card-first-14-days-checklist-2027/": {
+"d": "2027-01-01",
+"h": "f38ef0065babb81f"
+},
+"/en/japan/japan-visa-for-russians-and-cis-2027/": {
+"d": "2027-01-01",
+"h": "ff5cbc2bf035f9d3"
+},
+"/en/japan/japan-work-visa-engineer-ssw-hsp-2027/": {
+"d": "2027-01-01",
+"h": "a377bf30ce178af7"
+},
+"/en/japan/renting-apartment-japan-foreigner-2027/": {
+"d": "2027-01-01",
+"h": "c7469c75df983d2b"
+},
 "/en/kenya/": {
 "d": "2026-12-10",
 "h": "7221f2f2f3899af3"
@@ -227,9 +255,13 @@
 "d": "2026-12-27",
 "h": "07b6db0194df9ddd"
 },
+"/ja/russian-lessons/": {
+"d": "2027-01-01",
+"h": "22fcd5740004f3cb"
+},
 "/ru/": {
 "d": "2027-01-01",
-"h": "0242dbb7950f2552"
+"h": "9ce847abab2f5957"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -342,6 +374,34 @@
 "/ru/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
 "d": "2027-01-01",
 "h": "3930be9671d5667a"
+},
+"/ru/japan/": {
+"d": "2027-01-01",
+"h": "f3a1732a4fa0d8d0"
+},
+"/ru/japan/cost-of-living-tokyo-vs-osaka-2027/": {
+"d": "2027-01-01",
+"h": "1d6dbe67b5e4a3cb"
+},
+"/ru/japan/japan-bank-account-sim-my-number-2027/": {
+"d": "2027-01-01",
+"h": "18ba98d46a7257fa"
+},
+"/ru/japan/japan-residence-card-first-14-days-checklist-2027/": {
+"d": "2027-01-01",
+"h": "03b45d3dbd85a4f9"
+},
+"/ru/japan/japan-visa-for-russians-and-cis-2027/": {
+"d": "2027-01-01",
+"h": "41fde3c7bd8bc904"
+},
+"/ru/japan/japan-work-visa-engineer-ssw-hsp-2027/": {
+"d": "2027-01-01",
+"h": "81c97f279d98e585"
+},
+"/ru/japan/renting-apartment-japan-foreigner-2027/": {
+"d": "2027-01-01",
+"h": "231f38971d630a2b"
 },
 "/ru/kenya/": {
 "d": "2026-12-10",

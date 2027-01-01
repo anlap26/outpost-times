@@ -43,6 +43,7 @@ SECTION_SPEC = {
     "cambodia": ("cambodia", []),
     "malaysia": ("malaysia", []),
     "laos": ("laos", []),
+    "japan": (None, ["guides_jp_a", "guides_jp_b"]),
 }
 SECTION_NEWS, SECTION_GROUPS = [], {"brazil": guides_br_c.BR_GROUPS}
 for _c, (_news, _gm) in SECTION_SPEC.items():
@@ -960,8 +961,14 @@ def build_country(slug, l):
         if rest: parts.append(f"<h3>{'Другое' if l == 'ru' else 'More'}</h3><div class=\"grid\">{''.join(card(a,l) for a in rest)}</div>")
         guides_html = f"<h2>{t['guides']}</h2>" + "".join(parts)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
+    ja_box = ""
+    if slug == "japan":
+        if l == "ru":
+            ja_box = f'<div class="notice" style="margin:18px 0;padding:14px 16px;border:1px solid var(--b);border-radius:10px;background:#fff8f6"><strong>🇷🇺🇯🇵 Для японцев, изучающих русский язык:</strong> открыт интерактивный тренажёр кириллицы и 30 базовых фраз с озвучкой + запись на бесплатный пробный онлайн-урок русского языка — <a href="{href("/ja/russian-lessons/")}" hreflang="ja">日本語ページを開く (/ja/russian-lessons/)</a>.</div>'
+        else:
+            ja_box = f'<div class="notice" style="margin:18px 0;padding:14px 16px;border:1px solid var(--b);border-radius:10px;background:#fff8f6"><strong>🇷🇺🇯🇵 For Japanese learners of Russian:</strong> interactive Cyrillic &amp; 30-phrase audio trainer plus free trial online Russian lesson sign-up — <a href="{href("/ja/russian-lessons/")}" hreflang="ja">Open Japanese page (/ja/russian-lessons/)</a>.</div>'
     body = f"""<div class="crumbs"><a href="{href(f'/{l}/')}">{t['home']}</a> › {E(c[l])}</div><h1>{c['flag']} {E(title)}</h1><p class="lead">{E(c['intro_'+l])}</p>{regions.region_link(sys.modules[__name__], slug, l)}{hub_fig}
-{dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
+{ja_box}{dir_html}{chat_block(slug, l)}{qa_html}{guides_html}{news_html}"""
     ld = [org_ld(l), crumbs_ld(crumbs), {"@type": "CollectionPage", "name": title, "url": url(path), "inLanguage": l,
           "dateModified": latest_date(arts),
           "about": {"@type": "Country", "name": c["en"]}, "isPartOf": {"@id": url(f"/{l}/#website")},
@@ -1267,6 +1274,9 @@ def sitemaps(paths):
                 en_p = p if l == "en" else p.replace(f"/{l}/", "/en/", 1)
                 return (f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(p)}"/><xhtml:link rel="alternate" hreflang="{o}" href="{url(p.replace(f"/{l}/", f"/{o}/", 1))}"/>'
                         f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(en_p)}"/>')
+        if p.startswith("/ja/"):
+            return (f'<xhtml:link rel="alternate" hreflang="ja" href="{url(p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(p)}"/>')
         return ""
     body = "".join(f"<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod>{alt(p)}</url>" for p, lm in paths)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{body}</urlset>')
@@ -1456,6 +1466,8 @@ def main():
         for l in LANGS:
             cas = [a for a in ARTS if a["country"] == s_]
             write_rss(f"/{l}/{s_}/rss.xml", f"{brand(l)}: {COUNTRIES[s_][l]}", url(f"/{l}/{s_}/"), url(f"/{l}/{s_}/rss.xml"), COUNTRIES[s_]["intro_" + l], l, rss_items(cas, l))
+    import ja_russian_lessons
+    paths += ja_russian_lessons.build(sys.modules[__name__])
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
     root_pages()
@@ -1473,7 +1485,7 @@ def main():
     write('/sitemap-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in af) + '</urlset>')
     sec = [x for x in SECTIONS if x in COUNTRIES]
     for s_ in sec:
-        cp = [(p, lm) for p, lm in paths if f'/{s_}/' in p]
+        cp = [(p, lm) for p, lm in paths if f'/{s_}/' in p or (s_ == 'japan' and p.startswith('/ja/'))]
         write(f'/sitemap-{s_}.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in cp) + '</urlset>')
     rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\n" + "".join(f"Sitemap: {url(f'/sitemap-{s_}.xml')}\n" for s_ in sec)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)
