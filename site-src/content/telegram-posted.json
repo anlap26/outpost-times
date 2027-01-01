@@ -312,6 +312,11 @@
       "message_id": "14",
       "status": "sent"
     },
+    "/ru/brazil/brazil-petrol-ethanol-tax-relief-extended-31-january-2027-decree/": {
+      "at": "2027-01-01T03:24:02Z",
+      "message_id": "83",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-pf-sismigra-gov-br-login-migration-appointments/": {
       "at": "2026-12-06T10:41:21Z",
       "status": "skipped-old"
