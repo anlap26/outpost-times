@@ -170,6 +170,12 @@
       "post_id": "122111622669579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-residence-permit-types-rentista-nomad-2026/": {
+      "at": "2027-01-01T08:16:58Z",
+      "bucket": "backlog",
+      "post_id": "122111679069579274",
+      "status": "sent"
+    },
     "/ru/argentina/buenos-aires-bus-subte-fares-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3628,7 +3634,7 @@
       "news": 17
     },
     "2027-01-01": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 13,
       "news": 22
     }
