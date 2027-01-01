@@ -2366,6 +2366,12 @@
       "post_id": "122105923785579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-road-deaths-2026-311-first-increase-speeding-january-2027/": {
+      "at": "2027-01-01T03:36:43Z",
+      "bucket": "news",
+      "post_id": "122111629473579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-second-bank-account-reserve-bank-cyber-attacks-december-2026/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -3474,7 +3480,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 9
+      "news": 10
     }
   }
 }
