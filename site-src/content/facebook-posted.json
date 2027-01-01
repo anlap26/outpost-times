@@ -158,6 +158,12 @@
       "post_id": "122098200321579274",
       "status": "sent"
     },
+    "/ru/argentina/argentina-public-holidays-2027/": {
+      "at": "2027-01-01T00:33:18Z",
+      "bucket": "backlog",
+      "post_id": "122111596551579274",
+      "status": "sent"
+    },
     "/ru/argentina/buenos-aires-bus-subte-fares-december-2026/": {
       "at": "2026-12-06T06:47:18Z",
       "bucket": "news",
@@ -3406,7 +3412,7 @@
       "news": 17
     },
     "2027-01-01": {
-      "backlog": 1,
+      "backlog": 2,
       "new": 0
     }
   }
