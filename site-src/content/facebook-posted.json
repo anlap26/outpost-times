@@ -2018,6 +2018,12 @@
       "post_id": "122109841179579274",
       "status": "sent"
     },
+    "/ru/new-zealand/auckland-airport-collection-point-data-breach-9400-customers-january-2027/": {
+      "at": "2027-01-01T03:36:43Z",
+      "bucket": "news",
+      "post_id": "122111628363579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/auckland-airport-security-incident-air-nz-flight-cancelled-diverted-flights-december-2026/": {
       "at": "2026-12-27T03:54:52Z",
       "bucket": "news",
@@ -3450,7 +3456,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 5
+      "news": 6
     }
   }
 }
