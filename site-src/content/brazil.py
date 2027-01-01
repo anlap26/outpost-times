@@ -1511,3 +1511,9 @@ for _a in reversed(_BR31):
 IMG[_BR31[0]['slug']] = 'br-banknote-20'
 IMG[_BR31[1]['slug']] = 'br-br381-2912m'
 IMG[_BR31[2]['slug']] = 'br-rio'
+
+from ._jan01_2027_br import BRAZIL as _BR0101
+for _a in reversed(_BR0101):
+    ARTICLES.insert(0, _a)
+IMG.update({'brazil-petrol-ethanol-tax-relief-extended-31-january-2027-decree': 'br-fuel-station-teresina', 'brazil-biometrics-social-benefits-waiver-extended-30-june-2027-migrants': 'br-passport', 'brazil-inss-retirement-rules-1-january-2027-age-points': 'br-inss-sao-miguel-0101', 'brazil-porto-alegre-emergency-storm-water-power-southern-rain-december-2026': 'br-porto-alegre-gasometro-0101', 'brazil-dollar-ends-2026-at-5-73-reais-up-4-39-percent': 'br-saopaulo'})
+ALT.update({'br-porto-alegre-gasometro-0101': ('Узина-ду-Газометру в Порту-Алегри (архивное фото)', 'Usina do Gasômetro in Porto Alegre (library photo)'), 'br-inss-sao-miguel-0101': ('Отделение службы социального обеспечения в Сан-Мигеле, штат Риу-Гранди-ду-Норти (архивное фото)', 'Social security office in São Miguel, Rio Grande do Norte (library photo)')})

@@ -4,8 +4,8 @@
 "h": "b89e43793850616b"
 },
 "/en/": {
-"d": "2026-12-31",
-"h": "d467d26a56a563b5"
+"d": "2027-01-01",
+"h": "2833a9dc4c15bd54"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -27,37 +27,33 @@
 "d": "2026-12-31",
 "h": "125cfd022f0e1aa1"
 },
-"/en/armenia/armenia-arca-2-percent-cashback-extended-2027-apple-pay-discussions-december-2026/": {
-"d": "2026-12-31",
-"h": "96692083b0aed5df"
-},
-"/en/armenia/armenia-citizenship-fees-fivefold-increase-residency-requirement-ethnic-armenians-december-2026/": {
-"d": "2026-12-31",
-"h": "10933f6133cab932"
-},
-"/en/armenia/armenia-snowfall-roads-closed-trailer-trucks-vardenyats-pass-dilijan-31-december-2026/": {
-"d": "2026-12-31",
-"h": "694f0ffc577ab97e"
-},
 "/en/belize/": {
 "d": "2026-12-06",
 "h": "22978081f1e20168"
 },
 "/en/brazil/": {
-"d": "2026-12-31",
-"h": "e5d2a447decfb097"
+"d": "2027-01-01",
+"h": "37f24265367147da"
 },
-"/en/brazil/brazil-lci-lca-cri-cra-5-percent-income-tax-from-1-january-2027/": {
-"d": "2026-12-31",
-"h": "b17011cc9e1db013"
+"/en/brazil/brazil-biometrics-social-benefits-waiver-extended-30-june-2027-migrants/": {
+"d": "2027-01-01",
+"h": "f39532b884db2ac7"
 },
-"/en/brazil/brazil-prf-new-year-operation-federal-highways-31-december-3-january-2027/": {
-"d": "2026-12-31",
-"h": "c3c0b786d1560045"
+"/en/brazil/brazil-dollar-ends-2026-at-5-73-reais-up-4-39-percent/": {
+"d": "2027-01-01",
+"h": "6f5ab5fd1d590ef2"
 },
-"/en/brazil/rio-de-janeiro-heat-10000-medical-attendances-national-sus-force-december-2026/": {
-"d": "2026-12-31",
-"h": "2bb8c4cfb9d8aec4"
+"/en/brazil/brazil-inss-retirement-rules-1-january-2027-age-points/": {
+"d": "2027-01-01",
+"h": "39e4d16741792587"
+},
+"/en/brazil/brazil-petrol-ethanol-tax-relief-extended-31-january-2027-decree/": {
+"d": "2027-01-01",
+"h": "374c3512d9a2a825"
+},
+"/en/brazil/brazil-porto-alegre-emergency-storm-water-power-southern-rain-december-2026/": {
+"d": "2027-01-01",
+"h": "049a6ed485e44958"
 },
 "/en/cambodia/": {
 "d": "2026-12-10",
@@ -83,29 +79,9 @@
 "d": "2026-12-31",
 "h": "f705dccc062e53b7"
 },
-"/en/el-salvador/el-salvador-land-borders-el-amatillo-la-hachadura-tourist-flow-new-year-december-2026/": {
-"d": "2026-12-31",
-"h": "c53a79e6c3d4c5a6"
-},
-"/en/el-salvador/el-salvador-vehicle-checks-breath-tests-main-highways-new-year-holiday-december-2026/": {
-"d": "2026-12-31",
-"h": "c943ee8823b6a102"
-},
 "/en/georgia/": {
 "d": "2026-12-31",
 "h": "372e35dcc557bc90"
-},
-"/en/georgia/georgia-january-2027-gas-water-bills-two-tariffs-december-january/": {
-"d": "2026-12-31",
-"h": "ea7d18dc07707a6f"
-},
-"/en/georgia/georgia-new-year-weather-wet-snow-31-december-dry-week-january-2027/": {
-"d": "2026-12-31",
-"h": "70324899749d4ab0"
-},
-"/en/georgia/tbilisi-new-year-gala-concert-freedom-square-returns-public-format-2027/": {
-"d": "2026-12-31",
-"h": "7156e0c193bff6c0"
 },
 "/en/kenya/": {
 "d": "2026-12-10",
@@ -116,8 +92,8 @@
 "h": "5add999d4b00d79e"
 },
 "/en/latin-america/": {
-"d": "2026-12-31",
-"h": "5327f953b6875321"
+"d": "2027-01-01",
+"h": "7dd37e9f1d240822"
 },
 "/en/madagascar/": {
 "d": "2026-12-10",
@@ -135,18 +111,6 @@
 "d": "2026-12-31",
 "h": "7a7cefc05cf49cc2"
 },
-"/en/new-zealand/new-zealand-acc-new-year-eve-day-50000-injury-claims-100-million-december-2026/": {
-"d": "2026-12-31",
-"h": "aaff014ea3299832"
-},
-"/en/new-zealand/new-zealand-new-years-eve-fireworks-wellington-christchurch-wind-rain-forecast-december-2026/": {
-"d": "2026-12-31",
-"h": "19a3e00f7a29bd33"
-},
-"/en/new-zealand/new-zealand-police-vetting-portal-offline-cyber-attack-christmas-eve-december-2026/": {
-"d": "2026-12-31",
-"h": "a2ebf6f75f06a056"
-},
 "/en/paraguay/": {
 "d": "2026-12-14",
 "h": "9efa6489edd8ebef"
@@ -158,18 +122,6 @@
 "/en/serbia/": {
 "d": "2026-12-31",
 "h": "2e274f9d3c1c2740"
-},
-"/en/serbia/serbia-bird-flu-four-outbreaks-poultry-meat-eggs-safe-veterinary-inspection-december-2026/": {
-"d": "2026-12-31",
-"h": "3afd73aa8d8bce56"
-},
-"/en/serbia/serbia-janaf-nis-five-year-oil-transport-contract-2027-2031-ofac-licence-january-2027/": {
-"d": "2026-12-31",
-"h": "32448c80c7d9ac5d"
-},
-"/en/serbia/serbia-new-year-weather-warm-31-december-rain-new-year-night-snow-january-2027/": {
-"d": "2026-12-31",
-"h": "7445fba7f0a32a0d"
 },
 "/en/south-africa/": {
 "d": "2026-12-14",
@@ -208,8 +160,8 @@
 "h": "07b6db0194df9ddd"
 },
 "/ru/": {
-"d": "2026-12-31",
-"h": "22028e372b31f001"
+"d": "2027-01-01",
+"h": "6fdacb0586acf567"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -231,37 +183,33 @@
 "d": "2026-12-31",
 "h": "7cfd2a472c37408b"
 },
-"/ru/armenia/armenia-arca-2-percent-cashback-extended-2027-apple-pay-discussions-december-2026/": {
-"d": "2026-12-31",
-"h": "f23486c7151408d6"
-},
-"/ru/armenia/armenia-citizenship-fees-fivefold-increase-residency-requirement-ethnic-armenians-december-2026/": {
-"d": "2026-12-31",
-"h": "922056646d0fb001"
-},
-"/ru/armenia/armenia-snowfall-roads-closed-trailer-trucks-vardenyats-pass-dilijan-31-december-2026/": {
-"d": "2026-12-31",
-"h": "16b0268b51ed2eb9"
-},
 "/ru/belize/": {
 "d": "2026-12-06",
 "h": "a3f066786421dd25"
 },
 "/ru/brazil/": {
-"d": "2026-12-31",
-"h": "57b9ac6f8cede081"
+"d": "2027-01-01",
+"h": "0fd76807be750936"
 },
-"/ru/brazil/brazil-lci-lca-cri-cra-5-percent-income-tax-from-1-january-2027/": {
-"d": "2026-12-31",
-"h": "c1feb6277e7c5a94"
+"/ru/brazil/brazil-biometrics-social-benefits-waiver-extended-30-june-2027-migrants/": {
+"d": "2027-01-01",
+"h": "9aa051993ab13031"
 },
-"/ru/brazil/brazil-prf-new-year-operation-federal-highways-31-december-3-january-2027/": {
-"d": "2026-12-31",
-"h": "0b038fcd3bbc6200"
+"/ru/brazil/brazil-dollar-ends-2026-at-5-73-reais-up-4-39-percent/": {
+"d": "2027-01-01",
+"h": "6e51cfab453f84af"
 },
-"/ru/brazil/rio-de-janeiro-heat-10000-medical-attendances-national-sus-force-december-2026/": {
-"d": "2026-12-31",
-"h": "2a282e0167b3904b"
+"/ru/brazil/brazil-inss-retirement-rules-1-january-2027-age-points/": {
+"d": "2027-01-01",
+"h": "592a30dabc04ac25"
+},
+"/ru/brazil/brazil-petrol-ethanol-tax-relief-extended-31-january-2027-decree/": {
+"d": "2027-01-01",
+"h": "5dd906ed0c136400"
+},
+"/ru/brazil/brazil-porto-alegre-emergency-storm-water-power-southern-rain-december-2026/": {
+"d": "2027-01-01",
+"h": "54494471c3543eb2"
 },
 "/ru/cambodia/": {
 "d": "2026-12-10",
@@ -287,29 +235,9 @@
 "d": "2026-12-31",
 "h": "b27220345c8cdb44"
 },
-"/ru/el-salvador/el-salvador-land-borders-el-amatillo-la-hachadura-tourist-flow-new-year-december-2026/": {
-"d": "2026-12-31",
-"h": "704c96d3f00edb7e"
-},
-"/ru/el-salvador/el-salvador-vehicle-checks-breath-tests-main-highways-new-year-holiday-december-2026/": {
-"d": "2026-12-31",
-"h": "80cce23a82b62ba3"
-},
 "/ru/georgia/": {
 "d": "2026-12-31",
 "h": "8b7c25aceeb17e36"
-},
-"/ru/georgia/georgia-january-2027-gas-water-bills-two-tariffs-december-january/": {
-"d": "2026-12-31",
-"h": "778f2317b31d7b3c"
-},
-"/ru/georgia/georgia-new-year-weather-wet-snow-31-december-dry-week-january-2027/": {
-"d": "2026-12-31",
-"h": "b96f77fe631592b8"
-},
-"/ru/georgia/tbilisi-new-year-gala-concert-freedom-square-returns-public-format-2027/": {
-"d": "2026-12-31",
-"h": "1aafb2239678fe3d"
 },
 "/ru/kenya/": {
 "d": "2026-12-10",
@@ -320,8 +248,8 @@
 "h": "85800815d937fe30"
 },
 "/ru/latin-america/": {
-"d": "2026-12-31",
-"h": "c51f134dcd7da5c3"
+"d": "2027-01-01",
+"h": "bfecea7fc86fd6e5"
 },
 "/ru/madagascar/": {
 "d": "2026-12-10",
@@ -339,18 +267,6 @@
 "d": "2026-12-31",
 "h": "1525bc860930b2f9"
 },
-"/ru/new-zealand/new-zealand-acc-new-year-eve-day-50000-injury-claims-100-million-december-2026/": {
-"d": "2026-12-31",
-"h": "0e98a9d28c79da5b"
-},
-"/ru/new-zealand/new-zealand-new-years-eve-fireworks-wellington-christchurch-wind-rain-forecast-december-2026/": {
-"d": "2026-12-31",
-"h": "4ac12e7a59a7ffb9"
-},
-"/ru/new-zealand/new-zealand-police-vetting-portal-offline-cyber-attack-christmas-eve-december-2026/": {
-"d": "2026-12-31",
-"h": "62b12ae8e7574d88"
-},
 "/ru/paraguay/": {
 "d": "2026-12-14",
 "h": "2dc5be3f8b558715"
@@ -362,18 +278,6 @@
 "/ru/serbia/": {
 "d": "2026-12-31",
 "h": "b8c5992fb3387ce9"
-},
-"/ru/serbia/serbia-bird-flu-four-outbreaks-poultry-meat-eggs-safe-veterinary-inspection-december-2026/": {
-"d": "2026-12-31",
-"h": "5c79145f0d61ca30"
-},
-"/ru/serbia/serbia-janaf-nis-five-year-oil-transport-contract-2027-2031-ofac-licence-january-2027/": {
-"d": "2026-12-31",
-"h": "188c3a8fbee83581"
-},
-"/ru/serbia/serbia-new-year-weather-warm-31-december-rain-new-year-night-snow-january-2027/": {
-"d": "2026-12-31",
-"h": "0917407a98895d31"
 },
 "/ru/south-africa/": {
 "d": "2026-12-14",
