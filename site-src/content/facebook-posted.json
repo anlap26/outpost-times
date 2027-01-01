@@ -674,6 +674,12 @@
       "post_id": "122095406235579274",
       "status": "sent"
     },
+    "/ru/brazil/brazil-dollar-ends-2026-at-5-73-reais-up-4-39-percent/": {
+      "at": "2027-01-01T03:24:14Z",
+      "bucket": "news",
+      "post_id": "122111627073579274",
+      "status": "sent"
+    },
     "/ru/brazil/brazil-dollar-real-5-78-fed-hike-fiscal-pec-chamber/": {
       "at": "2026-12-11T05:37:01Z",
       "bucket": "news",
@@ -3426,7 +3432,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 1
+      "news": 2
     }
   }
 }
