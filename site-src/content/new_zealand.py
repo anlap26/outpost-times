@@ -748,3 +748,7 @@ IMG.update(_NZ30_IMG)
 from ._dec31_nz import NZ31 as _NZ31, NZ31_IMG as _NZ31_IMG
 ARTICLES[0:0] = _NZ31
 IMG.update(_NZ31_IMG)
+
+from ._jan01_nz import JAN01 as _JAN01, JAN01_IMG as _JAN01_IMG
+ARTICLES[0:0] = _JAN01
+IMG.update(_JAN01_IMG)
