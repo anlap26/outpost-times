@@ -1898,6 +1898,12 @@
       "post_id": "122111674053579274",
       "status": "sent"
     },
+    "/ru/india/moving-from-india-to-russia-2027/": {
+      "at": "2027-01-01T08:16:58Z",
+      "bucket": "new",
+      "post_id": "122111674371579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3569,7 +3575,7 @@
     },
     "2027-01-01": {
       "backlog": 3,
-      "new": 3,
+      "new": 4,
       "news": 22
     }
   }
