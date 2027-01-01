@@ -2162,6 +2162,12 @@
       "post_id": "122096109057579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-electric-bike-scooter-rules-300-watts-police-january-2027/": {
+      "at": "2027-01-01T03:36:43Z",
+      "bucket": "news",
+      "post_id": "122111628945579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-fmg-insurer-cyber-attack-13000-files-ncsc-warning-december-2026/": {
       "at": "2026-12-23T03:39:39Z",
       "bucket": "news",
@@ -3462,7 +3468,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 7
+      "news": 8
     }
   }
 }
