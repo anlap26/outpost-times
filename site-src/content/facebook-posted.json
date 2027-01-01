@@ -1922,6 +1922,12 @@
       "post_id": "122111675517579274",
       "status": "sent"
     },
+    "/ru/japan/cost-of-living-tokyo-vs-osaka-2027/": {
+      "at": "2027-01-01T08:16:58Z",
+      "bucket": "new",
+      "post_id": "122111675991579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3593,7 +3599,7 @@
     },
     "2027-01-01": {
       "backlog": 3,
-      "new": 7,
+      "new": 8,
       "news": 22
     }
   }
