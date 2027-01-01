@@ -1533,6 +1533,11 @@
       "at": "2026-12-06T09:00:00Z",
       "status": "skipped-old"
     },
+    "/ru/serbia/serbia-highway-toll-prices-2027-belgrade-novi-sad-january/": {
+      "at": "2027-01-01T03:53:26Z",
+      "message_id": "52",
+      "status": "sent"
+    },
     "/ru/serbia/serbia-holiday-traffic-weekend-peak-borders-hungary-croatia-queues-snow-ice-fog-december-2026/": {
       "at": "2026-12-26T03:48:36Z",
       "message_id": "35",
