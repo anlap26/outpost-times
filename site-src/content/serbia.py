@@ -734,3 +734,30 @@ ARTICLES.insert(0, _RS31_1)
 IMG[_RS31_1['slug']] = 'rs-knez'
 IMG[_RS31_2['slug']] = 'rs-nbs'
 IMG[_RS31_3['slug']] = 'rs-kalenic'
+
+# 1 January 2027 daily news
+from ._jan01_2027_rs import SERBIA_1 as _JSERBIA_1, SERBIA_2 as _JSERBIA_2, SERBIA_3 as _JSERBIA_3
+ARTICLES.insert(0, _JSERBIA_3)
+ARTICLES.insert(0, _JSERBIA_2)
+ARTICLES.insert(0, _JSERBIA_1)
+IMG[_JSERBIA_1['slug']] = 'rs-baric-street-0101'
+IMG[_JSERBIA_2['slug']] = 'rs-market-0101'
+IMG[_JSERBIA_3['slug']] = 'rs-toll-belgrade-0101'
+
+# Photo captions and Wikimedia Commons links, 1 Jan 2027
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'rs-baric-street-0101': {'ru': 'Улица в посёлке Барич, Сербия (архивное фото)',
+                          'en': 'A street in Barič, Serbia (archive photo)',
+                          'page': 'https://commons.wikimedia.org/wiki/File:Bari%C4%8D%2C_Ulica%2C_01.jpg',
+                          'artist': 'Dungodung',
+                          'lic': 'CC BY-SA 3.0'},
+ 'rs-market-0101': {'ru': 'Фруктово-овощной рынок в Белграде (архивное фото)',
+                    'en': 'A fruit and vegetable market in Belgrade (archive photo)',
+                    'page': 'https://commons.wikimedia.org/wiki/File:Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg',
+                    'artist': 'Jorge Franganillo',
+                    'lic': 'CC BY 4.0'},
+ 'rs-toll-belgrade-0101': {'ru': 'Пункт взимания платы за проезд по автомагистрали у Белграда '
+                                 '(архивное фото)',
+                           'en': 'A motorway toll plaza near Belgrade (archive photo)',
+                           'page': 'https://commons.wikimedia.org/wiki/File:Naplatna_stanica_Beograd.jpg',
+                           'artist': 'Lan G.',
+                           'lic': 'CC BY-SA 4.0'}})

@@ -3462,5 +3462,29 @@
   "artist": "RG72",
   "page": "https://commons.wikimedia.org/wiki/File:Taksio_Yandex_Go_en_Erevano.jpg",
   "query": "Taxis in Yerevan"
+ },
+ "rs-toll-belgrade-0101": {
+  "file": "Naplatna stanica Beograd.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lan G.",
+  "page": "https://commons.wikimedia.org/wiki/File:Naplatna_stanica_Beograd.jpg",
+  "query": "Toll plazas in Serbia"
+ },
+ "rs-baric-street-0101": {
+  "file": "Barič, Ulica, 01.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dungodung",
+  "page": "https://commons.wikimedia.org/wiki/File:Bari%C4%8D%2C_Ulica%2C_01.jpg",
+  "query": "Barič (Obrenovac)"
+ },
+ "rs-market-0101": {
+  "file": "Belgrade - fruit and vegetable market (55724702889).jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Jorge Franganillo",
+  "page": "https://commons.wikimedia.org/wiki/File:Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg",
+  "query": "Markets in Belgrade"
  }
 }

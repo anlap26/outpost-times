@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "35fabb12ba2093cd"
+"h": "1138f3021ee8fa22"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -164,8 +164,20 @@
 "h": "8213a951f7bc68a5"
 },
 "/en/serbia/": {
-"d": "2026-12-31",
-"h": "2e274f9d3c1c2740"
+"d": "2027-01-01",
+"h": "ffeeeee01d79f1b8"
+},
+"/en/serbia/serbia-baric-explosion-death-toll-21-hospital-victim-december-2026/": {
+"d": "2027-01-01",
+"h": "524e98e96769a603"
+},
+"/en/serbia/serbia-highway-toll-prices-2027-belgrade-novi-sad-january/": {
+"d": "2027-01-01",
+"h": "880b14006c537a6e"
+},
+"/en/serbia/serbia-minimum-wage-2027-405-dinars-per-hour-january/": {
+"d": "2027-01-01",
+"h": "7893ab5828018516"
 },
 "/en/south-africa/": {
 "d": "2026-12-14",
@@ -205,7 +217,7 @@
 },
 "/ru/": {
 "d": "2027-01-01",
-"h": "2621f80652bef309"
+"h": "40219711d251d8e0"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -364,8 +376,20 @@
 "h": "ca1b694e6872ae30"
 },
 "/ru/serbia/": {
-"d": "2026-12-31",
-"h": "b8c5992fb3387ce9"
+"d": "2027-01-01",
+"h": "063d8c4f74dc5963"
+},
+"/ru/serbia/serbia-baric-explosion-death-toll-21-hospital-victim-december-2026/": {
+"d": "2027-01-01",
+"h": "aae06dba76031952"
+},
+"/ru/serbia/serbia-highway-toll-prices-2027-belgrade-novi-sad-january/": {
+"d": "2027-01-01",
+"h": "dfa202641f4a71e6"
+},
+"/ru/serbia/serbia-minimum-wage-2027-405-dinars-per-hour-january/": {
+"d": "2027-01-01",
+"h": "f126e74f3fd2c3cf"
 },
 "/ru/south-africa/": {
 "d": "2026-12-14",
