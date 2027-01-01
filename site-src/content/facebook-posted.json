@@ -1724,6 +1724,12 @@
       "post_id": "122111349747579274",
       "status": "sent"
     },
+    "/ru/georgia/georgia-pensions-2027-415-555-gel-public-sector-salaries-disability-benefits-january/": {
+      "at": "2027-01-01T03:48:38Z",
+      "bucket": "news",
+      "post_id": "122111629689579274",
+      "status": "sent"
+    },
     "/ru/georgia/georgia-pet-microchip-shortage-registration-deadline-1-january-2027/": {
       "at": "2026-12-29T10:12:27Z",
       "bucket": "news",
@@ -3480,7 +3486,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 10
+      "news": 11
     }
   }
 }
