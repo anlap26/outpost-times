@@ -44,6 +44,7 @@ SECTION_SPEC = {
     "malaysia": ("malaysia", []),
     "laos": ("laos", []),
     "japan": (None, ["guides_jp_a", "guides_jp_b"]),
+    "india": (None, ["guides_in_a", "guides_in_b"]),
 }
 SECTION_NEWS, SECTION_GROUPS = [], {"brazil": guides_br_c.BR_GROUPS}
 for _c, (_news, _gm) in SECTION_SPEC.items():
@@ -962,6 +963,21 @@ def build_country(slug, l):
         guides_html = f"<h2>{t['guides']}</h2>" + "".join(parts)
     ck = theme.COUNTRY_IMG.get(slug); hub_fig = theme.fig(ck, l, sys.modules[__name__]) if ck else ''
     ja_box = ""
+    if slug == "india":
+        if l == "ru":
+            ja_box = (
+                f'<div class="notice" style="margin:18px 0;padding:14px 16px;border:1px solid var(--b);border-radius:10px;background:#fff8f6">'
+                f'<p><strong>Проверка фактов:</strong> <a href="{href("/ru/india/bhagi-in-russia-800000-rubles-maternity-capital/")}">Bhagi in Russia и «800 000 рублей за брак с россиянкой»</a> · '
+                f'<a href="{href("/hi/india/bhagi-in-russia-800000-rubles-maternity-capital/")}" hreflang="hi" lang="hi">हिन्दी</a></p>'
+                f'<p><strong>Тренажёр русского языка для индийцев:</strong> алфавит с озвучкой, 30 фраз и квиз — <a href="{href("/hi/russian-lessons/")}">Basic Russian trainer</a>.</p></div>'
+            )
+        else:
+            ja_box = (
+                f'<div class="notice" style="margin:18px 0;padding:14px 16px;border:1px solid var(--b);border-radius:10px;background:#fff8f6">'
+                f'<p><strong>Fact-check:</strong> <a href="{href("/en/india/bhagi-in-russia-800000-rubles-maternity-capital/")}">Bhagi in Russia and the 800,000 rubles claim</a> · '
+                f'<a href="{href("/hi/india/bhagi-in-russia-800000-rubles-maternity-capital/")}" hreflang="hi" lang="hi">हिन्दी</a></p>'
+                f'<p><strong>Basic Russian trainer for Indians:</strong> alphabet with audio, 30 phrases and a quiz, English with a Hindi switch — <a href="{href("/hi/russian-lessons/")}">Open the trainer</a>.</p></div>'
+            )
     if slug == "japan":
         if l == "ru":
             ja_box = f'<div class="notice" style="margin:18px 0;padding:14px 16px;border:1px solid var(--b);border-radius:10px;background:#fff8f6"><strong>🇷🇺🇯🇵 Для японцев, изучающих русский язык:</strong> открыт интерактивный тренажёр кириллицы и 30 базовых фраз с озвучкой + запись на бесплатный пробный онлайн-урок русского языка — <a href="{href("/ja/russian-lessons/")}" hreflang="ja">日本語ページを開く (/ja/russian-lessons/)</a>.</div>'
@@ -1274,6 +1290,16 @@ def sitemaps(paths):
                 en_p = p if l == "en" else p.replace(f"/{l}/", "/en/", 1)
                 return (f'<xhtml:link rel="alternate" hreflang="{l}" href="{url(p)}"/><xhtml:link rel="alternate" hreflang="{o}" href="{url(p.replace(f"/{l}/", f"/{o}/", 1))}"/>'
                         f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(en_p)}"/>')
+        if p.startswith("/hi/india/"):
+            slug = p.strip("/").split("/")[-1]
+            return (f'<xhtml:link rel="alternate" hreflang="hi" href="{url(p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="en" href="{url("/en/india/" + slug + "/")}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="ru" href="{url("/ru/india/" + slug + "/")}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="x-default" href="{url("/en/india/" + slug + "/")}"/>')
+        if p.startswith("/hi/"):
+            return (f'<xhtml:link rel="alternate" hreflang="en" href="{url(p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="hi" href="{url(p)}"/>'
+                    f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(p)}"/>')
         if p.startswith("/ja/"):
             return (f'<xhtml:link rel="alternate" hreflang="ja" href="{url(p)}"/>'
                     f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(p)}"/>')
@@ -1468,6 +1494,9 @@ def main():
             write_rss(f"/{l}/{s_}/rss.xml", f"{brand(l)}: {COUNTRIES[s_][l]}", url(f"/{l}/{s_}/"), url(f"/{l}/{s_}/rss.xml"), COUNTRIES[s_]["intro_" + l], l, rss_items(cas, l))
     import ja_russian_lessons
     paths += ja_russian_lessons.build(sys.modules[__name__])
+    import india_pages
+    paths += india_pages.build(sys.modules[__name__])
+    india_pages.polish(sys.modules[__name__])
     paths += directory.build_all(sys.modules[__name__])
     paths.insert(0, ("/", NOW))
     root_pages()
@@ -1485,7 +1514,7 @@ def main():
     write('/sitemap-africa.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in af) + '</urlset>')
     sec = [x for x in SECTIONS if x in COUNTRIES]
     for s_ in sec:
-        cp = [(p, lm) for p, lm in paths if f'/{s_}/' in p or (s_ == 'japan' and p.startswith('/ja/'))]
+        cp = [(p, lm) for p, lm in paths if f'/{s_}/' in p or (s_ == 'japan' and p.startswith('/ja/')) or (s_ == 'india' and p.startswith('/hi/'))]
         write(f'/sitemap-{s_}.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{url(p)}</loc><lastmod>{lm}</lastmod></url>' for p, lm in cp) + '</urlset>')
     rb = open(os.path.join(OUT, 'robots.txt')).read().rstrip('\n') + f"\nSitemap: {url('/sitemap-south-africa.xml')}\nSitemap: {url('/sitemap-africa.xml')}\n" + "".join(f"Sitemap: {url(f'/sitemap-{s_}.xml')}\n" for s_ in sec)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(rb)

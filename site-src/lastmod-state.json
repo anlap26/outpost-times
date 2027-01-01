@@ -1,11 +1,11 @@
 {
 "/": {
 "d": "2027-01-01",
-"h": "51ec912e3adda067"
+"h": "e2a4cdd02a81d3d5"
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "472fd8d43e1533b8"
+"h": "11ddc6e91a1f490d"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -118,6 +118,38 @@
 "/en/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
 "d": "2027-01-01",
 "h": "8f860ebd9ebaddc1"
+},
+"/en/india/": {
+"d": "2027-01-01",
+"h": "e468606f70386eca"
+},
+"/en/india/bhagi-in-russia-800000-rubles-maternity-capital/": {
+"d": "2027-01-01",
+"h": "d38d8288419598c9"
+},
+"/en/india/cost-of-living-moscow-vs-st-petersburg-2027/": {
+"d": "2027-01-01",
+"h": "a0219be4eca6d64b"
+},
+"/en/india/indian-students-russian-medical-universities-2027/": {
+"d": "2027-01-01",
+"h": "9448008aa3e8f695"
+},
+"/en/india/moving-from-india-to-russia-2027/": {
+"d": "2027-01-01",
+"h": "7a05e75aaa76662e"
+},
+"/en/india/russia-student-visa-for-indians-2027/": {
+"d": "2027-01-01",
+"h": "aa1824ca9e643ce7"
+},
+"/en/india/russia-work-permit-for-indian-workers-2027/": {
+"d": "2027-01-01",
+"h": "b9c1ff6ec16616c1"
+},
+"/en/india/send-money-between-india-and-russia-2027/": {
+"d": "2027-01-01",
+"h": "384239387867e9a2"
 },
 "/en/japan/": {
 "d": "2027-01-01",
@@ -255,13 +287,21 @@
 "d": "2026-12-27",
 "h": "07b6db0194df9ddd"
 },
+"/hi/india/bhagi-in-russia-800000-rubles-maternity-capital/": {
+"d": "2027-01-01",
+"h": "55c515d1eb7cfff2"
+},
+"/hi/russian-lessons/": {
+"d": "2027-01-01",
+"h": "a8cb5b6ae9acc806"
+},
 "/ja/russian-lessons/": {
 "d": "2027-01-01",
 "h": "22fcd5740004f3cb"
 },
 "/ru/": {
 "d": "2027-01-01",
-"h": "9ce847abab2f5957"
+"h": "d252f77d21505bfb"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -374,6 +414,38 @@
 "/ru/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
 "d": "2027-01-01",
 "h": "3930be9671d5667a"
+},
+"/ru/india/": {
+"d": "2027-01-01",
+"h": "5c7ac62cc607a18b"
+},
+"/ru/india/bhagi-in-russia-800000-rubles-maternity-capital/": {
+"d": "2027-01-01",
+"h": "7fb9af2145932f21"
+},
+"/ru/india/cost-of-living-moscow-vs-st-petersburg-2027/": {
+"d": "2027-01-01",
+"h": "fbfbb961f640f211"
+},
+"/ru/india/indian-students-russian-medical-universities-2027/": {
+"d": "2027-01-01",
+"h": "8dbb0c410facf33e"
+},
+"/ru/india/moving-from-india-to-russia-2027/": {
+"d": "2027-01-01",
+"h": "6668735123e0e7dd"
+},
+"/ru/india/russia-student-visa-for-indians-2027/": {
+"d": "2027-01-01",
+"h": "79a13852c45b7638"
+},
+"/ru/india/russia-work-permit-for-indian-workers-2027/": {
+"d": "2027-01-01",
+"h": "6e16bbdf8cae0684"
+},
+"/ru/india/send-money-between-india-and-russia-2027/": {
+"d": "2027-01-01",
+"h": "2fe5f05da8a8ddc9"
 },
 "/ru/japan/": {
 "d": "2027-01-01",

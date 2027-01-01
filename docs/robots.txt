@@ -19,3 +19,4 @@ Sitemap: https://outposttimes.com/sitemap-cambodia.xml
 Sitemap: https://outposttimes.com/sitemap-malaysia.xml
 Sitemap: https://outposttimes.com/sitemap-laos.xml
 Sitemap: https://outposttimes.com/sitemap-japan.xml
+Sitemap: https://outposttimes.com/sitemap-india.xml
