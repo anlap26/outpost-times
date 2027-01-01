@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "d7954b9335bec1da"
+"h": "5d491af7ee967125"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -80,8 +80,20 @@
 "h": "f705dccc062e53b7"
 },
 "/en/georgia/": {
-"d": "2026-12-31",
-"h": "372e35dcc557bc90"
+"d": "2027-01-01",
+"h": "196a69d6d8d4915c"
+},
+"/en/georgia/georgia-pensions-2027-415-555-gel-public-sector-salaries-disability-benefits-january/": {
+"d": "2027-01-01",
+"h": "096b9ca50e3f1a4b"
+},
+"/en/georgia/tbilisi-apartment-prices-2026-record-sales-foreign-buyers-january-2027/": {
+"d": "2027-01-01",
+"h": "6fc758c3608eaa29"
+},
+"/en/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
+"d": "2027-01-01",
+"h": "8f860ebd9ebaddc1"
 },
 "/en/kenya/": {
 "d": "2026-12-10",
@@ -181,7 +193,7 @@
 },
 "/ru/": {
 "d": "2027-01-01",
-"h": "c0b748b4d43d4438"
+"h": "ed8066e638e2d5c9"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -256,8 +268,20 @@
 "h": "b27220345c8cdb44"
 },
 "/ru/georgia/": {
-"d": "2026-12-31",
-"h": "8b7c25aceeb17e36"
+"d": "2027-01-01",
+"h": "c10d56ed9de425fc"
+},
+"/ru/georgia/georgia-pensions-2027-415-555-gel-public-sector-salaries-disability-benefits-january/": {
+"d": "2027-01-01",
+"h": "2ac351361d96bc59"
+},
+"/ru/georgia/tbilisi-apartment-prices-2026-record-sales-foreign-buyers-january-2027/": {
+"d": "2027-01-01",
+"h": "858efda538b07896"
+},
+"/ru/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
+"d": "2027-01-01",
+"h": "3930be9671d5667a"
 },
 "/ru/kenya/": {
 "d": "2026-12-10",

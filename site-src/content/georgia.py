@@ -632,3 +632,29 @@ ARTICLES.insert(0, _GE31_1)
 IMG[_GE31_1['slug']] = 'ge-gas-stove'
 IMG[_GE31_2['slug']] = 'ge-gudauri-227-2912'
 IMG[_GE31_3['slug']] = 'ge-newyear-village'
+
+# 1 January 2027 daily news
+from ._jan01_2027_ge import GEORGIA_1 as _JGEORGIA_1, GEORGIA_2 as _JGEORGIA_2, GEORGIA_3 as _JGEORGIA_3
+ARTICLES.insert(0, _JGEORGIA_3)
+ARTICLES.insert(0, _JGEORGIA_2)
+ARTICLES.insert(0, _JGEORGIA_1)
+IMG[_JGEORGIA_1['slug']] = 'ge-erzurum-0101'
+IMG[_JGEORGIA_2['slug']] = 'ge-rustaveli-0101'
+IMG[_JGEORGIA_3['slug']] = 'ge-apartments-0101'
+
+# Photo captions and Wikimedia Commons links, 1 Jan 2027
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'ge-erzurum-0101': {'ru': 'Эрзурум и гора Паландёкен в Турции (архивное фото)',
+                     'en': 'Erzurum and Mount Palandöken in Turkey (archive photo)',
+                     'page': 'https://commons.wikimedia.org/wiki/File:Erzurum_and_Palandoken_Mount.jpg',
+                     'artist': 'Ootsukarcı',
+                     'lic': 'CC BY-SA 4.0'},
+ 'ge-rustaveli-0101': {'ru': 'Проспект Руставели в Тбилиси (архивное фото)',
+                       'en': 'Rustaveli Avenue in Tbilisi (archive photo)',
+                       'page': 'https://commons.wikimedia.org/wiki/File:Tbilisi%2C_Rustaveli_Avenue%2C_Georgia.jpg',
+                       'artist': 'Vyacheslav Argenberg',
+                       'lic': 'CC BY 4.0'},
+ 'ge-apartments-0101': {'ru': 'Жилые многоквартирные дома в Тбилиси (архивное фото)',
+                        'en': 'Apartment buildings in Tbilisi (archive photo)',
+                        'page': 'https://commons.wikimedia.org/wiki/File:Apartment_Buildings_in_Tbilisi.jpg',
+                        'artist': 'rugbyxm',
+                        'lic': 'CC BY 2.0'}})

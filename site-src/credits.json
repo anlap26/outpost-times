@@ -3414,5 +3414,29 @@
   "artist": "Marcos Elias de Oliveira Júnior",
   "page": "https://commons.wikimedia.org/wiki/File:Previd%C3%AAncia_Social,_S%C3%A3o_Miguel_(RN).JPG",
   "query": "Previdência Social, São Miguel (RN).JPG"
+ },
+ "ge-erzurum-0101": {
+  "file": "Erzurum and Palandoken Mount.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Ootsukarcı",
+  "page": "https://commons.wikimedia.org/wiki/File:Erzurum_and_Palandoken_Mount.jpg",
+  "query": "Erzurum"
+ },
+ "ge-rustaveli-0101": {
+  "file": "Tbilisi, Rustaveli Avenue, Georgia.jpg",
+  "lic": "CC BY 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Vyacheslav Argenberg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tbilisi%2C_Rustaveli_Avenue%2C_Georgia.jpg",
+  "query": "Tbilisi Rustaveli Avenue"
+ },
+ "ge-apartments-0101": {
+  "file": "Apartment Buildings in Tbilisi.jpg",
+  "lic": "CC BY 2.0",
+  "lic_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "rugbyxm",
+  "page": "https://commons.wikimedia.org/wiki/File:Apartment_Buildings_in_Tbilisi.jpg",
+  "query": "Tbilisi apartment buildings"
  }
 }
