@@ -1,5 +1,8 @@
 """Hero and in-body photos for the El Salvador section (all Wikimedia Commons, credits in credits.json)."""
 ALT = {
+ 'sv-ca4-road-0101': ('Дорога CA-4 в районе Сан-Сальвадора (архивное фото)', 'The CA-4 road in the San Salvador area (archive photo)'),
+ 'sv-pupusas-0101': ('Приготовление пупусас на кухне (иллюстративное фото)', 'Cooking pupusas in a kitchen (illustrative photo)'),
+ 'sv-salvador-mundo-0101': ('Закат у памятника Сальвадор-дель-Мундо в Сан-Сальвадоре (архивное фото)', 'Sunset at the Salvador del Mundo monument in San Salvador (archive photo)'),
  "sv-fireworks-3012": ("Фейерверк на фестивале в Сальвадоре (архивное фото)", "Fireworks at a festival in El Salvador (archive photo)"),
  "sv-wind-boqueron-3012": ("Вид с вулкана Эль-Бокерон, Сальвадор (архивное фото)", "View from El Boquerón volcano, El Salvador (archive photo)"),
  "sv-los-cobanos-2912": ("Пляж Лос-Кобанос в департаменте Сонсонате, Сальвадор (архивное фото)", "Los Cóbanos beach in Sonsonate department, El Salvador (library photo)"),

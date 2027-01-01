@@ -525,3 +525,31 @@ ARTICLES.insert(0, _SV31_2)
 ARTICLES.insert(0, _SV31_1)
 IMG[_SV31_1['slug']] = 'sv-libertad'
 IMG[_SV31_2['slug']] = 'sv-army-patrol'
+
+# 1 January 2027 daily news
+from ._jan01_2027_sv import EL_SALVADOR_1 as _JEL_SALVADOR_1, EL_SALVADOR_2 as _JEL_SALVADOR_2, EL_SALVADOR_3 as _JEL_SALVADOR_3
+ARTICLES.insert(0, _JEL_SALVADOR_3)
+ARTICLES.insert(0, _JEL_SALVADOR_2)
+ARTICLES.insert(0, _JEL_SALVADOR_1)
+IMG[_JEL_SALVADOR_1['slug']] = 'sv-ca4-road-0101'
+IMG[_JEL_SALVADOR_2['slug']] = 'sv-pupusas-0101'
+IMG[_JEL_SALVADOR_3['slug']] = 'sv-salvador-mundo-0101'
+
+# Photo captions and Wikimedia Commons links, 1 Jan 2027
+globals().setdefault('PHOTO_CAPTIONS', {}).update({'sv-ca4-road-0101': {'ru': 'Дорога CA-4 в районе Сан-Сальвадора (архивное фото)',
+                      'en': 'The CA-4 road in the San Salvador area (archive photo)',
+                      'page': 'https://commons.wikimedia.org/wiki/File:CA-4_San_Salvador.JPG',
+                      'artist': 'Samsamofvador',
+                      'lic': 'Public domain'},
+ 'sv-pupusas-0101': {'ru': 'Приготовление пупусас на кухне (иллюстративное фото)',
+                     'en': 'Cooking pupusas in a kitchen (illustrative photo)',
+                     'page': 'https://commons.wikimedia.org/wiki/File:Pupusas_food.jpg',
+                     'artist': 'Priyapadayachee',
+                     'lic': 'CC BY-SA 4.0'},
+ 'sv-salvador-mundo-0101': {'ru': 'Закат у памятника Сальвадор-дель-Мундо в Сан-Сальвадоре '
+                                  '(архивное фото)',
+                            'en': 'Sunset at the Salvador del Mundo monument in San Salvador '
+                                  '(archive photo)',
+                            'page': 'https://commons.wikimedia.org/wiki/File:Atardecer_con_El_Salvador_del_Mundo.jpg',
+                            'artist': 'Lexdjelectronic2013',
+                            'lic': 'CC BY-SA 3.0'}})

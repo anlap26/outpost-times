@@ -3486,5 +3486,29 @@
   "artist": "Jorge Franganillo",
   "page": "https://commons.wikimedia.org/wiki/File:Belgrade_-_fruit_and_vegetable_market_%2855724702889%29.jpg",
   "query": "Markets in Belgrade"
+ },
+ "sv-ca4-road-0101": {
+  "file": "CA-4 San Salvador.JPG",
+  "lic": "Public domain",
+  "lic_url": "",
+  "artist": "Samsamofvador",
+  "page": "https://commons.wikimedia.org/wiki/File:CA-4_San_Salvador.JPG",
+  "query": "Roads in El Salvador"
+ },
+ "sv-salvador-mundo-0101": {
+  "file": "Atardecer con El Salvador del Mundo.jpg",
+  "lic": "CC BY-SA 3.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Lexdjelectronic2013",
+  "page": "https://commons.wikimedia.org/wiki/File:Atardecer_con_El_Salvador_del_Mundo.jpg",
+  "query": "Monumento al Divino Salvador del Mundo"
+ },
+ "sv-pupusas-0101": {
+  "file": "Pupusas food.jpg",
+  "lic": "CC BY-SA 4.0",
+  "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Priyapadayachee",
+  "page": "https://commons.wikimedia.org/wiki/File:Pupusas_food.jpg",
+  "query": "Kitchens in El Salvador"
  }
 }

@@ -5,7 +5,7 @@
 },
 "/en/": {
 "d": "2027-01-01",
-"h": "1138f3021ee8fa22"
+"h": "f8132ef4b49dc65c"
 },
 "/en/about/": {
 "d": "2026-12-06",
@@ -88,8 +88,20 @@
 "h": "956a74cb8c2c1c51"
 },
 "/en/el-salvador/": {
-"d": "2026-12-31",
-"h": "f705dccc062e53b7"
+"d": "2027-01-01",
+"h": "4117638b3f8a153b"
+},
+"/en/el-salvador/el-salvador-holiday-emergency-deaths-125-fires-increase-december-2026/": {
+"d": "2027-01-01",
+"h": "229eaf2401c0184b"
+},
+"/en/el-salvador/el-salvador-propane-gas-prices-january-2027-unchanged/": {
+"d": "2027-01-01",
+"h": "b7d39bbbc7fb881d"
+},
+"/en/el-salvador/el-salvador-san-salvador-new-year-parade-2027-route-traffic-january-1/": {
+"d": "2027-01-01",
+"h": "ad25703fbd828b0b"
 },
 "/en/georgia/": {
 "d": "2027-01-01",
@@ -117,7 +129,7 @@
 },
 "/en/latin-america/": {
 "d": "2027-01-01",
-"h": "7dd37e9f1d240822"
+"h": "8c2fcef9c95c49ae"
 },
 "/en/madagascar/": {
 "d": "2026-12-10",
@@ -217,7 +229,7 @@
 },
 "/ru/": {
 "d": "2027-01-01",
-"h": "40219711d251d8e0"
+"h": "0242dbb7950f2552"
 },
 "/ru/about/": {
 "d": "2026-12-06",
@@ -300,8 +312,20 @@
 "h": "db00a4a3c4d392d3"
 },
 "/ru/el-salvador/": {
-"d": "2026-12-31",
-"h": "b27220345c8cdb44"
+"d": "2027-01-01",
+"h": "3942a3deb6f92e1c"
+},
+"/ru/el-salvador/el-salvador-holiday-emergency-deaths-125-fires-increase-december-2026/": {
+"d": "2027-01-01",
+"h": "f508c784142e1d27"
+},
+"/ru/el-salvador/el-salvador-propane-gas-prices-january-2027-unchanged/": {
+"d": "2027-01-01",
+"h": "bbab637874de473f"
+},
+"/ru/el-salvador/el-salvador-san-salvador-new-year-parade-2027-route-traffic-january-1/": {
+"d": "2027-01-01",
+"h": "f4ef4eae12441443"
 },
 "/ru/georgia/": {
 "d": "2027-01-01",
@@ -329,7 +353,7 @@
 },
 "/ru/latin-america/": {
 "d": "2027-01-01",
-"h": "bfecea7fc86fd6e5"
+"h": "cf16545a38e27ec6"
 },
 "/ru/madagascar/": {
 "d": "2026-12-10",
