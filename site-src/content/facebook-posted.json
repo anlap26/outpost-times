@@ -1838,6 +1838,12 @@
       "post_id": "122110098645579274",
       "status": "sent"
     },
+    "/ru/georgia/turkey-erzurum-bus-crash-tbilisi-tourists-23-killed-december-2026/": {
+      "at": "2027-01-01T03:48:38Z",
+      "bucket": "news",
+      "post_id": "122111630193579274",
+      "status": "sent"
+    },
     "/ru/kenya/kenya-cbk-holds-rate-8-75-shilling-130-december-2026/": {
       "at": "2026-12-09T17:12:43Z",
       "bucket": "news",
@@ -3492,7 +3498,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 12
+      "news": 13
     }
   }
 }
