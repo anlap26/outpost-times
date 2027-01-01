@@ -1796,6 +1796,12 @@
       "post_id": "122110401279579274",
       "status": "sent"
     },
+    "/ru/georgia/tbilisi-apartment-prices-2026-record-sales-foreign-buyers-january-2027/": {
+      "at": "2027-01-01T03:48:38Z",
+      "bucket": "news",
+      "post_id": "122111629845579274",
+      "status": "sent"
+    },
     "/ru/georgia/tbilisi-gas-outage-varketili-samgori-isani-19500-subscribers-29-december-2026/": {
       "at": "2026-12-29T04:03:41Z",
       "bucket": "news",
@@ -3486,7 +3492,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 11
+      "news": 12
     }
   }
 }
