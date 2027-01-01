@@ -2318,6 +2318,12 @@
       "post_id": "122103724029579274",
       "status": "sent"
     },
+    "/ru/new-zealand/new-zealand-police-holiday-scams-bank-cards-letterbox-fake-police-january-2027/": {
+      "at": "2027-01-01T03:36:43Z",
+      "bucket": "news",
+      "post_id": "122111629071579274",
+      "status": "sent"
+    },
     "/ru/new-zealand/new-zealand-police-intelligence-system-hacked-riod-information-retrieved-december-2026/": {
       "at": "2026-12-27T03:54:52Z",
       "bucket": "news",
@@ -3468,7 +3474,7 @@
     "2027-01-01": {
       "backlog": 3,
       "new": 0,
-      "news": 8
+      "news": 9
     }
   }
 }
