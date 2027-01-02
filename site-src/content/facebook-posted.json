@@ -260,6 +260,12 @@
       "post_id": "122099349657579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-buying-property-foreigners-2026/": {
+      "at": "2027-01-02T07:27:52Z",
+      "bucket": "backlog",
+      "post_id": "122111922087579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-central-bank-refinancing-rate-7-25-percent-december-2026/": {
       "at": "2026-12-15T10:08:43Z",
       "bucket": "news",
@@ -3681,7 +3687,7 @@
       "news": 22
     },
     "2027-01-02": {
-      "backlog": 3,
+      "backlog": 4,
       "new": 0
     }
   }
