@@ -248,6 +248,12 @@
       "post_id": "122109784779579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-bank-account-foreigners-2026/": {
+      "at": "2027-01-02T03:29:37Z",
+      "bucket": "backlog",
+      "post_id": "122111881539579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-budget-2027-adopted-minimum-wage-75000-unchanged/": {
       "at": "2026-12-11T06:39:08Z",
       "bucket": "news",
@@ -3675,7 +3681,7 @@
       "news": 22
     },
     "2027-01-02": {
-      "backlog": 2,
+      "backlog": 3,
       "new": 0
     }
   }
