@@ -266,6 +266,12 @@
       "post_id": "122111922087579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-cards-mir-money-transfers-2026/": {
+      "at": "2027-01-02T08:27:07Z",
+      "bucket": "backlog",
+      "post_id": "122111935455579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-central-bank-refinancing-rate-7-25-percent-december-2026/": {
       "at": "2026-12-15T10:08:43Z",
       "bucket": "news",
@@ -3687,7 +3693,7 @@
       "news": 22
     },
     "2027-01-02": {
-      "backlog": 4,
+      "backlog": 5,
       "new": 0
     }
   }
