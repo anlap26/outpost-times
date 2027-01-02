@@ -290,6 +290,12 @@
       "post_id": "122111345373579274",
       "status": "sent"
     },
+    "/ru/armenia/armenia-citizenship-naturalization-dual-2026/": {
+      "at": "2027-01-02T11:28:59Z",
+      "bucket": "backlog",
+      "post_id": "122111973921579274",
+      "status": "sent"
+    },
     "/ru/armenia/armenia-closed-roads-lars-black-ice-snow-weekend-december-2026/": {
       "at": "2026-12-10T18:06:42Z",
       "bucket": "news",
@@ -3693,7 +3699,7 @@
       "news": 22
     },
     "2027-01-02": {
-      "backlog": 5,
+      "backlog": 6,
       "new": 0
     }
   }
